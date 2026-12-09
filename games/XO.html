@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<title>إكس أو</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;background:#0b1220;color:#e8eefc;
+    font-family:"Segoe UI",Tahoma,Arial,sans-serif;-webkit-user-select:none;user-select:none;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  #app{height:100%;display:grid;grid-template-rows:auto auto auto 1fr auto;gap:1vh;padding:1vh 1.5vw}
+  header{display:flex;align-items:center;justify-content:space-between;gap:1vw}
+  h1{margin:0;font-size:clamp(22px,3.6vmin,56px);font-weight:800}
+  .mini{font:inherit;font-size:clamp(13px,1.8vmin,24px);padding:.45em .9em;border-radius:.6em;
+    border:2px solid #2b3a55;background:#141d2e;color:#9fb3d1;cursor:pointer;min-height:44px}
+  .scores{display:flex;justify-content:center;gap:1.4vw}
+  .card{background:#141d2e;border:3px solid #22314b;border-radius:.9em;padding:.35em 1.1em;
+    display:flex;align-items:center;gap:.6em;min-width:20vw;justify-content:center}
+  .card .name{font-size:clamp(14px,2.2vmin,34px);font-weight:600;color:#c9d6ea}
+  .card .mark{font-weight:800;font-size:clamp(16px,2.6vmin,40px)}
+  .card .num{font-weight:800;font-size:clamp(26px,5vmin,80px);line-height:1;min-width:1.4em;text-align:center}
+  .p1{border-color:#2f6df6}.p1 .mark,.p1 .num{color:#5b9bff}
+  .p2{border-color:#f2552f}.p2 .mark,.p2 .num{color:#ff7a52}
+  .d .num{color:#c9d6ea}
+  .card.active{box-shadow:0 0 0 4px #ffffff1f inset}
+  .banner{text-align:center;font-weight:800;font-size:clamp(18px,3.4vmin,48px);
+    background:#101a2b;border-radius:.6em;padding:.2em;min-height:1.5em;
+    display:flex;align-items:center;justify-content:center;transition:background .2s}
+  .banner.turnX{color:#5b9bff}
+  .banner.turnO{color:#ff7a52}
+  .banner.winX{background:#123a6b;color:#9dc4ff}
+  .banner.winO{background:#5a2313;color:#ffb59f}
+  .banner.draw{background:#3a3320;color:#ffe08a}
+  .boardWrap{display:flex;align-items:center;justify-content:center;min-height:0}
+  .board{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);
+    gap:1.1vmin;width:var(--size);height:var(--size);--size:min(58vh,44vw)}
+  .cell{background:#16233a;border:4px solid #1e2f4d;border-radius:.5em;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+    font-weight:900;font-size:calc(var(--size)*.23);line-height:1;
+    transition:background .12s,transform .06s}
+  .cell:active{transform:scale(.97)}
+  .cell.x{color:#5b9bff;background:#12274a;border-color:#2f6df6}
+  .cell.o{color:#ff7a52;background:#3a1a12;border-color:#f2552f}
+  .cell.win{box-shadow:0 0 0 5px #3ddc84 inset;border-color:#3ddc84}
+  .board.locked .cell{cursor:default}
+  .btns{display:flex;justify-content:center;gap:1.4vw}
+  .big{font:inherit;font-weight:800;font-size:clamp(17px,2.8vmin,40px);padding:.45em 1.3em;
+    border-radius:.6em;border:none;background:#2f6df6;color:#fff;cursor:pointer;min-height:52px}
+  .big.ghost{background:#1b2637;color:#9fb3d1;border:2px solid #2b3a55}
+  .pulse{animation:pulse 1s ease-in-out infinite}
+  @keyframes pulse{50%{transform:scale(1.06)}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>إكس أو</h1>
+    <button class="mini" id="fs">ملء الشاشة</button>
+  </header>
+
+  <div class="scores">
+    <div class="card p1"><span class="name">الفريق الأول</span><span class="mark">X</span><span class="num" id="s1">0</span></div>
+    <div class="card d"><span class="name">تعادل</span><span class="num" id="sd">0</span></div>
+    <div class="card p2"><span class="name">الفريق الثاني</span><span class="mark">O</span><span class="num" id="s2">0</span></div>
+  </div>
+
+  <div class="banner" id="banner">دور الفريق الأول (X)</div>
+
+  <div class="boardWrap"><div class="board" id="board"></div></div>
+
+  <div class="btns">
+    <button class="big" id="newRound">جولة جديدة</button>
+    <button class="big ghost" id="reset">صفر النتايج</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var LINES=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  var board=document.getElementById('board');
+  var banner=document.getElementById('banner');
+  var s1=document.getElementById('s1'), s2=document.getElementById('s2'), sd=document.getElementById('sd');
+  var newBtn=document.getElementById('newRound'), resetBtn=document.getElementById('reset');
+  var cells=[], marks=[], turn='X', roundOver=true, score={X:0,O:0,D:0}, starter='X', roundsPlayed=0;
+
+  function name(p){ return p==='X' ? 'الفريق الأول' : 'الفريق الثاني'; }
+
+  function build(){
+    board.innerHTML='';
+    cells=[];
+    for(var i=0;i<9;i++){
+      var d=document.createElement('div');
+      d.className='cell';
+      d.setAttribute('data-i',i);
+      d.addEventListener('click',(function(idx){ return function(){ play(idx); }; })(i));
+      board.appendChild(d);
+      cells.push(d);
+    }
+  }
+
+  function resetBoardMarks(){
+    marks=[]; for(var i=0;i<9;i++) marks.push('');
+    cells.forEach(function(c){ c.textContent=''; c.className='cell'; });
+  }
+
+  function showTurn(){
+    banner.className='banner ' + (turn==='X'?'turnX':'turnO');
+    banner.textContent='دور ' + name(turn) + ' (' + turn + ')';
+    document.querySelector('.p1').classList.toggle('active',turn==='X');
+    document.querySelector('.p2').classList.toggle('active',turn==='O');
+  }
+
+  function play(i){
+    if(roundOver || marks[i]) return;
+    marks[i]=turn;
+    cells[i].textContent=turn;
+    cells[i].classList.add(turn==='X'?'x':'o');
+    var w=winner();
+    if(w){ endRound(w.mark,w.line); return; }
+    var full=true;
+    for(var k=0;k<9;k++){ if(!marks[k]){ full=false; break; } }
+    if(full){ endRound(null,null); return; }
+    turn = (turn==='X') ? 'O' : 'X';
+    showTurn();
+  }
+
+  function winner(){
+    for(var i=0;i<LINES.length;i++){
+      var L=LINES[i];
+      if(marks[L[0]] && marks[L[0]]===marks[L[1]] && marks[L[1]]===marks[L[2]]) return {mark:marks[L[0]],line:L};
+    }
+    return null;
+  }
+
+  function endRound(mark,line){
+    roundOver=true;
+    board.classList.add('locked');
+    if(mark){
+      score[mark]++;
+      line.forEach(function(i){ cells[i].classList.add('win'); });
+      banner.className='banner ' + (mark==='X'?'winX':'winO');
+      banner.textContent=name(mark) + ' كسب الجولة!';
+    } else {
+      score.D++;
+      banner.className='banner draw';
+      banner.textContent='تعادل!';
+    }
+    paintScores();
+    newBtn.classList.add('pulse');
+  }
+
+  function paintScores(){
+    s1.textContent=score.X; s2.textContent=score.O; sd.textContent=score.D;
+  }
+
+  function newRound(){
+    if(roundsPlayed>0){ starter = (starter==='X') ? 'O' : 'X'; }
+    roundsPlayed++;
+    turn=starter;
+    roundOver=false;
+    resetBoardMarks();
+    board.classList.remove('locked');
+    newBtn.classList.remove('pulse');
+    showTurn();
+  }
+
+  function resetAll(){
+    score={X:0,O:0,D:0};
+    roundsPlayed=0;
+    starter='X';
+    paintScores();
+    newRound();
+  }
+
+  newBtn.addEventListener('click',newRound);
+  resetBtn.addEventListener('click',resetAll);
+  document.getElementById('fs').addEventListener('click',function(){
+    if(document.fullscreenElement){ document.exitFullscreen(); }
+    else if(document.documentElement.requestFullscreen){ document.documentElement.requestFullscreen(); }
+  });
+  document.addEventListener('contextmenu',function(e){ e.preventDefault(); });
+
+  build();
+  paintScores();
+  newRound();
+})();
+</script>
+</body>
+</html>

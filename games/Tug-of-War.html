@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<title>شد الحبل</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;background:#0b1220;color:#e8eefc;
+    font-family:"Segoe UI",Tahoma,Arial,sans-serif;-webkit-user-select:none;user-select:none;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  #app{height:100%;display:grid;grid-template-rows:auto auto 1fr auto;gap:1vh;padding:1vh 1.5vw}
+  header{display:flex;align-items:center;gap:.8vw}
+  h1{margin:0;flex:1;font-size:clamp(22px,3.6vmin,56px);font-weight:800}
+  .mini{font:inherit;font-size:clamp(13px,1.8vmin,24px);padding:.45em .9em;border-radius:.6em;
+    border:2px solid #2b3a55;background:#141d2e;color:#9fb3d1;cursor:pointer;min-height:44px}
+  .mini.go{background:#2f6df6;border-color:#2f6df6;color:#fff;font-weight:800}
+  .scores{display:flex;justify-content:center;gap:2vw;direction:ltr}
+  .card{background:#141d2e;border:3px solid #22314b;border-radius:.9em;padding:.3em 1.2em;
+    display:flex;align-items:center;gap:.7em;min-width:26vw;justify-content:center}
+  .card .name{font-size:clamp(14px,2.2vmin,34px);font-weight:600;color:#c9d6ea}
+  .card .num{font-weight:800;font-size:clamp(26px,5vmin,80px);line-height:1;min-width:1.3em;text-align:center}
+  .c1{border-color:#2f6df6}.c1 .num{color:#5b9bff}
+  .c2{border-color:#f2552f}.c2 .num{color:#ff7a52}
+  .arena{position:relative;display:flex;align-items:center;justify-content:center;min-height:0}
+  .rope{position:relative;width:88vw;height:9vh;background:#16233a;border:4px solid #22314b;
+    border-radius:999px;transition:background .12s,border-color .12s,box-shadow .12s}
+  .rope.lead1{background:linear-gradient(90deg,#1f4fc0,#12274a);border-color:#2f6df6;box-shadow:0 0 34px #2f6df655}
+  .rope.lead2{background:linear-gradient(90deg,#3a1a12,#c33a1c);border-color:#f2552f;box-shadow:0 0 34px #f2552f55}
+  .rope .mid{position:absolute;left:50%;top:-16%;height:132%;width:5px;background:#3ddc84;
+    transform:translateX(-50%);border-radius:3px;opacity:.9}
+  .knot{position:absolute;top:50%;left:50%;width:11vh;height:11vh;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#fff3c4,#ffd166 55%,#e0a92e);
+    border:6px solid #fff;transform:translate(-50%,-50%);
+    box-shadow:0 0 30px #ffd16699;transition:left .07s linear}
+  .cd{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:center;
+    pointer-events:none;text-align:center;padding:1vh 4vw 0}
+  #cdt{display:inline-block;font-weight:900;font-size:clamp(40px,11vmin,160px);line-height:1.15;
+    color:#ffd166;background:rgba(11,18,32,.94);border:6px solid #22314b;border-radius:.16em;
+    padding:.02em .3em;text-shadow:0 6px 24px #000}
+  .cd.msg #cdt{font-size:clamp(22px,4.6vmin,64px);border-color:#ffd166;padding:.12em .5em}
+  .tapRow{display:grid;grid-template-columns:1fr 1fr;gap:1.5vw;direction:ltr;height:34vh}
+  .tap{border:none;border-radius:1.1em;font:inherit;font-weight:900;color:#fff;cursor:pointer;
+    touch-action:none;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:.15em;transition:transform .05s,opacity .2s;padding:0}
+  .tap .t{font-size:clamp(20px,4.2vmin,60px)}
+  .tap .s{font-size:clamp(13px,2vmin,28px);font-weight:600;opacity:.85}
+  .tap.p1{background:linear-gradient(180deg,#2f6df6,#1a429e)}
+  .tap.p2{background:linear-gradient(180deg,#f2552f,#b8351a)}
+  .tap:active{transform:scale(.985)}
+  .tap.off{opacity:.4}
+  .pulse{animation:pulse 1s ease-in-out infinite}
+  @keyframes pulse{50%{transform:scale(1.05)}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>شد الحبل</h1>
+    <button class="mini go" id="newRound">جولة جديدة</button>
+    <button class="mini" id="reset">صفر النتايج</button>
+    <button class="mini" id="fs">ملء الشاشة</button>
+  </header>
+
+  <div class="scores">
+    <div class="card c1"><span class="name">الفريق الأول</span><span class="num" id="s1">0</span></div>
+    <div class="card c2"><span class="name">الفريق الثاني</span><span class="num" id="s2">0</span></div>
+  </div>
+
+  <div class="arena">
+    <div class="rope" id="rope">
+      <div class="mid"></div>
+      <div class="knot" id="knot"></div>
+    </div>
+    <div class="cd" id="cd"><span id="cdt">استعد</span></div>
+  </div>
+
+  <div class="tapRow">
+    <button class="tap p1 off" id="p1"><span class="t">الفريق الأول</span><span class="s">اضغط بسرعة!</span></button>
+    <button class="tap p2 off" id="p2"><span class="t">الفريق الثاني</span><span class="s">اضغط بسرعة!</span></button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WIN_NET=20;                 // net taps needed to pull the rope all the way
+  var cd=document.getElementById('cd');
+  var cdt=document.getElementById('cdt');
+  var knot=document.getElementById('knot');
+  var rope=document.getElementById('rope');
+  var s1=document.getElementById('s1'), s2=document.getElementById('s2');
+  var newBtn=document.getElementById('newRound');
+  var b1=document.getElementById('p1'), b2=document.getElementById('p2');
+  var taps={1:0,2:0}, wins={1:0,2:0};
+  var live=false, timer=null;
+
+  function name(p){ return p===1 ? 'الفريق الأول' : 'الفريق الثاني'; }
+
+  function draw(){
+    var net=taps[1]-taps[2];
+    var pos=50 - net*(50/WIN_NET);   // team 1 pulls the knot to the left, team 2 to the right
+    if(pos<0) pos=0;
+    if(pos>100) pos=100;
+    knot.style.left=pos+'%';
+    rope.className='rope' + (net>0?' lead1' : net<0?' lead2' : '');
+  }
+
+  function setLive(v){
+    live=v;
+    b1.classList.toggle('off',!v);
+    b2.classList.toggle('off',!v);
+  }
+
+  function paint(){ s1.textContent=wins[1]; s2.textContent=wins[2]; }
+
+  function startRound(){
+    taps[1]=0; taps[2]=0;
+    setLive(false);
+    draw();
+    newBtn.classList.remove('pulse');
+    cd.classList.remove('msg');
+    var steps=['استعد','٣','٢','١','يلا!'];
+    var i=0;
+    clearTimeout(timer);
+    (function tick(){
+      if(i<steps.length){
+        cd.style.display='flex';
+        cdt.textContent=steps[i];
+        if(steps[i]==='يلا!'){ setLive(true); }
+        i++;
+        timer=setTimeout(tick,700);
+      } else {
+        cd.style.display='none';
+      }
+    })();
+  }
+
+  function tap(p){
+    if(!live) return;
+    taps[p]++;
+    draw();
+    if(Math.abs(taps[1]-taps[2])>=WIN_NET){ winRound(p); }
+  }
+
+  function winRound(p){
+    setLive(false);
+    wins[p]++;
+    paint();
+    cd.classList.add('msg');
+    cd.style.display='flex';
+    cdt.textContent=name(p)+' كسب الجولة!';
+    newBtn.classList.add('pulse');
+  }
+
+  function resetAll(){
+    wins[1]=0; wins[2]=0;
+    paint();
+    startRound();
+  }
+
+  b1.addEventListener('pointerdown',function(e){ e.preventDefault(); tap(1); });
+  b2.addEventListener('pointerdown',function(e){ e.preventDefault(); tap(2); });
+  newBtn.addEventListener('click',startRound);
+  document.getElementById('reset').addEventListener('click',resetAll);
+  document.getElementById('fs').addEventListener('click',function(){
+    if(document.fullscreenElement){ document.exitFullscreen(); }
+    else if(document.documentElement.requestFullscreen){ document.documentElement.requestFullscreen(); }
+  });
+  document.addEventListener('contextmenu',function(e){ e.preventDefault(); });
+
+  paint();
+  startRound();
+})();
+</script>
+</body>
+</html>
