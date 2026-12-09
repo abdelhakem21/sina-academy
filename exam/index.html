@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Sample Exam · Sina Language Academy</title>
+<link rel="stylesheet" href="exam.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="brand">
+    <img class="brand-logo" src="../assets/brand/logo.jpg" alt="Sina Language Academy logo">
+    <div class="brand-text">
+      <div class="brand-name">Sina Language Academy</div>
+      <div class="brand-line" id="examLine">English Sample Exam</div>
+    </div>
+  </header>
+
+  <section id="screen-start" class="screen">
+    <h1 class="h1" id="startTitle">English Sample Exam</h1>
+    <p class="lead" id="startLevel">Prep 1</p>
+    <p class="note" id="startNote"></p>
+    <label class="field-label" for="studentName">Your full name</label>
+    <input id="studentName" class="field" type="text" autocomplete="name" enterkeyhint="go" placeholder="Write your name here">
+    <button id="startBtn" class="btn btn-primary" type="button">Start the exam</button>
+    <p class="tiny">No account, no app. Your answers stay on this phone until you finish.</p>
+  </section>
+
+  <section id="screen-quiz" class="screen" hidden>
+    <div class="bar"><div class="bar-fill" id="progressFill"></div></div>
+    <p class="progress" id="progressText"></p>
+    <div class="card">
+      <p class="qtext" id="qText"></p>
+      <p class="qmarks" id="qMarks"></p>
+      <div id="qBody"></div>
+    </div>
+    <div class="controls">
+      <button id="backBtn" class="btn btn-ghost" type="button">Back</button>
+      <button id="nextBtn" class="btn btn-primary" type="button">Next</button>
+    </div>
+  </section>
+
+  <section id="screen-result" class="screen" hidden>
+    <div class="card result-card">
+      <p class="result-label">Result</p>
+      <p class="result-name" id="resultName"></p>
+      <p class="result-score"><span id="resultScore">0</span> <span class="result-total" id="resultTotal">/ 0</span></p>
+      <p class="result-percent" id="resultPercent"></p>
+      <p class="result-review" id="resultReview"></p>
+      <p class="result-meta" id="resultMeta"></p>
+      <p class="result-hint">Take a screenshot of this page and send it to your teacher.</p>
+    </div>
+    <h2 class="h2">Question by question</h2>
+    <ol class="breakdown" id="breakdown"></ol>
+    <div class="controls">
+      <button id="copyBtn" class="btn btn-ghost" type="button">Copy result text</button>
+      <button id="againBtn" class="btn btn-primary" type="button">Start again</button>
+    </div>
+  </section>
+
+  <footer class="foot">Sina Language Academy</footer>
+</div>
+<script src="exam.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
