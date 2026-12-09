@@ -1,0 +1,40 @@
+/* Course pages and placement test landing styles.
+   Loaded after site.css on the course pages only. Same palette and fonts as
+   site.css: no new colours, no imports, no image URLs. Class prefix: ph- */
+
+.ph-sec {
+    margin: 0 0 var(--ph-gap); padding: 18px 20px;
+    border: 2px solid var(--ph-line); border-radius: 24px; background: #fff;
+    box-shadow: 0 2px 0 rgba(1, 35, 81, 0.06);
+}
+.ph-sec-title { margin: 0; font-family: var(--ph-display); font-size: clamp(20px, 2.6vw, 26px); font-weight: 400; line-height: 1.15; }
+.ph-sec-sub { margin: 2px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ph-gold); }
+.ph-sec-text { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: var(--ph-ink-2); max-width: 62ch; }
+.ph-secs { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: var(--ph-gap); }
+
+.ph-list { margin: 10px 0 0; padding: 0 0 0 22px; font-size: 16px; line-height: 1.5; color: var(--ph-ink-2); max-width: 62ch; }
+.ph-list li { margin: 0 0 6px; }
+
+/* Anything the academy has not told us yet. Dashed gold so it reads as a gap, not as content. */
+.ph-placeholder {
+    margin: 22px 0 0; padding: 18px 20px;
+    border: 2px dashed var(--ph-gold); border-radius: 22px; background: #fffaf1;
+}
+.ph-placeholder-label { margin: 0; font-size: 12.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ph-gold); }
+.ph-placeholder-text { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: var(--ph-ink-2); max-width: 62ch; }
+
+.ph-tag {
+    display: inline-flex; align-items: center; padding: 5px 12px 4px; border-radius: 999px;
+    background: #eef1f6; color: var(--ph-ink-2);
+    font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.2;
+}
+.ph-tag--draft { background: #fff3dc; color: #8a5a12; }
+
+.ph-links { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.ph-link {
+    display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px;
+    border-radius: 14px; background: #eef1f6; color: var(--ph-ink);
+    font-size: 16px; font-weight: 600; text-decoration: none;
+}
+.ph-link:hover { background: #e2e7f0; }
+.ph-link:focus-visible { outline: 3px solid var(--ph-ink); outline-offset: 3px; }
