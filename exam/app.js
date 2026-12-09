@@ -7,6 +7,7 @@
   var state = { name: "", i: 0, answers: [], done: false, warnFinish: false };
 
   function $(id) { return document.getElementById(id); }
+  function fmt(n) { return (Math.round(Number(n) * 2) / 2).toString(); }
   function show(id) {
     ["screen-start", "screen-quiz", "screen-result"].forEach(function (s) {
       $(s).hidden = s !== id;
@@ -50,6 +51,48 @@
     });
   }
 
+  // A suggested mark for a written answer. Never added to the student's score:
+  // it is shown beside the answer for the teacher to confirm.
+  function suggest(q, text) {
+    var marks = Number(q.marks) || 0;
+    var t = String(text == null ? "" : text).trim();
+    if (!t) return { marks: 0, detail: "no answer written" };
+    var toks = tokens(t);
+    var kws = q.keywords || [];
+    var need = Number(q.minKeywords) || 0;
+    var hits = kws.filter(function (k) { return keywordHit(k, toks); });
+    var sentences = t.split(/[.!?]+/).filter(function (x) { return x.trim().length > 1; }).length;
+    var needSent = Number(q.minSentences) || 1;
+    var sentRatio = Math.min(1, sentences / needSent);
+    var needWords = Number(q.minWords) || 4;
+    var checks = 0;
+    if (/^[A-Z"\u201c]/.test(t)) checks++;
+    if (/[.!?]$/.test(t)) checks++;
+    if (toks.length >= needWords) checks++;
+    if (sentences >= needSent) checks++;
+    var checkRatio = checks / 4;
+    var raw;
+    if (kws.length) {
+      var kwRatio = need ? Math.min(1, hits.length / need) : Math.min(1, hits.length / kws.length);
+      raw = kwRatio * 0.6 + sentRatio * 0.2 + checkRatio * 0.2;
+    } else {
+      raw = sentRatio * 0.5 + checkRatio * 0.5;
+    }
+    var m = Math.round(marks * raw * 2) / 2;
+    // None of the expected words at all: no suggestion of credit, whatever the length.
+    if (kws.length && need && hits.length === 0) m = 0;
+    if (m > marks) m = marks;
+    var bits = [];
+    if (kws.length) {
+      bits.push(hits.length + " expected word" + (hits.length === 1 ? "" : "s") + " found" +
+        (need ? " (need " + need + ")" : ""));
+    }
+    bits.push(sentences + (sentences === 1 ? " sentence" : " sentences"));
+    bits.push(toks.length + " word" + (toks.length === 1 ? "" : "s"));
+    bits.push(checks + " of 4 writing checks");
+    return { marks: m, detail: bits.join(" · ") };
+  }
+
   function grade(q, ans) {
     var marks = Number(q.marks) || 0;
     var out = { marks: marks, awarded: 0, state: "no", note: "", review: false, answered: false };
@@ -76,7 +119,10 @@
     // short answer
     if (q.manual) {
       out.review = true; out.state = "rev";
-      out.note = out.answered ? "Your teacher will mark this answer." : "No answer given. Your teacher will see this.";
+      out.suggestion = suggest(q, text);
+      out.note = out.answered
+        ? "Suggested mark shown below; your teacher confirms the final one."
+        : "No answer given. Your teacher will see this.";
       return out;
     }
     var toks = tokens(text);
@@ -85,6 +131,7 @@
     if (hits.length >= need) { out.awarded = marks; out.state = "ok"; }
     else {
       out.review = true; out.state = "rev";
+      out.suggestion = suggest(q, text);
       out.note = out.answered
         ? "Not enough of the expected words, so your teacher will check this one."
         : "No answer given.";
@@ -194,22 +241,26 @@
     lines.push((E.title || "Exam") + (E.level ? " · " + E.level : ""));
     lines.push("Student: " + state.name);
     lines.push("Score: " + res.awarded + " / " + res.total + " (" + res.percent + "%)");
-    if (res.reviewTotal > 0) lines.push(res.reviewCount + " answer(s), " + res.reviewTotal + " marks, waiting for the teacher.");
+    if (res.reviewTotal > 0) {
+      lines.push(res.reviewCount + " answer(s), " + res.reviewTotal + " marks, waiting for the teacher.");
+      if (res.suggested > 0) lines.push("Suggested for those: about " + fmt(res.suggested) + " marks (teacher confirms).");
+    }
     lines.push("Finished: " + res.when);
     return lines.join("\n");
   }
 
   function finish() {
     var results = qs.map(function (q, k) { return grade(q, state.answers[k]); });
-    var total = 0, awarded = 0, reviewTotal = 0, reviewCount = 0;
+    var total = 0, awarded = 0, reviewTotal = 0, reviewCount = 0, suggested = 0;
     results.forEach(function (r) {
       total += r.marks;
       awarded += r.awarded;
       if (r.review) { reviewTotal += r.marks; reviewCount++; }
+      if (r.suggestion) { suggested += r.suggestion.marks; }
     });
     var percent = total ? Math.round((awarded / total) * 100) : 0;
     var when = new Date().toLocaleString();
-    var res = { total: total, awarded: awarded, percent: percent, reviewTotal: reviewTotal, reviewCount: reviewCount, when: when };
+    var res = { total: total, awarded: awarded, percent: percent, reviewTotal: reviewTotal, reviewCount: reviewCount, suggested: suggested, when: when };
 
     state.done = true;
     save();
@@ -222,6 +273,13 @@
       ? reviewCount + " answer" + (reviewCount === 1 ? "" : "s") + " worth " + reviewTotal +
         " mark" + (reviewTotal === 1 ? "" : "s") + " need" + (reviewCount === 1 ? "s" : "") + " your teacher to mark."
       : "";
+    var sugEl = $("resultSuggest");
+    if (sugEl) {
+      sugEl.textContent = suggested > 0
+        ? "Suggested marks for those answers add about " + fmt(suggested) + ", which would make it " +
+          fmt(awarded + suggested) + " / " + total + ". Your teacher confirms each one, so it is not in the score above."
+        : "";
+    }
     $("resultMeta").textContent = "Finished " + when;
 
     var list = $("breakdown");
@@ -246,6 +304,13 @@
       li.appendChild(m);
       li.appendChild(qp);
       li.appendChild(ap);
+      if (r.suggestion) {
+        var sp = document.createElement("p");
+        sp.className = "a suggest";
+        sp.textContent = "Suggested: " + fmt(r.suggestion.marks) + " / " + r.marks +
+          " — teacher confirms (" + r.suggestion.detail + ")";
+        li.appendChild(sp);
+      }
       list.appendChild(li);
     });
 

@@ -18,9 +18,14 @@
      short      keywords: ["desk","chair"], minKeywords: 2
                 -> marked correct when the answer contains at least
                    minKeywords of the words (any order, any form)
-                manual: true  -> never auto-marked; the teacher marks it.
-                Use manual: true for anything a machine cannot judge
-                fairly, such as a free sentence or an opinion.
+                manual: true  -> the teacher marks it. The page still
+                offers a SUGGESTED mark to help the teacher, worked out from:
+                  keywords + minKeywords  (does the answer use the right words)
+                  minSentences             (how many sentences you expect)
+                  minWords                 (how long it should be)
+                plus capital letter and full stop at the end.
+                A suggestion is never added to the student's score; it is
+                shown next to the answer for the teacher to confirm.
 
    Total marks are added up automatically. Nothing else needs changing.
    ============================================================ */
@@ -87,6 +92,10 @@ window.EXAM = {
       marks: 4,
       text: "Write two sentences about what you did last weekend.",
       manual: true,
+      keywords: ["visited", "went", "played", "ate", "saw", "watched", "studied", "family", "friend", "grandmother", "park", "home"],
+      minKeywords: 2,
+      minSentences: 2,
+      minWords: 8,
       sample: "I visited my grandmother. We ate lunch together."
     },
     {
