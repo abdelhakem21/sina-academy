@@ -222,7 +222,7 @@
   }
 
   function signOut() {
-    try { localStorage.removeItem("sina-teacher-key"); localStorage.removeItem("sina-teacher-sess"); } catch (e) {}
+    try { localStorage.removeItem("sina-teacher-key"); localStorage.removeItem("sina-teacher-sess"); localStorage.removeItem("sina-teacher-who"); } catch (e) {}
     try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect(); } catch (e) {}
     location.replace(location.pathname);
   }
@@ -426,7 +426,7 @@
     api({ op: "signin", id_token: resp.credential }).then(function (r) {
       if (r && r.ok && r.sess) {
         SESS = r.sess;
-        try { localStorage.setItem("sina-teacher-sess", SESS); } catch (e) {}
+        try { localStorage.setItem("sina-teacher-sess", SESS); localStorage.setItem("sina-teacher-who", r.email || ""); } catch (e) {}
         setWho(r.email || "");
         open("");
       } else if (r && r.error === "not allowed") {
@@ -460,6 +460,8 @@
   try { saved = localStorage.getItem("sina-teacher-key") || ""; } catch (e) {}
   var savedSess = "";
   try { savedSess = localStorage.getItem("sina-teacher-sess") || ""; } catch (e) {}
+  var savedWho = "";
+  try { savedWho = localStorage.getItem("sina-teacher-who") || ""; } catch (e) {}
 
   el("signout").addEventListener("click", signOut);
 
@@ -467,6 +469,7 @@
   else if (saved) { tryOpen(saved); }
   else if (savedSess) {
     SESS = savedSess;
+    setWho(savedWho);
     api({ op: "exams", sess: savedSess }).then(function (r) {
       if (r && r.ok) { open(""); }
       else { SESS = ""; try { localStorage.removeItem("sina-teacher-sess"); } catch (e) {} initGoogle(0); }
