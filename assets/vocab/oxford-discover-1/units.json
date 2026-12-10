@@ -265,6 +265,93 @@
     "wordwall": [],
     "baamboozle": ""
    }
+  },
+  {
+   "unit": 4,
+   "title": "Let’s Make Colors!",
+   "big_question": "How do we make colors?",
+   "unit_page": "l1-unit-04.html",
+   "page": "l1-unit-04.html",
+   "groups": [
+    {
+     "label": "Words",
+     "words": [
+      {
+       "w": "jellyfish",
+       "ar": "قنديل البحر",
+       "s": "A jellyfish lives in the ocean."
+      },
+      {
+       "w": "mix",
+       "ar": "يَخلِط",
+       "s": "Mix blue and yellow to make green."
+      },
+      {
+       "w": "mural",
+       "ar": "جدارية",
+       "s": "We paint a big mural on the wall."
+      },
+      {
+       "w": "ocean",
+       "ar": "مُحيط",
+       "s": "The ocean is big and blue."
+      },
+      {
+       "w": "sand",
+       "ar": "رَمل",
+       "s": "The children play in the sand."
+      },
+      {
+       "w": "seashell",
+       "ar": "صَدفة بحرية",
+       "s": "I find a pink seashell on the beach."
+      },
+      {
+       "w": "seaweed",
+       "ar": "عُشب البحر",
+       "s": "Green seaweed is in the water."
+      },
+      {
+       "w": "starfish",
+       "ar": "نجمة البحر",
+       "s": "A starfish is on the sand."
+      }
+     ]
+    },
+    {
+     "label": "More words in the unit",
+     "words": [
+      {
+       "w": "hat",
+       "ar": "قبعة"
+      },
+      {
+       "w": "jacket",
+       "ar": "جاكيت / سُترة"
+      },
+      {
+       "w": "pants",
+       "ar": "بنطلون"
+      },
+      {
+       "w": "shorts",
+       "ar": "شورت"
+      },
+      {
+       "w": "sneakers",
+       "ar": "حذاء رياضي"
+      },
+      {
+       "w": "t-shirt",
+       "ar": "تيشيرت"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "wordwall": [],
+    "baamboozle": ""
+   }
   }
  ]
 }

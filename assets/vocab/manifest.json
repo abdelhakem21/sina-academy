@@ -320,6 +320,104 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
+    },
+    {
+     "unit": 4,
+     "title": "Let’s Make Colors!",
+     "page": "courses/oxford-discover/games/l1-unit-04.html",
+     "words": [
+      {
+       "word": "jellyfish",
+       "ar": "قنديل البحر",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/jellyfish.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mix",
+       "ar": "يَخلِط",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/mix.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mural",
+       "ar": "جدارية",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/mural.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ocean",
+       "ar": "مُحيط",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/ocean.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sand",
+       "ar": "رَمل",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/sand.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "seashell",
+       "ar": "صَدفة بحرية",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/seashell.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "seaweed",
+       "ar": "عُشب البحر",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/seaweed.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "starfish",
+       "ar": "نجمة البحر",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/starfish.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hat",
+       "ar": "قبعة",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/hat.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "jacket",
+       "ar": "جاكيت / سُترة",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/jacket.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pants",
+       "ar": "بنطلون",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/pants.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "shorts",
+       "ar": "شورت",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/shorts.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sneakers",
+       "ar": "حذاء رياضي",
+       "file": "../assets/vocab/oxford-discover-1/unit-04/sneakers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     }
    ]
   }
