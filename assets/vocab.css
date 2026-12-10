@@ -149,3 +149,13 @@
 .ph-vocab-link b { display: block; font-size: 15.5px; }
 .ph-vocab-link span { font-size: 13.5px; color: var(--ph-ink-2); }
 .ph-vocab-link:hover { border-color: var(--ph-gold-bright); }
+
+/* picture still being drawn: neutral tile, never a broken image */
+.ph-vocab-card--soon { cursor: default; }
+.ph-vocab-card--soon:hover { border-color: var(--ph-line); transform: none; }
+.ph-vocab-ph {
+    width: 100%; aspect-ratio: 1 / 1; border-radius: 16px;
+    border: 3px dashed #cfd8dc; background: #fafbfc;
+    display: grid; place-items: center;
+    font: 700 2.6rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; color: #b0bec5;
+}

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-10",
- "note": "Pictures made for Sina Language Academy; no book artwork is used.",
+ "note": "Original illustrations made for Sina Language Academy; no book artwork is used. assets/vocab/words/ holds one picture per word, reused across units and books.",
  "books": [
   {
    "slug": "oxford-discover-1",
@@ -10,102 +10,103 @@
      "unit": 1,
      "title": "Families and Friends",
      "page": "courses/oxford-discover/games/l1-unit-01.html",
+     "wordCount": 14,
      "words": [
       {
        "word": "brother",
        "ar": "أخ",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/brother.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/brother.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "family",
        "ar": "عائلة",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/family.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/family.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "father",
-       "ar": "أب (بابا)",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/father.webp",
+       "ar": "أب",
+       "file": "assets/vocab/oxford-discover-1/unit-01/father.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "friend",
        "ar": "صديق",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/friend.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/friend.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "grandfather",
-       "ar": "جَدّ (جدو)",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/grandfather.webp",
+       "ar": "جَدّ",
+       "file": "assets/vocab/oxford-discover-1/unit-01/grandfather.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "grandmother",
-       "ar": "جَدّة (تيتة)",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/grandmother.webp",
+       "ar": "جَدّة",
+       "file": "assets/vocab/oxford-discover-1/unit-01/grandmother.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "mother",
-       "ar": "أم (ماما)",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/mother.webp",
+       "ar": "أم",
+       "file": "assets/vocab/oxford-discover-1/unit-01/mother.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "sister",
        "ar": "أخت",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/sister.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/sister.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "aunt",
-       "ar": "خالة / عمة",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/aunt.webp",
+       "ar": "عمة / خالة",
+       "file": "assets/vocab/oxford-discover-1/unit-01/aunt.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "cousin",
-       "ar": "ابن أو بنت العم والخال",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/cousin.webp",
+       "ar": "ابن أو بنت العم أو الخال",
+       "file": "assets/vocab/oxford-discover-1/unit-01/cousin.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "daughter",
        "ar": "ابنة",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/daughter.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/daughter.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "parents",
        "ar": "الوالدان",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/parents.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/parents.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "son",
        "ar": "ابن",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/son.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/son.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "uncle",
        "ar": "عم / خال",
-       "file": "../assets/vocab/oxford-discover-1/unit-01/uncle.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-01/uncle.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -115,102 +116,103 @@
      "unit": 2,
      "title": "Elliot’s New Friend",
      "page": "courses/oxford-discover/games/l1-unit-02.html",
+     "wordCount": 14,
      "words": [
       {
        "word": "eat",
        "ar": "يأكل",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/eat.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/eat.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "elephant",
        "ar": "فيل",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/elephant.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/elephant.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "lonely",
-       "ar": "وحيد",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/lonely.webp",
+       "ar": "وحيد / حزين لأنه لوحده",
+       "file": "assets/vocab/oxford-discover-1/unit-02/lonely.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "play",
        "ar": "يلعب",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/play.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/play.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "sad",
        "ar": "حزين",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/sad.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/sad.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "scared",
        "ar": "خائف",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/scared.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/scared.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "sleep",
        "ar": "ينام",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/sleep.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/sleep.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "tortoise",
        "ar": "سلحفاة",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/tortoise.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/tortoise.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "bird",
        "ar": "طائر",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/bird.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/bird.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "goldfish",
        "ar": "سمكة ذهبية",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/goldfish.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/goldfish.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "hamster",
        "ar": "هامستر",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/hamster.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/hamster.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "kitten",
        "ar": "قطة صغيرة",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/kitten.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/kitten.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "lizard",
        "ar": "سحلية",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/lizard.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/lizard.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "rabbit",
        "ar": "أرنب",
-       "file": "../assets/vocab/oxford-discover-1/unit-02/rabbit.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-02/rabbit.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -220,102 +222,103 @@
      "unit": 3,
      "title": "Who’s in the Tree?",
      "page": "courses/oxford-discover/games/l1-unit-03.html",
+     "wordCount": 14,
      "words": [
       {
        "word": "black",
        "ar": "أسود",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/black.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/black.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "blue",
        "ar": "أزرق",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/blue.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/blue.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "brown",
-       "ar": "بُنّي",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/brown.webp",
+       "ar": "بني",
+       "file": "assets/vocab/oxford-discover-1/unit-03/brown.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "green",
        "ar": "أخضر",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/green.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/green.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "purple",
-       "ar": "بَنَفسَجي",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/purple.webp",
+       "ar": "بنفسجي",
+       "file": "assets/vocab/oxford-discover-1/unit-03/purple.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "red",
        "ar": "أحمر",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/red.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/red.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "white",
        "ar": "أبيض",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/white.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/white.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "yellow",
        "ar": "أصفر",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/yellow.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/yellow.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "dark",
-       "ar": "داكن / مُعتِم",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/dark.webp",
+       "ar": "داكن / مظلم",
+       "file": "assets/vocab/oxford-discover-1/unit-03/dark.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "fireworks",
        "ar": "ألعاب نارية",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/fireworks.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/fireworks.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "gray",
        "ar": "رمادي",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/gray.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-03/gray.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "light",
-       "ar": "فاتح / مُضيء",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/light.webp",
+       "ar": "فاتح",
+       "file": "assets/vocab/oxford-discover-1/unit-03/light.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "orange",
-       "ar": "بُرتقالي",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/orange.webp",
+       "ar": "برتقالي",
+       "file": "assets/vocab/oxford-discover-1/unit-03/orange.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "pink",
-       "ar": "وَردي",
-       "file": "../assets/vocab/oxford-discover-1/unit-03/pink.webp",
+       "ar": "وردي",
+       "file": "assets/vocab/oxford-discover-1/unit-03/pink.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -325,102 +328,1382 @@
      "unit": 4,
      "title": "Let’s Make Colors!",
      "page": "courses/oxford-discover/games/l1-unit-04.html",
+     "wordCount": 14,
      "words": [
       {
        "word": "jellyfish",
        "ar": "قنديل البحر",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/jellyfish.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-04/jellyfish.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "mix",
-       "ar": "يَخلِط",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/mix.webp",
+       "ar": "يخلط",
+       "file": "assets/vocab/oxford-discover-1/unit-04/mix.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "mural",
-       "ar": "جدارية",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/mural.webp",
+       "ar": "جدارية / رسم على الحائط",
+       "file": "assets/vocab/oxford-discover-1/unit-04/mural.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "ocean",
-       "ar": "مُحيط",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/ocean.webp",
+       "ar": "محيط",
+       "file": "assets/vocab/oxford-discover-1/unit-04/ocean.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "sand",
-       "ar": "رَمل",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/sand.webp",
+       "ar": "رمل",
+       "file": "assets/vocab/oxford-discover-1/unit-04/sand.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "seashell",
-       "ar": "صَدفة بحرية",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/seashell.webp",
+       "ar": "صَدفة",
+       "file": "assets/vocab/oxford-discover-1/unit-04/seashell.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "seaweed",
-       "ar": "عُشب البحر",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/seaweed.webp",
+       "ar": "طحالب البحر",
+       "file": "assets/vocab/oxford-discover-1/unit-04/seaweed.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "starfish",
-       "ar": "نجمة البحر",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/starfish.webp",
+       "ar": "نجم البحر",
+       "file": "assets/vocab/oxford-discover-1/unit-04/starfish.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "hat",
        "ar": "قبعة",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/hat.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-04/hat.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "jacket",
-       "ar": "جاكيت / سُترة",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/jacket.webp",
+       "ar": "جاكيت",
+       "file": "assets/vocab/oxford-discover-1/unit-04/jacket.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "pants",
        "ar": "بنطلون",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/pants.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-04/pants.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "shorts",
        "ar": "شورت",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/shorts.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-04/shorts.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
        "word": "sneakers",
        "ar": "حذاء رياضي",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/sneakers.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-04/sneakers.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
-       "word": "t-shirt",
-       "ar": "تيشيرت",
-       "file": "../assets/vocab/oxford-discover-1/unit-04/t-shirt.webp",
+       "word": "T-shirt",
+       "ar": "تي شيرت",
+       "file": "assets/vocab/oxford-discover-1/unit-04/t-shirt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 5,
+     "title": "Animal Homes",
+     "page": "courses/oxford-discover/games/l1-unit-05.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "My Friend Anak",
+     "page": "courses/oxford-discover/games/l1-unit-06.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "The Four Seasons",
+     "page": "courses/oxford-discover/games/l1-unit-07.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "The Seasons of Arnold’s Apple Tree",
+     "page": "courses/oxford-discover/games/l1-unit-08.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Working with Numbers",
+     "page": "courses/oxford-discover/games/l1-unit-09.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "Stone Soup",
+     "page": "courses/oxford-discover/games/l1-unit-10.html",
+     "wordCount": 14,
+     "words": [
+      {
+       "word": "orange",
+       "ar": "برتقال",
+       "file": "assets/vocab/words/orange.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 11,
+     "title": "The Farmer and the Hat",
+     "page": "courses/oxford-discover/games/l1-unit-11.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "Wants and Needs",
+     "page": "courses/oxford-discover/games/l1-unit-12.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "Where’s Your Home?",
+     "page": "courses/oxford-discover/games/l1-unit-13.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "City Mouse and Country Mouse",
+     "page": "courses/oxford-discover/games/l1-unit-14.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "Percussion Instruments",
+     "page": "courses/oxford-discover/games/l1-unit-15.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 16,
+     "title": "Let’s Make Music!",
+     "page": "courses/oxford-discover/games/l1-unit-16.html",
+     "wordCount": 14,
+     "words": [
+      {
+       "word": "play",
+       "ar": "مسرحية",
+       "file": "assets/vocab/words/play.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 17,
+     "title": "Living and Nonliving Things",
+     "page": "courses/oxford-discover/games/l1-unit-17.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "The Gingerbread Man",
+     "page": "courses/oxford-discover/games/l1-unit-18.html",
+     "wordCount": 14,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "oxford-discover-2",
+   "title": "Oxford Discover 2",
+   "units": [
+    {
+     "unit": 1,
+     "title": "Amazing Animals",
+     "page": "courses/oxford-discover/games/l2-unit-01.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 2,
+     "title": "Leo and Lily’s Adventure",
+     "page": "courses/oxford-discover/games/l2-unit-02.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "What Is Our World Made Of?",
+     "page": "courses/oxford-discover/games/l2-unit-03.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "Let’s Make Ice Cream!",
+     "page": "courses/oxford-discover/games/l2-unit-04.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 5,
+     "title": "Then and Now",
+     "page": "courses/oxford-discover/games/l2-unit-05.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "Tell Me a Story, Grandpa",
+     "page": "courses/oxford-discover/games/l2-unit-06.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Subtraction",
+     "page": "courses/oxford-discover/games/l2-unit-07.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Bandar, the Greedy Monkey",
+     "page": "courses/oxford-discover/games/l2-unit-08.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Following Rules",
+     "page": "courses/oxford-discover/games/l2-unit-09.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "The Please and Thank You Book of Poems",
+     "page": "courses/oxford-discover/games/l2-unit-10.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 11,
+     "title": "Natural Resources",
+     "page": "courses/oxford-discover/games/l2-unit-11.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "A Juice Carton’s Diary",
+     "page": "courses/oxford-discover/games/l2-unit-12.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "How Music Makes us Feel",
+     "page": "courses/oxford-discover/games/l2-unit-13.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "Olga’s Flute",
+     "page": "courses/oxford-discover/games/l2-unit-14.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "Forces and Movement",
+     "page": "courses/oxford-discover/games/l2-unit-15.html",
+     "wordCount": 15,
+     "words": [
+      {
+       "word": "light",
+       "ar": "خفيف",
+       "file": "assets/vocab/words/light.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 16,
+     "title": "Two Stubborn Little Goats",
+     "page": "courses/oxford-discover/games/l2-unit-16.html",
+     "wordCount": 16,
+     "words": []
+    },
+    {
+     "unit": 17,
+     "title": "Shapes in Art",
+     "page": "courses/oxford-discover/games/l2-unit-17.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "Origami",
+     "page": "courses/oxford-discover/games/l2-unit-18.html",
+     "wordCount": 15,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "oxford-discover-3",
+   "title": "Oxford Discover 3",
+   "units": [
+    {
+     "unit": 1,
+     "title": "Having Fun",
+     "page": "courses/oxford-discover/games/l3-unit-01.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 2,
+     "title": "The Red Rubber Ball",
+     "page": "courses/oxford-discover/games/l3-unit-02.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "Letters to a Friend",
+     "page": "courses/oxford-discover/games/l3-unit-03.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "Moving from Here . . . to There!",
+     "page": "courses/oxford-discover/games/l3-unit-04.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 5,
+     "title": "Three Poets",
+     "page": "courses/oxford-discover/games/l3-unit-05.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "You Can Be a Poet",
+     "page": "courses/oxford-discover/games/l3-unit-06.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Time and the Earth",
+     "page": "courses/oxford-discover/games/l3-unit-07.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Doctor Molly",
+     "page": "courses/oxford-discover/games/l3-unit-08.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Green Energy For Today and Tomorrow",
+     "page": "courses/oxford-discover/games/l3-unit-09.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "Hector the Energy Saver!",
+     "page": "courses/oxford-discover/games/l3-unit-10.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 11,
+     "title": "Mystery in the Gym",
+     "page": "courses/oxford-discover/games/l3-unit-11.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "The World of Instruments",
+     "page": "courses/oxford-discover/games/l3-unit-12.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "Simple Machines in Our Daily Lives",
+     "page": "courses/oxford-discover/games/l3-unit-13.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "Clara’s Invention",
+     "page": "courses/oxford-discover/games/l3-unit-14.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "The Life of a Sunflower",
+     "page": "courses/oxford-discover/games/l3-unit-15.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 16,
+     "title": "The Garden of Happiness",
+     "page": "courses/oxford-discover/games/l3-unit-16.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 17,
+     "title": "My Journey with Captain Magellan",
+     "page": "courses/oxford-discover/games/l3-unit-17.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "The Fantastic Undersea Life of Jacques Cousteau",
+     "page": "courses/oxford-discover/games/l3-unit-18.html",
+     "wordCount": 14,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "oxford-discover-4",
+   "title": "Oxford Discover 4",
+   "units": [
+    {
+     "unit": 1,
+     "title": "Bella’s Home",
+     "page": "courses/oxford-discover/games/l4-unit-01.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 2,
+     "title": "Traveling Together Around the Sun",
+     "page": "courses/oxford-discover/games/l4-unit-02.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "Hidden Army: Clay Soldiers of Ancient China",
+     "page": "courses/oxford-discover/games/l4-unit-03.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "Stumbling upon the Past",
+     "page": "courses/oxford-discover/games/l4-unit-04.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 5,
+     "title": "The Breakfast Quest",
+     "page": "courses/oxford-discover/games/l4-unit-05.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "From the World to Your Table",
+     "page": "courses/oxford-discover/games/l4-unit-06.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Art Through New Eyes",
+     "page": "courses/oxford-discover/games/l4-unit-07.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Sketches in a Gallery",
+     "page": "courses/oxford-discover/games/l4-unit-08.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Jakarta: A Big-City Snapshot",
+     "page": "courses/oxford-discover/games/l4-unit-09.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "Mayor for a Day",
+     "page": "courses/oxford-discover/games/l4-unit-10.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 11,
+     "title": "Understanding Viruses with Max Axiom, Super Scientist",
+     "page": "courses/oxford-discover/games/l4-unit-11.html",
+     "wordCount": 14,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "The Human Body: Systems",
+     "page": "courses/oxford-discover/games/l4-unit-12.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "From Newspapers to Smartphones: The Rise of the Mass Media",
+     "page": "courses/oxford-discover/games/l4-unit-13.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "From the Blog of Elsa B. Garcia,",
+     "page": "courses/oxford-discover/games/l4-unit-14.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "Forces of Nature",
+     "page": "courses/oxford-discover/games/l4-unit-15.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 16,
+     "title": "Staying Calm Before the Storm",
+     "page": "courses/oxford-discover/games/l4-unit-16.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 17,
+     "title": "The Natural Communities",
+     "page": "courses/oxford-discover/games/l4-unit-17.html",
+     "wordCount": 15,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "Camila’s Journey",
+     "page": "courses/oxford-discover/games/l4-unit-18.html",
+     "wordCount": 15,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "oxford-discover-5",
+   "title": "Oxford Discover 5",
+   "units": [
+    {
+     "unit": 1,
+     "title": "Dreaming of Dodos",
+     "page": "courses/oxford-discover/games/l5-unit-01.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 2,
+     "title": "Save Our Tigers!",
+     "page": "courses/oxford-discover/games/l5-unit-02.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "“The Cavity” and “Have You Any Idea?”",
+     "page": "courses/oxford-discover/games/l5-unit-03.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "Teeth: Not Just for Eating",
+     "page": "courses/oxford-discover/games/l5-unit-04.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 5,
+     "title": "A Revolution in History",
+     "page": "courses/oxford-discover/games/l5-unit-05.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "Planet SinRota",
+     "page": "courses/oxford-discover/games/l5-unit-06.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Magdi and the Dolphin",
+     "page": "courses/oxford-discover/games/l5-unit-07.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Chatterboxes",
+     "page": "courses/oxford-discover/games/l5-unit-08.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Journey Back in Time",
+     "page": "courses/oxford-discover/games/l5-unit-09.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "Choco Choco Boom Boom!",
+     "page": "courses/oxford-discover/games/l5-unit-10.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 11,
+     "title": "What’s So Good About Mountains?",
+     "page": "courses/oxford-discover/games/l5-unit-11.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "The Lost Explorer",
+     "page": "courses/oxford-discover/games/l5-unit-12.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "The Sound of Money and the",
+     "page": "courses/oxford-discover/games/l5-unit-13.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "The History of Money",
+     "page": "courses/oxford-discover/games/l5-unit-14.html",
+     "wordCount": 17,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "One Man’s Self-Expression",
+     "page": "courses/oxford-discover/games/l5-unit-15.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 16,
+     "title": "The Tempest",
+     "page": "courses/oxford-discover/games/l5-unit-16.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 17,
+     "title": "The World’s Most Extraordinary",
+     "page": "courses/oxford-discover/games/l5-unit-17.html",
+     "wordCount": 18,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "The Mystery of Peril Castle",
+     "page": "courses/oxford-discover/games/l5-unit-18.html",
+     "wordCount": 18,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "oxford-discover-6",
+   "title": "Oxford Discover 6",
+   "units": [
+    {
+     "unit": 1,
+     "title": "The Earthworm and the Spider",
+     "page": "courses/oxford-discover/games/l6-unit-01.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 2,
+     "title": "Overcoming Earth's Obstacles",
+     "page": "courses/oxford-discover/games/l6-unit-02.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "Inside Our Planet",
+     "page": "courses/oxford-discover/games/l6-unit-03.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "The Secret of Vesuvius",
+     "page": "courses/oxford-discover/games/l6-unit-04.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 5,
+     "title": "A Season of Discontent",
+     "page": "courses/oxford-discover/games/l6-unit-05.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "Uncovering Masks",
+     "page": "courses/oxford-discover/games/l6-unit-06.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Summing Up Symmetry",
+     "page": "courses/oxford-discover/games/l6-unit-07.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Snowflake Lia",
+     "page": "courses/oxford-discover/games/l6-unit-08.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Talking About Language",
+     "page": "courses/oxford-discover/games/l6-unit-09.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 10,
+     "title": "The Whistlers",
+     "page": "courses/oxford-discover/games/l6-unit-10.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 11,
+     "title": "View from the Summit and Everest",
+     "page": "courses/oxford-discover/games/l6-unit-11.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 12,
+     "title": "A Housemaid's Diary",
+     "page": "courses/oxford-discover/games/l6-unit-12.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 13,
+     "title": "The Poetry of Birds",
+     "page": "courses/oxford-discover/games/l6-unit-13.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 14,
+     "title": "Bird Brains",
+     "page": "courses/oxford-discover/games/l6-unit-14.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 15,
+     "title": "Fear on the Brain",
+     "page": "courses/oxford-discover/games/l6-unit-15.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 16,
+     "title": "Gripped by Fear",
+     "page": "courses/oxford-discover/games/l6-unit-16.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 17,
+     "title": "The White Giraffe",
+     "page": "courses/oxford-discover/games/l6-unit-17.html",
+     "wordCount": 19,
+     "words": []
+    },
+    {
+     "unit": 18,
+     "title": "Why Stories Matter",
+     "page": "courses/oxford-discover/games/l6-unit-18.html",
+     "wordCount": 19,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "power-up-2",
+   "title": "Power Up 2",
+   "units": [
+    {
+     "unit": 1,
+     "title": "A day on the farm",
+     "page": "primary-2/power-up/games/unit-1.html",
+     "wordCount": 19,
+     "words": [
+      {
+       "word": "mountain",
+       "ar": "جبل",
+       "file": "assets/vocab/power-up-2/unit-01/mountain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "lake",
+       "ar": "بحيرة",
+       "file": "assets/vocab/power-up-2/unit-01/lake.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "forest",
+       "ar": "غابة",
+       "file": "assets/vocab/power-up-2/unit-01/forest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "river",
+       "ar": "نهر",
+       "file": "assets/vocab/power-up-2/unit-01/river.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ground",
+       "ar": "أرض",
+       "file": "assets/vocab/power-up-2/unit-01/ground.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grass",
+       "ar": "عشب",
+       "file": "assets/vocab/power-up-2/unit-01/grass.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "leaves",
+       "ar": "أوراق الشجر",
+       "file": "assets/vocab/power-up-2/unit-01/leaves.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "leaf",
+       "ar": "ورقة شجر",
+       "file": "assets/vocab/power-up-2/unit-01/leaf.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "field",
+       "ar": "حقل",
+       "file": "assets/vocab/power-up-2/unit-01/field.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tractor",
+       "ar": "جرار زراعي",
+       "file": "assets/vocab/power-up-2/unit-01/tractor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rock",
+       "ar": "صخرة",
+       "file": "assets/vocab/power-up-2/unit-01/rock.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "towel",
+       "ar": "منشفة",
+       "file": "assets/vocab/power-up-2/unit-01/towel.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "toothpaste",
+       "ar": "معجون أسنان",
+       "file": "assets/vocab/power-up-2/unit-01/toothpaste.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "toothbrush",
+       "ar": "فرشاة أسنان",
+       "file": "assets/vocab/power-up-2/unit-01/toothbrush.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 2,
+     "title": "My week",
+     "page": "primary-2/power-up/games/unit-2.html",
+     "wordCount": 17,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "Celebration time!",
+     "page": "primary-2/power-up/games/unit-3.html",
+     "wordCount": 17,
+     "words": []
+    },
+    {
+     "unit": 4,
+     "title": "The family at home",
+     "page": "primary-2/power-up/games/unit-4.html",
+     "wordCount": 17,
+     "words": [
+      {
+       "word": "parents",
+       "ar": "الوالدان",
+       "file": "assets/vocab/words/parents.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "uncle",
+       "ar": "عم / خال",
+       "file": "assets/vocab/words/uncle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "aunt",
+       "ar": "عمة / خالة",
+       "file": "assets/vocab/words/aunt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cousin",
+       "ar": "ابن العم أو الخال / ابنة العم أو الخال",
+       "file": "assets/vocab/words/cousin.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "son",
+       "ar": "ابن",
+       "file": "assets/vocab/words/son.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "daughter",
+       "ar": "ابنة",
+       "file": "assets/vocab/words/daughter.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 5,
+     "title": "Animal world",
+     "page": "primary-2/power-up/games/unit-5.html",
+     "wordCount": 18,
+     "words": [
+      {
+       "word": "rabbit",
+       "ar": "أرنب",
+       "file": "assets/vocab/words/rabbit.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 6,
+     "title": "Our weather",
+     "page": "primary-2/power-up/games/unit-6.html",
+     "wordCount": 14,
+     "words": [
+      {
+       "word": "T-shirt",
+       "ar": "تي شيرت",
+       "file": "assets/vocab/words/t-shirt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "shorts",
+       "ar": "شورت",
+       "file": "assets/vocab/words/shorts.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hat",
+       "ar": "قبعة",
+       "file": "assets/vocab/words/hat.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 7,
+     "title": "Let's cook!",
+     "page": "primary-2/power-up/games/unit-7.html",
+     "wordCount": 16,
+     "words": []
+    },
+    {
+     "unit": 8,
+     "title": "Around town",
+     "page": "primary-2/power-up/games/unit-8.html",
+     "wordCount": 16,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "A big change",
+     "page": "primary-2/power-up/games/unit-9.html",
+     "wordCount": 17,
+     "words": []
+    }
+   ]
+  },
+  {
+   "slug": "cambridge-primary-path-1",
+   "title": "Cambridge Primary Path 1",
+   "units": [
+    {
+     "unit": 1,
+     "title": "What is a family?",
+     "page": "primary-1/cambridge-primary-path/games/unit-1.html",
+     "wordCount": 21,
+     "words": [
+      {
+       "word": "father",
+       "ar": "أب",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/father.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "brother",
+       "ar": "أخ",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/brother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mother",
+       "ar": "أم",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/mother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sister",
+       "ar": "أخت",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/sister.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grandfather",
+       "ar": "جَدّ",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/grandfather.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grandmother",
+       "ar": "جَدّة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/grandmother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "family",
+       "ar": "عائلة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/family.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "parents",
+       "ar": "الوالدان",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/parents.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "house",
+       "ar": "منزل",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/house.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "backyard",
+       "ar": "فناء خلفي",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/backyard.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "apartment",
+       "ar": "شقة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/apartment.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grandparents",
+       "ar": "الجد والجدة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/grandparents.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "chore",
+       "ar": "عمل منزلي",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/chore.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tent",
+       "ar": "خيمة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/tent.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "evening",
+       "ar": "مساء",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/evening.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "aunt",
+       "ar": "عمة / خالة",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/aunt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "uncle",
+       "ar": "عم / خال",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/uncle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cousin",
+       "ar": "ابن العم أو الخال",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/cousin.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "bedtime",
+       "ar": "وقت النوم",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/bedtime.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pajamas",
+       "ar": "ملابس النوم",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/pajamas.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sleep",
+       "ar": "ينام",
+       "file": "assets/vocab/cambridge-primary-path-1/unit-01/sleep.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 2,
+     "title": "What is school like?",
+     "page": "primary-1/cambridge-primary-path/games/unit-2.html",
+     "wordCount": 21,
+     "words": []
+    },
+    {
+     "unit": 3,
+     "title": "What are living things?",
+     "page": "primary-1/cambridge-primary-path/games/unit-3.html",
+     "wordCount": 21,
+     "words": [
+      {
+       "word": "grass",
+       "ar": "عشب",
+       "file": "assets/vocab/words/grass.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sad",
+       "ar": "حزين",
+       "file": "assets/vocab/words/sad.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 4,
+     "title": "What is a friend?",
+     "page": "primary-1/cambridge-primary-path/games/unit-4.html",
+     "wordCount": 21,
+     "words": [
+      {
+       "word": "friend",
+       "ar": "صديق",
+       "file": "assets/vocab/words/friend.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 5,
+     "title": "How do we have fun?",
+     "page": "primary-1/cambridge-primary-path/games/unit-5.html",
+     "wordCount": 21,
+     "words": []
+    },
+    {
+     "unit": 6,
+     "title": "How can we help?",
+     "page": "primary-1/cambridge-primary-path/games/unit-6.html",
+     "wordCount": 21,
+     "words": []
+    },
+    {
+     "unit": 7,
+     "title": "Why do we need plants and animals?",
+     "page": "primary-1/cambridge-primary-path/games/unit-7.html",
+     "wordCount": 21,
+     "words": [
+      {
+       "word": "forest",
+       "ar": "غابة",
+       "file": "assets/vocab/words/forest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    },
+    {
+     "unit": 8,
+     "title": "What is imagination?",
+     "page": "primary-1/cambridge-primary-path/games/unit-8.html",
+     "wordCount": 21,
+     "words": []
+    },
+    {
+     "unit": 9,
+     "title": "Why do we need clothes?",
+     "page": "primary-1/cambridge-primary-path/games/unit-9.html",
+     "wordCount": 21,
+     "words": [
+      {
+       "word": "pants",
+       "ar": "بنطال",
+       "file": "assets/vocab/words/pants.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
