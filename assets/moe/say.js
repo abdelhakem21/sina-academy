@@ -44,6 +44,7 @@
     '.moe-say--word svg{width:17px;height:17px}',
     '.moe-listen{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}',
     '.moe-listen-label{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566273}',
+    '@media (max-width:640px){.moe-say--word{min-width:38px;min-height:38px;padding:0}.moe-say--word svg{width:15px;height:15px}}',
     '@media print{.moe-say,.moe-listen{display:none!important}}'
   ].join('');
   document.head.appendChild(style);
