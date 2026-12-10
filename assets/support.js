@@ -9,6 +9,19 @@
     links[i].setAttribute("href", "mailto:" + SUPPORT_EMAIL + "?subject=" + encodeURIComponent("Sina Language Academy - question"));
   }
 
+  function send(query, cb) {
+    var url = API + (API.indexOf("?") > -1 ? "&" : "?") + query;
+    var finished = false;
+    function once(data) { if (finished) return; finished = true; cb(data); }
+    var ctrl = null;
+    try { if (window.AbortController) ctrl = new AbortController(); } catch (e) {}
+    var timer = setTimeout(function () { try { if (ctrl) ctrl.abort(); } catch (e) {} jsonp(query, once); }, 20000);
+    fetch(url, { method: "GET", redirect: "follow", credentials: "omit", cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.text(); })
+      .then(function (t) { var d = JSON.parse(t); clearTimeout(timer); once(d || {}); })
+      .catch(function () { clearTimeout(timer); jsonp(query, once); });
+  }
+
   function jsonp(query, cb) {
     var name = "sr" + Math.random().toString(36).slice(2);
     var s = document.createElement("script");
@@ -68,7 +81,7 @@
       "contact=" + encodeURIComponent((contactIn.value || "").trim().slice(0, 80)),
       "page=" + encodeURIComponent(location.href.slice(0, 200))
     ].join("&");
-    jsonp(q, function (r) {
+    send(q, function (r) {
       send.disabled = false;
       send.textContent = "Send";
       if (r && r.ok) {

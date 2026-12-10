@@ -98,6 +98,7 @@
       <h2>Sign in</h2>
       <p class="tw-note">Use the teacher Google account to open the exams and the results. You only do this once on each device.</p>
       <div class="tw-gbtn" id="gbtn"></div>
+      <p class="tw-note" style="margin-top:10px"><a class="tw-link" id="switchacct" href="#">Use a different Google account</a></p>
       <div class="tw-or"><span>or use the teacher key</span></div>
       <label class="tw-field" for="key">Teacher key
         <span class="tw-keyrow">
@@ -191,20 +192,51 @@
   }
 
   function api(params) {
+    var qs = [];
+    if (SESS && !params.sess) params.sess = SESS;
+    Object.keys(params).forEach(function (k) {
+      if (params[k] === undefined || params[k] === null) return;
+      qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
+    });
+    var q = qs.join("&");
+    var url = API + (API.indexOf("?") > -1 ? "&" : "?") + q;
+    return fetchJson(url).catch(function (e1) {
+      return jsonp(q).catch(function (e2) { throw new Error("network: " + (e1 && e1.message ? e1.message : "fetch") + " / " + (e2 && e2.message ? e2.message : "jsonp")); });
+    });
+  }
+
+  // Plain GET with no cookies: the service allows any origin, and this path does
+  // not depend on a script tag or on third-party cookies being allowed.
+  function fetchJson(url) {
+    return new Promise(function (resolve, reject) {
+      var ctrl = null, timer = null;
+      try { if (window.AbortController) ctrl = new AbortController(); } catch (e) {}
+      timer = setTimeout(function () { try { if (ctrl) ctrl.abort(); } catch (e) {} reject(new Error("timeout")); }, 25000);
+      fetch(url, { method: "GET", redirect: "follow", credentials: "omit", cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) {
+          if (!r.ok) throw new Error("http " + r.status);
+          return r.text();
+        })
+        .then(function (t) {
+          var d;
+          try { d = JSON.parse(t); } catch (e) { throw new Error("not json"); }
+          if (!d || typeof d !== "object") throw new Error("empty answer");
+          clearTimeout(timer);
+          resolve(d);
+        })
+        .catch(function (e) { clearTimeout(timer); reject(e); });
+    });
+  }
+
+  function jsonp(q) {
     return new Promise(function (resolve, reject) {
       var name = "sinaT" + (++seq);
-      var qs = [];
-      if (SESS && !params.sess) params.sess = SESS;
-      Object.keys(params).forEach(function (k) {
-        if (params[k] === undefined || params[k] === null) return;
-        qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
-      });
       var s = document.createElement("script");
-      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 45000);
+      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 25000);
       function done() { clearTimeout(t); try { delete window[name]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); }
       window[name] = function (d) { done(); resolve(d || {}); };
-      s.onerror = function () { done(); reject(new Error("network")); };
-      s.src = API + (API.indexOf("?") > -1 ? "&" : "?") + "callback=" + name + (qs.length ? "&" + qs.join("&") : "");
+      s.onerror = function () { done(); reject(new Error("blocked")); };
+      s.src = API + (API.indexOf("?") > -1 ? "&" : "?") + "callback=" + name + (q ? "&" + q : "");
       document.head.appendChild(s);
     });
   }
@@ -222,9 +254,18 @@
   }
 
   function signOut() {
-    try { localStorage.removeItem("sina-teacher-key"); localStorage.removeItem("sina-teacher-sess"); localStorage.removeItem("sina-teacher-who"); } catch (e) {}
+    try {
+      localStorage.removeItem("sina-teacher-key");
+      localStorage.removeItem("sina-teacher-sess");
+      localStorage.removeItem("sina-teacher-who");
+      sessionStorage.clear();
+      localStorage.setItem("sina-signedout", "1");
+    } catch (e) {}
     try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect(); } catch (e) {}
-    location.replace(location.pathname);
+    try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.cancel(); } catch (e) {}
+    SESS = ""; KEY = ""; WHO = "";
+    // a fresh URL, so the browser cannot restore the signed-in page from its cache
+    location.replace(location.pathname + "?signedout=1");
   }
 
   function open(k, fromHash) {
@@ -447,6 +488,9 @@
       if (tries < 25) setTimeout(function () { initGoogle(tries + 1); }, 400);
       return;
     }
+    var wasOut = false;
+    try { wasOut = localStorage.getItem("sina-signedout") === "1"; } catch (e) {}
+    if (wasOut) { try { google.accounts.id.disableAutoSelect(); } catch (e) {} }
     google.accounts.id.initialize({ client_id: CLIENT_ID, callback: onCredential, auto_select: false });
     google.accounts.id.renderButton(el("gbtn"), { theme: "outline", size: "large", text: "signin_with", shape: "pill", logo_alignment: "left", width: 260 });
   }
@@ -460,12 +504,27 @@
   try { saved = localStorage.getItem("sina-teacher-key") || ""; } catch (e) {}
   var savedSess = "";
   try { savedSess = localStorage.getItem("sina-teacher-sess") || ""; } catch (e) {}
+  var signedOut = /[?&]signedout=1/.test(window.location.search || "");
+  if (signedOut) {
+    try { localStorage.removeItem("sina-teacher-key"); localStorage.removeItem("sina-teacher-sess"); localStorage.removeItem("sina-teacher-who"); } catch (e) {}
+    el("gateErr").textContent = "You are signed out on this device. Sign in with the account you want, or use the teacher key.";
+    el("gateErr").hidden = false;
+  }
   var savedWho = "";
   try { savedWho = localStorage.getItem("sina-teacher-who") || ""; } catch (e) {}
 
   el("signout").addEventListener("click", signOut);
+  if (el("switchacct")) {
+    el("switchacct").addEventListener("click", function (ev) {
+      ev.preventDefault();
+      try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect(); } catch (e) {}
+      var back = location.origin + location.pathname;
+      location.href = "https://accounts.google.com/AccountChooser?continue=" + encodeURIComponent(back);
+    });
+  }
 
   if (fromUrl) { el("key").value = fromUrl; tryOpen(fromUrl); }
+  else if (signedOut) { initGoogle(0); }
   else if (saved) { tryOpen(saved); }
   else if (savedSess) {
     SESS = savedSess;
