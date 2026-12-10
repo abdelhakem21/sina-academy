@@ -87,3 +87,11 @@ are written for Sina Academy. No page images, audio or tests from the books are 
 English tokens inside an Arabic sentence are wrapped in Unicode isolate characters
 (U+2068 ... U+2069) so mixed strings render right to left with the English words in place. The
 characters are invisible; strip them only if your renderer does its own bidi handling.
+
+## These files are the source of truth
+
+The JSON here is what the page builders read, and it is hand-corrected after it was generated:
+sense fixes, modern-standard Arabic wording, consistent glosses and the فصحى grammar summaries in
+`explanationAr` were applied by hand. Do not regenerate these files from an older copy of the
+content scripts: a regeneration has to reapply those corrections and then be diffed against the
+current files before it replaces them.
