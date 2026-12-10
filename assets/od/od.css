@@ -57,7 +57,7 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
 .od-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(1,35,81,.09)}
 .od-card__pic{background:var(--vocab-bg);border-radius:18px;display:grid;place-items:center;padding:14px;min-height:150px}
 .od-card__pic img{width:126px;height:126px;display:block}
-.od-card__word{font-weight:800;font-size:1.5rem;color:var(--navy);margin:14px 0 0;line-height:1.1}
+.od-card__word{font-family:"Nunito","Segoe UI",Tahoma,sans-serif;font-weight:800;font-size:1.45rem;color:var(--navy);margin:14px 0 0;line-height:1.1}
 .od-card__ar{font-size:1.2rem;color:var(--gold);font-weight:700;margin:4px 0 0}
 .od-card__ex{font-size:.88rem;color:var(--muted);margin:8px 0 0;line-height:1.45}
 .od-card--sm .od-card__pic{min-height:112px}
