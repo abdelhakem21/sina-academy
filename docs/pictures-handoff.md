@@ -115,22 +115,33 @@ pictures: fifteen units of 14, or twenty-six units of 8.
 
 ## Counts, as of 10 December 2026
 
-Word slots (8 "Words" plus 6 "More words" per unit):
+Word slots, computed from the data files on 10 December 2026 ("Words" are the
+target vocabulary, "More words" the extra set at the end of each unit):
 
 | Book | Units | Words | More words | Total |
 | --- | --- | --- | --- | --- |
 | Oxford Discover 1 | 18 | 144 | 108 | 252 |
-| Oxford Discover 2 | 18 | 144 | 127 | 271 |
-| Oxford Discover 3 | 18 | 144 | 108 | 252 |
-| Oxford Discover 4 | 18 | 144 | 125 | 269 |
-| Oxford Discover 5 | 18 | 144 | 179 | 323 |
-| Oxford Discover 6 | 18 | 144 | 198 | 342 |
-| Power Up 2 | 9 | 69 | 82 | 151 |
-| Cambridge Primary Path 1 | 9 | 73 | 116 | 189 |
+| Oxford Discover 2 | 18 | 163 | 108 | 271 |
+| Oxford Discover 3 | 18 | 180 | 72 | 252 |
+| Oxford Discover 4 | 18 | 197 | 72 | 269 |
+| Oxford Discover 5 | 18 | 216 | 107 | 323 |
+| Oxford Discover 6 | 18 | 234 | 108 | 342 |
+| Power Up 2 | 9 | 87 | 64 | 151 |
+| Cambridge Primary Path 1 | 9 | 189 | 0 | 189 |
+| **Total** | **126** | **1,410** | **639** | **2,049** |
+
+The number of target words per unit is not fixed: 8 in Oxford Discover 1, 9 in
+Oxford Discover 2, 10 in 3, 11 in 4, 12 in 5, 13 in 6, about 10 in Power Up 2,
+and 21 in every Cambridge Primary Path 1 unit (that book has no separate extra
+words). Quote the per-book figures, not "8 per unit".
 
 2,049 slots, 1,890 distinct words after normalising case and plurals. Only 141
 words repeat anywhere, so the shared library saves about 8%. Do not expect
 de-duplication to change the size of the job.
+
+At 210 pictures a day: the 1,410 target words are 6.7 days of generation, the
+639 extra words 3 more. Finish targets everywhere before spending a picture on
+an extra word, as the user asked.
 
 ## Status
 
