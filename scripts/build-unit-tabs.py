@@ -117,6 +117,19 @@ def ensure_images(words, imgdir, emoji):
     return made, missing
 
 
+def picture(word, imgdir, book_slug, unit):
+    """The academy illustration set wins: assets/vocab/<book-slug>/unit-NN/<word-slug>.webp.
+    Falls back to an OpenMoji file already in the repo, never fetches anything."""
+    if book_slug:
+        rel = "assets/vocab/%s/unit-%02d/%s.webp" % (book_slug, unit, slug(word))
+        if os.path.exists(os.path.join(ROOT, rel)):
+            return rel
+    rel = "%s/%s.svg" % (imgdir, slug(word))
+    if os.path.exists(os.path.join(ROOT, rel)):
+        return rel
+    return None
+
+
 def img_name(word):
     """games.js builds the file name from the word: spaces become hyphens."""
     return word.replace(" ", "-") + ".svg"
@@ -137,7 +150,7 @@ def hero(course, stage, unit, title, title_ar, words_n, gram_pill):
            title_ar=title_ar, words_n=words_n, gram=esc(gram_pill))
 
 
-def tabs(active, words_n, gram_short):
+def tabs(active, words_n, gram_short, games_href="games.html"):
     def t(key, href, label, num):
         cls = "od-tab od-tab--%s%s" % (key, " is-on" if key == active else "")
         return '<a class="%s" href="%s"><span class="od-dot"></span>%s<span class="od-tab__n">%s</span></a>' % (
@@ -149,15 +162,14 @@ def tabs(active, words_n, gram_short):
 </nav>
 """ % (t("vocab", "vocabulary.html", "Vocabulary", "%d" % words_n),
        t("gram", "grammar.html", "Grammar", gram_short),
-       t("games", "games.html", "Games", "pairs"))
+       t("games", games_href, "Games", "five games"))
 
 
-def card(w, imgdir, small=False):
-    s = slug(w["word"])
-    has = os.path.exists(os.path.join(ROOT, imgdir, s + ".svg"))
+def card(w, imgdir, small=False, book_slug="", unit=1):
     ar = bidi(w.get("arabic", ""))
-    pic = ('<div class="od-card__pic"><img src="../../../%s/%s.svg" alt="%s" loading="lazy"></div>'
-           % (imgdir, s, esc(w["word"]))) if has else ""
+    rel = picture(w["word"], imgdir, book_slug, unit)
+    pic = ('<div class="od-card__pic"><img src="../../../%s" alt="%s" loading="lazy"></div>'
+           % (rel, esc(w["word"]))) if rel else ""
     cls = "od-card od-card--sm" if small else "od-card"
     definition = "" if small else '<p class="od-card__ex">%s</p>' % esc(w.get("definition", ""))
     return """<article class="%s">
@@ -232,15 +244,15 @@ def build(a):
         break
 
     # --- vocabulary
-    b = [head, tabs("vocab", len(words), esc(gram["point"].split(":")[0]))]
+    b = [head, tabs("vocab", len(words), esc(gram["point"].split(":")[0]), a.games_href or "games.html")]
     b.append('<div class="od-sec"><span class="od-sec__label">Vocabulary</span><h2 class="od-sec__title">The words</h2>'
              '<span class="od-sec__count">%d words &middot; tap &#9834; to hear one</span></div>' % len(words))
-    b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img) for w in words))
+    b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, False, a.book_slug, a.unit) for w in words))
     if more:
         b.append('<div class="od-sec" style="margin-top:40px"><span class="od-sec__label">Vocabulary</span>'
                  '<h2 class="od-sec__title">More words in the unit</h2>'
                  '<span class="od-sec__count">%d words</span></div>' % len(more))
-        b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, True) for w in more))
+        b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, True, a.book_slug, a.unit) for w in more))
     b.append('<div style="margin-top:36px">%s</div>' % quiz_block(
         "Check the words", "Five questions on this unit's words. You see the answer straight away.", vocab_q[:5]))
     b.append('<a class="od-next" href="grammar.html">Next: Grammar &rarr;</a>')
@@ -264,7 +276,7 @@ def build(a):
             art = '<div class="od-scene__art"><img src="../../../%s/%s.svg" alt=""></div>' % (a.img, slug(pics[i]["word"]))
         scenes.append('<div class="od-scene">%s<div class="od-bubble">%s</div></div>' % (art, esc(sentence)))
     mistake = gram.get("commonMistake") or {}
-    g = [head, tabs("gram", len(words), esc(gram["point"].split(":")[0]))]
+    g = [head, tabs("gram", len(words), esc(gram["point"].split(":")[0]), a.games_href or "games.html")]
     g.append('<div class="od-sec od-sec--gram"><span class="od-sec__label">Grammar</span>'
              '<h2 class="od-sec__title">%s</h2><span class="od-sec__count">%s</span></div>'
              % (esc(gram["point"]), esc(gram.get("rule", ""))))
@@ -297,7 +309,10 @@ def build(a):
         "%s Unit %d grammar: %s, explained in English and Arabic with practice." % (esc(a.course), a.unit, esc(gram["point"])),
         "".join(g)))
 
-    # --- games
+    # --- games: the games agent owns this tab; only build a pairs page when no games page was given
+    if a.games_href:
+        print("%s unit %d: games tab links to %s, no pairs page built" % (a.out, a.unit, a.games_href))
+        return
     pairs = words[:8]
     pairs_data = [{"w": w["word"], "ar": w.get("arabic", "")} for w in pairs]
     gm = [head, tabs("games", len(words), esc(gram["point"].split(":")[0]))]
@@ -336,4 +351,6 @@ if __name__ == "__main__":
     p.add_argument("--stage", required=True)
     p.add_argument("--img", required=True)
     p.add_argument("--title-ar", default="")
+    p.add_argument("--book-slug", default="")
+    p.add_argument("--games-href", default="")
     build(p.parse_args())
