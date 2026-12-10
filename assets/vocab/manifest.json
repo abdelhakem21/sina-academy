@@ -1709,9 +1709,100 @@
      "wordCount": 14,
      "words": [
       {
+       "word": "air",
+       "ar": "هواء",
+       "file": "assets/vocab/oxford-discover-1/unit-17/air.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "breathe",
+       "ar": "يتنفس",
+       "file": "assets/vocab/oxford-discover-1/unit-17/breathe.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "change",
+       "ar": "يتغير",
+       "file": "assets/vocab/oxford-discover-1/unit-17/change.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "living",
+       "ar": "حي / كائن حي",
+       "file": "assets/vocab/oxford-discover-1/unit-17/living.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "move",
+       "ar": "يتحرك",
+       "file": "assets/vocab/oxford-discover-1/unit-17/move.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "nonliving",
+       "ar": "غير حي",
+       "file": "assets/vocab/oxford-discover-1/unit-17/nonliving.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "people",
+       "ar": "ناس",
+       "file": "assets/vocab/oxford-discover-1/unit-17/people.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plant",
+       "ar": "نبات / يزرع",
+       "file": "assets/vocab/oxford-discover-1/unit-17/plant.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "bench",
+       "ar": "مقعد",
+       "file": "assets/vocab/oxford-discover-1/unit-17/bench.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "bush",
+       "ar": "شجيرة",
+       "file": "assets/vocab/oxford-discover-1/unit-17/bush.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fountain",
+       "ar": "نافورة",
+       "file": "assets/vocab/oxford-discover-1/unit-17/fountain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "grass",
        "ar": "عشب",
-       "file": "assets/vocab/words/grass.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-17/grass.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rose",
+       "ar": "وردة",
+       "file": "assets/vocab/oxford-discover-1/unit-17/rose.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "statue",
+       "ar": "تمثال",
+       "file": "assets/vocab/oxford-discover-1/unit-17/statue.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -1722,7 +1813,106 @@
      "title": "The Gingerbread Man",
      "page": "courses/oxford-discover/games/l1-unit-18.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "bake",
+       "ar": "يخبز",
+       "file": "assets/vocab/oxford-discover-1/unit-18/bake.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "catch",
+       "ar": "يمسك",
+       "file": "assets/vocab/oxford-discover-1/unit-18/catch.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "chase",
+       "ar": "يطارد",
+       "file": "assets/vocab/oxford-discover-1/unit-18/chase.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cross",
+       "ar": "يعبر",
+       "file": "assets/vocab/oxford-discover-1/unit-18/cross.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "open",
+       "ar": "يفتح",
+       "file": "assets/vocab/oxford-discover-1/unit-18/open.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "run away",
+       "ar": "يهرب / يجري بعيد",
+       "file": "assets/vocab/oxford-discover-1/unit-18/run-away.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "smell",
+       "ar": "يشم",
+       "file": "assets/vocab/oxford-discover-1/unit-18/smell.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "stop",
+       "ar": "يتوقف",
+       "file": "assets/vocab/oxford-discover-1/unit-18/stop.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "early",
+       "ar": "مبكر",
+       "file": "assets/vocab/oxford-discover-1/unit-18/early.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "go to bed",
+       "ar": "يذهب لينام",
+       "file": "assets/vocab/oxford-discover-1/unit-18/go-to-bed.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "healthy food",
+       "ar": "أكل صحي",
+       "file": "assets/vocab/oxford-discover-1/unit-18/healthy-food.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "junk food",
+       "ar": "أكل غير صحي",
+       "file": "assets/vocab/oxford-discover-1/unit-18/junk-food.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "late",
+       "ar": "متأخر",
+       "file": "assets/vocab/oxford-discover-1/unit-18/late.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "play outside",
+       "ar": "يلعب في الخارج",
+       "file": "assets/vocab/oxford-discover-1/unit-18/play-outside.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     }
    ]
   },
@@ -1756,7 +1946,15 @@
      "title": "Let’s Make Ice Cream!",
      "page": "courses/oxford-discover/games/l2-unit-04.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "open",
+       "ar": "مفتوح / يفتح",
+       "file": "assets/vocab/words/open.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 5,
@@ -3092,6 +3290,13 @@
        "file": "assets/vocab/words/buy.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "catch",
+       "ar": "يلتقط / يمسك",
+       "file": "assets/vocab/words/catch.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
     },
@@ -3114,6 +3319,13 @@
        "file": "assets/vocab/words/bring.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "run away",
+       "ar": "يهرب",
+       "file": "assets/vocab/words/run-away.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
     },
@@ -3134,6 +3346,20 @@
        "word": "hive",
        "ar": "خلية نحل",
        "file": "assets/vocab/words/hive.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "air",
+       "ar": "هواء",
+       "file": "assets/vocab/words/air.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "breathe",
+       "ar": "يتنفس",
+       "file": "assets/vocab/words/breathe.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
