@@ -148,3 +148,49 @@ body[data-stage="adult"] .ph-stage-chip{background:#f1f3f6;color:#3c4a5f}
 .ph-ox-wrap{background:#fff8e6;border-left:6px solid var(--sn-accent2);border-radius:12px;padding:12px 16px;font-weight:700;color:#6b4a06}
 body[data-stage="primary-upper"] .ph-ox-unit{border-radius:14px}
 body[data-stage="primary-upper"] .ph-ox-go{background:var(--sn-accent)}
+
+/* ---------- Prep stage pages: finished and useful at the teenage register ---------- */
+.prep-do{display:grid;grid-template-columns:1fr 1fr;gap:var(--sn-gap);margin:6px 0 26px}
+.prep-do__card{background:var(--sn-card);border:var(--sn-border);border-radius:var(--sn-radius);padding:22px;box-shadow:var(--sn-shadow)}
+.prep-do__card h3{margin:0 0 8px;font-family:var(--sn-display);font-weight:800;color:var(--sn-ink);font-size:1.12rem}
+.prep-do__card p{margin:0 0 16px;color:var(--sn-ink2);line-height:1.6}
+.prep-do__card--alt{background:#fbfcff}
+.prep-list{margin:0;padding-left:20px;color:var(--sn-ink);line-height:1.75}
+.prep-list li{margin:2px 0}
+.prep-heading{font-family:var(--sn-display);font-weight:800;color:var(--sn-ink);font-size:1.15rem;margin:0 0 12px}
+.prep-series{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sn-gap)}
+.prep-series__link{display:block;height:100%;padding:20px;border-radius:var(--sn-radius);background:var(--sn-card);border:var(--sn-border);text-decoration:none;color:inherit;box-shadow:none;transition:transform .16s ease,border-color .16s ease}
+.prep-series__link:hover{transform:translateY(-2px);border-color:var(--sn-accent)}
+.prep-series__tag{display:block;font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--sn-accent);margin-bottom:6px}
+.prep-series__name{display:block;font-family:var(--sn-display);font-weight:800;font-size:1.24rem;color:var(--sn-ink)}
+.prep-series__state{display:block;margin-top:6px;font-size:.88rem;color:var(--sn-ink2)}
+.prep-note{color:var(--sn-ink2);font-size:.95rem;max-width:70ch}
+@media (max-width:760px){
+  .prep-do{grid-template-columns:1fr}
+  .prep-series{grid-template-columns:1fr}
+}
+
+/* ---------- KG stage: mascot, sticker book, big tappable cards ---------- */
+.kg-hero{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin:8px 0 22px;padding:18px;background:#fff;border:3px solid #ffe2c9;border-radius:28px;box-shadow:0 14px 0 rgba(255,122,89,.12),0 18px 34px rgba(1,35,81,.10)}
+.kg-hero__mascot{width:110px;height:110px;display:block;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+.kg-hero__bubble{position:relative;background:#e9fbf7;border-radius:20px;padding:14px 18px}
+.kg-hero__bubble:before{content:"";position:absolute;left:-10px;top:26px;width:0;height:0;border:10px solid transparent;border-right-color:#e9fbf7}
+.kg-hero__bubble p{margin:0;font-weight:800;color:#0f5c50;font-size:1.02rem;line-height:1.45}
+.kg-hero__count{margin-top:6px!important;color:#c2410c!important;font-size:1.05rem!important}
+.kg-album{grid-column:1/-1;background:#fffdf8;border:3px dashed #ffd7b8;border-radius:22px;padding:14px;min-height:74px}
+.kg-stickers{display:flex;flex-wrap:wrap;gap:10px}
+.kg-sticker{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#ff7a59;color:#fff;font-family:var(--sn-display);font-weight:900;font-size:1.3rem;box-shadow:0 6px 0 rgba(194,65,12,.25);text-transform:uppercase}
+.kg-empty{margin:0;color:#a06a3d;font-weight:700}
+body[data-stage="kg"] .ph-tile{min-height:104px;border-radius:24px;padding:18px;display:flex;align-items:center;gap:12px}
+body[data-stage="kg"] .ph-tile-letter{font-family:var(--sn-display);font-size:2rem;font-weight:900;color:var(--sn-accent)}
+body[data-stage="kg"] .ph-stage,body[data-stage="kg"] .ph-level{min-height:112px}
+body[data-stage="kg"] .ph-nav a{min-height:48px}
+@media (max-width:640px){
+  .kg-hero{grid-template-columns:84px 1fr;padding:14px}
+  .kg-hero__mascot{width:76px;height:76px}
+  .kg-sticker{width:46px;height:46px;font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){.kg-hero__mascot{animation:none}}
+body[data-stage="prep"] .ph-play,body[data-stage="adult"] .ph-play{font-size:1rem;padding:12px 22px;box-shadow:none}
+body[data-stage="prep"] .ph-title{font-size:clamp(28px,3.4vw,38px)}
