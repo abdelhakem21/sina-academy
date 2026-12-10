@@ -1,0 +1,443 @@
+#!/usr/bin/env python3
+"""Build the kid-friendly unit experience pages from the course data.
+
+Usage:
+  python3 scripts/build-unit-experience.py                 # every Oxford Discover level
+  python3 scripts/build-unit-experience.py --level 1       # one level
+  python3 scripts/build-unit-experience.py --level 1 --unit 1
+
+One page per unit at courses/oxford-discover/l<N>/unit-MM/index.html
+Reads data/oxford-discover/level-<N>.json and the word pictures in
+assets/vocab/oxford-discover-<N>/unit-MM/.
+"""
+import argparse
+import html
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+COURSE = "oxford-discover"
+COURSE_LABEL = "Oxford Discover"
+
+# Arabic unit titles for Oxford Discover 1 (book titles in Arabic).
+AR_TITLES_1 = {
+    1: "العائلة والأصدقاء", 2: "صديق إليوت الجديد", 3: "مَن في الشجرة؟",
+    4: "هيا نصنع الألوان!", 5: "بيوت الحيوانات", 6: "صديقي أناك",
+    7: "الفصول الأربعة", 8: "فصول شجرة التفاح عند أرنولد", 9: "العمل مع الأعداد",
+    10: "شوربة الحجر", 11: "المزارع والقبعة", 12: "ما نريده وما نحتاجه",
+    13: "أين بيتك؟", 14: "فأر المدينة وفأر الريف", 15: "آلات الإيقاع",
+    16: "هيا نصنع الموسيقى!", 17: "الأشياء الحية وغير الحية", 18: "رجل الزنجبيل",
+}
+
+
+ICONS = {
+    "book": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b0721a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/></svg>',
+    "ear": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1f8f86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 12 0c0 2.6-1.6 3.6-2.7 4.7-1 1-1.3 1.5-1.3 3.3a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 1 1 4 0c0 1.2-1 1.6-1 3"/></svg>',
+    "bulb": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2f6fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V17h6v-1.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/><path d="M9.5 20h5"/></svg>',
+    "dice": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4a8b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="#4a8b2a" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="#4a8b2a" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="#4a8b2a" stroke="none"/></svg>',
+    "cup": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg>',
+}
+
+SPEAKER_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9 \-'\u2019\.\/()]*")
+
+
+def bidi_ar(text):
+    """Arabic sentence that may quote English words: wrap Latin runs so bidi keeps them in place."""
+    t = (text or "").replace("\u2068", "").replace("\u2069", "").replace("\u200e", "").replace("\u200f", "")
+    t = esc(t)
+
+    def wrap(m):
+        run = m.group(0).rstrip()
+        return '<bdi dir="ltr">' + run + "</bdi>" + m.group(0)[len(run):]
+
+    return LATIN_RUN.sub(wrap, t)
+
+
+def slug(word):
+    s = str(word).lower().strip()
+    s = re.sub(r"[’']", "", s)
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s
+
+
+def find_image(level, unit, word, img_dir_rel):
+    d = os.path.join(ROOT, "assets", "vocab", f"{COURSE}-{level}", f"unit-{unit:02d}")
+    if not os.path.isdir(d):
+        return None
+    cands = [slug(word), slug(word).replace("-", ""), str(word).lower().replace(" ", "")]
+    for c in cands:
+        p = os.path.join(d, c + ".webp")
+        if os.path.isfile(p):
+            return f"{img_dir_rel}{c}.webp"
+    return None
+
+
+def build_unit(level, unit, rel_root, img_rel_root, stage=""):
+    up = f"courses/{COURSE}/l{level}/unit-{unit['unit']:02d}"
+    img_dir_rel = f"{img_rel_root}assets/vocab/{COURSE}-{level}/unit-{unit['unit']:02d}/"
+
+    words = []
+    for w in unit.get("words", []):
+        img = find_image(level, unit["unit"], w["word"], img_dir_rel)
+        words.append({
+            "word": w["word"],
+            "ar": w.get("arabic", ""),
+            "def": w.get("definition", ""),
+            "ex": w.get("example", ""),
+            "img": img,
+        })
+    more = [{"word": w["word"], "ar": w.get("arabic", "")} for w in unit.get("moreWords", [])]
+    reading = [{"word": w["word"], "ar": w.get("arabic", "")} for w in unit.get("readingWords", [])]
+
+    g = unit.get("grammar", {})
+    bq = unit.get("bigQuestion", {}) or {}
+    title = unit.get("title", "")
+    title_ar = AR_TITLES_1.get(unit["unit"], "") if level == 1 else ""
+    headline = bq.get("text") or title
+
+    # grammar rule as three colour-coded cards, grouped by the verb form
+    rule = (g.get("rule") or "").strip()
+    segs = [x.strip() for x in re.split(r"\u00b7|\u2022", rule) if x.strip()]
+    groups = []
+    for seg in segs:
+        parts = seg.rsplit(" ", 1)
+        if len(parts) == 2 and len(parts[1]) <= 12:
+            pron, verb = parts[0], parts[1]
+        else:
+            pron, verb = "", seg
+        for gr in groups:
+            if gr[0] == verb:
+                gr[1].append(pron)
+                break
+        else:
+            groups.append([verb, [pron]])
+    train_html = ""
+    if len(groups) >= 2:
+        cells = []
+        for i, (verb, prons) in enumerate(groups[:3]):
+            label = " / ".join([p for p in prons if p]) or "&nbsp;"
+            cells.append(
+                f'<div class="carriage carriage--{i+1}">'
+                f'<div class="carriage__pron">{esc(label)}</div>'
+                f'<div class="carriage__arrow">&#8594;</div>'
+                f'<span class="carriage__verb">{esc(verb)}</span></div>'
+            )
+        train_html = '<div class="train">' + "".join(cells) + "</div>"
+
+    # example speech bubbles with a friendly face
+    faces = [w["img"] for w in words if w["img"]][:3] or [None, None, None]
+    bubbles = []
+    for i, ex in enumerate((g.get("examples") or [])[:3]):
+        face = faces[i % len(faces)]
+        avatar = (f'<img src="{face}" alt="">' if face
+                  else '<img src="" alt="" style="visibility:hidden">')
+        bubbles.append(
+            f'<div class="bubble">{avatar}'
+            f'<div class="bubble__txt" data-say="{esc(ex)}">{esc(ex)}</div></div>'
+        )
+    bubbles_html = '<div class="bubbles">' + "".join(bubbles) + "</div>" if bubbles else ""
+
+    mistake = g.get("commonMistake") or {}
+    watch_html = ""
+    if mistake:
+        watch_html = (
+            '<div class="gramcard watch"><h3>Watch out!</h3>'
+            '<p class="en">The mistake children make most in this unit.</p>'
+            f'<p class="watch__row watch__no"><span>&#10007;</span><span data-say="{esc(mistake.get("wrong",""))}">{esc(mistake.get("wrong",""))}</span></p>'
+            f'<p class="watch__row watch__ok"><span>&#10003;</span><span data-say="{esc(mistake.get("right",""))}">{esc(mistake.get("right",""))}</span></p>'
+            f'<p class="en" style="margin:0"><b>Why:</b> {esc(mistake.get("why",""))}</p></div>'
+        )
+
+    hero_pics = [w for w in words if w["img"]][:3]
+    if hero_pics:
+        art = "".join(
+            f'<div class="polaroid"><img src="{w["img"]}" alt="{esc(w["word"])}"><span>{esc(w["word"])}</span></div>'
+            for w in hero_pics
+        )
+    else:
+        art = "".join(
+            f'<div class="polaroid" style="display:grid;place-items:center;min-height:150px;background:{c}">'
+            f'<b style="font-family:\'Baloo 2\',sans-serif;font-size:3rem;color:#fff">{esc(w["word"][0].upper())}</b>'
+            f'<span style="color:#012351">{esc(w["word"])}</span></div>'
+            for w, c in zip(words[:2], ["#ff6b6b", "#2ec4b6"])
+        )
+
+    nxt = unit["unit"] + 1
+    prev = unit["unit"] - 1
+    nav_next = (f'<a href="../unit-{nxt:02d}/index.html">Next unit {nxt} &rarr;</a>' if nxt <= 18 else "")
+    nav_prev = (f'<a href="../unit-{prev:02d}/index.html">&larr; Unit {prev}</a>' if prev >= 1 else "")
+
+    data = {
+        "course": COURSE, "level": level, "unit": unit["unit"], "title": title,
+        "bigQuestion": bq, "grammar": g, "words": words,
+        "moreWords": more, "readingWords": reading,
+        "questions": unit.get("questions", []),
+    }
+
+    more_html = ""
+    if more:
+        more_html = (
+            '<div class="minihead"><h3>More words in this unit</h3><span>%d</span></div>'
+            '<div class="wordrow">%s</div>'
+            % (len(more), "".join(
+                f'<button type="button" class="wordchip" data-say="{esc(m["word"])}">'
+                f'{esc(m["word"])} <span class="ar">{esc(m["ar"])}</span></button>' for m in more))
+        )
+    reading_html = ""
+    if reading:
+        reading_html = (
+            '<div class="minihead"><h3>Words in the reading</h3><span>%d</span></div>'
+            '<div class="wordrow">%s</div>'
+            % (len(reading), "".join(
+                f'<button type="button" class="wordchip" data-say="{esc(r["word"])}">'
+                f'{esc(r["word"])} <span class="ar">{esc(r["ar"])}</span></button>' for r in reading))
+        )
+
+    bq_html = ""
+    if bq.get("text"):
+        bq_html = (
+            '<div class="bq"><div class="bq__mark">?</div><div>'
+            f'<p class="bq__h">Big Question {esc(bq.get("number",""))} &middot; {esc(bq.get("subject",""))}</p>'
+            f'<p class="bq__q">{esc(bq["text"])}</p></div></div>'
+        )
+
+    page = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} &middot; Unit {unit['unit']} &middot; {COURSE_LABEL} {level} &middot; Sina Language Academy</title>
+<meta name="description" content="{esc(title)} - {COURSE_LABEL} {level} Unit {unit['unit']}. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
+<meta name="theme-color" content="#012351">
+<link rel="stylesheet" href="{rel_root}assets/unit/unit.css?v=1">
+</head>
+<body class="unit">
+<a class="skip" href="#words">Skip to the lesson</a>
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="{rel_root}index.html">
+      <img src="{rel_root}assets/brand/logo.jpg" alt="Sina Language Academy">
+      <span><b>Sina Language Academy</b><em>{COURSE_LABEL} {level} &middot; {esc(stage)}</em></span>
+    </a>
+    <nav class="topnav" aria-label="Site">
+      <a href="{rel_root}index.html">Stages</a>
+      <a href="{rel_root}courses/index.html">Courses</a>
+      <a href="{rel_root}placement/index.html">Placement test</a>
+      <a href="{rel_root}about.html">About the teacher</a>
+      <a href="{rel_root}teacher/index.html">Teacher</a>
+    </nav>
+    <div class="u-acc" style="display:flex;gap:6px;margin-left:10px">
+      <button type="button" data-acc="US" class="u-btn u-btn--ghost u-btn--sm" style="padding:6px 12px;font-size:.8rem">US voice</button>
+      <button type="button" data-acc="UK" class="u-btn u-btn--ghost u-btn--sm" style="padding:6px 12px;font-size:.8rem">UK voice</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__in">
+    <div>
+      <p class="eyebrow">Unit {unit['unit']} &middot; {esc(g.get('point',''))}</p>
+      <h1>{esc(headline)}</h1>
+      <p class="hero__unit">{esc(title)}</p>
+      {f'<p class="hero__ar ar">{esc(title_ar)}</p>' if title_ar else ''}
+      <ul class="chips">
+        <li>{len(words)} words</li>
+        <li>{esc(g.get('point',''))}</li>
+        <li>5 stops &middot; about 20 min</li>
+      </ul>
+      <div class="hero__cta">
+        <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
+        <a class="u-btn u-btn--ghost" href="#pairs">Play a game</a>
+      </div>
+    </div>
+    <div class="hero__art">{art}</div>
+  </div>
+</section>
+
+<nav class="path" aria-label="Unit path">
+  <div class="path__in">
+    <a class="stop" data-stop="words" href="#words"><span class="stop__n">1</span><span class="stop__t">Words</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="listen" href="#listen"><span class="stop__n">2</span><span class="stop__t">Listen</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="grammar" href="#grammar"><span class="stop__n">3</span><span class="stop__t">Grammar</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
+  </div>
+</nav>
+
+<main class="wrap">
+  {bq_html}
+
+  <section class="sec sec--words" id="words">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["book"]}</div>
+      <div>
+        <p class="sec__label">Stop 1</p>
+        <h2 class="sec__title">Meet the words</h2>
+        <p class="sec__sub">Tap a card to hear it, tap again to see what it means.</p>
+      </div>
+    </div>
+    <div class="wgrid" id="wgrid"></div>
+    {more_html}
+    {reading_html}
+  </section>
+
+  <section class="sec sec--listen" id="listen">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["ear"]}</div>
+      <div>
+        <p class="sec__label">Stop 2</p>
+        <h2 class="sec__title">Listen and find</h2>
+        <p class="sec__sub">Listen to the word, then tap its picture.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="lcount">0 right</span>
+        <div class="prog"><i id="lprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="lplay" type="button" aria-label="Play the word">{SPEAKER_SVG}</button>
+        <p class="listen__q" id="lq">Tap the picture you hear</p>
+      </div>
+      <div class="pickgrid" id="pickgrid"></div>
+      <p class="fb" id="lfb" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="sec sec--gram" id="grammar">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["bulb"]}</div>
+      <div>
+        <p class="sec__label">Stop 3</p>
+        <h2 class="sec__title">{esc(g.get('point','Grammar'))}</h2>
+        <p class="sec__sub">Look, listen, then try it yourself.</p>
+      </div>
+    </div>
+    <div class="gramcard">
+      <p class="en" data-say="{esc(g.get('explanation',''))}">{esc(g.get('explanation',''))}</p>
+      {f'<p class="arline ar">{bidi_ar(g.get("explanationAr",""))}</p>' if g.get('explanationAr') else ''}
+      {train_html}
+    </div>
+    {f'<div class="gramcard"><h3>Say it with the picture</h3>{bubbles_html}</div>' if bubbles_html else ''}
+    {watch_html}
+    <div class="gapq" id="gapq">
+      <h3 style="margin:0 0 2px;color:#012351">Fill the gap</h3>
+      <p style="margin:0 0 6px;color:#5c6b7d;font-size:.95rem">Choose the word that fits the sentence.</p>
+      <div class="game__bar"><span class="pill" id="gapcount">1 of 4</span></div>
+      <p class="gapq__sent" id="gapsent"></p>
+      <div class="gapq__opts" id="gapopts"></div>
+      <p class="fb" id="gapfb" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="sec sec--pairs" id="pairs">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["dice"]}</div>
+      <div>
+        <p class="sec__label">Stop 4</p>
+        <h2 class="sec__title">Picture pairs</h2>
+        <p class="sec__sub">Turn two cards. Match each picture with its word.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill">Moves <b id="pmoves">0</b></span>
+        <span class="pill">Pairs <b id="pfound">0 / 8</b></span>
+      </div>
+      <div class="pairs" id="pairgrid"></div>
+      <div class="qend" id="pwin" hidden style="display:none"><p class="qend__big" id="pwinmsg"></p>
+        <button class="u-btn u-btn--gold u-btn--sm" id="pairs-again" type="button">Play again</button></div>
+    </div>
+  </section>
+
+  <section class="sec sec--quiz" id="quiz">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["cup"]}</div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Show what you know</h2>
+        <p class="sec__sub">{len(unit.get('questions', []))} questions on this unit. You see the answer straight away.</p>
+      </div>
+    </div>
+    <div class="quiz">
+      <div id="quizbody">
+        <div class="qhead"><span class="qnum" id="qnum">Question 1</span><div class="prog"><i id="qprog"></i></div></div>
+        <p class="qtext" id="qtext"></p>
+        <div class="qopts" id="qopts"></div>
+        <p class="qwhy" id="qwhy"></p>
+        <div class="qnext" id="qnext"><button class="u-btn u-btn--gold u-btn--sm" type="button">Next question</button></div>
+      </div>
+      <div class="qend" id="qend">
+        <div class="qend__stars" id="qendstars"></div>
+        <p class="qend__big" id="qendbig"></p>
+        <p class="qend__msg" id="qendmsg"></p>
+        <button class="u-btn u-btn--gold u-btn--sm" id="qagain" type="button">Play again</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="finish">
+    <div>
+      <h2>You finished Unit {unit['unit']}</h2>
+      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+    </div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+  </div>
+
+  <nav class="nextunit">{nav_prev}{nav_next}</nav>
+
+  <p class="foot">Pictures and words from the academy's {COURSE_LABEL} {level} course data.<br>
+    <a href="../../level-{level}.html">&larr; {COURSE_LABEL} {level} &middot; all units</a></p>
+</main>
+
+<script type="application/json" id="unit-data">{json.dumps(data, ensure_ascii=False)}</script>
+<script src="{rel_root}assets/unit/unit.js?v=1" defer></script>
+</body>
+</html>
+"""
+    out_dir = os.path.join(ROOT, up)
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(page)
+    return up
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--level", type=int, action="append")
+    ap.add_argument("--unit", type=int)
+    args = ap.parse_args()
+    levels = args.level or [1, 2, 3, 4, 5, 6]
+    total = 0
+    for L in levels:
+        path = os.path.join(ROOT, "data", COURSE, f"level-{L}.json")
+        if not os.path.isfile(path):
+            print(f"skip level {L}: no data file")
+            continue
+        with open(path, encoding="utf-8") as fh:
+            book = json.load(fh)
+        for u in book["units"]:
+            if args.unit and u["unit"] != args.unit:
+                continue
+            out = build_unit(L, u, "../../../../", "../../../../", book.get("stage",""))
+            total += 1
+            print("wrote", out)
+    print("units written:", total)
+
+
+if __name__ == "__main__":
+    main()
