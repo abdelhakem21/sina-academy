@@ -1177,7 +1177,106 @@
      "title": "Wants and Needs",
      "page": "courses/oxford-discover/games/l1-unit-12.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "clothes",
+       "ar": "ملابس",
+       "file": "assets/vocab/oxford-discover-1/unit-12/clothes.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "doctor",
+       "ar": "طبيب",
+       "file": "assets/vocab/oxford-discover-1/unit-12/doctor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "help",
+       "ar": "يساعد",
+       "file": "assets/vocab/oxford-discover-1/unit-12/help.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "job",
+       "ar": "وظيفة",
+       "file": "assets/vocab/oxford-discover-1/unit-12/job.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "money",
+       "ar": "فلوس",
+       "file": "assets/vocab/oxford-discover-1/unit-12/money.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "police officer",
+       "ar": "ضابط شرطة",
+       "file": "assets/vocab/oxford-discover-1/unit-12/police-officer.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "teacher",
+       "ar": "مدرس",
+       "file": "assets/vocab/oxford-discover-1/unit-12/teacher.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "water",
+       "ar": "ماء",
+       "file": "assets/vocab/oxford-discover-1/unit-12/water.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "chips",
+       "ar": "شيبسي",
+       "file": "assets/vocab/oxford-discover-1/unit-12/chips.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cookie",
+       "ar": "بسكوتة",
+       "file": "assets/vocab/oxford-discover-1/unit-12/cookie.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grapes",
+       "ar": "عنب",
+       "file": "assets/vocab/oxford-discover-1/unit-12/grapes.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "juice",
+       "ar": "عصير",
+       "file": "assets/vocab/oxford-discover-1/unit-12/juice.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sandwich",
+       "ar": "ساندوتش",
+       "file": "assets/vocab/oxford-discover-1/unit-12/sandwich.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "soda",
+       "ar": "مياه غازية",
+       "file": "assets/vocab/oxford-discover-1/unit-12/soda.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 13,
@@ -1475,7 +1574,15 @@
      "title": "Doctor Molly",
      "page": "courses/oxford-discover/games/l3-unit-08.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "doctor",
+       "ar": "طبيب",
+       "file": "assets/vocab/words/doctor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 9,
@@ -2100,6 +2207,13 @@
      "wordCount": 17,
      "words": [
       {
+       "word": "doctor",
+       "ar": "طبيب",
+       "file": "assets/vocab/words/doctor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "farmer",
        "ar": "مزارع",
        "file": "assets/vocab/words/farmer.webp",
@@ -2261,6 +2375,20 @@
        "word": "soup",
        "ar": "شوربة",
        "file": "assets/vocab/words/soup.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sandwich",
+       "ar": "ساندويتش",
+       "file": "assets/vocab/words/sandwich.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "help",
+       "ar": "يساعد",
+       "file": "assets/vocab/words/help.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -2454,7 +2582,15 @@
      "title": "What is school like?",
      "page": "primary-1/cambridge-primary-path/games/unit-2.html",
      "wordCount": 21,
-     "words": []
+     "words": [
+      {
+       "word": "teacher",
+       "ar": "معلم",
+       "file": "assets/vocab/words/teacher.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 3,
@@ -2529,6 +2665,13 @@
      "wordCount": 21,
      "words": [
       {
+       "word": "help",
+       "ar": "يساعد",
+       "file": "assets/vocab/words/help.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "bring",
        "ar": "يجلب",
        "file": "assets/vocab/words/bring.webp",
@@ -2580,6 +2723,13 @@
      "page": "primary-1/cambridge-primary-path/games/unit-9.html",
      "wordCount": 21,
      "words": [
+      {
+       "word": "clothes",
+       "ar": "ملابس",
+       "file": "assets/vocab/words/clothes.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "sunny",
        "ar": "مشمس",
