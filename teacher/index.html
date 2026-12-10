@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Teacher · Sina Language Academy</title>
-<link rel="stylesheet" href="../assets/site.css?v=7">
+<meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+<link rel="stylesheet" href="../assets/site.css?v=8">
 <style>
 .tw-head { margin: 0 0 22px; }
 .tw-kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ph-gold); }
@@ -168,21 +169,26 @@
   }
 
   function loadList() {
-    var url = "exams.json?t=" + Date.now();
-    fetch(url, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
-      if (!d || !d.exams) throw new Error("bad file");
+    fetch("exams.json?v=8", { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("missing");
+      return r.json();
+    }).then(function (d) {
+      if (!d || !d.exams || !d.exams.length) throw new Error("empty");
       render(d.exams);
       refreshFromApi();
     }).catch(function () {
-      // static file missing or offline: fall back to the backend, showing a quiet line meanwhile
-      el("count").textContent = "Loading exams…";
+      // the static list did not load: try the backend quietly, never a red error
+      el("count").textContent = "Loading the exams…";
       api({ op: "exams", key: KEY }).then(function (r) {
-        if (r && r.ok) render(r.exams || []);
-        else el("count").textContent = "Could not load the exams. Check the internet and reload.";
-      }).catch(function () {
-        el("count").textContent = "Could not load the exams. Check the internet and reload.";
-      });
+        if (r && r.ok && r.exams && r.exams.length) { render(r.exams); }
+        else { calmRetry(); }
+      }).catch(calmRetry);
     });
+  }
+
+  function calmRetry() {
+    el("count").textContent = "";
+    el("list").innerHTML = '<p class="tw-note">The exam list did not load. <a class="tw-link" href="javascript:location.reload()">Tap here to try again</a>.</p>';
   }
 
   function refreshFromApi() {
