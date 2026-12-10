@@ -32,7 +32,7 @@ def bidi(text):
     if not text:
         return ""
     if "\u2068" in text or "\u2066" in text:
-        return text
+        return re.sub(r"\u2069([.,!?;:\u060c\u061b])", lambda m: m.group(1) + "\u2069", text)
     parts = re.split(r"([A-Za-z0-9][A-Za-z0-9'’\-./ ]*)", text)
     out = []
     for p in parts:
@@ -56,6 +56,10 @@ def load_emoji():
 
 
 MANUAL = {
+    "mountain": "26F0", "lake": "1F30A", "forest": "1F333", "river": "1F309", "ground": "1F7EB",
+    "grass": "1F33F", "leaf": "1F342", "leaves": "1F343", "field": "1F33E", "tractor": "1F69C",
+    "rock": "1FAA8", "towel": "1F9FB", "toothbrush": "1FAA5", "house": "1F3E0", "tent": "26FA",
+    "sleep": "1F634", "bedtime": "1F319", "evening": "1F307", "family": "1F46A",
     "leaves": "1F343", "wake up": "23F0", "get up": "1F6CF", "have a shower": "1F6BF",
     "get dressed": "1F455", "toothpaste": "1FAA5", "have breakfast": "1F373",
     "parents": "1F46A", "backyard": "1F3E1", "apartment": "1F3E2", "grandparents": "1F474",
