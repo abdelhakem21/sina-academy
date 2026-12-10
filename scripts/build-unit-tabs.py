@@ -140,6 +140,7 @@ def hero(course, stage, unit, title, title_ar, words_n, gram_pill):
   <img class="od-logo" src="%(root)sassets/brand/logo.jpg" alt="Sina Language Academy">
   <div class="od-school">Sina Language Academy<span>%(course)s &middot; %(stage)s</span></div>
 </div>
+<nav class="od-nav" aria-label="Site"><a href="%(root)sabout.html">About the teacher</a></nav>
 <header class="od-hero">
   <p class="od-kicker">%(course)s &middot; Unit %(unit)d</p>
   <h1 class="od-h1">%(title)s</h1>

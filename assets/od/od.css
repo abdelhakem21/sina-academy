@@ -185,3 +185,8 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
 
 .od-tab--off{opacity:.5;cursor:default}
 .od-tab--off:hover{border-color:var(--line)}
+
+/* site link row under the top bar (About the teacher) */
+.od-nav{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 18px;font-size:.85rem;font-weight:800}
+.od-nav a{color:var(--gold);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}
+.od-nav a:hover{border-bottom-color:var(--gold)}

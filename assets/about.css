@@ -1,0 +1,68 @@
+/* About the teacher page.
+   Loaded after site.css, courses.css and oxford.css: same palette, no new colours.
+   Class prefix: ph-ab- */
+
+.ph-ab-hero {
+    display: grid; gap: 14px; grid-template-columns: 1fr;
+    background: #fff; border: 1px solid #dbe3ec; border-radius: 14px;
+    padding: 1rem 1.1rem; margin: 0 0 1rem;
+}
+@media (min-width: 760px) {
+    .ph-ab-hero { grid-template-columns: 190px 1fr; gap: 22px; align-items: start; }
+}
+
+.ph-ab-photo {
+    display: block; width: 160px; height: 160px; object-fit: cover;
+    border-radius: 16px; border: 3px solid #012351; background: #eef1f6;
+}
+@media (min-width: 760px) {
+    .ph-ab-photo { width: 190px; height: 190px; }
+}
+
+.ph-ab-lead { margin: 0; color: #1d2b3a; line-height: 1.6; }
+
+/* Arabic runs: same text, set right to left under the English. */
+.ph-ab-ar {
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+    direction: rtl; text-align: right; unicode-bidi: isolate;
+    color: #3d4b5c; font-size: 0.95rem; line-height: 1.95; margin: 0.45rem 0 0;
+}
+.ph-ab-sub-ar { font-size: 1.02rem; color: #3d4b5c; margin: 0.35rem 0 0; }
+
+.ph-ab-h-ar {
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+    font-weight: 700; font-size: 0.92rem; color: #b0721a;
+    margin-left: 0.45rem; white-space: nowrap;
+}
+
+.ph-ab-role {
+    background: #f7fafd; border: 1px solid #e2e9f1; border-radius: 10px;
+    padding: 0.6rem 0.8rem; margin: 0 0 0.5rem;
+}
+.ph-ab-role h3 { margin: 0; font-size: 1rem; line-height: 1.35; color: #012351; }
+.ph-ab-org { margin: 0.15rem 0 0; color: #33414f; font-size: 0.9rem; }
+.ph-ab-when { margin: 0.2rem 0 0; color: #b0721a; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.02em; }
+.ph-ab-now {
+    display: inline-block; background: #e9f7ee; color: #1c5c31; border-radius: 999px;
+    padding: 0.05rem 0.5rem; font-size: 0.68rem; font-weight: 800;
+    letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 0.12em; margin-left: 0.4rem;
+}
+
+.ph-ab-certs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.ph-ab-cert { background: #f7fafd; border: 1px solid #e2e9f1; border-radius: 10px; padding: 0.6rem 0.8rem; }
+.ph-ab-cert b { display: block; color: #012351; font-size: 0.97rem; line-height: 1.35; }
+.ph-ab-cert span { display: block; color: #4a5866; font-size: 0.85rem; line-height: 1.45; margin-top: 0.1rem; }
+.ph-ab-cert .ph-ab-when { margin-top: 0.25rem; }
+
+.ph-ab-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.1rem 0 0; }
+.ph-ab-chip { background: #eef1f6; color: #012351; border-radius: 999px; padding: 0.3rem 0.8rem; font-size: 0.85rem; font-weight: 600; }
+
+.ph-ab-langs { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
+.ph-ab-langs li {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem;
+    border-bottom: 1px dashed #e2e9f1; padding-bottom: 0.3rem; font-size: 0.92rem; color: #33414f;
+}
+.ph-ab-langs b { color: #012351; }
+.ph-ab-langs span { font-family: "Cairo", "Segoe UI", Tahoma, sans-serif; }
+
+.ph-ab-note { font-size: 0.8rem; color: #5b6b80; margin: 0.9rem 0 0; }
