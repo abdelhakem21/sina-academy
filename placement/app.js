@@ -5,8 +5,13 @@
 (function () {
   var E = window.EXAM || {};
   var qs = Array.isArray(E.questions) ? E.questions : [];
+  var CFG = window.PLACEMENT || {};
+  function contactMode() {
+    var m = String(CFG.contactRequired || "phone").toLowerCase();
+    return (m === "email" || m === "both") ? m : "phone";
+  }
   var KEY = "sina-exam:" + (E.title || "") + ":" + qs.length;
-  var state = { name: "", i: 0, answers: [], done: false, warnFinish: false };
+  var state = { name: "", age: "", email: "", phone: "", i: 0, answers: [], done: false, warnFinish: false, startedAt: 0 };
 
   function $(id) { return document.getElementById(id); }
   function fmt(n) { return (Math.round(Number(n) * 2) / 2).toString(); }
@@ -166,6 +171,14 @@
     var total = qs.reduce(function (a, q) { return a + (Number(q.marks) || 0); }, 0);
     $("startNote").textContent = (note ? note + " " : "") + qs.length + " questions, " + total + " marks.";
     $("studentName").value = state.name || "";
+    $("studentAge").value = state.age || "";
+    $("studentEmail").value = state.email || "";
+    $("studentPhone").value = state.phone || "";
+    var mode = contactMode();
+    var cnote = mode === "both" ? "Email and phone are both required."
+      : mode === "email" ? "Email is required. Phone is optional."
+      : "Phone is required. Email is optional.";
+    $("contactNote").textContent = cnote + " Your teacher uses it to send your level and your class time.";
     show("screen-start");
   }
 
@@ -243,6 +256,9 @@
     lines.push((E.title || "Exam") + (E.level ? " · " + E.level : ""));
     lines.push("Student: " + state.name);
     lines.push("Score: " + res.awarded + " / " + res.total + " (" + res.percent + "%)");
+    lines.push(res.partial
+      ? "Attempt: partial, " + res.answered + " of " + res.total + " answered"
+      : "Attempt: complete");
     if (res.placed) lines.push("Suggested level: " + res.placed + " (teacher confirms)");
     if (res.reviewTotal > 0) {
       lines.push(res.reviewCount + " answer(s), " + res.reviewTotal + " marks, waiting for the teacher.");
@@ -250,6 +266,41 @@
     }
     lines.push("Finished: " + res.when);
     return lines.join("\n");
+  }
+
+  function answeredCount() {
+    return state.answers.filter(function (a) {
+      return a !== null && a !== undefined && String(a).trim() !== "";
+    }).length;
+  }
+
+  // Sends the finished attempt to the teacher's list. Never blocks the result page.
+  function send(res) {
+    var out = $("resultSaved");
+    if (!out) return;
+    if (!CFG.endpoint || !CFG.fields) {
+      out.textContent = "This result was not sent: the test has no saving address set.";
+      return;
+    }
+    var f = CFG.fields;
+    var body = new URLSearchParams();
+    body.set(f.name, state.name || "");
+    body.set(f.age, state.age || "");
+    body.set(f.email, state.email || "");
+    body.set(f.phone, state.phone || "");
+    body.set(f.score, res.awarded + " / " + res.total + " (" + res.percent + "%)");
+    body.set(f.level, res.placed || "");
+    body.set(f.status, res.partial
+      ? "Partial, " + res.answered + " of " + res.total + " answered"
+      : "Complete");
+    out.textContent = "Sending your result to your teacher...";
+    fetch(CFG.endpoint, { method: "POST", mode: "no-cors", body: body })
+      .then(function () {
+        out.textContent = "Your result was sent to your teacher. Keep this screenshot as a backup.";
+      })
+      .catch(function () {
+        out.textContent = "Could not send automatically. Take a screenshot of this page and send it to your teacher.";
+      });
   }
 
   function finish() {
@@ -264,6 +315,8 @@
     var percent = total ? Math.round((awarded / total) * 100) : 0;
     var when = new Date().toLocaleString();
     var res = { total: total, awarded: awarded, percent: percent, reviewTotal: reviewTotal, reviewCount: reviewCount, suggested: suggested, when: when };
+    res.answered = answeredCount();
+    res.partial = res.answered < qs.length;
 
     // Placement: the level band comes from the questions the student got right,
     // band by band. Highest band with enough correct answers wins.
@@ -301,6 +354,11 @@
       }).join(" · ") + ". A level needs " + needBand + " of 6 to pass.";
     }
     $("resultMeta").textContent = "Finished " + when;
+    var statusEl = $("resultStatus");
+    statusEl.textContent = res.partial
+      ? "Partial attempt: " + res.answered + " of " + qs.length + " questions answered. The level is only a guide until the test is finished."
+      : "Complete attempt: all " + qs.length + " questions answered.";
+    statusEl.className = "result-status" + (res.partial ? "" : " ok");
 
     var list = $("breakdown");
     list.innerHTML = "";
@@ -336,19 +394,40 @@
 
     show("screen-result");
     window.__examResult = res;
+    send(res);
   }
 
   function start() {
     var name = $("studentName").value.trim();
-    if (!name) {
-      $("studentName").focus();
-      $("studentName").style.borderColor = "#a3211b";
+    var age = $("studentAge").value.trim();
+    var email = $("studentEmail").value.trim();
+    var phone = $("studentPhone").value.trim();
+    var mode = contactMode();
+    var ageMin = Number(CFG.ageMin) || 6;
+    var ageMax = Number(CFG.ageMax) || 99;
+    var problems = [];
+    if (!name) problems.push("write your full name");
+    if (CFG.ageRequired !== false && !age) problems.push("write your age");
+    if (age && (Number(age) < ageMin || Number(age) > ageMax)) problems.push("write an age between " + ageMin + " and " + ageMax);
+    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) problems.push("check the email address");
+    if ((mode === "email" || mode === "both") && !email) problems.push("write your email");
+    if ((mode === "phone" || mode === "both") && !phone) problems.push("write your phone number");
+    if (phone && phone.replace(/[^0-9]/g, "").length < 8) problems.push("check the phone number");
+    var err = $("startErr");
+    if (problems.length) {
+      err.textContent = "Please " + problems.join(", ") + ".";
+      err.hidden = false;
       return;
     }
+    err.hidden = true;
     state.name = name;
+    state.age = age;
+    state.email = email;
+    state.phone = phone;
     state.i = 0;
     state.done = false;
     state.warnFinish = false;
+    state.startedAt = Date.now();
     save();
     renderQuestion();
   }
@@ -371,9 +450,15 @@
     }
     finish();
   });
+  $("submitNowBtn").addEventListener("click", function () {
+    var blank = qs.length - answeredCount();
+    if (blank > 0 && !window.confirm(blank + " question" + (blank === 1 ? " is" : "s are") +
+      " still empty. Finish now and get a level from the answers you gave?")) return;
+    finish();
+  });
   $("againBtn").addEventListener("click", function () {
     clear();
-    state = { name: "", i: 0, answers: [], done: false, warnFinish: false };
+    state = { name: "", age: state.age, email: state.email, phone: state.phone, i: 0, answers: [], done: false, warnFinish: false, startedAt: 0 };
     $("studentName").value = "";
     renderStart();
   });
