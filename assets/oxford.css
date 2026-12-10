@@ -83,7 +83,7 @@
 
 /* unit page links on the level index cards */
 .ph-ox-unit .ph-ox-go-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
-.ph-ox-unit .ph-ox-go-row .ph-ox-go{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:#012351;color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;border:1px solid #012351}
-.ph-ox-unit .ph-ox-go-row .ph-ox-go:hover{background:#013066;color:#fff}
-.ph-ox-unit .ph-ox-go-row .ph-ox-go--alt{background:#fff;color:#012351;border-color:#c9d5e2}
-.ph-ox-unit .ph-ox-go-row .ph-ox-go--alt:hover{background:#eef3f9;color:#012351}
+.ph-ox-unit a.ph-ox-go{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:#012351;color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;border:1px solid #012351}
+.ph-ox-unit a.ph-ox-go:hover{background:#013066;color:#fff}
+.ph-ox-unit a.ph-ox-go--alt{background:#fff;color:#012351;border-color:#c9d5e2}
+.ph-ox-unit a.ph-ox-go--alt:hover{background:#eef3f9;color:#012351}
