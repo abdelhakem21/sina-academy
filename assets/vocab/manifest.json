@@ -1071,7 +1071,106 @@
      "title": "The Farmer and the Hat",
      "page": "courses/oxford-discover/games/l1-unit-11.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "buy",
+       "ar": "يشتري",
+       "file": "assets/vocab/oxford-discover-1/unit-11/buy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cow",
+       "ar": "بقرة",
+       "file": "assets/vocab/oxford-discover-1/unit-11/cow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fancy",
+       "ar": "مزخرف / فاخر",
+       "file": "assets/vocab/oxford-discover-1/unit-11/fancy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "farmer",
+       "ar": "مزارع",
+       "file": "assets/vocab/oxford-discover-1/unit-11/farmer.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "market",
+       "ar": "سوق",
+       "file": "assets/vocab/oxford-discover-1/unit-11/market.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "milk",
+       "ar": "لبن",
+       "file": "assets/vocab/oxford-discover-1/unit-11/milk.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plain",
+       "ar": "سادة / بسيط",
+       "file": "assets/vocab/oxford-discover-1/unit-11/plain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sell",
+       "ar": "يبيع",
+       "file": "assets/vocab/oxford-discover-1/unit-11/sell.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "board game",
+       "ar": "لعبة لوحية",
+       "file": "assets/vocab/oxford-discover-1/unit-11/board-game.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "comic book",
+       "ar": "كتاب كوميكس",
+       "file": "assets/vocab/oxford-discover-1/unit-11/comic-book.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "doll",
+       "ar": "عروسة",
+       "file": "assets/vocab/oxford-discover-1/unit-11/doll.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "games",
+       "ar": "ألعاب",
+       "file": "assets/vocab/oxford-discover-1/unit-11/games.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pins",
+       "ar": "دبابيس",
+       "file": "assets/vocab/oxford-discover-1/unit-11/pins.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "stickers",
+       "ar": "استيكرات",
+       "file": "assets/vocab/oxford-discover-1/unit-11/stickers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 12,
@@ -1324,6 +1423,13 @@
        "word": "lake",
        "ar": "بحيرة",
        "file": "assets/vocab/words/lake.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plain",
+       "ar": "سهل واسع",
+       "file": "assets/vocab/words/plain.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -1994,6 +2100,13 @@
      "wordCount": 17,
      "words": [
       {
+       "word": "farmer",
+       "ar": "مزارع",
+       "file": "assets/vocab/words/farmer.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "short",
        "ar": "قصير",
        "file": "assets/vocab/words/short.webp",
@@ -2399,7 +2512,15 @@
      "title": "How do we have fun?",
      "page": "primary-1/cambridge-primary-path/games/unit-5.html",
      "wordCount": 21,
-     "words": []
+     "words": [
+      {
+       "word": "buy",
+       "ar": "يشتري",
+       "file": "assets/vocab/words/buy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 6,
