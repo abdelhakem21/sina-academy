@@ -21,6 +21,9 @@
 .tw-input { width: 100%; margin-top: 6px; padding: 13px 14px; border: 2px solid var(--ph-line); border-radius: 14px; font: inherit; font-size: 16px; color: var(--ph-ink); background: #fff; }
 .tw-input:focus { outline: none; border-color: var(--ph-ink); }
 
+.tw-gbtn { margin: 16px 0 0; min-height: 44px; }
+.tw-or { display: flex; align-items: center; gap: 12px; margin: 20px 0 0; font-size: 13px; font-weight: 600; color: var(--ph-ink-2); }
+.tw-or::before, .tw-or::after { content: ""; height: 1px; background: var(--ph-line); flex: 1; }
 .tw-keyrow { position: relative; display: block; margin-top: 6px; }
 .tw-keyrow .tw-input { margin-top: 0; padding-right: 58px; }
 .tw-eye { position: absolute; top: 50%; right: 8px; transform: translateY(-50%); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 12px; background: #eef1f6; color: var(--ph-ink); cursor: pointer; }
@@ -88,8 +91,10 @@
     </header>
 
     <section class="tw-card" id="gate">
-      <h2>Open the teacher area</h2>
-      <p class="tw-note">Type the teacher key once on this device. It stays saved here.</p>
+      <h2>Sign in</h2>
+      <p class="tw-note">Use the teacher Google account to open the exams and the results. You only do this once on each device.</p>
+      <div class="tw-gbtn" id="gbtn"></div>
+      <div class="tw-or"><span>or use the teacher key</span></div>
       <label class="tw-field" for="key">Teacher key
         <span class="tw-keyrow">
           <input class="tw-input" id="key" type="password" autocomplete="current-password" placeholder="Teacher key">
@@ -98,7 +103,7 @@
           </button>
         </span>
       </label>
-      <button class="tw-btn" id="unlock" type="button">Open</button>
+      <button class="tw-btn tw-btn--ghost" id="unlock" type="button">Open with the key</button>
       <p class="tw-err" id="gateErr" hidden></p>
     </section>
 
@@ -131,12 +136,14 @@
 </div>
 
 <script src="../placement/config.js"></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
 <script>
 (function () {
   var CFG = window.PLACEMENT || {};
   var API = CFG.api || "";
   var KEY_HASH = "62a7c469c22d1c81032b3a40ace2c1461b024acc77edff01163fb3fd8a4e0c23";
-  var KEY = "", seq = 0, rendered = 0, refreshing = false;
+  var CLIENT_ID = "699950168064-oij6j9tf4kuobtgidcgjf7voq4ldtm6k.apps.googleusercontent.com";
+  var KEY = "", SESS = "", seq = 0, rendered = 0, refreshing = false;
   function el(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
@@ -153,6 +160,7 @@
     return new Promise(function (resolve, reject) {
       var name = "sinaT" + (++seq);
       var qs = [];
+      if (SESS && !params.sess) params.sess = SESS;
       Object.keys(params).forEach(function (k) {
         if (params[k] === undefined || params[k] === null) return;
         qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
@@ -173,7 +181,7 @@
   }
 
   function open(k, fromHash) {
-    KEY = k;
+    KEY = k || "";
     el("gate").hidden = true;
     el("panel").hidden = false;
     loadList();
@@ -362,6 +370,35 @@
     });
   });
 
+  function onCredential(resp) {
+    if (!resp || !resp.credential) { gateMsg("Google did not return a sign-in. Try again."); return; }
+    gateMsg("");
+    el("gateErr").hidden = true;
+    api({ op: "signin", id_token: resp.credential }).then(function (r) {
+      if (r && r.ok && r.sess) {
+        SESS = r.sess;
+        try { localStorage.setItem("sina-teacher-sess", SESS); } catch (e) {}
+        open("");
+      } else if (r && r.email) {
+        gateMsg("The account " + r.email + " is not allowed to open this page.");
+      } else {
+        gateMsg("Google sign-in could not be checked. Try again, or use the teacher key below.");
+      }
+    }).catch(function () {
+      gateMsg("Could not reach the server to check the sign-in. Try again, or use the teacher key below.");
+    });
+  }
+
+  function initGoogle(tries) {
+    tries = tries || 0;
+    if (!(window.google && google.accounts && google.accounts.id)) {
+      if (tries < 25) setTimeout(function () { initGoogle(tries + 1); }, 400);
+      return;
+    }
+    google.accounts.id.initialize({ client_id: CLIENT_ID, callback: onCredential, auto_select: false });
+    google.accounts.id.renderButton(el("gbtn"), { theme: "outline", size: "large", text: "signin_with", shape: "pill", logo_alignment: "left", width: 260 });
+  }
+
   var fromUrl = "";
   try {
     var m = /[?&]k=([^&#]+)/.exec(window.location.search || "");
@@ -369,8 +406,18 @@
   } catch (e) {}
   var saved = "";
   try { saved = localStorage.getItem("sina-teacher-key") || ""; } catch (e) {}
+  var savedSess = "";
+  try { savedSess = localStorage.getItem("sina-teacher-sess") || ""; } catch (e) {}
+
   if (fromUrl) { el("key").value = fromUrl; tryOpen(fromUrl); }
-  else if (saved) tryOpen(saved);
+  else if (saved) { tryOpen(saved); }
+  else if (savedSess) {
+    SESS = savedSess;
+    api({ op: "exams", sess: savedSess }).then(function (r) {
+      if (r && r.ok) { open(""); }
+      else { SESS = ""; try { localStorage.removeItem("sina-teacher-sess"); } catch (e) {} initGoogle(0); }
+    }).catch(function () { open(""); });
+  } else { initGoogle(0); }
 })();
 </script>
 </body>
