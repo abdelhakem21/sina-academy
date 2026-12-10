@@ -1,68 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Teacher page · Sina Language Academy</title>
+<title>Teacher · Sina Language Academy</title>
+<link rel="stylesheet" href="../assets/site.css?v=7">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f4f7fb;color:#12233d}
-.wrap{max-width:820px;margin:0 auto;padding:22px 16px 70px}
-.brand{font-weight:700;color:#0b3a67;font-size:15px}
-h1{font-size:22px;margin:8px 0 4px}h2{font-size:15px;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.06em;color:#39506e}
-.muted{color:#5b6b80;font-size:14px}
-.card{background:#fff;border:1px solid #d8e2ee;border-radius:14px;padding:16px;margin-top:14px}
-input,button{font-family:inherit;font-size:15px}
-input{width:100%;padding:11px 12px;border:1px solid #c9d6e5;border-radius:10px;margin:8px 0}
-button{padding:10px 14px;border:0;border-radius:10px;background:#0b3a67;color:#fff;font-weight:600;cursor:pointer}
-button.ghost{background:#e8eef6;color:#0b3a67;padding:7px 11px;font-size:13px;margin-right:6px}
-button.warn{background:#f6e6e4;color:#a12a1f}
-.ex{border:1px solid #e1e9f3;border-radius:12px;padding:12px;margin-top:10px}
-.ex h3{margin:0 0 2px;font-size:15px}
-.ex .u{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#39506e;word-break:break-all;margin:6px 0}
-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
-th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #e1e9f3}
-th{background:#f4f7fb;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#39506e}
-.sum{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0;font-size:13px}
-.sum b{display:block;font-size:19px;color:#0b3a67}
-.bad{color:#a12a1f}.ok{color:#0f6b3a}
-textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;border:1px solid #c9d6e5;border-radius:10px;padding:10px}
+.tw-head { margin: 0 0 22px; }
+.tw-kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ph-gold); }
+.tw-title { margin: 6px 0 0; font-family: var(--ph-display); font-size: clamp(26px, 4vw, 38px); font-weight: 400; letter-spacing: -.025em; line-height: 1.1; }
+.tw-intro { margin: 10px 0 0; max-width: 62ch; font-size: 16px; line-height: 1.55; color: var(--ph-ink-2); }
+
+.tw-card { border: 2px solid var(--ph-line); border-radius: 24px; background: #fff; padding: 20px 22px; box-shadow: 0 2px 0 rgba(1,35,81,.06); margin: 0 0 18px; }
+.tw-card h2 { margin: 0 0 4px; font-family: var(--ph-display); font-size: 20px; font-weight: 400; }
+.tw-note { margin: 6px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--ph-ink-2); }
+
+.tw-field { display: block; margin: 14px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #39506e; }
+.tw-input { width: 100%; margin-top: 6px; padding: 13px 14px; border: 2px solid var(--ph-line); border-radius: 14px; font: inherit; font-size: 16px; color: var(--ph-ink); background: #fff; }
+.tw-input:focus { outline: none; border-color: var(--ph-ink); }
+
+.tw-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; margin-top: 14px; border: 0; border-radius: 14px; background: var(--ph-ink); color: #fff; font: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer; }
+.tw-btn:hover { background: #00203f; }
+.tw-btn--ghost { background: #eef1f6; color: var(--ph-ink); }
+.tw-btn--ghost:hover { background: #e2e7f0; }
+.tw-btn--sm { min-height: 40px; padding: 0 15px; font-size: 14px; margin-top: 0; }
+.tw-err { margin: 12px 0 0; font-size: 14px; font-weight: 600; color: #a12a1f; }
+
+.tw-count { margin: 0 0 6px; font-size: 14px; font-weight: 600; letter-spacing: .02em; color: var(--ph-ink-2); }
+.tw-book { margin: 26px 0 0; }
+.tw-book h2 { margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--ph-line); font-family: var(--ph-display); font-size: 21px; font-weight: 400; letter-spacing: -.01em; }
+.tw-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); }
+.tw-ex { display: flex; flex-direction: column; border: 2px solid var(--ph-line); border-radius: 22px; background: #fff; padding: 16px 18px 15px; box-shadow: 0 2px 0 rgba(1,35,81,.06); }
+.tw-ex h3 { margin: 0; font-family: var(--ph-display); font-size: 18px; font-weight: 400; letter-spacing: -.01em; }
+.tw-meta { margin: 6px 0 0; font-size: 13.5px; color: var(--ph-ink-2); }
+.tw-pill { display: inline-block; margin-top: 8px; padding: 3px 11px; border-radius: 999px; background: #eef1f6; color: var(--ph-ink); font-size: 12.5px; font-weight: 700; }
+.tw-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 14px; }
+
+.tw-tablewrap { margin-top: 12px; overflow-x: auto; }
+.tw-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tw-table th { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--ph-line); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: #39506e; white-space: nowrap; }
+.tw-table td { padding: 10px; border-bottom: 1px solid var(--ph-line); color: var(--ph-ink); }
+.tw-stats { display: flex; flex-wrap: wrap; gap: 22px; margin: 14px 0 0; }
+.tw-stat b { display: block; font-family: var(--ph-display); font-size: 24px; font-weight: 400; color: var(--ph-ink); }
+.tw-stat span { font-size: 12.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--ph-ink-2); }
+.tw-miss { margin: 10px 0 0; padding: 0 0 0 20px; font-size: 14px; line-height: 1.6; color: var(--ph-ink-2); }
+.tw-miss a { color: var(--ph-ink); font-weight: 600; }
+.tw-link { color: var(--ph-ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--ph-gold); }
+
+.tw-fold { border: 2px solid var(--ph-line); border-radius: 24px; background: #fff; padding: 18px 22px; margin-top: 22px; }
+.tw-fold summary { cursor: pointer; font-size: 14.5px; font-weight: 600; color: var(--ph-ink-2); }
+.tw-area { width: 100%; min-height: 130px; margin-top: 8px; padding: 12px; border: 2px solid var(--ph-line); border-radius: 14px; font: inherit; font-size: 13px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.tw-row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+@media (max-width: 560px) {
+  .tw-card, .tw-fold { padding: 16px; border-radius: 20px; }
+  .tw-grid { grid-template-columns: 1fr; }
+  .ph-wrap { padding: 20px 16px 36px; }
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="brand">Sina Language Academy</div>
-  <h1>Teacher page</h1>
-  <p class="muted">Every unit exam is ready. Copy a link and send it to the student or the parent.</p>
-
-  <div class="card" id="gate">
-    <p class="muted" style="margin-top:0">Enter the teacher key once on this device.</p>
-    <input id="key" type="password" placeholder="Teacher key" autocomplete="current-password">
-    <button id="unlock">Open</button>
-    <p class="bad" id="gateErr" hidden></p>
+<div class="ph-wrap">
+  <div class="ph-brand">
+    <img class="ph-brand-logo" src="../assets/brand/logo.jpg" alt="Sina Language Academy logo">
+    <span class="ph-brand-text">
+      <span class="ph-brand-name">Sina Language Academy</span>
+      <span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span>
+      <span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span>
+    </span>
   </div>
+  <nav class="ph-nav" aria-label="Stages, courses and placement">
+    <a href="../index.html">Stages</a><a href="../courses/index.html">Courses</a><a href="../placement/index.html">Placement test</a><a href="../about.html">About the teacher</a><a href="index.html" aria-current="page">Teacher</a>
+  </nav>
 
-  <div id="panel" hidden>
-    <p class="muted" id="count"></p>
-    <div id="list"></div>
-    <div class="card" id="repcard" hidden>
-      <h2 id="repttl" style="margin-top:0"></h2>
-      <div id="report"></div>
-    </div>
-    <div class="card">
-      <details>
-        <summary class="muted" style="cursor:pointer">Make a one-off exam from pasted questions (fallback)</summary>
-        <p class="muted">One question per line: question | option | option | option | answer | word: ... | grammar: ... | link: ...</p>
-        <input id="tstage" placeholder="Stage, e.g. Primary 3">
-        <input id="ttitle" placeholder="Exam name">
-        <input id="tmins" type="number" min="5" max="180" value="20" placeholder="Minutes">
-        <textarea id="ttext"></textarea>
-        <button id="create" style="margin-top:10px">Create exam</button>
-        <p class="muted" id="createMsg"></p>
+  <main>
+    <header class="tw-head">
+      <p class="tw-kicker">Teacher area</p>
+      <h1 class="tw-title">Unit exams</h1>
+      <p class="tw-intro">Every exam is already built from the unit pages on the platform. Copy a link and send it to the student or the parent. The result comes to your email and lands here.</p>
+    </header>
+
+    <section class="tw-card" id="gate">
+      <h2>Open the teacher area</h2>
+      <p class="tw-note">Type the teacher key once on this device. It stays saved here.</p>
+      <label class="tw-field" for="key">Teacher key
+        <input class="tw-input" id="key" type="password" autocomplete="current-password" placeholder="Teacher key">
+      </label>
+      <button class="tw-btn" id="unlock" type="button">Open</button>
+      <p class="tw-err" id="gateErr" hidden></p>
+    </section>
+
+    <div id="panel" hidden>
+      <p class="tw-count" id="count"></p>
+      <div id="list"></div>
+
+      <section class="tw-card" id="repcard" hidden>
+        <h2 id="repttl">Results</h2>
+        <p class="tw-note" id="repsub"></p>
+        <div id="report"></div>
+      </section>
+
+      <details class="tw-fold">
+        <summary>Make a one-off exam from pasted questions</summary>
+        <p class="tw-note">One question per line: question | option | option | option | answer | word: … | grammar: … | link: …</p>
+        <div class="tw-row">
+          <label class="tw-field">Stage<input class="tw-input" id="tstage" placeholder="Primary 3"></label>
+          <label class="tw-field">Exam name<input class="tw-input" id="ttitle" placeholder="Unit 1 exam"></label>
+          <label class="tw-field">Minutes<input class="tw-input" id="tmins" type="number" min="5" max="180" value="20"></label>
+        </div>
+        <label class="tw-field">Questions<textarea class="tw-area" id="ttext"></textarea></label>
+        <button class="tw-btn" id="create" type="button">Create exam</button>
+        <p class="tw-note" id="createMsg"></p>
       </details>
     </div>
-  </div>
+  </main>
+
+  <p class="ph-closing">Sina Language Academy · teacher area. This page is not linked from the public site.</p>
 </div>
+
 <script src="../placement/config.js"></script>
 <script>
 (function () {
@@ -112,24 +167,42 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
     });
   }
 
+  function shortUnit(title) {
+    var parts = String(title || "").split(" - ");
+    return parts.length > 1 ? parts[parts.length - 1] : String(title || "");
+  }
+
   function render(exams) {
     el("count").textContent = exams.length + " exams ready.";
     var box = el("list");
     box.innerHTML = "";
-    var stages = [];
-    exams.forEach(function (e) { if (stages.indexOf(e.stage) < 0) stages.push(e.stage); });
-    stages.sort();
-    stages.forEach(function (st) {
+    var books = [];
+    exams.forEach(function (e) { if (books.indexOf(e.stage) < 0) books.push(e.stage); });
+    books.sort();
+    books.forEach(function (bk) {
+      var sec = document.createElement("section");
+      sec.className = "tw-book";
       var h = document.createElement("h2");
-      h.textContent = st || "Other";
-      box.appendChild(h);
-      exams.filter(function (e) { return e.stage === st; }).forEach(function (e) {
-        var d = document.createElement("div");
-        d.className = "ex";
-        d.innerHTML = "<h3>" + esc(e.title) + "</h3><div class=\"muted\">" + e.count + " questions · " + e.minutes + " minutes</div>"
-          + "<div class=\"u\">" + esc(e.url) + "</div>";
+      h.textContent = bk || "Other";
+      sec.appendChild(h);
+      var grid = document.createElement("div");
+      grid.className = "tw-grid";
+      exams.filter(function (e) { return e.stage === bk; }).forEach(function (e) {
+        var card = document.createElement("article");
+        card.className = "tw-ex";
+        var h3 = document.createElement("h3");
+        h3.textContent = shortUnit(e.title);
+        var meta = document.createElement("p");
+        meta.className = "tw-meta";
+        meta.textContent = e.minutes + " minutes";
+        var pill = document.createElement("span");
+        pill.className = "tw-pill";
+        pill.textContent = e.count + " questions";
+        var actions = document.createElement("div");
+        actions.className = "tw-actions";
         var c = document.createElement("button");
-        c.className = "ghost";
+        c.type = "button";
+        c.className = "tw-btn tw-btn--sm";
         c.textContent = "Copy link";
         c.onclick = function () {
           var ta = document.createElement("textarea");
@@ -139,50 +212,62 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
           try { document.execCommand("copy"); } catch (err) {}
           document.body.removeChild(ta);
           c.textContent = "Copied";
-          setTimeout(function () { c.textContent = "Copy link"; }, 1500);
+          setTimeout(function () { c.textContent = "Copy link"; }, 1600);
         };
         var r = document.createElement("button");
-        r.className = "ghost";
+        r.type = "button";
+        r.className = "tw-btn tw-btn--sm tw-btn--ghost";
         r.textContent = "Results";
         r.onclick = function () { showReport(e); };
-        d.appendChild(c);
-        d.appendChild(r);
-        box.appendChild(d);
+        actions.appendChild(c);
+        actions.appendChild(r);
+        card.appendChild(h3);
+        card.appendChild(meta);
+        card.appendChild(pill);
+        card.appendChild(actions);
+        grid.appendChild(card);
       });
+      sec.appendChild(grid);
+      box.appendChild(sec);
     });
   }
 
   function showReport(e) {
     el("repcard").hidden = false;
-    el("repttl").textContent = e.title + " - results";
-    el("report").innerHTML = "<p class=\"muted\">Loading...</p>";
+    el("repttl").textContent = e.title;
+    el("repsub").textContent = "Every student who has sent this exam, newest first.";
+    el("report").innerHTML = "<p class=\"tw-note\">Loading…</p>";
     api({ op: "report", key: KEY, token: e.token }).then(function (r) {
-      if (!r || !r.ok) { el("report").innerHTML = "<p class=\"bad\">" + esc((r && r.error) || "Could not load") + "</p>"; return; }
-      var h = "<div class=\"sum\"><div><b>" + r.summary.attempts + "</b>students</div><div><b>" + r.summary.average + "%</b>average</div>";
-      Object.keys(r.summary.bands).forEach(function (b) { h += "<div><b>" + r.summary.bands[b] + "</b>" + esc(b) + "</div>"; });
+      if (!r || !r.ok) { el("report").innerHTML = "<p class=\"tw-err\">" + esc((r && r.error) || "Could not load") + "</p>"; return; }
+      var h = "<div class=\"tw-stats\"><div class=\"tw-stat\"><b>" + r.summary.attempts + "</b><span>students</span></div>"
+        + "<div class=\"tw-stat\"><b>" + r.summary.average + "%</b><span>average</span></div>";
+      Object.keys(r.summary.bands).forEach(function (b) {
+        h += "<div class=\"tw-stat\"><b>" + r.summary.bands[b] + "</b><span>" + esc(b) + "</span></div>";
+      });
       h += "</div>";
       if (!r.rows.length) {
-        h += "<p class=\"muted\">No student has sent this exam yet.</p>";
+        h += "<p class=\"tw-note\">No student has sent this exam yet.</p>";
       } else {
-        h += "<table><tr><th>When</th><th>Student</th><th>Family</th><th>Mobile</th><th>Score</th><th>%</th><th>Band</th><th>Taken</th><th>Status</th></tr>";
+        h += "<div class=\"tw-tablewrap\"><table class=\"tw-table\"><thead><tr><th>When</th><th>Student</th><th>Family</th><th>Mobile</th><th>Score</th><th>%</th><th>Band</th><th>Taken</th><th>Status</th></tr></thead><tbody>";
         r.rows.forEach(function (x) {
           h += "<tr><td>" + esc(x.when) + "</td><td>" + esc(x.name) + "</td><td>" + esc(x.father) + "</td><td>" + esc(x.phone)
-            + "</td><td>" + x.score + "/" + x.total + "</td><td>" + x.percent + "%</td><td>" + esc(x.band) + "</td><td>"
+            + "</td><td>" + x.score + " / " + x.total + "</td><td>" + x.percent + "%</td><td>" + esc(x.band) + "</td><td>"
             + esc(x.taken) + "</td><td>" + esc(x.status) + "</td></tr>";
         });
-        h += "</table>";
+        h += "</tbody></table></div>";
       }
       if (r.summary.mostMissed.length) {
-        h += "<h2>Most missed</h2><ul style=\"margin:0;padding-left:18px;font-size:13px\">";
+        h += "<h2 style=\"margin:22px 0 6px\">Most missed</h2><ul class=\"tw-miss\">";
         r.summary.mostMissed.forEach(function (m) {
-          h += "<li>Q" + m.n + " " + esc(m.topic || "") + " - missed by " + m.count + (m.link ? " · <a href=\"" + esc(m.link) + "\" target=\"_blank\" rel=\"noopener\">lesson</a>" : "") + "</li>";
+          h += "<li>Question " + m.n + " · " + esc(m.topic || "") + " · missed by " + m.count
+            + (m.link ? " · <a class=\"tw-link\" href=\"" + esc(m.link) + "\" target=\"_blank\" rel=\"noopener\">open the lesson</a>" : "") + "</li>";
         });
         h += "</ul>";
       }
       el("report").innerHTML = h;
-      el("repcard").scrollIntoView({ behavior: "smooth" });
+      el("repcard").scrollIntoView({ behavior: "smooth", block: "start" });
     }).catch(function () {
-      el("report").innerHTML = "<p class=\"bad\">Could not load results.</p>";
+      el("report").innerHTML = "<p class=\"tw-err\">Could not load the results. Try again.</p>";
     });
   }
 
@@ -196,7 +281,7 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
   el("create").addEventListener("click", function () {
     var b = el("create");
     b.disabled = true;
-    b.textContent = "Creating...";
+    b.textContent = "Creating…";
     api({
       op: "create", key: KEY, stage: el("tstage").value, title: el("ttitle").value,
       minutes: el("tmins").value, text: el("ttext").value
