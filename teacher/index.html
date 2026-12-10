@@ -7,6 +7,7 @@
 <title>Teacher · Sina Language Academy</title>
 <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
 <link rel="stylesheet" href="../assets/site.css?v=8">
+<link rel="stylesheet" href="../assets/support.css?v=1">
 <style>
 .tw-head { margin: 0 0 22px; }
 .tw-kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ph-gold); }
@@ -36,6 +37,9 @@
 .tw-btn--ghost:hover { background: #e2e7f0; }
 .tw-btn--sm { min-height: 40px; padding: 0 15px; font-size: 14px; margin-top: 0; }
 .tw-err { margin: 12px 0 0; font-size: 14px; font-weight: 600; color: #a12a1f; }
+.tw-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 16px; padding: 10px 14px; border: 2px solid var(--ph-line); border-radius: 16px; background: #f7f8fa; }
+.tw-who { font-size: 14px; font-weight: 600; color: var(--ph-ink-2); }
+.tw-who b { color: var(--ph-ink); font-weight: 700; }
 
 .tw-count { margin: 0 0 6px; font-size: 14px; font-weight: 600; letter-spacing: .02em; color: var(--ph-ink-2); }
 .tw-book { margin: 26px 0 0; }
@@ -80,7 +84,7 @@
     </span>
   </div>
   <nav class="ph-nav" aria-label="Stages, courses and placement">
-    <a href="../index.html" target="_blank" rel="noopener">Stages</a><a href="../courses/index.html" target="_blank" rel="noopener">Courses</a><a href="../placement/index.html" target="_blank" rel="noopener">Placement test</a><a href="../about.html" target="_blank" rel="noopener">About the teacher</a><a href="index.html" aria-current="page">Teacher</a>
+    <a href="../index.html" target="_blank" rel="noopener">Stages</a><a href="../courses/index.html" target="_blank" rel="noopener">Courses</a><a href="../placement/index.html" target="_blank" rel="noopener">Placement test</a><a href="../about.html" target="_blank" rel="noopener">About the teacher</a><a href="../support.html" target="_blank" rel="noopener">Support</a><a href="index.html" aria-current="page">Teacher</a>
   </nav>
 
   <main>
@@ -108,6 +112,10 @@
     </section>
 
     <div id="panel" hidden>
+      <div class="tw-bar">
+        <span class="tw-who" id="who"></span>
+        <button class="tw-btn tw-btn--sm tw-btn--ghost" id="signout" type="button">Sign out</button>
+      </div>
       <p class="tw-count" id="count"></p>
       <div id="list"></div>
 
@@ -130,12 +138,38 @@
         <p class="tw-note" id="createMsg"></p>
       </details>
     </div>
+
+    <section class="sv-card">
+      <p class="sv-kicker" lang="ar">الدعم الفني</p>
+      <h2 class="sv-h">Support</h2>
+      <p class="sv-role">Abdelhakem Elkholy, English teacher. Phone, WhatsApp and email for students, parents and the school.</p>
+      <ul class="sv-list">
+        <li><span class="sv-lab">Phone</span><a href="tel:+201552430095" dir="ltr">+20 155 243 0095</a><a class="sv-wa" href="https://wa.me/201552430095" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><span class="sv-lab">Email</span><a data-support-email href="mailto:tgrade74@gmail.com">tgrade74@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <section class="sv-card" id="reply">
+      <p class="sv-kicker sv-kicker--ar" lang="ar">رأي / اقتراح</p>
+      <h2 class="sv-h">Sina Reply</h2>
+      <p class="sv-role">An idea, a suggestion or a question about the site or the exams. It lands in your inbox with the page it came from, and every message is kept in the results sheet under "Sina Reply".</p>
+      <form id="srForm" novalidate>
+        <div class="sv-row">
+          <label class="sv-field" for="srName">Name (optional)<input class="sv-input" id="srName" maxlength="80" autocomplete="name"></label>
+          <label class="sv-field" for="srContact">Phone or email (optional)<input class="sv-input" id="srContact" maxlength="80" autocomplete="email"></label>
+        </div>
+        <label class="sv-field" for="srText">Your message<textarea class="sv-input sv-area" id="srText" maxlength="1500" required></textarea></label>
+        <button class="sv-btn" id="srSend" type="submit">Send</button>
+        <p class="sv-msg" id="srMsg" hidden></p>
+      </form>
+    </section>
   </main>
 
   <p class="ph-closing">Sina Language Academy · teacher area. Only the teacher account can open it.</p>
 </div>
 
 <script src="../placement/config.js"></script>
+<script src="../assets/support.js"></script>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 <script>
 (function () {
@@ -180,9 +214,23 @@
     el("gateErr").hidden = false;
   }
 
+  var WHO = "";
+
+  function setWho(txt) {
+    WHO = txt || "";
+    el("who").innerHTML = WHO ? "Signed in as <b>" + esc(WHO) + "</b>" : "Signed in";
+  }
+
+  function signOut() {
+    try { localStorage.removeItem("sina-teacher-key"); localStorage.removeItem("sina-teacher-sess"); } catch (e) {}
+    try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect(); } catch (e) {}
+    location.replace(location.pathname);
+  }
+
   function open(k, fromHash) {
     KEY = k || "";
     if (KEY) { try { localStorage.setItem("sina-teacher-key", KEY); } catch (e) {} }
+    if (!WHO) setWho(KEY ? "the teacher key" : "");
     el("gate").hidden = true;
     el("panel").hidden = false;
     loadList();
@@ -379,6 +427,7 @@
       if (r && r.ok && r.sess) {
         SESS = r.sess;
         try { localStorage.setItem("sina-teacher-sess", SESS); } catch (e) {}
+        setWho(r.email || "");
         open("");
       } else if (r && r.error === "not allowed") {
         gateMsg("The Google account " + (r.email || "you used") + " is not allowed to open this page. Sign in with tgrade74@gmail.com, or use the teacher key below.");
@@ -411,6 +460,8 @@
   try { saved = localStorage.getItem("sina-teacher-key") || ""; } catch (e) {}
   var savedSess = "";
   try { savedSess = localStorage.getItem("sina-teacher-sess") || ""; } catch (e) {}
+
+  el("signout").addEventListener("click", signOut);
 
   if (fromUrl) { el("key").value = fromUrl; tryOpen(fromUrl); }
   else if (saved) { tryOpen(saved); }

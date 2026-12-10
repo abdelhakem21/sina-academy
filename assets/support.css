@@ -1,0 +1,28 @@
+/* Sina Language Academy - support and feedback blocks, shared by the support page and the teacher page. */
+.sv-kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ph-gold); }
+.sv-kicker--ar { letter-spacing: 0; text-transform: none; font-size: 15px; direction: rtl; unicode-bidi: isolate; }
+.sv-card { border: 2px solid var(--ph-line); border-radius: 24px; background: #fff; padding: 22px 24px; box-shadow: 0 2px 0 rgba(1,35,81,.06); margin: 0 0 18px; }
+.sv-h { margin: 8px 0 0; font-family: var(--ph-display); font-size: clamp(20px, 2.6vw, 24px); font-weight: 400; letter-spacing: -.01em; }
+.sv-role { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--ph-ink-2); max-width: 62ch; }
+.sv-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; }
+.sv-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 0 0; border-top: 1px solid var(--ph-line); }
+.sv-list li:first-child { border-top: 0; padding-top: 0; }
+.sv-lab { min-width: 62px; font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #39506e; }
+.sv-list a { color: var(--ph-ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--ph-gold); }
+.sv-list a.sv-btn-link { border: 0; }
+.sv-wa { display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 14px; border-radius: 12px; background: #e8f5ec; color: #0b6b39 !important; border-bottom: 0 !important; font-size: 14px; }
+.sv-wa:hover { background: #d9eee1; }
+.sv-wa svg { width: 17px; height: 17px; display: block; }
+.sv-row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.sv-field { display: block; margin: 14px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #39506e; }
+.sv-input { width: 100%; margin-top: 6px; padding: 13px 14px; border: 2px solid var(--ph-line); border-radius: 14px; font: inherit; font-size: 16px; color: var(--ph-ink); background: #fff; }
+.sv-input:focus { outline: none; border-color: var(--ph-ink); }
+.sv-area { min-height: 132px; resize: vertical; line-height: 1.5; }
+.sv-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; margin-top: 16px; border: 0; border-radius: 14px; background: var(--ph-ink); color: #fff; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.sv-btn:hover { background: #00203f; }
+.sv-btn[disabled] { opacity: .6; cursor: default; }
+.sv-msg { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; font-size: 15px; line-height: 1.5; font-weight: 600; background: #eef1f6; color: var(--ph-ink); }
+.sv-msg--ok { background: #e8f5ec; color: #0b6b39; }
+.sv-msg--err { background: #fdecea; color: #a12a1f; }
+.sv-msg-ar { display: block; margin-top: 4px; font-weight: 500; direction: rtl; unicode-bidi: isolate; }
+@media (max-width: 560px) { .sv-card { padding: 18px 16px; border-radius: 20px; } }
