@@ -21,6 +21,9 @@
     token_expired: 'الرابط انتهت صلاحيته. اطلب رابط جديد.',
     bad_old: 'كلمة السر القديمة غلط.',
     forbidden: 'المفتاح غلط.',
+    use_google: 'الحساب ده بيدخل بجوجل. اضغط زرار "الدخول بجوجل" تحت.',
+    google_failed: 'جوجل مرجّعش بيانات صحيحة. جرّب تاني.',
+    google_email_unverified: 'إيميل جوجل ده مش متأكد منه. جرّب حساب تاني.',
     busy: 'السيرفر مشغول لحظة، جرّب تاني.',
     missing: 'كمّل البيانات.',
     bad_op: 'حصلت مشكلة في الطلب.',
@@ -125,6 +128,14 @@
 
   /* -------------------------------------------------------------- views */
 
+  function googleBlock(where) {
+    return '<div class="or">أو</div>' +
+      '<div class="gbtn" id="gbtn"></div>' +
+      '<p class="gbtn-note">' + (where === 'signup'
+        ? 'لو دخلت بجوجل، الحساب بيتعمل على طول بنفس الإيميل.'
+        : 'لو حسابك متعمل بجوجل، ادخل بيه من هنا.') + '</p>';
+  }
+
   function viewLogin() {
     return '<div class="card narrow">' +
       '<h1>تسجيل الدخول</h1>' +
@@ -137,6 +148,7 @@
       '<div id="li-msg"></div>' +
       '<button class="btn-primary" type="submit">دخول</button>' +
       '</form>' +
+      googleBlock('login') +
       '<div class="links"><a class="text" href="#/forgot">نسيت كلمة السر؟</a>' +
       '<a class="text" href="#/signup">معنديش حساب</a></div>' +
       '</div>';
@@ -158,6 +170,7 @@
       '<div id="su-msg"></div>' +
       '<button class="btn-primary" type="submit">اعمل الحساب</button>' +
       '</form>' +
+      googleBlock('signup') +
       '<div class="links"><a class="text" href="#/login">عندي حساب بالفعل</a></div>' +
       '</div>';
   }
@@ -346,11 +359,48 @@
     else if (btn.dataset.t) btn.textContent = btn.dataset.t;
   }
 
+  var gReady = false;
+  function mountGoogle(msgId) {
+    var el = document.getElementById('gbtn');
+    if (!el || !CFG.clientId) return;
+    if (!(window.google && google.accounts && google.accounts.id)) {
+      setTimeout(function () { mountGoogle(msgId); }, 400);
+      return;
+    }
+    if (!gReady) {
+      google.accounts.id.initialize({
+        client_id: CFG.clientId,
+        callback: function (resp) { onGoogle(resp, msgId); },
+        auto_select: false
+      });
+      gReady = true;
+    }
+    google.accounts.id.renderButton(el, {
+      theme: 'outline', size: 'large', text: 'continue_with', shape: 'pill',
+      logo_alignment: 'left', width: 280, locale: 'ar'
+    });
+  }
+
+  function onGoogle(resp, msgId) {
+    var box = document.getElementById(msgId);
+    if (!resp || !resp.credential) {
+      if (box) box.innerHTML = msg('bad', 'جوجل مرجّعش بيانات. جرّب تاني.');
+      return;
+    }
+    if (box) box.innerHTML = msg('info', 'بنتأكد من حساب جوجل...');
+    api('google', { id_token: resp.credential }).then(function (r) {
+      if (!r.ok) { if (box) box.innerHTML = msg('bad', errText(r)); return; }
+      S.token = r.token; S.student = r.student; S.checked = true; save();
+      go('#/home');
+    });
+  }
+
   function wire(route) {
     var out = $('out2');
     if (out) out.onclick = function (e) { e.preventDefault(); signOut(); };
 
     if (route === '#/login') {
+      mountGoogle('li-msg');
       var f = $('f-login');
       f.onsubmit = function (e) {
         e.preventDefault();
@@ -369,6 +419,7 @@
     }
 
     if (route === '#/signup') {
+      mountGoogle('su-msg');
       var f2 = $('f-signup');
       f2.onsubmit = function (e) {
         e.preventDefault();

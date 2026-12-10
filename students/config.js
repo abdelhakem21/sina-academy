@@ -1,7 +1,10 @@
 /* Sina Language Academy - student account area settings. */
 window.SINA = {
-  /* Google Apps Script web app (see the "Sina Students API" project). */
+  /* Google Apps Script web app "Sina Students API". */
   api: 'https://script.google.com/macros/s/AKfycbx-wLj1jaDFQm-s4BKzMZdi6KTH9of4nLABhyA4FMY92TO57yGnm03nA0bQVFJCtF4w/exec',
+
+  /* Google sign-in: the same OAuth client the teacher page uses. */
+  clientId: '699950168064-oij6j9tf4kuobtgidcgjf7voq4ldtm6k.apps.googleusercontent.com',
 
   /* Stage shown on the account page once a code is bound. */
   stages: {
