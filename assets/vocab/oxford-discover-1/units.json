@@ -1,183 +1,270 @@
 {
-  "book": {
-    "slug": "oxford-discover-1",
-    "title": "Oxford Discover 1",
-    "level_page": "courses/oxford-discover/level-1.html"
-  },
-  "units": [
+ "book": {
+  "slug": "oxford-discover-1",
+  "title": "Oxford Discover 1",
+  "level_page": "courses/oxford-discover/level-1.html"
+ },
+ "units": [
+  {
+   "unit": 1,
+   "title": "Families and Friends",
+   "big_question": "Who are your family and friends?",
+   "unit_page": "l1-unit-01.html",
+   "page": "l1-unit-01.html",
+   "groups": [
     {
-      "unit": 1,
-      "title": "Families and Friends",
-      "big_question": "Who are your family and friends?",
-      "unit_page": "l1-unit-01.html",
-      "page": "l1-unit-01.html",
-      "groups": [
-        {
-          "label": "Words",
-          "words": [
-            {
-              "w": "brother",
-              "ar": "أخ",
-              "s": "My brother is ten years old."
-            },
-            {
-              "w": "family",
-              "ar": "عائلة",
-              "s": "My family is big."
-            },
-            {
-              "w": "father",
-              "ar": "أب (بابا)",
-              "s": "My father is a teacher."
-            },
-            {
-              "w": "friend",
-              "ar": "صديق",
-              "s": "Amira is my best friend."
-            },
-            {
-              "w": "grandfather",
-              "ar": "جَدّ (جدو)",
-              "s": "My grandfather is old."
-            },
-            {
-              "w": "grandmother",
-              "ar": "جَدّة (تيتة)",
-              "s": "My grandmother makes tasty food."
-            },
-            {
-              "w": "mother",
-              "ar": "أم (ماما)",
-              "s": "My mother is kind."
-            },
-            {
-              "w": "sister",
-              "ar": "أخت",
-              "s": "I have one sister."
-            }
-          ]
-        },
-        {
-          "label": "More words in the unit",
-          "words": [
-            {
-              "w": "aunt",
-              "ar": "خالة / عمة"
-            },
-            {
-              "w": "cousin",
-              "ar": "ابن أو بنت العم والخال"
-            },
-            {
-              "w": "daughter",
-              "ar": "ابنة"
-            },
-            {
-              "w": "parents",
-              "ar": "الوالدان"
-            },
-            {
-              "w": "son",
-              "ar": "ابن"
-            },
-            {
-              "w": "uncle",
-              "ar": "عم / خال"
-            }
-          ]
-        }
-      ],
-      "links": {
-        "wordwall": [],
-        "baamboozle": ""
+     "label": "Words",
+     "words": [
+      {
+       "w": "brother",
+       "ar": "أخ",
+       "s": "My brother is ten years old."
+      },
+      {
+       "w": "family",
+       "ar": "عائلة",
+       "s": "My family is big."
+      },
+      {
+       "w": "father",
+       "ar": "أب (بابا)",
+       "s": "My father is a teacher."
+      },
+      {
+       "w": "friend",
+       "ar": "صديق",
+       "s": "Amira is my best friend."
+      },
+      {
+       "w": "grandfather",
+       "ar": "جَدّ (جدو)",
+       "s": "My grandfather is old."
+      },
+      {
+       "w": "grandmother",
+       "ar": "جَدّة (تيتة)",
+       "s": "My grandmother makes tasty food."
+      },
+      {
+       "w": "mother",
+       "ar": "أم (ماما)",
+       "s": "My mother is kind."
+      },
+      {
+       "w": "sister",
+       "ar": "أخت",
+       "s": "I have one sister."
       }
+     ]
     },
     {
-      "unit": 2,
-      "title": "Elliot’s New Friend",
-      "big_question": "How do we make friends?",
-      "unit_page": "l1-unit-02.html",
-      "page": "l1-unit-02.html",
-      "groups": [
-        {
-          "label": "Words",
-          "words": [
-            {
-              "w": "eat",
-              "ar": "يأكل",
-              "s": "I eat rice every day."
-            },
-            {
-              "w": "elephant",
-              "ar": "فيل",
-              "s": "The elephant is very big."
-            },
-            {
-              "w": "lonely",
-              "ar": "وحيد",
-              "s": "He is lonely without his friends."
-            },
-            {
-              "w": "play",
-              "ar": "يلعب",
-              "s": "They play in the garden."
-            },
-            {
-              "w": "sad",
-              "ar": "حزين",
-              "s": "She is sad today."
-            },
-            {
-              "w": "scared",
-              "ar": "خائف",
-              "s": "The little bird is scared."
-            },
-            {
-              "w": "sleep",
-              "ar": "ينام",
-              "s": "Cats sleep a lot."
-            },
-            {
-              "w": "tortoise",
-              "ar": "سلحفاة",
-              "s": "The tortoise walks slowly."
-            }
-          ]
-        },
-        {
-          "label": "More words in the unit",
-          "words": [
-            {
-              "w": "bird",
-              "ar": "طائر"
-            },
-            {
-              "w": "goldfish",
-              "ar": "سمكة ذهبية"
-            },
-            {
-              "w": "hamster",
-              "ar": "هامستر"
-            },
-            {
-              "w": "kitten",
-              "ar": "قطة صغيرة"
-            },
-            {
-              "w": "lizard",
-              "ar": "سحلية"
-            },
-            {
-              "w": "rabbit",
-              "ar": "أرنب"
-            }
-          ]
-        }
-      ],
-      "links": {
-        "wordwall": [],
-        "baamboozle": ""
+     "label": "More words in the unit",
+     "words": [
+      {
+       "w": "aunt",
+       "ar": "خالة / عمة"
+      },
+      {
+       "w": "cousin",
+       "ar": "ابن أو بنت العم والخال"
+      },
+      {
+       "w": "daughter",
+       "ar": "ابنة"
+      },
+      {
+       "w": "parents",
+       "ar": "الوالدان"
+      },
+      {
+       "w": "son",
+       "ar": "ابن"
+      },
+      {
+       "w": "uncle",
+       "ar": "عم / خال"
       }
+     ]
     }
-  ]
+   ],
+   "links": {
+    "wordwall": [],
+    "baamboozle": ""
+   }
+  },
+  {
+   "unit": 2,
+   "title": "Elliot’s New Friend",
+   "big_question": "How do we make friends?",
+   "unit_page": "l1-unit-02.html",
+   "page": "l1-unit-02.html",
+   "groups": [
+    {
+     "label": "Words",
+     "words": [
+      {
+       "w": "eat",
+       "ar": "يأكل",
+       "s": "I eat rice every day."
+      },
+      {
+       "w": "elephant",
+       "ar": "فيل",
+       "s": "The elephant is very big."
+      },
+      {
+       "w": "lonely",
+       "ar": "وحيد",
+       "s": "He is lonely without his friends."
+      },
+      {
+       "w": "play",
+       "ar": "يلعب",
+       "s": "They play in the garden."
+      },
+      {
+       "w": "sad",
+       "ar": "حزين",
+       "s": "She is sad today."
+      },
+      {
+       "w": "scared",
+       "ar": "خائف",
+       "s": "The little bird is scared."
+      },
+      {
+       "w": "sleep",
+       "ar": "ينام",
+       "s": "Cats sleep a lot."
+      },
+      {
+       "w": "tortoise",
+       "ar": "سلحفاة",
+       "s": "The tortoise walks slowly."
+      }
+     ]
+    },
+    {
+     "label": "More words in the unit",
+     "words": [
+      {
+       "w": "bird",
+       "ar": "طائر"
+      },
+      {
+       "w": "goldfish",
+       "ar": "سمكة ذهبية"
+      },
+      {
+       "w": "hamster",
+       "ar": "هامستر"
+      },
+      {
+       "w": "kitten",
+       "ar": "قطة صغيرة"
+      },
+      {
+       "w": "lizard",
+       "ar": "سحلية"
+      },
+      {
+       "w": "rabbit",
+       "ar": "أرنب"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "wordwall": [],
+    "baamboozle": ""
+   }
+  },
+  {
+   "unit": 3,
+   "title": "Who’s in the Tree?",
+   "big_question": "Who’s in the tree?",
+   "unit_page": "l1-unit-03.html",
+   "page": "l1-unit-03.html",
+   "groups": [
+    {
+     "label": "Words",
+     "words": [
+      {
+       "w": "black",
+       "ar": "أسود",
+       "s": "The cat is black."
+      },
+      {
+       "w": "blue",
+       "ar": "أزرق",
+       "s": "My balloon is blue."
+      },
+      {
+       "w": "brown",
+       "ar": "بُنّي",
+       "s": "The teddy bear is brown."
+      },
+      {
+       "w": "green",
+       "ar": "أخضر",
+       "s": "The leaf is green."
+      },
+      {
+       "w": "purple",
+       "ar": "بَنَفسَجي",
+       "s": "These grapes are purple."
+      },
+      {
+       "w": "red",
+       "ar": "أحمر",
+       "s": "The apple is red."
+      },
+      {
+       "w": "white",
+       "ar": "أبيض",
+       "s": "The snowman is white."
+      },
+      {
+       "w": "yellow",
+       "ar": "أصفر",
+       "s": "The sun is yellow."
+      }
+     ]
+    },
+    {
+     "label": "More words in the unit",
+     "words": [
+      {
+       "w": "dark",
+       "ar": "داكن / مُعتِم"
+      },
+      {
+       "w": "fireworks",
+       "ar": "ألعاب نارية"
+      },
+      {
+       "w": "gray",
+       "ar": "رمادي"
+      },
+      {
+       "w": "light",
+       "ar": "فاتح / مُضيء"
+      },
+      {
+       "w": "orange",
+       "ar": "بُرتقالي"
+      },
+      {
+       "w": "pink",
+       "ar": "وَردي"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "wordwall": [],
+    "baamboozle": ""
+   }
+  }
+ ]
 }

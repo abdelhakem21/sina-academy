@@ -215,6 +215,111 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
+    },
+    {
+     "unit": 3,
+     "title": "Who’s in the Tree?",
+     "page": "courses/oxford-discover/games/l1-unit-03.html",
+     "words": [
+      {
+       "word": "black",
+       "ar": "أسود",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/black.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "blue",
+       "ar": "أزرق",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/blue.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "brown",
+       "ar": "بُنّي",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/brown.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "green",
+       "ar": "أخضر",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/green.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "purple",
+       "ar": "بَنَفسَجي",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/purple.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "red",
+       "ar": "أحمر",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/red.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "white",
+       "ar": "أبيض",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/white.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "yellow",
+       "ar": "أصفر",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/yellow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "dark",
+       "ar": "داكن / مُعتِم",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/dark.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fireworks",
+       "ar": "ألعاب نارية",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/fireworks.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "gray",
+       "ar": "رمادي",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/gray.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "light",
+       "ar": "فاتح / مُضيء",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/light.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "orange",
+       "ar": "بُرتقالي",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/orange.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pink",
+       "ar": "وَردي",
+       "file": "../assets/vocab/oxford-discover-1/unit-03/pink.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     }
    ]
   }
