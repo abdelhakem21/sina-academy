@@ -181,4 +181,4 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
 .od-chip{display:inline-flex;align-items:center}
 .od-chip .od-spk{width:24px;height:24px;font-size:.8rem;margin-left:6px}
 .od-bubble .od-spk{margin-top:8px}
-.od-ar bdi{unicode-bidi:isolate;font-family:"Nunito","Cairo",sans-serif;font-weight:800}
+.od-ar bdi{unicode-bidi:isolate;font-family:"Nunito","Cairo",sans-serif;font-weight:800;color:var(--navy);letter-spacing:.01em}
