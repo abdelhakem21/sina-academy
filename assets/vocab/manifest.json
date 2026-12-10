@@ -859,7 +859,106 @@
      "title": "Working with Numbers",
      "page": "courses/oxford-discover/games/l1-unit-09.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "addition",
+       "ar": "الجمع",
+       "file": "assets/vocab/oxford-discover-1/unit-09/addition.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "answer",
+       "ar": "الإجابة",
+       "file": "assets/vocab/oxford-discover-1/unit-09/answer.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "equals sign",
+       "ar": "علامة يساوي =",
+       "file": "assets/vocab/oxford-discover-1/unit-09/equals-sign.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "even numbers",
+       "ar": "أرقام زوجية",
+       "file": "assets/vocab/oxford-discover-1/unit-09/even-numbers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "numbers",
+       "ar": "أرقام",
+       "file": "assets/vocab/oxford-discover-1/unit-09/numbers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "odd numbers",
+       "ar": "أرقام فردية",
+       "file": "assets/vocab/oxford-discover-1/unit-09/odd-numbers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plus sign",
+       "ar": "علامة الجمع +",
+       "file": "assets/vocab/oxford-discover-1/unit-09/plus-sign.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "problem",
+       "ar": "مسألة / مشكلة",
+       "file": "assets/vocab/oxford-discover-1/unit-09/problem.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "backpack",
+       "ar": "حقيبة ظهر",
+       "file": "assets/vocab/oxford-discover-1/unit-09/backpack.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "eraser",
+       "ar": "أستيكة",
+       "file": "assets/vocab/oxford-discover-1/unit-09/eraser.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "notebook",
+       "ar": "كشكول",
+       "file": "assets/vocab/oxford-discover-1/unit-09/notebook.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pen",
+       "ar": "قلم جاف",
+       "file": "assets/vocab/oxford-discover-1/unit-09/pen.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pencil",
+       "ar": "قلم رصاص",
+       "file": "assets/vocab/oxford-discover-1/unit-09/pencil.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ruler",
+       "ar": "مسطرة",
+       "file": "assets/vocab/oxford-discover-1/unit-09/ruler.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 10,
@@ -868,9 +967,100 @@
      "wordCount": 14,
      "words": [
       {
+       "word": "carrots",
+       "ar": "جزر",
+       "file": "assets/vocab/oxford-discover-1/unit-10/carrots.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "food",
+       "ar": "طعام",
+       "file": "assets/vocab/oxford-discover-1/unit-10/food.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "onions",
+       "ar": "بصل",
+       "file": "assets/vocab/oxford-discover-1/unit-10/onions.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pot",
+       "ar": "حَلّة / إناء طبخ",
+       "file": "assets/vocab/oxford-discover-1/unit-10/pot.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "potatoes",
+       "ar": "بطاطس",
+       "file": "assets/vocab/oxford-discover-1/unit-10/potatoes.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sausages",
+       "ar": "سجق",
+       "file": "assets/vocab/oxford-discover-1/unit-10/sausages.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "soup",
+       "ar": "شوربة",
+       "file": "assets/vocab/oxford-discover-1/unit-10/soup.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "stone",
+       "ar": "حجر",
+       "file": "assets/vocab/oxford-discover-1/unit-10/stone.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "avocado",
+       "ar": "أفوكادو",
+       "file": "assets/vocab/oxford-discover-1/unit-10/avocado.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cucumber",
+       "ar": "خيار",
+       "file": "assets/vocab/oxford-discover-1/unit-10/cucumber.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mango",
+       "ar": "مانجو",
+       "file": "assets/vocab/oxford-discover-1/unit-10/mango.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "orange",
        "ar": "برتقال",
-       "file": "assets/vocab/words/orange.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-10/orange.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "peach",
+       "ar": "خوخ",
+       "file": "assets/vocab/oxford-discover-1/unit-10/peach.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tomato",
+       "ar": "طماطم",
+       "file": "assets/vocab/oxford-discover-1/unit-10/tomato.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -1953,7 +2143,15 @@
      "title": "Let's cook!",
      "page": "primary-2/power-up/games/unit-7.html",
      "wordCount": 16,
-     "words": []
+     "words": [
+      {
+       "word": "soup",
+       "ar": "شوربة",
+       "file": "assets/vocab/words/soup.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 8,
