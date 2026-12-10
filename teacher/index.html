@@ -380,13 +380,15 @@
         SESS = r.sess;
         try { localStorage.setItem("sina-teacher-sess", SESS); } catch (e) {}
         open("");
-      } else if (r && r.email) {
-        gateMsg("The account " + r.email + " is not allowed to open this page.");
+      } else if (r && r.error === "not allowed") {
+        gateMsg("The Google account " + (r.email || "you used") + " is not allowed to open this page. Sign in with tgrade74@gmail.com, or use the teacher key below.");
+      } else if (r && r.error === "expired") {
+        gateMsg("That sign-in had expired. Press the Google button again, or use the teacher key below.");
       } else {
-        gateMsg("Google sign-in could not be checked. Try again, or use the teacher key below.");
+        gateMsg("The server could not check the sign-in" + (r && r.detail ? " (" + r.detail + ")" : "") + ". Press the Google button again, or use the teacher key below.");
       }
     }).catch(function () {
-      gateMsg("The server could not check the sign-in. Try again, or use the teacher key below.");
+      gateMsg("The server did not answer. Press the Google button again, or use the teacher key below.");
     });
   }
 
