@@ -162,6 +162,7 @@
     var extra = (D.moreWords || []).map(function (w) { return { word: w.word, ar: w.ar }; });
     if (pool.length < 4) pool = pool.concat(extra).slice(0, 6);
     var ROUNDS = Math.min(6, Math.max(3, pool.length));
+    var hasPics = pool.some(function (w) { return w.img; });
     var round = 0, right = 0, target = null, locked = false;
     var qEl = $('#lq'), gridEl = $('#pickgrid'), fbEl = $('#lfb'), progEl = $('#lprog'), countEl = $('#lcount');
 
@@ -171,7 +172,7 @@
       b.className = 'pick';
       b.innerHTML = w.img
         ? '<img src="' + w.img + '" alt="' + w.word + '">'
-        : '<span class="pick__letter">' + w.word.charAt(0).toUpperCase() + '</span>';
+        : '<span class="pick__word">' + w.word + '</span>';
       b.addEventListener('click', function () {
         if (locked) return;
         if (w.word === target.word) {
@@ -199,7 +200,8 @@
       var opts = shuffle([target].concat(others));
       gridEl.innerHTML = '';
       opts.forEach(function (w) { gridEl.appendChild(tile(w)); });
-      qEl.innerHTML = 'Tap the picture you hear<small>Round ' + round + ' of ' + ROUNDS + '</small>';
+      qEl.innerHTML = (hasPics ? 'Tap the picture you hear' : 'Tap the word you hear') +
+        '<small>Round ' + round + ' of ' + ROUNDS + '</small>';
       countEl.textContent = right + ' right';
       progEl.style.width = ((round - 1) / ROUNDS * 100) + '%';
       setTimeout(function () { say(target.word); }, 260);
@@ -289,7 +291,8 @@
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'pair'; b.setAttribute('aria-label', 'card');
         var front = c.type === 'pic'
-          ? (c.w.img ? '<img src="' + c.w.img + '" alt="' + c.w.word + '">' : '<span style="font-size:2rem;color:' + c.c + '">' + c.w.word.charAt(0).toUpperCase() + '</span>')
+          ? (c.w.img ? '<img src="' + c.w.img + '" alt="' + c.w.word + '">'
+                     : '<span class="pair__ar ar">' + (c.w.ar || c.w.word) + '</span>')
           : '<span>' + c.w.word + '</span>';
         b.innerHTML = '<div class="pair__in">' +
           '<div class="pair__f pair__f--back">?</div>' +

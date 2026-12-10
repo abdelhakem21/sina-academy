@@ -171,7 +171,7 @@ main{padding-bottom:70px}
 .pick.is-ok{border-color:var(--leaf);background:#f1fbe9;animation:okpulse .5s}
 .pick.is-no{border-color:var(--coral);background:#ffecec;animation:shake .4s}
 .pick.is-off{opacity:.35;pointer-events:none}
-.pick__letter{font-family:"Baloo 2",sans-serif;font-size:3rem;color:#c9b48b}
+.pick__word{font-family:"Baloo 2",sans-serif;font-size:1.3rem;color:var(--navy);text-align:center;line-height:1.2;padding:0 6px}
 @keyframes okpulse{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
 @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 .fb{min-height:30px;margin-top:14px;font-weight:800;text-align:center;font-size:1.05rem}
@@ -232,6 +232,7 @@ main{padding-bottom:70px}
   color:var(--gold);font-size:1.9rem;font-family:"Baloo 2",sans-serif}
 .pair__f--front{transform:rotateY(180deg);background:#fff;padding:8px;font-family:"Baloo 2",sans-serif;color:var(--navy);font-weight:800;font-size:1.05rem;text-align:center}
 .pair__f--front img{max-height:78%;object-fit:contain;mix-blend-mode:multiply}
+.pair__ar{font-size:1.15rem;line-height:1.35;color:var(--gold-d)}
 .pair.is-done .pair__f--front{border-color:var(--leaf);background:#f4fcef}
 
 /* ---------- quiz ---------- */

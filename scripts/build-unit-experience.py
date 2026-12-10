@@ -157,6 +157,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
             f'<p class="en" style="margin:0"><b>Why:</b> {esc(mistake.get("why",""))}</p></div>'
         )
 
+    has_pics = any(w["img"] for w in words)
     hero_pics = [w for w in words if w["img"]][:3]
     if hero_pics:
         art = "".join(
@@ -302,7 +303,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <div>
         <p class="sec__label">Stop 2</p>
         <h2 class="sec__title">Listen and find</h2>
-        <p class="sec__sub">Listen to the word, then tap its picture.</p>
+        <p class="sec__sub">Listen to the word, then tap it.</p>
       </div>
     </div>
     <div class="game">
@@ -350,8 +351,8 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <div class="sec__ico">{ICONS["dice"]}</div>
       <div>
         <p class="sec__label">Stop 4</p>
-        <h2 class="sec__title">Picture pairs</h2>
-        <p class="sec__sub">Turn two cards. Match each picture with its word.</p>
+        <h2 class="sec__title">{'Picture pairs' if has_pics else 'Word pairs'}</h2>
+        <p class="sec__sub">{'Turn two cards. Match each picture with its word.' if has_pics else 'Turn two cards. Match each word with its Arabic meaning.'}</p>
       </div>
     </div>
     <div class="game">
