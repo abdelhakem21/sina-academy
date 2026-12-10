@@ -312,6 +312,65 @@ body::before {
 .ph-nav a { flex: 0 0 auto; white-space: nowrap; max-width: 100%; }
 .ph-nav { width: 100%; box-sizing: border-box; }
 .tw-input, input[type="text"], input[type="search"], input[type="number"] { max-width: 100%; box-sizing: border-box; }
+
+/* ===== fonts: generated from assets/site/type.css by scripts/build-shell.py. Edit the source, then run the script. ===== */
+/* Sina Language Academy: the site's typefaces, self-hosted.
+   Free (SIL Open Font License), served from assets/fonts, no CDN and no
+   third-party request: the site has to work on a school's wifi and offline.
+
+     IBM Plex Sans        Latin text      variable 400-700, latin subset
+     IBM Plex Sans Arabic Arabic text     static 400/500/700, arabic subset
+     Baloo 2              Latin headings  variable 400-800, latin subset
+
+   Plex Sans Arabic and Plex Sans are one superfamily drawn to sit together, so
+   an English word and its Arabic gloss in the same table row share stroke
+   weight and letter rhythm. Baloo 2 is the rounded display face the site's own
+   theme.css has always named for headings.
+
+   scripts/build-shell.py copies this block into each family stylesheet and
+   rewrites fonts to that stylesheet's relative path to assets/fonts. */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/plexarabic-400-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/plexarabic-500-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/plexarabic-700-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('fonts/plexsans-400_700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('fonts/baloo2-400_800-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* ===== end fonts ===== */
+
 /* ===== shell: generated from assets/site/shell.css by scripts/build-shell.py. Edit the source, then run the script. ===== */
 /* Sina Language Academy: the site shell.
    The student login screen is the reference: a full-width navy topbar with the
@@ -354,6 +413,139 @@ body::before {
 @media (min-width:768px){
   :root{ --sk-pad:36px; --sk-pad-t:36px; }
 }
+
+/* ---------- type ----------
+   The site's own stylesheets have always named IBM Plex Sans, IBM Plex Sans
+   Arabic and Baloo 2, but nothing served them: every page fell back to the
+   device's fonts, which is why the Arabic read wide and loose and why the
+   English read like a footnote. The three faces are now self-hosted (see
+   assets/site/type.css, injected into this file by scripts/build-shell.py) and
+   the stacks below point at them.
+
+   Nothing here changes a word, a question, a number or a layout box: it sets
+   the face, the size, the weight and the leading the same text is drawn with. */
+:root{
+  --sk-text:'IBM Plex Sans','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
+  /* the Arabic face sits in the display stack too: Baloo 2 and Plex Sans carry
+     no Arabic glyphs, so without it an Arabic heading would fall back to the
+     device face while the Latin beside it is drawn in Baloo 2. */
+  --sk-display:'Baloo 2','IBM Plex Sans','IBM Plex Sans Arabic','Segoe UI',system-ui,sans-serif;
+  --sk-arabic:'IBM Plex Sans Arabic','Segoe UI',system-ui,-apple-system,sans-serif;
+}
+
+html body{
+  /* the families theme.css and site.css ask for, resolved at the body so they
+     win over their own :root defaults */
+  --sk-font:var(--sk-text);
+  --sn-text:var(--sk-text);
+  --sn-display:var(--sk-display);
+  --ph-text:var(--sk-text);
+  --ph-display:var(--sk-display);
+  font-family:var(--sk-text);
+  font-size:17.5px;
+  line-height:1.65;
+  letter-spacing:0;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* headings carry the display face and a real bold */
+html body h1,
+html body h2,
+html body h3,
+html body h4,
+html body h5,
+html body h6,
+html body .ph-title,
+html body .ph-brand-name,
+html body .ph-sec-title,
+html body .ph-ox-title,
+html body .bq__q,
+html body .moe-hero h1{
+  font-family:var(--sk-display);
+  font-weight:700;
+  letter-spacing:-.012em;
+  line-height:1.18;
+}
+html body h2,
+html body .ph-u-sec h2,
+html body .ph-sec-title{ font-size:1.34rem; }
+html body h3,
+html body .ph-u-sec h3{ font-size:1.16rem; }
+
+/* body copy: one real step up from the old 16px, and a looser measure.
+   Sizes here are px, not rem: the root stays 16px so nothing else on the page
+   (paddings, card radius, the grid) is rescaled under it. */
+html body p,
+html body li,
+html body dd,
+html body figcaption{ font-size:17px; line-height:1.66; }
+
+/* the small labels were the worst of it on a phone */
+html body small,
+html body .ph-tag,
+html body .ph-sec-sub,
+html body .ph-level-label,
+html body .ph-brand-line,
+html body .moe-note,
+html body .moe-answers,
+html body .wcard__def,
+html body .wcard__ex,
+html body .u-btn--sm{ font-size:15px; }
+
+/* ---------- Arabic ----------
+   Its own face, a step larger than the Latin beside it and with the leading it
+   needs: Plex Sans Arabic has a taller body than Plex Sans, so at the same size
+   the two columns never line up. Tracking is reset to 0 because letter-spacing
+   is what breaks Arabic joins and makes a word look pulled apart. */
+html body [lang="ar"],
+html body [dir="rtl"],
+html body .ar,
+html body .moe-ar,
+html body .ph-brand-ar,
+html body .wcard__ar,
+html body .wcard__arback,
+html body .hero__ar,
+html body .path__say,
+html body .hello-hero .ar{
+  font-family:var(--sk-arabic);
+  font-size:1.09em;
+  line-height:1.95;
+  letter-spacing:0;
+  word-spacing:0;
+}
+html body .ph-brand-ar,
+html body .moe-ar,
+html body .wcard__ar,
+html body .wcard__arback{ font-weight:500; }
+html body .ph-brand-ar{ font-size:1rem; line-height:1.6; }
+
+/* ---------- the vocabulary tables ----------
+   Word, Arabic, meaning: the three columns he was looking at. Bigger cells, a
+   taller row and a wider Arabic column so the glosses stop wrapping mid-word. */
+html body .moe-words th,
+html body .moe-words td{
+  font-size:17px;
+  line-height:1.55;
+  padding:12px 12px;
+}
+html body .moe-words th{ font-size:15px; letter-spacing:.01em; }
+html body .moe-words td[lang="ar"]{ font-size:18px; line-height:1.8; }
+
+/* ---------- the word cards ----------
+   The picture is the thing a child looks at, so it takes the card and the word
+   becomes the caption under it. */
+html body .wcard{ min-height:330px; }
+html body .wcard__in{ min-height:330px; }
+html body .wcard__pic{ margin:8px 8px 0; padding:4px; }
+html body .wcard__pic img{
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:contain;
+}
+html body .wcard__word{ font-size:1.24rem; line-height:1.15; margin:8px 0 0; padding:0 8px; }
+html body .wcard__ar{ font-size:1.02rem; margin-top:2px; }
+html body .wcard__face--back .wcard__word{ font-size:1.34rem; }
 
 /* The five registers. Same numbers as theme.css, repeated here because a page
    can carry a register without loading theme.css (the unit and game pages do).
