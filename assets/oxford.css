@@ -87,3 +87,8 @@ a.ph-ox-go{display:inline-flex;align-items:center;padding:6px 14px;border-radius
 a.ph-ox-go:hover{background:#013066;color:#fff}
 a.ph-ox-go--alt{background:#fff;color:#012351;border-color:#c9d5e2}
 a.ph-ox-go--alt:hover{background:#eef3f9;color:#012351}
+
+/* unit thumbnails on the level pages (added with the unit-page rebuild) */
+.ph-ox-thumbs{display:flex;gap:8px;margin:12px 0 0}
+.ph-ox-thumbs img{width:76px;height:76px;object-fit:contain;background:#fff;border:2px solid #efe4d0;border-radius:14px;padding:3px}
+.ph-ox-thumbs .ph-ox-thumbs-none{width:76px;height:76px;border:2px dashed #efe4d0;border-radius:14px;display:grid;place-items:center;color:#c9b48b;font-weight:800;font-size:12px;text-align:center;line-height:1.2}
