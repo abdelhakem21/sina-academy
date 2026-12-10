@@ -1495,7 +1495,106 @@
      "title": "Percussion Instruments",
      "page": "courses/oxford-discover/games/l1-unit-15.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "cymbals",
+       "ar": "صنوج",
+       "file": "assets/vocab/oxford-discover-1/unit-15/cymbals.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "drum",
+       "ar": "طبل",
+       "file": "assets/vocab/oxford-discover-1/unit-15/drum.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "instruments",
+       "ar": "آلات موسيقية",
+       "file": "assets/vocab/oxford-discover-1/unit-15/instruments.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "shake",
+       "ar": "يرج / يهز",
+       "file": "assets/vocab/oxford-discover-1/unit-15/shake.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "strike",
+       "ar": "يضرب",
+       "file": "assets/vocab/oxford-discover-1/unit-15/strike.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tambourine",
+       "ar": "دف",
+       "file": "assets/vocab/oxford-discover-1/unit-15/tambourine.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "triangle",
+       "ar": "مثلث موسيقي",
+       "file": "assets/vocab/oxford-discover-1/unit-15/triangle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "xylophone",
+       "ar": "زيلوفون",
+       "file": "assets/vocab/oxford-discover-1/unit-15/xylophone.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "awful",
+       "ar": "سيئ جدا",
+       "file": "assets/vocab/oxford-discover-1/unit-15/awful.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fast",
+       "ar": "سريع",
+       "file": "assets/vocab/oxford-discover-1/unit-15/fast.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "loud",
+       "ar": "مرتفع الصوت",
+       "file": "assets/vocab/oxford-discover-1/unit-15/loud.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "lovely",
+       "ar": "جميل",
+       "file": "assets/vocab/oxford-discover-1/unit-15/lovely.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "slow",
+       "ar": "بطيء",
+       "file": "assets/vocab/oxford-discover-1/unit-15/slow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "soft",
+       "ar": "هادئ",
+       "file": "assets/vocab/oxford-discover-1/unit-15/soft.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 16,
@@ -1504,9 +1603,100 @@
      "wordCount": 14,
      "words": [
       {
+       "word": "buy tickets",
+       "ar": "يشتري تذاكر",
+       "file": "assets/vocab/oxford-discover-1/unit-16/buy-tickets.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "clap",
+       "ar": "يصفق",
+       "file": "assets/vocab/oxford-discover-1/unit-16/clap.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "dance",
+       "ar": "يرقص",
+       "file": "assets/vocab/oxford-discover-1/unit-16/dance.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "get an idea",
+       "ar": "تخطر له فكرة",
+       "file": "assets/vocab/oxford-discover-1/unit-16/get-an-idea.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "give money",
+       "ar": "يعطي نقود",
+       "file": "assets/vocab/oxford-discover-1/unit-16/give-money.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "practice an instrument",
+       "ar": "يتدرب على آلة موسيقية",
+       "file": "assets/vocab/oxford-discover-1/unit-16/practice-an-instrument.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sing",
+       "ar": "يغني",
+       "file": "assets/vocab/oxford-discover-1/unit-16/sing.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "take pictures",
+       "ar": "يصور",
+       "file": "assets/vocab/oxford-discover-1/unit-16/take-pictures.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ballet",
+       "ar": "باليه",
+       "file": "assets/vocab/oxford-discover-1/unit-16/ballet.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "circus",
+       "ar": "سيرك",
+       "file": "assets/vocab/oxford-discover-1/unit-16/circus.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "concert",
+       "ar": "حفلة موسيقية",
+       "file": "assets/vocab/oxford-discover-1/unit-16/concert.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "parade",
+       "ar": "استعراض / موكب",
+       "file": "assets/vocab/oxford-discover-1/unit-16/parade.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "play",
        "ar": "مسرحية",
-       "file": "assets/vocab/words/play.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-16/play.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "puppet show",
+       "ar": "مسرح عرائس",
+       "file": "assets/vocab/oxford-discover-1/unit-16/puppet-show.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -2889,6 +3079,13 @@
      "page": "primary-1/cambridge-primary-path/games/unit-5.html",
      "wordCount": 21,
      "words": [
+      {
+       "word": "dance",
+       "ar": "يرقص",
+       "file": "assets/vocab/words/dance.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "buy",
        "ar": "يشتري",
