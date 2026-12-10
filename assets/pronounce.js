@@ -107,15 +107,34 @@
     if (card && card.getAttribute('data-say') === 'on') card.removeAttribute('data-say');
   }
 
+  function voices() { try { return window.speechSynthesis.getVoices() || []; } catch (e) { return []; } }
+  /* one clear, unhurried American voice everywhere the site speaks */
+  var VOICE_PREF = ['Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Michelle',
+                    'Microsoft Ana', 'Samantha', 'Ava', 'Allison', 'Susan', 'Microsoft Zira'];
+  function pickVoice(want) {
+    var vs = voices(), i, j, lang = want || 'en-US';
+    var list = vs.filter(function (v) { return new RegExp('^' + lang.replace('-', '[-_]'), 'i').test(v.lang || ''); });
+    if (!list.length) list = vs.filter(function (v) { return /^en/i.test(v.lang || ''); });
+    for (i = 0; i < VOICE_PREF.length; i++) {
+      for (j = 0; j < list.length; j++) {
+        if ((list[j].name || '').indexOf(VOICE_PREF[i]) === 0) return list[j];
+      }
+    }
+    for (j = 0; j < list.length; j++) {
+      if (!/novelty|bells|bad news|bahh|jester|organ|whisper|albert|fred|ralph|zarvox|trinoids/i.test(list[j].name || '')) return list[j];
+    }
+    return list[0] || null;
+  }
+  try { if ('speechSynthesis' in window) window.speechSynthesis.getVoices(); } catch (e) {}
+
   function speakFallback(word, mode, card) {
     if (!('speechSynthesis' in window)) { clearCard(card); return; }
     var u = new SpeechSynthesisUtterance(word);
-    u.lang = 'en-US';
+    var v = pickVoice('en-US');
+    u.lang = v && v.lang ? v.lang : 'en-US';
+    if (v) u.voice = v;
     u.rate = mode === 'slow' ? 0.6 : 0.85;
-    var voices = window.speechSynthesis.getVoices() || [];
-    for (var i = 0; i < voices.length; i++) {
-      if (/^en[-_]US/i.test(voices[i].lang)) { u.voice = voices[i]; break; }
-    }
+    u.pitch = 1;
     u.onend = u.onerror = function () { clearCard(card); };
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(u);

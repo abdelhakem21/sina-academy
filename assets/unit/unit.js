@@ -30,6 +30,24 @@
   var accent = 'US';
   try { accent = localStorage.getItem('sina:accent') || 'US'; } catch (e) {}
   function voices() { try { return window.speechSynthesis.getVoices() || []; } catch (e) { return []; } }
+  /* one clear, unhurried American voice everywhere the site speaks */
+  var VOICE_PREF = ['Google US English', 'Microsoft Aria', 'Microsoft Jenny', 'Microsoft Michelle',
+                    'Microsoft Ana', 'Samantha', 'Ava', 'Allison', 'Susan', 'Microsoft Zira'];
+  function pickVoice(want) {
+    var vs = voices(), i, j, lang = want || 'en-US';
+    var list = vs.filter(function (v) { return new RegExp('^' + lang.replace('-', '[-_]'), 'i').test(v.lang || ''); });
+    if (!list.length) list = vs.filter(function (v) { return /^en/i.test(v.lang || ''); });
+    for (i = 0; i < VOICE_PREF.length; i++) {
+      for (j = 0; j < list.length; j++) {
+        if ((list[j].name || '').indexOf(VOICE_PREF[i]) === 0) return list[j];
+      }
+    }
+    for (j = 0; j < list.length; j++) {
+      if (!/novelty|bells|bad news|bahh|jester|organ|whisper|albert|fred|ralph|zarvox|trinoids/i.test(list[j].name || '')) return list[j];
+    }
+    return list[0] || null;
+  }
+  try { if ('speechSynthesis' in window) window.speechSynthesis.getVoices(); } catch (e) {}
   function say(text) {
     if (!('speechSynthesis' in window) || !text) return;
     try {
@@ -37,10 +55,9 @@
       var u = new SpeechSynthesisUtterance(String(text));
       var want = accent === 'UK' ? 'en-GB' : 'en-US';
       u.lang = want;
-      var v = voices().filter(function (x) { return x.lang === want; })[0] ||
-              voices().filter(function (x) { return (x.lang || '').indexOf('en') === 0; })[0];
-      if (v) u.voice = v;
-      u.rate = 0.85; u.pitch = 1.05;
+      var v = pickVoice(want);
+      if (v) { u.voice = v; u.lang = v.lang || want; }
+      u.rate = 0.85; u.pitch = 1;
       window.speechSynthesis.speak(u);
     } catch (e) {}
   }
