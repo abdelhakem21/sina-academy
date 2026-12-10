@@ -477,8 +477,8 @@
       } else {
         gateMsg("The server could not check the sign-in" + (r && r.detail ? " (" + r.detail + ")" : "") + ". Press the Google button again, or use the teacher key below.");
       }
-    }).catch(function () {
-      gateMsg("The server did not answer. Press the Google button again, or use the teacher key below.");
+    }).catch(function (err) {
+      gateMsg("The test server did not answer from this device (" + (err && err.message ? err.message : "no reply") + "). Press the Google button again, or open with the teacher key below.");
     });
   }
 
