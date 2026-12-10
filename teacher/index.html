@@ -200,19 +200,48 @@
     });
     var q = qs.join("&");
     var url = API + (API.indexOf("?") > -1 ? "&" : "?") + q;
-    return fetchJson(url).catch(function (e1) {
-      return jsonp(q).catch(function (e2) { throw new Error("network: " + (e1 && e1.message ? e1.message : "fetch") + " / " + (e2 && e2.message ? e2.message : "jsonp")); });
-    });
+    var names = ["get", "post", "xhr", "jsonp"];
+    var tries = [
+      function () { return fetchJson(url, q, "GET"); },
+      function () { return fetchJson(url, q, "POST"); },
+      function () { return xhrJson(url); },
+      function () { return jsonp(q); }
+    ];
+    var errs = [];
+    function chain(i) {
+      if (i >= tries.length) {
+        var e = new Error(errs.join(" | "));
+        e.offline = true;
+        throw e;
+      }
+      return tries[i]().catch(function (err) {
+        errs.push(names[i] + ":" + (err && err.message ? err.message : "failed"));
+        return chain(i + 1);
+      });
+    }
+    // a phone on a weak signal often drops the first request: give it two more goes
+    function attempt(n) {
+      errs = [];
+      return chain(0).catch(function (e) {
+        if (n <= 0) throw e;
+        return wait(n === 2 ? 1200 : 2600).then(function () { return attempt(n - 1); });
+      });
+    }
+    return attempt(2);
   }
 
-  // Plain GET with no cookies: the service allows any origin, and this path does
-  // not depend on a script tag or on third-party cookies being allowed.
-  function fetchJson(url) {
+  function wait(ms) {
+    return new Promise(function (res) { setTimeout(res, ms); });
+  }
+
+  function fetchJson(url, body, method) {
     return new Promise(function (resolve, reject) {
       var ctrl = null, timer = null;
       try { if (window.AbortController) ctrl = new AbortController(); } catch (e) {}
-      timer = setTimeout(function () { try { if (ctrl) ctrl.abort(); } catch (e) {} reject(new Error("timeout")); }, 25000);
-      fetch(url, { method: "GET", redirect: "follow", credentials: "omit", cache: "no-store", signal: ctrl ? ctrl.signal : undefined })
+      timer = setTimeout(function () { try { if (ctrl) ctrl.abort(); } catch (e) {} reject(new Error("timeout")); }, 20000);
+      var opt = { method: method, redirect: "follow", credentials: "omit", cache: "no-store", signal: ctrl ? ctrl.signal : undefined };
+      if (method === "POST") { opt.body = body; opt.headers = { "Content-Type": "text/plain;charset=utf-8" }; }
+      fetch(url, opt)
         .then(function (r) {
           if (!r.ok) throw new Error("http " + r.status);
           return r.text();
@@ -228,11 +257,31 @@
     });
   }
 
+  function xhrJson(url) {
+    return new Promise(function (resolve, reject) {
+      var x = new XMLHttpRequest();
+      var timer = setTimeout(function () { try { x.abort(); } catch (e) {} reject(new Error("timeout")); }, 20000);
+      x.open("GET", url, true);
+      x.onload = function () {
+        clearTimeout(timer);
+        if (x.status < 200 || x.status >= 300) { reject(new Error("http " + x.status)); return; }
+        try {
+          var d = JSON.parse(x.responseText);
+          if (!d || typeof d !== "object") throw new Error("empty answer");
+          resolve(d);
+        } catch (e) { reject(e); }
+      };
+      x.onerror = function () { clearTimeout(timer); reject(new Error("blocked")); };
+      x.ontimeout = function () { clearTimeout(timer); reject(new Error("timeout")); };
+      x.send();
+    });
+  }
+
   function jsonp(q) {
     return new Promise(function (resolve, reject) {
       var name = "sinaT" + (++seq);
       var s = document.createElement("script");
-      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 25000);
+      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 20000);
       function done() { clearTimeout(t); try { delete window[name]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); }
       window[name] = function (d) { done(); resolve(d || {}); };
       s.onerror = function () { done(); reject(new Error("blocked")); };
@@ -296,6 +345,18 @@
   }
 
   function calmRetry() {
+    var cache = "";
+    try { cache = localStorage.getItem("sina-exams-cache") || ""; } catch (e) {}
+    if (cache) {
+      try {
+        var list = JSON.parse(cache);
+        if (list && list.length) {
+          render(list);
+          el("count").textContent = "The exam server could not be reached from this device, so this is the list saved on it last time. Check the connection and reload to refresh.";
+          return;
+        }
+      } catch (e2) {}
+    }
     el("count").textContent = "";
     el("list").innerHTML = '<p class="tw-note">The exam list did not load. <a class="tw-link" href="javascript:location.reload()">Tap here to try again</a>.</p>';
   }
@@ -315,6 +376,7 @@
 
   function render(exams) {
     rendered = exams.length;
+    try { localStorage.setItem("sina-exams-cache", JSON.stringify(exams)); } catch (e) {}
     el("count").textContent = exams.length + " exams ready.";
     var box = el("list");
     box.innerHTML = "";
@@ -478,7 +540,7 @@
         gateMsg("The server could not check the sign-in" + (r && r.detail ? " (" + r.detail + ")" : "") + ". Press the Google button again, or use the teacher key below.");
       }
     }).catch(function (err) {
-      gateMsg("The test server did not answer from this device (" + (err && err.message ? err.message : "no reply") + "). Press the Google button again, or open with the teacher key below.");
+      gateMsg("This device could not reach the exam server" + (err && err.message ? " (" + err.message + ")" : "") + ". Check the connection and press the Google button again, or open with the teacher key below - the key works even when the server is not answering.");
     });
   }
 
