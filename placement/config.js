@@ -21,6 +21,9 @@ window.PLACEMENT = {
   // Placement rule: a level is given only when that level and every level
   // below it reach their gate. Change these numbers to move the bar.
   gates: { A1: 4, A2: 4, B1: 4, B2: 5, C1: 5, C2: 5 },
+  // Google grading service (Apps Script web app). Questions and answers stay
+  // on the service; this page only receives the question text.
+  api: "https://script.google.com/macros/s/AKfycbwgqQaF1VpIaQ-Ej6-QrJ_wmAvfsH_earyd8jE9XDUFEKxu8mMRE1DszFF9KtJ2NjU5ng/exec",
   endpoint: "https://docs.google.com/forms/d/e/1FAIpQLSe7oqOVFBd40ymJiS-6DM_xqmEg-8NPQbVdPRwyQrPArzqwQA/formResponse",
   fields: {
     name: "entry.1007210118",

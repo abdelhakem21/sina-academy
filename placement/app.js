@@ -1,22 +1,20 @@
 /* Sina Language Academy - adaptive placement engine.
-   The taker starts at A1. Two right answers at a level move them up.
-   Two wrong answers at a level stop the test and place them at the level below.
-   Three questions decide a level when it is 1-1.
+   The questions and the answer key live on the Google grading service, never
+   in this file. The page asks for one question at a time and asks the service
+   to mark each answer.
 
-   Questions live in bank.js. Settings live in config.js. This file should
-   not need editing. */
+   Settings live in config.js. This file should not need editing. */
 (function () {
-  var B = window.BANK || {};
   var CFG = window.PLACEMENT || {};
-  var LEVELS = (Array.isArray(B.levels) && B.levels.length) ? B.levels : ["A1", "A2", "B1", "B2", "C1", "C2"];
-  var ITEMS = Array.isArray(B.items) ? B.items : [];
-  var PASS = Number(B.passOf) || 2;
-  var MAXQ = Number(B.maxPerLevel) || 3;
-  var KEY = "sina-placement-v2";
+  var LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  var PASS = 2;          // right answers needed at a level to move up
+  var MAXQ = 3;          // questions allowed at one level
+  var cbSeq = 0;
+  var busy = false;
   var state = {
     name: "", age: "", email: "", phone: "",
-    level: 0, asked: [], answers: {}, passed: [], current: -1,
-    done: false, finished: false, partial: false, startedAt: 0
+    level: 0, asked: [], answers: {}, passed: [], current: null,
+    finished: false, partial: false, startedAt: 0
   };
 
   function $(id) { return document.getElementById(id); }
@@ -31,52 +29,52 @@
     return (m === "email" || m === "both") ? m : "phone";
   }
   function levelName(i) { return LEVELS[i] || ""; }
-  function pool(band) {
-    var out = [];
-    for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].band === band) out.push(i);
-    return out;
+
+  function api(params) {
+    return new Promise(function (resolve, reject) {
+      if (!CFG.api) { reject(new Error("no-api")); return; }
+      var name = "sinaCb" + (++cbSeq);
+      var qs = [];
+      Object.keys(params).forEach(function (k) {
+        if (params[k] === undefined || params[k] === null) return;
+        qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
+      });
+      var script = document.createElement("script");
+      var timer = setTimeout(function () { cleanup(); reject(new Error("timeout")); }, 15000);
+      function cleanup() {
+        clearTimeout(timer);
+        try { delete window[name]; } catch (e) { window[name] = undefined; }
+        if (script && script.parentNode) script.parentNode.removeChild(script);
+      }
+      window[name] = function (data) { cleanup(); resolve(data || {}); };
+      script.onerror = function () { cleanup(); reject(new Error("network")); };
+      script.src = CFG.api + (CFG.api.indexOf("?") > -1 ? "&" : "?") +
+        "callback=" + name + (qs.length ? "&" + qs.join("&") : "");
+      document.head.appendChild(script);
+    });
   }
-  function shuffle(a) {
-    for (var i = a.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
-      var t = a[i]; a[i] = a[j]; a[j] = t;
-    }
-    return a;
-  }
-  function unusedAt(band) {
-    var p = pool(band).filter(function (i) { return state.asked.indexOf(i) === -1; });
-    return p.length ? p[Math.floor(Math.random() * p.length)] : -1;
-  }
+
   function stats(band) {
     var asked = 0, correct = 0;
-    state.asked.forEach(function (i) {
-      if (ITEMS[i].band !== band) return;
+    state.asked.forEach(function (id) {
+      var a = state.answers[id];
+      if (!a || a.band !== band) return;
       asked++;
-      if (state.answers[i] === ITEMS[i].answer) correct++;
+      if (a.correct) correct++;
     });
     return { asked: asked, correct: correct };
   }
   function totalCorrect() {
     var n = 0;
-    state.asked.forEach(function (i) { if (state.answers[i] === ITEMS[i].answer) n++; });
+    state.asked.forEach(function (id) { if (state.answers[id] && state.answers[id].correct) n++; });
     return n;
   }
 
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    try { localStorage.setItem("sina-placement-v3", JSON.stringify(state)); } catch (e) {}
   }
   function clear() {
-    try { localStorage.removeItem(KEY); } catch (e) {}
-  }
-  function load() {
-    try {
-      var raw = localStorage.getItem(KEY);
-      if (!raw) return false;
-      var s = JSON.parse(raw);
-      if (!s || !Array.isArray(s.asked) || s.finished) return false;
-      state = s;
-      return true;
-    } catch (e) { return false; }
+    try { localStorage.removeItem("sina-placement-v3"); } catch (e) {}
   }
 
   function renderStart() {
@@ -127,47 +125,74 @@
     state.asked = [];
     state.answers = {};
     state.passed = [];
-    state.current = -1;
-    state.done = false;
+    state.current = null;
     state.finished = false;
     state.partial = false;
     state.startedAt = Date.now();
     save();
-    nextQuestion();
+    loadQuestion();
   }
 
-  function nextQuestion() {
-    var idx = unusedAt(levelName(state.level));
-    if (idx === -1) {
-      // No fresh question left at this level: try any unused one anywhere.
-      for (var i = 0; i < ITEMS.length; i++) if (state.asked.indexOf(i) === -1) { idx = i; break; }
-    }
-    if (idx === -1) { finish(true); return; }
-    state.current = idx;
-    state.asked.push(idx);
-    state.answers[idx] = null;
-    save();
-    renderQuestion();
+  function loadQuestion() {
+    if (busy) return;
+    busy = true;
+    var band = levelName(state.level);
+    setProgress("Getting question " + (state.asked.length + 1) + "...");
+    api({ op: "next", band: band, used: state.asked.join(",") })
+      .then(function (r) {
+        busy = false;
+        if (!r || !r.q) { finish(true); return; }
+        state.current = r.q;
+        state.asked.push(r.q.id);
+        save();
+        renderQuestion();
+      })
+      .catch(function () {
+        busy = false;
+        setProgress("");
+        failed("Could not reach the test server. Check your internet and tap Retry.");
+      });
   }
 
-  function renderQuestion() {
-    var q = ITEMS[state.current];
-    if (!q) { finish(true); return; }
-    var lv = levelName(state.level);
-    if ($("progressText")) $("progressText").textContent = "Question " + state.asked.length + " · Level " + lv;
-    if ($("progressFill")) $("progressFill").style.width = Math.round(((state.level + 0.5) / LEVELS.length) * 100) + "%";
-    if ($("qText")) $("qText").textContent = q.text || "";
-    if ($("qMarks")) $("qMarks").textContent = "Level " + lv;
+  function setProgress(text) {
+    if ($("progressText")) $("progressText").textContent = text;
+  }
+
+  function failed(message) {
+    if ($("qText")) $("qText").textContent = message;
     var body = $("qBody");
     if (!body) return;
     body.innerHTML = "";
+    var b = document.createElement("button");
+    b.className = "btn btn-primary";
+    b.type = "button";
+    b.textContent = "Retry";
+    b.addEventListener("click", function () {
+      var q = state.current;
+      if (q && !state.answers[q.id]) renderQuestion(); else loadQuestion();
+    });
+    body.appendChild(b);
+    show("screen-quiz");
+  }
+
+  function renderQuestion() {
+    var q = state.current;
+    if (!q) { finish(true); return; }
+    setProgress("Question " + state.asked.length + " · Level " + q.band);
+    if ($("progressFill")) $("progressFill").style.width = Math.round(((state.level + 0.5) / LEVELS.length) * 100) + "%";
+    if ($("qText")) $("qText").textContent = q.text || "";
+    if ($("qMarks")) $("qMarks").textContent = "Level " + q.band;
+    var body = $("qBody");
+    if (!body) return;
+    body.innerHTML = "";
+    var prev = state.answers[q.id];
     (q.options || []).forEach(function (label, k) {
       var row = document.createElement("label");
-      row.className = "opt" + (state.answers[state.current] === k ? " sel" : "");
+      row.className = "opt" + (prev && prev.choice === k ? " sel" : "");
       var input = document.createElement("input");
       input.type = "radio";
       input.name = "q";
-      input.checked = state.answers[state.current] === k;
+      input.checked = !!(prev && prev.choice === k);
       input.addEventListener("change", function () { answer(k); });
       var span = document.createElement("span");
       span.textContent = label;
@@ -179,14 +204,22 @@
   }
 
   function answer(k) {
-    if (state.done) return;
-    state.answers[state.current] = k;
-    save();
-    state.done = true;
-    setTimeout(function () {
-      state.done = false;
-      advance();
-    }, 260);
+    if (busy || state.finished || !state.current) return;
+    busy = true;
+    var q = state.current;
+    setProgress("Checking your answer...");
+    api({ op: "check", id: q.id, choice: k })
+      .then(function (r) {
+        busy = false;
+        if (!r || r.ok !== true) { failed("The test server did not answer. Tap Retry."); return; }
+        state.answers[q.id] = { band: q.band, choice: k, choiceLabel: (q.options || [])[k], text: q.text, correct: !!r.correct };
+        save();
+        advance();
+      })
+      .catch(function () {
+        busy = false;
+        failed("Could not reach the test server. Check your internet and tap Retry.");
+      });
   }
 
   function advance() {
@@ -197,11 +230,11 @@
       state.passed.push(lv);
       if (state.level >= LEVELS.length - 1) { finish(false); return; }
       state.level++;
-      nextQuestion();
+      loadQuestion();
       return;
     }
     if (wrong >= 2 || r.asked >= MAXQ) { finish(false); return; }
-    nextQuestion();
+    loadQuestion();
   }
 
   function placedLevel() {
@@ -282,26 +315,25 @@
         : "Complete attempt: " + answered + " questions answered.";
       st.className = "result-status" + (manual ? "" : " ok");
     }
-    if ($("resultSuggest")) $("resultSuggest").textContent = "Correct by level: " + res.byLevel + ". A level needs " + PASS + " right answers to pass, and the level below has to pass too.";
+    if ($("resultSuggest")) $("resultSuggest").textContent = "Correct by level: " + res.byLevel +
+      ". A level needs " + PASS + " right answers to pass, and the level below has to pass too.";
     if ($("resultMeta")) $("resultMeta").textContent = "Finished " + res.when;
 
     var list = $("breakdown");
     if (list) {
       list.innerHTML = "";
-      state.asked.forEach(function (i, n) {
-        var q = ITEMS[i];
-        var given = state.answers[i];
-        var ok = given === q.answer;
+      state.asked.forEach(function (id, n) {
+        var a = state.answers[id];
         var li = document.createElement("li");
         var m = document.createElement("span");
-        m.className = "m " + (ok ? "ok" : "no");
-        m.textContent = ok ? "1 / 1" : "0 / 1";
+        m.className = "m " + (a && a.correct ? "ok" : "no");
+        m.textContent = a && a.correct ? "1 / 1" : "0 / 1";
         var qp = document.createElement("p");
         qp.className = "q";
-        qp.textContent = (n + 1) + ". [" + q.band + "] " + (q.text || "");
+        qp.textContent = (n + 1) + ". [" + (a ? a.band : "") + "] " + (a && a.text ? a.text : id);
         var ap = document.createElement("p");
         ap.className = "a";
-        ap.textContent = "Your answer: " + (given === null || given === undefined ? "(no answer)" : (q.options || [])[given]);
+        ap.textContent = "Your answer: " + (a && a.choice !== undefined && a.choice !== null ? a.choiceLabel : "(no answer)");
         li.appendChild(m); li.appendChild(qp); li.appendChild(ap);
         list.appendChild(li);
       });
@@ -316,6 +348,7 @@
   if ($("studentName")) $("studentName").addEventListener("keydown", function (e) { if (e.key === "Enter") start(); });
   if ($("submitNowBtn")) $("submitNowBtn").addEventListener("click", function () {
     var btn = $("submitNowBtn");
+    if (busy) return;
     if (!state.warned) {
       state.warned = true;
       if (btn) btn.textContent = "Tap again to finish now";
@@ -328,8 +361,8 @@
     var keep = { age: state.age, email: state.email, phone: state.phone };
     state = {
       name: "", age: keep.age, email: keep.email, phone: keep.phone,
-      level: 0, asked: [], answers: {}, passed: [], current: -1,
-      done: false, finished: false, partial: false, startedAt: 0
+      level: 0, asked: [], answers: {}, passed: [], current: null,
+      finished: false, partial: false, startedAt: 0
     };
     if ($("studentName")) $("studentName").value = "";
     renderStart();
@@ -348,5 +381,5 @@
     }
   });
 
-  if (load()) { renderQuestion(); } else { renderStart(); }
+  renderStart();
 })();
