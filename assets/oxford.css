@@ -41,3 +41,42 @@
 
 .ph-ox-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 0; font-size: 14px; color: var(--ph-ink-2); }
 .ph-ox-legend b { color: var(--ph-ink); }
+
+/* ---------- Level 1 unit pages: study, quiz, worksheet ---------- */
+.ph-ox-crumb{font-size:.82rem;color:#5b6b80;margin:0 0 .6rem}
+.ph-ox-crumb a{color:#012351}
+.ph-ox-head{margin-bottom:1.1rem}
+.ph-ox-kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:#b0721a;font-weight:700;margin:0 0 .2rem}
+.ph-ox-sub{color:#3d4b5c;margin:.3rem 0 0;font-weight:600}
+.ph-ox-unitnav{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.ph-ox-lesson,.ph-ox-study-block,.ph-ox-quiz,.ph-ox-tools{background:#fff;border:1px solid #dbe3ec;border-radius:14px;padding:1rem 1.1rem;margin:0 0 1rem}
+.ph-ox-lesson h2,.ph-ox-study-block h2,.ph-ox-quiz h2,.ph-ox-tools h2{margin:0 0 .6rem;font-size:1.05rem;color:#012351}
+.ph-ox-gram-note{background:#f3f7fc;border-left:4px solid #012351;border-radius:8px;padding:.7rem .85rem;margin:0 0 .7rem;color:#1d2b3a;line-height:1.55}
+.ph-ox-examples{margin:0;padding-left:1.1rem;color:#33414f;line-height:1.8}
+.ph-ox-studylist{list-style:none;margin:0 0 .9rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.5rem}
+.ph-ox-study{background:#f7fafd;border:1px solid #e2e9f1;border-radius:10px;padding:.5rem .65rem;display:flex;flex-direction:column;gap:.15rem}
+.ph-ox-study b{color:#012351;font-size:.98rem}
+.ph-ox-study span{color:#4a5866;font-size:.86rem;line-height:1.35}
+.ph-ox-study.ph-ox-word--more b{color:#8a5a12}
+.ph-ox-study.ph-ox-word--extra b{color:#3f5b78;font-weight:600}
+.ph-ox-quiz-intro{color:#4a5866;font-size:.9rem;margin:0 0 .7rem}
+.ph-ox-quiz-score{font-weight:700;color:#012351;margin:0 0 .6rem}
+.ph-ox-q{border-top:1px solid #eef2f7;padding:.7rem 0}
+.ph-ox-q:first-child{border-top:0}
+.ph-ox-q-text{margin:0 0 .45rem;color:#1d2b3a;font-weight:600}
+.ph-ox-choices{display:flex;gap:.45rem;flex-wrap:wrap}
+.ph-ox-choice{font:inherit;background:#f4f7fb;border:1px solid #cfdae7;border-radius:999px;padding:.4rem .85rem;cursor:pointer;color:#012351}
+.ph-ox-choice:hover{border-color:#012351}
+.ph-ox-choice.is-right{background:#e4f6e9;border-color:#2f8f4e;color:#1c5c31;font-weight:700}
+.ph-ox-choice.is-wrong{background:#fdeaea;border-color:#c0392b;color:#8e2418}
+.ph-ox-quiz-done{font-weight:700;color:#012351;margin:.8rem 0 .5rem}
+.ph-ox-btn{font:inherit;background:#012351;color:#fff;border:0;border-radius:999px;padding:.5rem 1.1rem;cursor:pointer}
+.ph-ox-btn:hover{background:#013066}
+.ph-ox-toollist{display:flex;gap:.5rem;flex-wrap:wrap}
+.ph-ox-tool{display:inline-block;background:#fff;border:1px solid #b0721a;color:#8a5a12;border-radius:999px;padding:.45rem .95rem;font-weight:600;text-decoration:none}
+.ph-ox-tool:hover{background:#fdf6ec}
+.ph-ox-small{font-size:.82rem;color:#5b6b80;margin:.7rem 0 0}
+.ph-ox-links{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.ph-ox-unitlink{font-size:.82rem;font-weight:600;text-decoration:none;border-radius:999px;padding:.32rem .7rem;background:#012351;color:#fff}
+.ph-ox-unitlink--ghost{background:#fff;color:#8a5a12;border:1px dashed #b0721a}
+.ph-ox-unitlink--todo{background:#fff;color:#8d99a8;border:1px dashed #c3ccd6}
