@@ -1925,21 +1925,213 @@
      "title": "Amazing Animals",
      "page": "courses/oxford-discover/games/l2-unit-01.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "amphibian / amphibians",
+       "ar": "برمائي / برمائيات",
+       "file": "assets/vocab/oxford-discover-2/unit-01/amphibian.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "eggs",
+       "ar": "بيض",
+       "file": "assets/vocab/oxford-discover-2/unit-01/eggs.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "feathers",
+       "ar": "ريش",
+       "file": "assets/vocab/oxford-discover-2/unit-01/feathers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fur",
+       "ar": "فرو",
+       "file": "assets/vocab/oxford-discover-2/unit-01/fur.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "gills",
+       "ar": "خياشيم",
+       "file": "assets/vocab/oxford-discover-2/unit-01/gills.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mammals",
+       "ar": "ثدييات",
+       "file": "assets/vocab/oxford-discover-2/unit-01/mammals.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "scales",
+       "ar": "حراشف",
+       "file": "assets/vocab/oxford-discover-2/unit-01/scales.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "skin",
+       "ar": "جلد",
+       "file": "assets/vocab/oxford-discover-2/unit-01/skin.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "wing / wings",
+       "ar": "جناح / أجنحة",
+       "file": "assets/vocab/oxford-discover-2/unit-01/wing.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 2,
      "title": "Leo and Lily’s Adventure",
      "page": "courses/oxford-discover/games/l2-unit-02.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "berries",
+       "ar": "توت / ثمار صغيرة",
+       "file": "assets/vocab/oxford-discover-2/unit-02/berries.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "creep",
+       "ar": "يزحف بهدوء",
+       "file": "assets/vocab/oxford-discover-2/unit-02/creep.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "escape",
+       "ar": "يهرب",
+       "file": "assets/vocab/oxford-discover-2/unit-02/escape.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fight",
+       "ar": "يتشاجر / يقاتل",
+       "file": "assets/vocab/oxford-discover-2/unit-02/fight.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hunt",
+       "ar": "يصطاد",
+       "file": "assets/vocab/oxford-discover-2/unit-02/hunt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "peck",
+       "ar": "ينقر",
+       "file": "assets/vocab/oxford-discover-2/unit-02/peck.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pinecone",
+       "ar": "كوز صنوبر",
+       "file": "assets/vocab/oxford-discover-2/unit-02/pinecone.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "squawk",
+       "ar": "يصيح بصوت عال",
+       "file": "assets/vocab/oxford-discover-2/unit-02/squawk.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "worm",
+       "ar": "دودة",
+       "file": "assets/vocab/oxford-discover-2/unit-02/worm.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 3,
      "title": "What Is Our World Made Of?",
      "page": "courses/oxford-discover/games/l2-unit-03.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "flow",
+       "ar": "يتدفق",
+       "file": "assets/vocab/oxford-discover-2/unit-03/flow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "freeze",
+       "ar": "يتجمد",
+       "file": "assets/vocab/oxford-discover-2/unit-03/freeze.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "gas",
+       "ar": "غاز",
+       "file": "assets/vocab/oxford-discover-2/unit-03/gas.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "heat",
+       "ar": "حرارة",
+       "file": "assets/vocab/oxford-discover-2/unit-03/heat.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ice",
+       "ar": "جليد",
+       "file": "assets/vocab/oxford-discover-2/unit-03/ice.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "liquid",
+       "ar": "سائل",
+       "file": "assets/vocab/oxford-discover-2/unit-03/liquid.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "melt",
+       "ar": "يذوب",
+       "file": "assets/vocab/oxford-discover-2/unit-03/melt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "solid",
+       "ar": "صلب / جامد",
+       "file": "assets/vocab/oxford-discover-2/unit-03/solid.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "steam",
+       "ar": "بخار",
+       "file": "assets/vocab/oxford-discover-2/unit-03/steam.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 4,
@@ -2398,7 +2590,15 @@
      "title": "Dreaming of Dodos",
      "page": "courses/oxford-discover/games/l5-unit-01.html",
      "wordCount": 18,
-     "words": []
+     "words": [
+      {
+       "word": "mammals",
+       "ar": "ثدييات",
+       "file": "assets/vocab/words/mammals.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 2,
@@ -3335,6 +3535,13 @@
      "page": "primary-1/cambridge-primary-path/games/unit-7.html",
      "wordCount": 21,
      "words": [
+      {
+       "word": "eggs",
+       "ar": "بيض",
+       "file": "assets/vocab/words/eggs.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "forest",
        "ar": "غابة",
