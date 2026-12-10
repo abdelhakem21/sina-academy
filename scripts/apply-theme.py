@@ -7,8 +7,17 @@ PAGES = {
     "courses/index.html": "brand",
     "kg1/index.html": "kg",
     "kg2/index.html": "kg",
-    "courses/oxford-discover/level-1.html": "primary-lower",
+    "courses/oxford-discover/index.html": "primary-lower",
+    "courses/levels/index.html": "adult",
 }
+for n in (1, 2, 3):
+    PAGES["primary-%d/index.html" % n] = "primary-lower"
+    PAGES["courses/oxford-discover/level-%d.html" % n] = "primary-lower"
+for n in (4, 5, 6):
+    PAGES["primary-%d/index.html" % n] = "primary-upper"
+    PAGES["courses/oxford-discover/level-%d.html" % n] = "primary-upper"
+for n in (1, 2, 3):
+    PAGES["prep-%d/index.html" % n] = "prep"
 def rel_root(path):
     depth = path.count("/")
     return "../" * depth
