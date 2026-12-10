@@ -43,8 +43,8 @@
     <p class="lead" id="startLevel" hidden></p>
     <p class="note" id="startNote"></p>
     <div class="how">
-      <p><b>How it works:</b> six questions for each level, from A1 up to C2, easiest first.</p>
-      <p>Each level has six questions. To be placed at a level you must pass that level and every level below it: 4 of 6 up to B1, 5 of 6 at B2 and above. A teacher confirms the level before a class starts.</p>
+      <p><b>How it works:</b> the test starts easy and follows your answers. Two right answers at a level move you up a level. Two wrong answers at a level stop the test there, and that is your level.</p>
+      <p>About 12 questions, five minutes. A teacher confirms the level before a class starts.</p>
     </div>
     <label class="field-label" for="studentName">Your full name</label>
     <input id="studentName" class="field" type="text" autocomplete="name" enterkeyhint="next" placeholder="Write your name here">
@@ -72,10 +72,6 @@
       <p class="qtext" id="qText"></p>
       <p class="qmarks" id="qMarks"></p>
       <div id="qBody"></div>
-    </div>
-    <div class="controls">
-      <button id="backBtn" class="btn btn-ghost" type="button">Back</button>
-      <button id="nextBtn" class="btn btn-primary" type="button">Next</button>
     </div>
     <button id="submitNowBtn" class="btn btn-ghost submit-now" type="button">Finish now and see my level</button>
     <p class="tiny center">You can finish at any time. Unanswered questions count as wrong, and the result says the attempt was partial.</p>
@@ -105,7 +101,7 @@
   <footer class="foot">Sina Language Academy</footer>
 </div>
 <script src="config.js"></script>
-<script src="questions.js"></script>
+<script src="bank.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
