@@ -1,0 +1,160 @@
+# Pictures and games for the course books: how it works, what is done, what is left
+
+Written 10 December 2026. This note is enough for another agent to carry the
+work on without asking anything.
+
+## What exists
+
+- One games page per unit for every unit of every book. 126 pages.
+  - Oxford Discover 1-6: `courses/oxford-discover/games/l<N>-unit-<NN>.html`
+  - Power Up 2: `primary-2/power-up/games/unit-<N>.html`
+  - Cambridge Primary Path 1: `primary-1/cambridge-primary-path/games/unit-<N>.html`
+- Each page has five games on the unit's words (picture match, memory, picture
+  quiz, word puzzle, slide puzzle) plus a word card for every word with its
+  Arabic meaning and tap-to-hear.
+- A word with no picture yet shows a neutral dashed tile with the word's first
+  letter, the word and its Arabic. Nothing 404s and nothing looks broken. The
+  picture games switch on by themselves once at least four words of the unit
+  have pictures.
+- `assets/vocab/manifest.json` lists every unit and every picture that exists,
+  with unit, word, file, source and licence.
+
+## Picture layout
+
+- Shared library: `assets/vocab/words/<word-slug>.webp`. One picture per
+  distinct word, reused across units and books.
+- A unit's own set: `assets/vocab/<book-slug>/unit-<NN>/<word-slug>.webp`.
+  This always wins over the shared copy, which is how a word with two senses
+  gets the right picture (the verb "play" for the playground unit, the theatre
+  "play" for the show unit). Reuse a shared picture by copying it into the
+  unit folder.
+- Slug rule: lowercase, ASCII, every run of non-alphanumeric characters becomes
+  one hyphen, strip the ends. Take only the first form of a slash pair:
+  "amphibian / amphibians" -> `amphibian`. "T-shirt" -> `t-shirt`.
+- Book slugs: `oxford-discover-1` ... `oxford-discover-6`, `power-up-2`,
+  `cambridge-primary-path-1`.
+- Format: 640x640 WebP, white background, about 37 KB, subject centred with a
+  small margin.
+
+## How to add a unit
+
+1. Write the prompts. Style line, fixed, then one subject per word:
+
+   `Children's English vocabulary flashcard illustration, simple flat cartoon style, thick clean outlines, friendly bright colours, plain white background, single centred subject, no text, no letters, square composition. Subject: <one line describing the word>`
+
+   Keep the subject concrete: a thing, a person doing something, or a small
+   scene. Abstract words (boring, dangerous, quiet) need a person showing the
+   feeling. Time-of-day words need one consistent template so the set reads as a
+   set (same house, same hill, only the sky and sun position change).
+
+2. Generate all of a unit's pictures as one parallel batch:
+
+   ```
+   tools image create --aspect-ratio 1:1 --image-size 1K \
+     --output-filename "od1u13-city.png" \
+     --prompt "<style line>. Subject: <subject>" --json --async u13-city
+   ```
+
+   One `--async` name per word, then `tools async wait <name> ...`. Fourteen
+   pictures land in about 30 seconds. Pictures arrive in `/downloads/`.
+
+3. Look at them before converting. Build a contact sheet and read it:
+
+   ```
+   cd /downloads && montage od1u13-*.png -label '%f' -tile 5x3 \
+     -geometry 300x300+6+6 -background white /tmp/u13.png
+   ```
+
+   Then read `/tmp/u13.png` as an image and check every picture matches its
+   word. Regenerate any that do not.
+
+4. Convert into the unit folder:
+
+   ```
+   cd ~/sina-academy && mkdir -p assets/vocab/oxford-discover-1/unit-13
+   for w in apartment building city ...; do
+     magick "/downloads/od1u13-$w.png" -fuzz 8% -trim +repage -resize 620x620 \
+       -background white -gravity center -extent 640x640 -quality 88 \
+       "assets/vocab/oxford-discover-1/unit-13/$w.webp"
+   done
+   ```
+
+5. Rebuild the pages and the manifest:
+
+   ```
+   python3 scripts/build-vocab-pages.py
+   ```
+
+   It reads word lists, Arabic and example sentences straight from
+   `data/<course>/level-<N>.json`, so no word data is typed by hand. It copies
+   each new unit picture into the shared library the first time it sees it.
+
+6. Commit and push in batches of two or three units:
+
+   ```
+   git add -A && git commit -m "Oxford Discover 1 units 13-14: pictures"
+   git pull --rebase origin main
+   GIT_SSH_COMMAND="ssh -i $HOME/.ssh/sina_deploy -o StrictHostKeyChecking=no" \
+     git push git@github.com:abdelhakem21/sina-academy.git HEAD:main
+   ```
+
+   The deploy key is `~/.ssh/sina_deploy` (workspace box), added to GitHub as
+   "instinct-vocab-games (Dec 2026)" with write access. `.nojekyll` is in the
+   repo on purpose: without it Pages rebuilds 400 pages through Jekyll and the
+   deploy stalls. Do not push more than a few times an hour; GitHub Pages
+   throttles at about 10 builds an hour and silently keeps serving the old site
+   until the next successful build. After a push, wait 40-90 seconds and check
+   the page returns 200 with `curl -s -o /dev/null -w '%{http_code}'`.
+
+## The hard limit
+
+`tools image create` allows **210 pictures per day**, then fails with "daily
+image limit reached (210 per day); resets at the user's local midnight". The
+user is in Cairo, so the quota resets at 00:00 EET. Plan each day around 210
+pictures: fifteen units of 14, or twenty-six units of 8.
+
+## Counts, as of 10 December 2026
+
+Word slots (8 "Words" plus 6 "More words" per unit):
+
+| Book | Units | Words | More words | Total |
+| --- | --- | --- | --- | --- |
+| Oxford Discover 1 | 18 | 144 | 108 | 252 |
+| Oxford Discover 2 | 18 | 144 | 127 | 271 |
+| Oxford Discover 3 | 18 | 144 | 108 | 252 |
+| Oxford Discover 4 | 18 | 144 | 125 | 269 |
+| Oxford Discover 5 | 18 | 144 | 179 | 323 |
+| Oxford Discover 6 | 18 | 144 | 198 | 342 |
+| Power Up 2 | 9 | 69 | 82 | 151 |
+| Cambridge Primary Path 1 | 9 | 73 | 116 | 189 |
+
+2,049 slots, 1,890 distinct words after normalising case and plurals. Only 141
+words repeat anywhere, so the shared library saves about 8%. Do not expect
+de-duplication to change the size of the job.
+
+## Status
+
+Done and live: Oxford Discover 1 units 1-12, 171 pictures.
+
+Ready to run: Oxford Discover 1 units 13-18. The prompts for all six units are
+written in `data/vocab-prompts/oxford-discover-1-units-13-18.json`; run them as
+six batches of fourteen.
+
+## Order of work agreed with the user
+
+1. Oxford Discover 1 units 13-18, all 14 words each. Level 1 complete end to
+   end first.
+2. Then the 8 "Words" of every unit of Oxford Discover 2, 3, 4, 5, 6, then
+   Power Up 2, then Cambridge Primary Path 1. Every unit page should look
+   finished before any extra word is drawn.
+3. Then the 6 "More words" of every unit, in the same order.
+
+Do not spend a picture on a "More words" entry while any unit in any book is
+still missing one of its 8 target words.
+
+## Known data problem, not mine to fix
+
+`data/oxford-discover/level-1.json` unit 10 "Stone Soup" carries unit 9's big
+question, "How do numbers help us?". Unit 9 is "Working with Numbers". It shows
+on the games page and probably on the unit page. The file belongs to the agent
+who built the unit pages.
