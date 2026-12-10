@@ -197,6 +197,8 @@ main{padding-bottom:70px}
 .carriage--1 .carriage__verb{background:var(--coral)}
 .carriage--2 .carriage__verb{background:var(--teal)}
 .carriage--3 .carriage__verb{background:var(--sky)}
+.rulechips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.rulechips span{background:#eef5fb;border:3px solid #fff;border-radius:16px;padding:10px 18px;font-family:"Baloo 2",sans-serif;font-weight:800;color:var(--navy);box-shadow:var(--sh);font-size:1.02rem}
 .bubbles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
 .bubble{display:flex;gap:12px;align-items:flex-end}
 .bubble img{width:76px;height:76px;object-fit:contain;flex:none;mix-blend-mode:multiply}

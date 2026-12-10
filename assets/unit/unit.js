@@ -195,8 +195,8 @@
       if (round >= ROUNDS) { finish(); return; }
       round++; locked = false;
       fbEl.textContent = ''; fbEl.className = 'fb';
-      var others = shuffle(pool.filter(function (w) { return w !== target; })).slice(0, 3);
       target = pool[Math.floor(Math.random() * pool.length)];
+      var others = shuffle(pool.filter(function (w) { return w !== target; })).slice(0, 3);
       var opts = shuffle([target].concat(others));
       gridEl.innerHTML = '';
       opts.forEach(function (w) { gridEl.appendChild(tile(w)); });

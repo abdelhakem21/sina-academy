@@ -53,13 +53,16 @@ LATIN_RUN = re.compile(r"[A-Za-z][A-Za-z0-9 \-'\u2019\.\/()]*")
 def bidi_ar(text):
     """Arabic sentence that may quote English words: wrap Latin runs so bidi keeps them in place."""
     t = (text or "").replace("\u2068", "").replace("\u2069", "").replace("\u200e", "").replace("\u200f", "")
-    t = esc(t)
-
-    def wrap(m):
+    out = []
+    pos = 0
+    for m in LATIN_RUN.finditer(t):
+        out.append(esc(t[pos:m.start()]))
         run = m.group(0).rstrip()
-        return '<bdi dir="ltr">' + run + "</bdi>" + m.group(0)[len(run):]
-
-    return LATIN_RUN.sub(wrap, t)
+        out.append('<bdi dir="ltr">' + esc(run) + "</bdi>")
+        out.append(esc(m.group(0)[len(run):]))
+        pos = m.end()
+    out.append(esc(t[pos:]))
+    return "".join(out)
 
 
 def slug(word):
@@ -104,16 +107,22 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
     title_ar = AR_TITLES_1.get(unit["unit"], "") if level == 1 else ""
     headline = bq.get("text") or title
 
-    # grammar rule as three colour-coded cards, grouped by the verb form
+    # grammar rule: three colour-coded cards when it is "pronoun + verb", otherwise plain rule chips
     rule = (g.get("rule") or "").strip()
     segs = [x.strip() for x in re.split(r"\u00b7|\u2022", rule) if x.strip()]
+    PRONOUNS = {"i", "you", "he", "she", "it", "we", "they"}
     groups = []
+    pronoun_rule = bool(segs)
     for seg in segs:
         parts = seg.rsplit(" ", 1)
         if len(parts) == 2 and len(parts[1]) <= 12:
             pron, verb = parts[0], parts[1]
         else:
             pron, verb = "", seg
+        toks = [t.strip().lower() for t in re.split(r"[/,]", pron) if t.strip()]
+        if not toks or not all(t in PRONOUNS for t in toks):
+            pronoun_rule = False
+            break
         for gr in groups:
             if gr[0] == verb:
                 gr[1].append(pron)
@@ -121,7 +130,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
         else:
             groups.append([verb, [pron]])
     train_html = ""
-    if len(groups) >= 2:
+    if pronoun_rule and len(groups) >= 2:
         cells = []
         for i, (verb, prons) in enumerate(groups[:3]):
             label = " / ".join([p for p in prons if p]) or "&nbsp;"
@@ -132,14 +141,16 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
                 f'<span class="carriage__verb">{esc(verb)}</span></div>'
             )
         train_html = '<div class="train">' + "".join(cells) + "</div>"
+    elif segs:
+        train_html = ('<div class="rulechips">' +
+                      "".join(f"<span>{esc(x)}</span>" for x in segs) + "</div>")
 
     # example speech bubbles with a friendly face
     faces = [w["img"] for w in words if w["img"]][:3] or [None, None, None]
     bubbles = []
     for i, ex in enumerate((g.get("examples") or [])[:3]):
         face = faces[i % len(faces)]
-        avatar = (f'<img src="{face}" alt="">' if face
-                  else '<img src="" alt="" style="visibility:hidden">')
+        avatar = f'<img src="{face}" alt="">' if face else ""
         bubbles.append(
             f'<div class="bubble">{avatar}'
             f'<div class="bubble__txt" data-say="{esc(ex)}">{esc(ex)}</div></div>'
