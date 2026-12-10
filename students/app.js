@@ -103,8 +103,9 @@
   }
   function signOut() {
     if (S.token) api('logout', { token: S.token });
-    S.token = null; S.student = null; save();
-    location.hash = '#/login';
+    S.token = null; S.student = null; S.checked = false; save();
+    if (location.hash === '#/login') render();
+    else location.hash = '#/login';
   }
 
   function stageInfo(code) {
@@ -325,7 +326,10 @@
     if (!S.token && route !== '#/signup' && route !== '#/forgot' && route !== '#/reset' && route !== '#/codes') {
       route = '#/login';
     }
-    if (S.token && (route === '#/login' || route === '')) route = '#/home';
+    if (S.token && (route === '#/login' || route === '')) {
+      route = '#/home';
+      if (location.hash !== '#/home') { try { history.replaceState(null, '', '#/home'); } catch (e) { } }
+    }
 
     if (route === '#/login') app.innerHTML = viewLogin();
     else if (route === '#/signup') app.innerHTML = viewSignup();
