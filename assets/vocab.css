@@ -65,7 +65,7 @@
     display: grid; place-items: center; transition: border-color .12s ease, background .12s ease, transform .12s ease;
 }
 .ph-match-pic { padding: 2px; }
-.ph-match-pic img { width: 100%; max-height: 86px; object-fit: contain; display: block; }
+.ph-match-pic img { width: 100%; max-height: 130px; object-fit: contain; display: block; }
 .ph-match-word { font-size: 16px; font-weight: 700; }
 .ph-match-item.picked { border-color: var(--ph-gold-bright); background: #fffaf1; transform: scale(1.02); }
 .ph-match-item.ok { border-color: #2e9e5b; background: #eefaf1; opacity: .75; }
