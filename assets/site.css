@@ -66,10 +66,13 @@ body { background: #fff; color: var(--ph-ink); font-family: var(--ph-text); }
 .ph-level-topic { font-size: clamp(19px, 2.2vw, 25px); font-weight: 700; line-height: 1.15; }
 .ph-level-blurb { font-size: 15px; line-height: 1.35; color: var(--ph-ink-2); }
 
-/* Brand mark: the school's logo on white, with the name and the line under it. */
-.ph-brand { display: flex; align-items: center; gap: clamp(12px, 2vw, 20px); margin: 0 0 20px; }
+/* Brand mark: the logo centred on white, with the name and the lines centred under it. */
+.ph-brand {
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    gap: clamp(9px, 1.4vw, 13px); margin: 0 0 20px;
+}
 .ph-brand-logo { width: clamp(64px, 8vw, 96px); height: auto; flex: none; background: #fff; }
-.ph-brand-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ph-brand-text { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 0; }
 .ph-brand-name { font-family: var(--ph-display); font-size: clamp(21px, 3vw, 32px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.1; color: var(--ph-ink); }
 .ph-brand-line { font-size: clamp(12.5px, 1.7vw, 15px); font-weight: 600; letter-spacing: 0.02em; color: var(--ph-gold); max-width: 42ch; }
 .ph-brand-ar { font-size: clamp(13px, 1.8vw, 16px); font-weight: 500; color: var(--ph-ink-2); direction: rtl; unicode-bidi: isolate; }
