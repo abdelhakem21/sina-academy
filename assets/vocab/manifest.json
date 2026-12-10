@@ -435,14 +435,212 @@
      "title": "Animal Homes",
      "page": "courses/oxford-discover/games/l1-unit-05.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "chick",
+       "ar": "كتكوت / فرخ",
+       "file": "assets/vocab/oxford-discover-1/unit-05/chick.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "crab",
+       "ar": "سلطعون / كابوريا",
+       "file": "assets/vocab/oxford-discover-1/unit-05/crab.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "eagle",
+       "ar": "نسر",
+       "file": "assets/vocab/oxford-discover-1/unit-05/eagle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hive",
+       "ar": "خلية نحل",
+       "file": "assets/vocab/oxford-discover-1/unit-05/hive.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "honeybee",
+       "ar": "نحلة العسل",
+       "file": "assets/vocab/oxford-discover-1/unit-05/honeybee.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "nest",
+       "ar": "عش",
+       "file": "assets/vocab/oxford-discover-1/unit-05/nest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "opossum",
+       "ar": "أبوسوم",
+       "file": "assets/vocab/oxford-discover-1/unit-05/opossum.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tree hollow",
+       "ar": "تجويف في الشجرة",
+       "file": "assets/vocab/oxford-discover-1/unit-05/tree-hollow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "field",
+       "ar": "حقل",
+       "file": "assets/vocab/oxford-discover-1/unit-05/field.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "frog",
+       "ar": "ضفدع",
+       "file": "assets/vocab/oxford-discover-1/unit-05/frog.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mouse",
+       "ar": "فأر",
+       "file": "assets/vocab/oxford-discover-1/unit-05/mouse.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pond",
+       "ar": "بركة ماء",
+       "file": "assets/vocab/oxford-discover-1/unit-05/pond.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "squirrel",
+       "ar": "سنجاب",
+       "file": "assets/vocab/oxford-discover-1/unit-05/squirrel.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "woods",
+       "ar": "غابة",
+       "file": "assets/vocab/oxford-discover-1/unit-05/woods.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 6,
      "title": "My Friend Anak",
      "page": "courses/oxford-discover/games/l1-unit-06.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "miss",
+       "ar": "يشتاق إلى",
+       "file": "assets/vocab/oxford-discover-1/unit-06/miss.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "orangutan",
+       "ar": "إنسان الغاب",
+       "file": "assets/vocab/oxford-discover-1/unit-06/orangutan.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "put out",
+       "ar": "يُخرج / يضع في الخارج",
+       "file": "assets/vocab/oxford-discover-1/unit-06/put-out.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rainforest",
+       "ar": "الغابة المطيرة",
+       "file": "assets/vocab/oxford-discover-1/unit-06/rainforest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "reserve",
+       "ar": "محمية طبيعية",
+       "file": "assets/vocab/oxford-discover-1/unit-06/reserve.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "take a nap",
+       "ar": "يأخذ قيلولة",
+       "file": "assets/vocab/oxford-discover-1/unit-06/take-a-nap.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "take care of",
+       "ar": "يعتني بـ",
+       "file": "assets/vocab/oxford-discover-1/unit-06/take-care-of.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "teach",
+       "ar": "يُعلِّم",
+       "file": "assets/vocab/oxford-discover-1/unit-06/teach.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "afternoon",
+       "ar": "بعد الظهر",
+       "file": "assets/vocab/oxford-discover-1/unit-06/afternoon.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "day",
+       "ar": "نهار",
+       "file": "assets/vocab/oxford-discover-1/unit-06/day.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "evening",
+       "ar": "مساء",
+       "file": "assets/vocab/oxford-discover-1/unit-06/evening.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "midday",
+       "ar": "منتصف النهار",
+       "file": "assets/vocab/oxford-discover-1/unit-06/midday.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "morning",
+       "ar": "صباح",
+       "file": "assets/vocab/oxford-discover-1/unit-06/morning.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "night",
+       "ar": "ليل",
+       "file": "assets/vocab/oxford-discover-1/unit-06/night.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 7,
@@ -499,7 +697,15 @@
      "title": "Where’s Your Home?",
      "page": "courses/oxford-discover/games/l1-unit-13.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "apartment",
+       "ar": "شقة",
+       "file": "assets/vocab/words/apartment.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 14,
@@ -535,7 +741,15 @@
      "title": "Living and Nonliving Things",
      "page": "courses/oxford-discover/games/l1-unit-17.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "grass",
+       "ar": "نجيل",
+       "file": "assets/vocab/words/grass.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 18,
@@ -655,6 +869,13 @@
      "wordCount": 15,
      "words": [
       {
+       "word": "ground",
+       "ar": "الأرض",
+       "file": "assets/vocab/words/ground.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "light",
        "ar": "خفيف",
        "file": "assets/vocab/words/light.webp",
@@ -668,7 +889,15 @@
      "title": "Two Stubborn Little Goats",
      "page": "courses/oxford-discover/games/l2-unit-16.html",
      "wordCount": 16,
-     "words": []
+     "words": [
+      {
+       "word": "mountain",
+       "ar": "جبل",
+       "file": "assets/vocab/words/mountain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 17,
@@ -702,7 +931,15 @@
      "title": "The Red Rubber Ball",
      "page": "courses/oxford-discover/games/l3-unit-02.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "lake",
+       "ar": "بحيرة",
+       "file": "assets/vocab/words/lake.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 3,
@@ -793,7 +1030,15 @@
      "title": "The Life of a Sunflower",
      "page": "courses/oxford-discover/games/l3-unit-15.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "leaves",
+       "ar": "أوراق الشجر",
+       "file": "assets/vocab/words/leaves.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 16,
@@ -807,7 +1052,15 @@
      "title": "My Journey with Captain Magellan",
      "page": "courses/oxford-discover/games/l3-unit-17.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "river",
+       "ar": "نهر",
+       "file": "assets/vocab/words/river.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 18,
@@ -966,7 +1219,15 @@
      "title": "Save Our Tigers!",
      "page": "courses/oxford-discover/games/l5-unit-02.html",
      "wordCount": 18,
-     "words": []
+     "words": [
+      {
+       "word": "reserve",
+       "ar": "محمية",
+       "file": "assets/vocab/words/reserve.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 3,
@@ -1352,6 +1613,13 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
+       "word": "grandparents",
+       "ar": "الجد والجدة",
+       "file": "assets/vocab/words/grandparents.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "uncle",
        "ar": "عم / خال",
        "file": "assets/vocab/words/uncle.webp",
@@ -1451,7 +1719,15 @@
      "title": "A big change",
      "page": "primary-2/power-up/games/unit-9.html",
      "wordCount": 17,
-     "words": []
+     "words": [
+      {
+       "word": "apartment",
+       "ar": "شقة",
+       "file": "assets/vocab/words/apartment.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     }
    ]
   },
@@ -1635,6 +1911,20 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
+       "word": "pond",
+       "ar": "بركة",
+       "file": "assets/vocab/words/pond.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "frog",
+       "ar": "ضفدع",
+       "file": "assets/vocab/words/frog.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "sad",
        "ar": "حزين",
        "file": "assets/vocab/words/sad.webp",
@@ -1682,6 +1972,13 @@
        "word": "forest",
        "ar": "غابة",
        "file": "assets/vocab/words/forest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hive",
+       "ar": "خلية النحل",
+       "file": "assets/vocab/words/hive.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
