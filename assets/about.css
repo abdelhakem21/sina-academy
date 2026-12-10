@@ -109,6 +109,8 @@ body.ph-ab {
 /* ---------- tablet and up: side by side, bigger badge, wider band ---------- */
 @media (min-width: 620px) {
     .ph-ab-band { padding: 30px 28px 26px; }
+    /* keep the language rows a comfortable reading width instead of stretching across the page */
+    .ph-ab-langs { max-width: 560px; }
     .ph-ab-lead-card { grid-template-columns: 168px 1fr; justify-items: stretch; align-items: center; gap: 20px; padding: 20px; }
     .ph-ab-badge { width: 156px; height: 156px; }
     .ph-ab-facts { margin-top: 14px; }
