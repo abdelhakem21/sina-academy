@@ -1,0 +1,4129 @@
+{
+ "schemaVersion": 1,
+ "course": "oxford-discover",
+ "book": "Oxford Discover",
+ "edition": "2nd edition",
+ "level": 4,
+ "stage": "Primary 4",
+ "targetLanguage": "en",
+ "supportLanguage": "ar",
+ "unitCount": 18,
+ "units": [
+  {
+   "unit": 1,
+   "title": "Bella’s Home",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Where are we in the universe?",
+    "subject": "Science: Astronomy"
+   },
+   "grammar": {
+    "point": "Predictions with Will",
+    "rule": "will + verb = what we think will happen · won't + verb",
+    "explanation": "We use will to say what we think will happen in the future: The spacecraft will land on Mars. We use won't for what will not happen. After will and won't the verb never changes.",
+    "explanationAr": "بنستخدم will للتنبؤ بالمستقبل، و won't للنفي. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "The spacecraft will land on the moon.",
+     "We will see many stars tonight.",
+     "It won't rain tomorrow."
+    ],
+    "commonMistake": {
+     "wrong": "The comet will appears next year.",
+     "right": "The comet will appear next year.",
+     "why": "After will the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "asteroid",
+     "arabic": "كويكب",
+     "definition": "a big rock that moves around the sun",
+     "example": "An asteroid is smaller than a planet."
+    },
+    {
+     "word": "comet",
+     "arabic": "مذنّب",
+     "definition": "a space rock with a long bright tail",
+     "example": "The comet has a long tail of light."
+    },
+    {
+     "word": "galaxy",
+     "arabic": "مجرة",
+     "definition": "a huge group of stars",
+     "example": "Our galaxy has billions of stars."
+    },
+    {
+     "word": "meteorite",
+     "arabic": "نيزك (وصل للأرض)",
+     "definition": "a piece of space rock that lands on Earth",
+     "example": "The meteorite made a hole in the ground."
+    },
+    {
+     "word": "moon",
+     "arabic": "قمر",
+     "definition": "the round object that goes around the Earth",
+     "example": "The moon is bright tonight."
+    },
+    {
+     "word": "observatory",
+     "arabic": "مرصد فلكي",
+     "definition": "a building with a big telescope for watching the sky",
+     "example": "We look at stars from the observatory."
+    },
+    {
+     "word": "solar system",
+     "arabic": "المجموعة الشمسية",
+     "definition": "the sun and all the planets around it",
+     "example": "Earth is part of our solar system."
+    },
+    {
+     "word": "spacecraft",
+     "arabic": "مركبة فضائية",
+     "definition": "a vehicle that travels in space",
+     "example": "The spacecraft flew past the moon."
+    },
+    {
+     "word": "stars",
+     "arabic": "نجوم",
+     "definition": "bright lights in the night sky",
+     "example": "There are many stars in the sky."
+    },
+    {
+     "word": "telescope",
+     "arabic": "تليسكوب",
+     "definition": "a tube with lenses that makes far things look near",
+     "example": "We see the moon through a telescope."
+    },
+    {
+     "word": "universe",
+     "arabic": "الكون",
+     "definition": "everything in space, all the stars and planets",
+     "example": "The universe is enormous."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "disk",
+     "arabic": "قرص"
+    },
+    {
+     "word": "dwelled",
+     "arabic": "عاش / سكن"
+    },
+    {
+     "word": "speck",
+     "arabic": "ذرة / بقعة صغيرة"
+    },
+    {
+     "word": "vast",
+     "arabic": "هائل الاتساع"
+    }
+   ],
+   "readingWords": [
+    "eighty",
+    "freight",
+    "reins",
+    "sleigh",
+    "veil",
+    "weigh"
+   ],
+   "questions": [
+    {
+     "id": "L4U1Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a huge group of stars.",
+     "options": [
+      "galaxy",
+      "comet",
+      "meteorite"
+     ],
+     "answer": 0,
+     "reason": "Galaxies are huge groups of stars."
+    },
+    {
+     "id": "L4U1Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a space rock with a long bright tail.",
+     "options": [
+      "comet",
+      "meteorite",
+      "moon"
+     ],
+     "answer": 0,
+     "reason": "Comets have long tails of light."
+    },
+    {
+     "id": "L4U1Q3",
+     "skill": "vocabulary",
+     "prompt": "A building with a big telescope is an ___.",
+     "options": [
+      "observatory",
+      "spacecraft",
+      "galaxy"
+     ],
+     "answer": 0,
+     "reason": "Observatories are built for watching the sky."
+    },
+    {
+     "id": "L4U1Q4",
+     "skill": "vocabulary",
+     "prompt": "The sun and all the planets around it are the ___.",
+     "options": [
+      "solar system",
+      "universe",
+      "galaxy"
+     ],
+     "answer": 0,
+     "reason": "The solar system is the sun and its planets."
+    },
+    {
+     "id": "L4U1Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a vehicle that travels in space.",
+     "options": [
+      "spacecraft",
+      "telescope",
+      "observatory"
+     ],
+     "answer": 0,
+     "reason": "Spacecraft travel in space."
+    },
+    {
+     "id": "L4U1Q6",
+     "skill": "grammar",
+     "prompt": "The spacecraft ___ land on the moon.",
+     "options": [
+      "will",
+      "wills",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "Will never takes s."
+    },
+    {
+     "id": "L4U1Q7",
+     "skill": "grammar",
+     "prompt": "It ___ rain tomorrow. (saying no)",
+     "options": [
+      "won't",
+      "willn't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "reason": "The negative of will is won't."
+    },
+    {
+     "id": "L4U1Q8",
+     "skill": "grammar",
+     "prompt": "We will ___ many stars tonight.",
+     "options": [
+      "see",
+      "sees",
+      "saw"
+     ],
+     "answer": 0,
+     "reason": "After will the verb has no s."
+    },
+    {
+     "id": "L4U1Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The comet will appear next year.",
+      "The comet will appears next year.",
+      "The comet wills appear next year."
+     ],
+     "answer": 0,
+     "reason": "After will the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "Traveling Together Around the Sun",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Where are we in the universe?",
+    "subject": "Science: Astronomy"
+   },
+   "grammar": {
+    "point": "Future Real Conditional",
+    "rule": "If + present simple, ... will + verb",
+    "explanation": "We use if with the present simple to talk about a possible future. The other part uses will: If we look through a telescope, we will see the moon. Do not use will after if.",
+    "explanationAr": "بعد if بنستخدم المضارع البسيط، والجزء التاني بـ will: If we look, we will see.",
+    "examples": [
+     "If we look through a telescope, we will see the moon.",
+     "If it is clear tonight, we will watch the stars.",
+     "She will study space if she works hard."
+    ],
+    "commonMistake": {
+     "wrong": "If we will look through a telescope, we will see the moon.",
+     "right": "If we look through a telescope, we will see the moon.",
+     "why": "After if we use the present simple, not will."
+    }
+   },
+   "words": [
+    {
+     "word": "astronomer",
+     "arabic": "عالم فلك",
+     "definition": "a scientist who studies stars and planets",
+     "example": "The astronomer studies the planets."
+    },
+    {
+     "word": "core",
+     "arabic": "القلب / اللب",
+     "definition": "the middle part of something",
+     "example": "The core of the Earth is very hot."
+    },
+    {
+     "word": "craters",
+     "arabic": "فوهات / حفر",
+     "definition": "big holes in the ground or on a moon",
+     "example": "There are craters on the moon."
+    },
+    {
+     "word": "diameter",
+     "arabic": "القطر",
+     "definition": "the width of a circle through its middle",
+     "example": "The diameter of the planet is huge."
+    },
+    {
+     "word": "distance",
+     "arabic": "المسافة",
+     "definition": "the space between two places",
+     "example": "The distance to the sun is very big."
+    },
+    {
+     "word": "gravity",
+     "arabic": "الجاذبية",
+     "definition": "the force that pulls things towards the Earth",
+     "example": "Gravity pulls the ball down."
+    },
+    {
+     "word": "matter",
+     "arabic": "المادة",
+     "definition": "anything that takes up space, like rock or water",
+     "example": "Everything around us is matter."
+    },
+    {
+     "word": "orbit (n)",
+     "arabic": "مدار",
+     "definition": "the path something takes around a planet or sun",
+     "example": "The moon travels in an orbit around Earth."
+    },
+    {
+     "word": "space probe",
+     "arabic": "مسبار فضائي",
+     "definition": "a small spacecraft with no people that studies space",
+     "example": "The space probe sent photos of Mars."
+    },
+    {
+     "word": "surface",
+     "arabic": "السطح",
+     "definition": "the outside or top of something",
+     "example": "The surface of Mars is red."
+    },
+    {
+     "word": "unique",
+     "arabic": "فريد",
+     "definition": "the only one of its kind",
+     "example": "Every planet is unique."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bodies",
+     "arabic": "أجسام"
+    },
+    {
+     "word": "explore",
+     "arabic": "يستكشف"
+    },
+    {
+     "word": "inner",
+     "arabic": "داخلي"
+    },
+    {
+     "word": "outer",
+     "arabic": "خارجي"
+    }
+   ],
+   "readingWords": [
+    "abundance",
+    "abundant",
+    "arrogance",
+    "arrogant",
+    "fragrance",
+    "fragrant",
+    "ignorance",
+    "ignorant"
+   ],
+   "questions": [
+    {
+     "id": "L4U2Q1",
+     "skill": "vocabulary",
+     "prompt": "The force that pulls things towards the Earth is ___.",
+     "options": [
+      "gravity",
+      "distance",
+      "matter"
+     ],
+     "answer": 0,
+     "reason": "Gravity pulls things down."
+    },
+    {
+     "id": "L4U2Q2",
+     "skill": "vocabulary",
+     "prompt": "The path something takes around a planet is its ___.",
+     "options": [
+      "orbit",
+      "core",
+      "surface"
+     ],
+     "answer": 0,
+     "reason": "Orbits are paths around planets or suns."
+    },
+    {
+     "id": "L4U2Q3",
+     "skill": "vocabulary",
+     "prompt": "The middle part of something is its ___.",
+     "options": [
+      "core",
+      "surface",
+      "diameter"
+     ],
+     "answer": 0,
+     "reason": "The core is the middle."
+    },
+    {
+     "id": "L4U2Q4",
+     "skill": "vocabulary",
+     "prompt": "A scientist who studies stars and planets is an ___.",
+     "options": [
+      "astronomer",
+      "archaeologist",
+      "astronaut"
+     ],
+     "answer": 0,
+     "reason": "Astronomers study space."
+    },
+    {
+     "id": "L4U2Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a spacecraft with no people that studies space.",
+     "options": [
+      "space probe",
+      "telescope",
+      "spacecraft"
+     ],
+     "answer": 0,
+     "reason": "Space probes have no people on board."
+    },
+    {
+     "id": "L4U2Q6",
+     "skill": "grammar",
+     "prompt": "If we ___ through a telescope, we will see the moon.",
+     "options": [
+      "look",
+      "will look",
+      "looked"
+     ],
+     "answer": 0,
+     "reason": "After if we use the present simple."
+    },
+    {
+     "id": "L4U2Q7",
+     "skill": "grammar",
+     "prompt": "If it is clear tonight, we ___ watch the stars.",
+     "options": [
+      "will",
+      "are",
+      "did"
+     ],
+     "answer": 0,
+     "reason": "The other part of the sentence uses will."
+    },
+    {
+     "id": "L4U2Q8",
+     "skill": "grammar",
+     "prompt": "If she works hard, she ___ study space.",
+     "options": [
+      "will",
+      "is",
+      "was"
+     ],
+     "answer": 0,
+     "reason": "The result part uses will."
+    },
+    {
+     "id": "L4U2Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "If we go outside, we will see the moon.",
+      "If we will go outside, we will see the moon.",
+      "If we go outside, we see will the moon."
+     ],
+     "answer": 0,
+     "reason": "After if we use the present simple."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "Hidden Army: Clay Soldiers of Ancient China",
+   "bigQuestion": {
+    "number": 2,
+    "text": "How do we know what happened long ago?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Verbs Followed by Infinitives",
+    "rule": "want / need / decide / hope / try + to + verb",
+    "explanation": "Some verbs are followed by to and the simple verb: The archaeologist wanted to find the tomb. She decided to dig there. The verb after to never takes s or ed.",
+    "explanationAr": "بعض الأفعال بييجي بعدها to + الفعل: wanted to find، decided to dig.",
+    "examples": [
+     "The archaeologist wanted to find the tomb.",
+     "She decided to dig in the field.",
+     "They hoped to see the treasure."
+    ],
+    "commonMistake": {
+     "wrong": "She decided to digging in the field.",
+     "right": "She decided to dig in the field.",
+     "why": "After to we use the simple verb, not the -ing form."
+    }
+   },
+   "words": [
+    {
+     "word": "archaeologist",
+     "arabic": "عالم آثار",
+     "definition": "a person who studies old things from the past",
+     "example": "The archaeologist found old coins."
+    },
+    {
+     "word": "armor",
+     "arabic": "دروع",
+     "definition": "metal clothes soldiers wore to protect their bodies",
+     "example": "The soldiers wore armor."
+    },
+    {
+     "word": "army",
+     "arabic": "جيش",
+     "definition": "a large group of soldiers",
+     "example": "The emperor had a big army."
+    },
+    {
+     "word": "clay",
+     "arabic": "طين / صلصال",
+     "definition": "soft earth that gets hard when it is baked",
+     "example": "The soldiers are made of clay."
+    },
+    {
+     "word": "emperor",
+     "arabic": "إمبراطور",
+     "definition": "the ruler of an empire",
+     "example": "The emperor built a big tomb."
+    },
+    {
+     "word": "jade",
+     "arabic": "يشب (حجر أخضر)",
+     "definition": "a hard green stone used for jewellery",
+     "example": "The treasure has jade in it."
+    },
+    {
+     "word": "peasant",
+     "arabic": "فلاح",
+     "definition": "a poor person who works on the land",
+     "example": "The peasant worked in the fields."
+    },
+    {
+     "word": "soldiers",
+     "arabic": "جنود",
+     "definition": "people in an army",
+     "example": "The clay soldiers stand in rows."
+    },
+    {
+     "word": "tomb",
+     "arabic": "مقبرة / ضريح",
+     "definition": "a place where a dead person is buried",
+     "example": "The tomb was under the ground."
+    },
+    {
+     "word": "treasure",
+     "arabic": "كنز",
+     "definition": "valuable things like gold and jewels",
+     "example": "They found treasure in the tomb."
+    },
+    {
+     "word": "uniform",
+     "arabic": "زي رسمي",
+     "definition": "special clothes worn by a group",
+     "example": "Every soldier wears a uniform."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "battle",
+     "arabic": "معركة"
+    },
+    {
+     "word": "coffin",
+     "arabic": "تابوت"
+    },
+    {
+     "word": "generals",
+     "arabic": "قادة الجيش"
+    },
+    {
+     "word": "varnish (n)",
+     "arabic": "طلاء لامع"
+    }
+   ],
+   "readingWords": [
+    "cartoonist",
+    "cyclist",
+    "dentist",
+    "florist",
+    "pianist",
+    "tourist"
+   ],
+   "questions": [
+    {
+     "id": "L4U3Q1",
+     "skill": "vocabulary",
+     "prompt": "A person who studies old things from the past is an ___.",
+     "options": [
+      "archaeologist",
+      "astronomer",
+      "emperor"
+     ],
+     "answer": 0,
+     "reason": "Archaeologists study the past."
+    },
+    {
+     "id": "L4U3Q2",
+     "skill": "vocabulary",
+     "prompt": "Soft earth that gets hard when baked is ___.",
+     "options": [
+      "clay",
+      "jade",
+      "armor"
+     ],
+     "answer": 0,
+     "reason": "Clay is used for pots and figures."
+    },
+    {
+     "id": "L4U3Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a place where a dead person is buried.",
+     "options": [
+      "tomb",
+      "temple",
+      "tower"
+     ],
+     "answer": 0,
+     "reason": "Tombs are burial places."
+    },
+    {
+     "id": "L4U3Q4",
+     "skill": "vocabulary",
+     "prompt": "Metal clothes soldiers wore for protection are ___.",
+     "options": [
+      "armor",
+      "uniform",
+      "treasure"
+     ],
+     "answer": 0,
+     "reason": "Armor protects the body."
+    },
+    {
+     "id": "L4U3Q5",
+     "skill": "vocabulary",
+     "prompt": "Valuable things like gold and jewels are ___.",
+     "options": [
+      "treasure",
+      "clay",
+      "jade"
+     ],
+     "answer": 0,
+     "reason": "Treasure is valuable."
+    },
+    {
+     "id": "L4U3Q6",
+     "skill": "grammar",
+     "prompt": "The archaeologist wanted ___ the tomb.",
+     "options": [
+      "to find",
+      "finding",
+      "find"
+     ],
+     "answer": 0,
+     "reason": "Want is followed by to + verb."
+    },
+    {
+     "id": "L4U3Q7",
+     "skill": "grammar",
+     "prompt": "She decided ___ in the field.",
+     "options": [
+      "to dig",
+      "digging",
+      "dig"
+     ],
+     "answer": 0,
+     "reason": "Decide is followed by to + verb."
+    },
+    {
+     "id": "L4U3Q8",
+     "skill": "grammar",
+     "prompt": "They hoped ___ the treasure.",
+     "options": [
+      "to see",
+      "seeing",
+      "saw"
+     ],
+     "answer": 0,
+     "reason": "Hope is followed by to + verb."
+    },
+    {
+     "id": "L4U3Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They tried to open the tomb.",
+      "They tried to opening the tomb.",
+      "They tried opening to the tomb."
+     ],
+     "answer": 0,
+     "reason": "After to we use the simple verb."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Stumbling upon the Past",
+   "bigQuestion": {
+    "number": 2,
+    "text": "How do we know what happened long ago?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Verbs Followed by Gerunds",
+    "rule": "enjoy / finish / like / stop / keep + verb + ing",
+    "explanation": "Some verbs are followed by the -ing form: She enjoys digging for fossils. He finished cleaning the bones. Do not use to after these verbs.",
+    "explanationAr": "بعض الأفعال بييجي بعدها الفعل + ing: enjoys digging، finished cleaning.",
+    "examples": [
+     "She enjoys digging for fossils.",
+     "He finished cleaning the bones.",
+     "They keep looking for dinosaurs."
+    ],
+    "commonMistake": {
+     "wrong": "She enjoys to dig for fossils.",
+     "right": "She enjoys digging for fossils.",
+     "why": "Enjoy is followed by the -ing form."
+    }
+   },
+   "words": [
+    {
+     "word": "ash",
+     "arabic": "رماد",
+     "definition": "the grey dust left after something burns",
+     "example": "There was ash from the volcano."
+    },
+    {
+     "word": "dinosaur",
+     "arabic": "ديناصور",
+     "definition": "a very big animal that lived long ago",
+     "example": "The dinosaur lived millions of years ago."
+    },
+    {
+     "word": "discover",
+     "arabic": "يكتشف",
+     "definition": "to find something for the first time",
+     "example": "She discovered a new fossil."
+    },
+    {
+     "word": "examine",
+     "arabic": "يفحص",
+     "definition": "to look at something carefully",
+     "example": "The scientist examines the skull."
+    },
+    {
+     "word": "excavate",
+     "arabic": "ينقّب / يحفر",
+     "definition": "to dig carefully to find old things",
+     "example": "They excavate the site slowly."
+    },
+    {
+     "word": "layers",
+     "arabic": "طبقات",
+     "definition": "flat levels one on top of another",
+     "example": "The rock has many layers."
+    },
+    {
+     "word": "paleontologist",
+     "arabic": "عالم حفريات",
+     "definition": "a scientist who studies fossils and dinosaurs",
+     "example": "The paleontologist found a dinosaur bone."
+    },
+    {
+     "word": "pastime",
+     "arabic": "تسلية / هواية",
+     "definition": "something you do for fun",
+     "example": "Looking for fossils is his pastime."
+    },
+    {
+     "word": "ravine",
+     "arabic": "وادي ضيق عميق",
+     "definition": "a deep narrow valley",
+     "example": "The bones were in a ravine."
+    },
+    {
+     "word": "sedimentary rock",
+     "arabic": "صخر رسوبي",
+     "definition": "rock made of layers of sand and mud",
+     "example": "Fossils are often found in sedimentary rock."
+    },
+    {
+     "word": "skull",
+     "arabic": "جمجمة",
+     "definition": "the bones of the head",
+     "example": "They found the skull of a dinosaur."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "determine",
+     "arabic": "يحدد"
+    },
+    {
+     "word": "dream",
+     "arabic": "يحلم / حلم"
+    },
+    {
+     "word": "favorite",
+     "arabic": "مفضل"
+    },
+    {
+     "word": "tripped",
+     "arabic": "تعثر"
+    }
+   ],
+   "readingWords": [
+    "brief",
+    "grief",
+    "niece",
+    "piece",
+    "relief",
+    "thief"
+   ],
+   "questions": [
+    {
+     "id": "L4U4Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a very big animal that lived long ago.",
+     "options": [
+      "dinosaur",
+      "meteorite",
+      "leopard"
+     ],
+     "answer": 0,
+     "reason": "Dinosaurs lived millions of years ago."
+    },
+    {
+     "id": "L4U4Q2",
+     "skill": "vocabulary",
+     "prompt": "A scientist who studies fossils is a ___.",
+     "options": [
+      "paleontologist",
+      "archaeologist",
+      "astronomer"
+     ],
+     "answer": 0,
+     "reason": "Paleontologists study fossils."
+    },
+    {
+     "id": "L4U4Q3",
+     "skill": "vocabulary",
+     "prompt": "The bones of the head make the ___.",
+     "options": [
+      "skull",
+      "armor",
+      "core"
+     ],
+     "answer": 0,
+     "reason": "The skull is the head bones."
+    },
+    {
+     "id": "L4U4Q4",
+     "skill": "vocabulary",
+     "prompt": "Flat levels one on top of another are ___.",
+     "options": [
+      "layers",
+      "craters",
+      "ravines"
+     ],
+     "answer": 0,
+     "reason": "Rock forms in layers."
+    },
+    {
+     "id": "L4U4Q5",
+     "skill": "vocabulary",
+     "prompt": "To dig carefully to find old things is to ___.",
+     "options": [
+      "excavate",
+      "examine",
+      "discover"
+     ],
+     "answer": 0,
+     "reason": "Excavating is careful digging."
+    },
+    {
+     "id": "L4U4Q6",
+     "skill": "grammar",
+     "prompt": "She enjoys ___ for fossils.",
+     "options": [
+      "digging",
+      "to dig",
+      "dig"
+     ],
+     "answer": 0,
+     "reason": "Enjoy is followed by the -ing form."
+    },
+    {
+     "id": "L4U4Q7",
+     "skill": "grammar",
+     "prompt": "He finished ___ the bones.",
+     "options": [
+      "cleaning",
+      "to clean",
+      "clean"
+     ],
+     "answer": 0,
+     "reason": "Finish is followed by the -ing form."
+    },
+    {
+     "id": "L4U4Q8",
+     "skill": "grammar",
+     "prompt": "They keep ___ for dinosaurs.",
+     "options": [
+      "looking",
+      "to look",
+      "look"
+     ],
+     "answer": 0,
+     "reason": "Keep is followed by the -ing form."
+    },
+    {
+     "id": "L4U4Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He likes examining rocks.",
+      "He likes to examining rocks.",
+      "He likes examine rocks."
+     ],
+     "answer": 0,
+     "reason": "Like is followed by the -ing form."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "The Breakfast Quest",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Where does our food come from?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Present Continuous for Future Plans",
+    "rule": "am / is / are + verb + ing for plans we have already made",
+    "explanation": "We can use the present continuous to talk about the future when the plan is already made: We are buying ingredients tomorrow. It is like going to.",
+    "explanationAr": "بنستخدم المضارع المستمر للخطط المستقبلية الجاهزة: We are buying ingredients tomorrow.",
+    "examples": [
+     "We are buying ingredients tomorrow.",
+     "She is visiting the plantation next week.",
+     "They are making butter this afternoon."
+    ],
+    "commonMistake": {
+     "wrong": "We buying ingredients tomorrow.",
+     "right": "We are buying ingredients tomorrow.",
+     "why": "The present continuous needs am, is or are."
+    }
+   },
+   "words": [
+    {
+     "word": "bark",
+     "arabic": "لحاء الشجر",
+     "definition": "the outer covering of a tree",
+     "example": "Cinnamon comes from tree bark."
+    },
+    {
+     "word": "butter",
+     "arabic": "زبدة",
+     "definition": "a soft yellow food made from cream",
+     "example": "We put butter on the bread."
+    },
+    {
+     "word": "cinnamon",
+     "arabic": "قرفة",
+     "definition": "a sweet brown spice from tree bark",
+     "example": "Cinnamon makes the cake taste good."
+    },
+    {
+     "word": "ingredients",
+     "arabic": "مكونات",
+     "definition": "the foods you mix to make something",
+     "example": "Flour and sugar are ingredients."
+    },
+    {
+     "word": "leopard",
+     "arabic": "فهد",
+     "definition": "a big wild cat with spots",
+     "example": "The leopard climbs the tree."
+    },
+    {
+     "word": "plantation",
+     "arabic": "مزرعة كبيرة",
+     "definition": "a big farm where one crop grows",
+     "example": "They grow sugar cane on the plantation."
+    },
+    {
+     "word": "steamship",
+     "arabic": "سفينة بخارية",
+     "definition": "an old ship that moved with steam power",
+     "example": "The steamship carried sugar."
+    },
+    {
+     "word": "sugar cane",
+     "arabic": "قصب السكر",
+     "definition": "a tall plant that sugar is made from",
+     "example": "Sugar cane grows in hot places."
+    },
+    {
+     "word": "spoil",
+     "arabic": "يفسد",
+     "definition": "to go bad and not be good to eat",
+     "example": "The milk will spoil in the sun."
+    },
+    {
+     "word": "vanilla",
+     "arabic": "فانيليا",
+     "definition": "a sweet flavour from a tropical plant",
+     "example": "Vanilla makes ice cream taste good."
+    },
+    {
+     "word": "wheat",
+     "arabic": "قمح",
+     "definition": "a plant whose seeds make flour",
+     "example": "Bread is made from wheat."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "coax",
+     "arabic": "يقنع بلطف"
+    },
+    {
+     "word": "gather",
+     "arabic": "يجمع"
+    },
+    {
+     "word": "introduce",
+     "arabic": "يقدم / يعرّف"
+    },
+    {
+     "word": "peel (v)",
+     "arabic": "يقشر"
+    }
+   ],
+   "readingWords": [
+    "drop back",
+    "drop by",
+    "drop off",
+    "drop out"
+   ],
+   "questions": [
+    {
+     "id": "L4U5Q1",
+     "skill": "vocabulary",
+     "prompt": "The outer covering of a tree is its ___.",
+     "options": [
+      "bark",
+      "stem",
+      "core"
+     ],
+     "answer": 0,
+     "reason": "Bark covers the tree."
+    },
+    {
+     "id": "L4U5Q2",
+     "skill": "vocabulary",
+     "prompt": "A sweet brown spice made from tree bark is ___.",
+     "options": [
+      "cinnamon",
+      "vanilla",
+      "butter"
+     ],
+     "answer": 0,
+     "reason": "Cinnamon comes from bark."
+    },
+    {
+     "id": "L4U5Q3",
+     "skill": "vocabulary",
+     "prompt": "The foods you mix to make something are the ___.",
+     "options": [
+      "ingredients",
+      "layers",
+      "supplies"
+     ],
+     "answer": 0,
+     "reason": "Ingredients are mixed together."
+    },
+    {
+     "id": "L4U5Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a big farm where one crop grows.",
+     "options": [
+      "plantation",
+      "ravine",
+      "observatory"
+     ],
+     "answer": 0,
+     "reason": "Plantations grow one crop."
+    },
+    {
+     "id": "L4U5Q5",
+     "skill": "vocabulary",
+     "prompt": "Food that goes bad will ___.",
+     "options": [
+      "spoil",
+      "freeze",
+      "melt"
+     ],
+     "answer": 0,
+     "reason": "Spoil means go bad."
+    },
+    {
+     "id": "L4U5Q6",
+     "skill": "grammar",
+     "prompt": "We ___ buying ingredients tomorrow.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With we we use are."
+    },
+    {
+     "id": "L4U5Q7",
+     "skill": "grammar",
+     "prompt": "She ___ visiting the plantation next week.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With she we use is."
+    },
+    {
+     "id": "L4U5Q8",
+     "skill": "grammar",
+     "prompt": "They are ___ butter this afternoon.",
+     "options": [
+      "making",
+      "make",
+      "made"
+     ],
+     "answer": 0,
+     "reason": "The present continuous uses the -ing form."
+    },
+    {
+     "id": "L4U5Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I am buying sugar cane tomorrow.",
+      "I buying sugar cane tomorrow.",
+      "I am buy sugar cane tomorrow."
+     ],
+     "answer": 0,
+     "reason": "We need am and the -ing form."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "From the World to Your Table",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Where does our food come from?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Polite Offers",
+    "rule": "Would you like ...? · Can I get you ...? · Yes, please. / No, thank you.",
+    "explanation": "We use Would you like ...? to offer something politely. The answer is Yes, please. or No, thank you. Can I get you ...? is another polite offer.",
+    "explanationAr": "Would you like ...? عرض مؤدب، والرد Yes, please / No, thank you.",
+    "examples": [
+     "Would you like some bread? Yes, please.",
+     "Would you like a drink? No, thank you.",
+     "Can I get you some fruit?"
+    ],
+    "commonMistake": {
+     "wrong": "Would you like some bread? Yes, I like.",
+     "right": "Would you like some bread? Yes, please.",
+     "why": "The polite answer is Yes, please, not Yes, I like."
+    }
+   },
+   "words": [
+    {
+     "word": "agriculture",
+     "arabic": "الزراعة",
+     "definition": "farming, growing food and raising animals",
+     "example": "Agriculture gives us most of our food."
+    },
+    {
+     "word": "century",
+     "arabic": "قرن (100 سنة)",
+     "definition": "one hundred years",
+     "example": "Farming changed a lot in the last century."
+    },
+    {
+     "word": "chemicals",
+     "arabic": "مواد كيميائية",
+     "definition": "substances used to help plants or make things",
+     "example": "Some farms use chemicals on their crops."
+    },
+    {
+     "word": "convenient",
+     "arabic": "مريح / عملي",
+     "definition": "easy and useful for you",
+     "example": "Frozen food is convenient."
+    },
+    {
+     "word": "corporate farm",
+     "arabic": "مزرعة شركات كبيرة",
+     "definition": "a very big farm owned by a company",
+     "example": "A corporate farm sells food to many countries."
+    },
+    {
+     "word": "decrease",
+     "arabic": "ينقص / يقل",
+     "definition": "to become less",
+     "example": "The number of small farms will decrease."
+    },
+    {
+     "word": "export (v)",
+     "arabic": "يصدّر",
+     "definition": "to send goods to another country to sell",
+     "example": "Egypt exports fruit and vegetables."
+    },
+    {
+     "word": "farmer’s market",
+     "arabic": "سوق المزارعين",
+     "definition": "a market where farmers sell their own food",
+     "example": "We buy fresh food at the farmer’s market."
+    },
+    {
+     "word": "local",
+     "arabic": "محلي",
+     "definition": "from the area near you",
+     "example": "Local food does not travel far."
+    },
+    {
+     "word": "package",
+     "arabic": "عبوة / يعلّب",
+     "definition": "a box or bag that holds food",
+     "example": "The package says where the food comes from."
+    },
+    {
+     "word": "process",
+     "arabic": "يعالج / يصنّع",
+     "definition": "to change food or materials into something new",
+     "example": "They process the milk into cheese."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "food labels",
+     "arabic": "ملصقات الطعام"
+    },
+    {
+     "word": "grocery stores",
+     "arabic": "محلات بقالة"
+    },
+    {
+     "word": "organic food",
+     "arabic": "طعام عضوي"
+    },
+    {
+     "word": "whole food",
+     "arabic": "طعام طبيعي كامل"
+    }
+   ],
+   "readingWords": [
+    "conversation",
+    "dictionary",
+    "environment",
+    "geography",
+    "introduction",
+    "photographer"
+   ],
+   "questions": [
+    {
+     "id": "L4U6Q1",
+     "skill": "vocabulary",
+     "prompt": "Farming is called ___.",
+     "options": [
+      "agriculture",
+      "architecture",
+      "industry"
+     ],
+     "answer": 0,
+     "reason": "Agriculture means farming."
+    },
+    {
+     "id": "L4U6Q2",
+     "skill": "vocabulary",
+     "prompt": "One hundred years is a ___.",
+     "options": [
+      "century",
+      "month",
+      "decade"
+     ],
+     "answer": 0,
+     "reason": "A century is 100 years."
+    },
+    {
+     "id": "L4U6Q3",
+     "skill": "vocabulary",
+     "prompt": "To send goods to another country to sell is to ___.",
+     "options": [
+      "export",
+      "import",
+      "process"
+     ],
+     "answer": 0,
+     "reason": "Exports go out to other countries."
+    },
+    {
+     "id": "L4U6Q4",
+     "skill": "vocabulary",
+     "prompt": "Food from the area near you is ___.",
+     "options": [
+      "local",
+      "corporate",
+      "convenient"
+     ],
+     "answer": 0,
+     "reason": "Local food comes from nearby."
+    },
+    {
+     "id": "L4U6Q5",
+     "skill": "vocabulary",
+     "prompt": "To change milk into cheese is to ___ it.",
+     "options": [
+      "process",
+      "decrease",
+      "export"
+     ],
+     "answer": 0,
+     "reason": "Processing changes food into something new."
+    },
+    {
+     "id": "L4U6Q6",
+     "skill": "grammar",
+     "prompt": "___ you like some bread?",
+     "options": [
+      "Would",
+      "Do",
+      "Are"
+     ],
+     "answer": 0,
+     "reason": "Polite offers start with Would you like."
+    },
+    {
+     "id": "L4U6Q7",
+     "skill": "grammar",
+     "prompt": "Would you like a drink? Yes, ___.",
+     "options": [
+      "please",
+      "I like",
+      "thank you"
+     ],
+     "answer": 0,
+     "reason": "The polite yes is Yes, please."
+    },
+    {
+     "id": "L4U6Q8",
+     "skill": "grammar",
+     "prompt": "Would you like some fruit? No, ___.",
+     "options": [
+      "thank you",
+      "please",
+      "I don't"
+     ],
+     "answer": 0,
+     "reason": "The polite no is No, thank you."
+    },
+    {
+     "id": "L4U6Q9",
+     "skill": "grammar",
+     "prompt": "Which answer is polite?",
+     "options": [
+      "No, thank you.",
+      "No, I don't want.",
+      "No, not."
+     ],
+     "answer": 0,
+     "reason": "No, thank you is the polite refusal."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Art Through New Eyes",
+   "bigQuestion": {
+    "number": 4,
+    "text": "Why do we make art?",
+    "subject": "Art"
+   },
+   "grammar": {
+    "point": "Indefinite Pronouns",
+    "rule": "someone / anyone / no one · something / anything / nothing · somewhere / anywhere / nowhere",
+    "explanation": "Indefinite pronouns talk about people, things and places we do not name. Someone means a person, anyone in questions and negatives, no one means nobody. Something, anything and nothing work the same way for things.",
+    "explanationAr": "someone شخص، anything أي حاجة (في السؤال والنفي)، nothing ولا حاجة. وبتستخدم زي same way للأشياء والأماكن.",
+    "examples": [
+     "Someone is painting the wall.",
+     "Is there anything in the box?",
+     "There is nothing on the canvas."
+    ],
+    "commonMistake": {
+     "wrong": "There isn't nothing on the canvas.",
+     "right": "There is nothing on the canvas.",
+     "why": "Use nothing, not not ... nothing."
+    }
+   },
+   "words": [
+    {
+     "word": "canvas",
+     "arabic": "قماش الرسم / كانفاس",
+     "definition": "the strong cloth a painter paints on",
+     "example": "The painter works on a big canvas."
+    },
+    {
+     "word": "carpenter",
+     "arabic": "نجار",
+     "definition": "a person who makes things from wood",
+     "example": "The carpenter made a wooden frame."
+    },
+    {
+     "word": "paintbrushes",
+     "arabic": "فرش رسم",
+     "definition": "brushes used to put paint on",
+     "example": "She has paintbrushes of every size."
+    },
+    {
+     "word": "pastels",
+     "arabic": "ألوان باستيل",
+     "definition": "soft coloured sticks used for drawing",
+     "example": "He draws the sky with pastels."
+    },
+    {
+     "word": "prodigy",
+     "arabic": "طفل موهوب",
+     "definition": "a child with great skill for their age",
+     "example": "She was a prodigy at painting."
+    },
+    {
+     "word": "sculptor",
+     "arabic": "نحات",
+     "definition": "a person who makes sculptures",
+     "example": "The sculptor works with stone."
+    },
+    {
+     "word": "shapes",
+     "arabic": "أشكال",
+     "definition": "the forms of things, like circles and squares",
+     "example": "He paints shapes and lines."
+    },
+    {
+     "word": "sketch",
+     "arabic": "رسم تخطيطي سريع",
+     "definition": "a quick simple drawing",
+     "example": "She makes a sketch before she paints."
+    },
+    {
+     "word": "street painter",
+     "arabic": "رسام شارع",
+     "definition": "an artist who paints in the street",
+     "example": "The street painter drew my picture."
+    },
+    {
+     "word": "string",
+     "arabic": "خيط / خيط سميك",
+     "definition": "a thin cord used to tie things",
+     "example": "The frame hangs from a string."
+    },
+    {
+     "word": "three-dimensional",
+     "arabic": "مجسم ثلاثي الأبعاد",
+     "definition": "having height, width and depth",
+     "example": "The sculpture is three-dimensional."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "combines",
+     "arabic": "يدمج"
+    },
+    {
+     "word": "complex",
+     "arabic": "معقد"
+    },
+    {
+     "word": "fascination",
+     "arabic": "افتتان / انبهار"
+    },
+    {
+     "word": "washable",
+     "arabic": "قابل للغسل"
+    }
+   ],
+   "readingWords": [
+    "disability",
+    "dishonest",
+    "disorganized",
+    "disprove",
+    "dissatisfied",
+    "distrust"
+   ],
+   "questions": [
+    {
+     "id": "L4U7Q1",
+     "skill": "vocabulary",
+     "prompt": "The strong cloth a painter paints on is ___.",
+     "options": [
+      "canvas",
+      "clay",
+      "string"
+     ],
+     "answer": 0,
+     "reason": "Painters work on canvas."
+    },
+    {
+     "id": "L4U7Q2",
+     "skill": "vocabulary",
+     "prompt": "A person who makes things from wood is a ___.",
+     "options": [
+      "carpenter",
+      "sculptor",
+      "painter"
+     ],
+     "answer": 0,
+     "reason": "Carpenters work with wood."
+    },
+    {
+     "id": "L4U7Q3",
+     "skill": "vocabulary",
+     "prompt": "A quick simple drawing is a ___.",
+     "options": [
+      "sketch",
+      "sculpture",
+      "canvas"
+     ],
+     "answer": 0,
+     "reason": "Sketches are quick drawings."
+    },
+    {
+     "id": "L4U7Q4",
+     "skill": "vocabulary",
+     "prompt": "A child with great skill for their age is a ___.",
+     "options": [
+      "prodigy",
+      "peasant",
+      "publisher"
+     ],
+     "answer": 0,
+     "reason": "A prodigy is a very skilled child."
+    },
+    {
+     "id": "L4U7Q5",
+     "skill": "vocabulary",
+     "prompt": "A picture with height, width and depth is ___.",
+     "options": [
+      "three-dimensional",
+      "pale",
+      "brilliant"
+     ],
+     "answer": 0,
+     "reason": "Three-dimensional means it has depth."
+    },
+    {
+     "id": "L4U7Q6",
+     "skill": "grammar",
+     "prompt": "___ is painting the wall. (a person)",
+     "options": [
+      "Someone",
+      "Something",
+      "Anywhere"
+     ],
+     "answer": 0,
+     "reason": "Someone is for people."
+    },
+    {
+     "id": "L4U7Q7",
+     "skill": "grammar",
+     "prompt": "Is there ___ in the box?",
+     "options": [
+      "anything",
+      "something",
+      "nothing"
+     ],
+     "answer": 0,
+     "reason": "Questions use anything."
+    },
+    {
+     "id": "L4U7Q8",
+     "skill": "grammar",
+     "prompt": "There is ___ on the canvas. It is empty.",
+     "options": [
+      "nothing",
+      "anything",
+      "something"
+     ],
+     "answer": 0,
+     "reason": "Nothing means not a thing."
+    },
+    {
+     "id": "L4U7Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Nobody is in the gallery.",
+      "Nobody isn't in the gallery.",
+      "Anybody is not in the gallery."
+     ],
+     "answer": 0,
+     "reason": "Nobody already makes the sentence negative."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "Sketches in a Gallery",
+   "bigQuestion": {
+    "number": 4,
+    "text": "Why do we make art?",
+    "subject": "Art"
+   },
+   "grammar": {
+    "point": "Offers with Shall and Will",
+    "rule": "Shall I ...? · Shall we ...? · I'll ... = offers and suggestions",
+    "explanation": "We use Shall I ...? and Shall we ...? to offer help or suggest something: Shall I open the window? I'll carry that for you is a polite offer too.",
+    "explanationAr": "Shall I / Shall we للعرض أو الاقتراح، و I'll = هعمل كذا كعرض مساعدة.",
+    "examples": [
+     "Shall I open the window?",
+     "Shall we visit the exhibition?",
+     "I'll carry the frame for you."
+    ],
+    "commonMistake": {
+     "wrong": "Shall I to open the window?",
+     "right": "Shall I open the window?",
+     "why": "After shall we use the simple verb."
+    }
+   },
+   "words": [
+    {
+     "word": "brilliant",
+     "arabic": "بديع / لامع",
+     "definition": "very bright or very good",
+     "example": "The colours in the painting are brilliant."
+    },
+    {
+     "word": "contrast",
+     "arabic": "تباين",
+     "definition": "a strong difference between two things",
+     "example": "There is a contrast between light and dark."
+    },
+    {
+     "word": "exhibition",
+     "arabic": "معرض",
+     "definition": "a public show of art or objects",
+     "example": "We visited an art exhibition."
+    },
+    {
+     "word": "frame",
+     "arabic": "إطار",
+     "definition": "the border that holds a picture",
+     "example": "The painting is in a gold frame."
+    },
+    {
+     "word": "landscape",
+     "arabic": "منظر طبيعي",
+     "definition": "a picture of the countryside",
+     "example": "He paints a landscape with hills."
+    },
+    {
+     "word": "pale",
+     "arabic": "فاتح / باهت",
+     "definition": "light in colour, not strong",
+     "example": "She uses pale blue for the sky."
+    },
+    {
+     "word": "perspective",
+     "arabic": "منظور / إظهار العمق",
+     "definition": "a way of drawing that makes things look near or far",
+     "example": "Perspective makes the road look long."
+    },
+    {
+     "word": "shading",
+     "arabic": "تظليل",
+     "definition": "darker marks that show light and shadow",
+     "example": "The shading makes the ball look round."
+    },
+    {
+     "word": "space",
+     "arabic": "مساحة / فراغ",
+     "definition": "an empty area",
+     "example": "Leave some space between the shapes."
+    },
+    {
+     "word": "stained",
+     "arabic": "ملطخ / مصبوغ",
+     "definition": "marked with colour that has gone into the surface",
+     "example": "The glass is stained blue and red."
+    },
+    {
+     "word": "texture",
+     "arabic": "ملمس",
+     "definition": "how a surface feels, rough or smooth",
+     "example": "The paint gives the wall texture."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "famous",
+     "arabic": "مشهور"
+    },
+    {
+     "word": "ignore",
+     "arabic": "يتجاهل"
+    },
+    {
+     "word": "speechless",
+     "arabic": "عاجز عن الكلام"
+    },
+    {
+     "word": "worries",
+     "arabic": "مخاوف / هموم"
+    }
+   ],
+   "readingWords": [
+    "beautiful",
+    "drab",
+    "dreary",
+    "gifted",
+    "pretty",
+    "talented"
+   ],
+   "questions": [
+    {
+     "id": "L4U8Q1",
+     "skill": "vocabulary",
+     "prompt": "A public show of art is an ___.",
+     "options": [
+      "exhibition",
+      "observatory",
+      "frame"
+     ],
+     "answer": 0,
+     "reason": "Exhibitions show art to the public."
+    },
+    {
+     "id": "L4U8Q2",
+     "skill": "vocabulary",
+     "prompt": "The border that holds a picture is the ___.",
+     "options": [
+      "frame",
+      "canvas",
+      "sketch"
+     ],
+     "answer": 0,
+     "reason": "Frames hold pictures."
+    },
+    {
+     "id": "L4U8Q3",
+     "skill": "vocabulary",
+     "prompt": "A picture of the countryside is a ___.",
+     "options": [
+      "landscape",
+      "sketch",
+      "sculpture"
+     ],
+     "answer": 0,
+     "reason": "Landscapes show the countryside."
+    },
+    {
+     "id": "L4U8Q4",
+     "skill": "vocabulary",
+     "prompt": "Darker marks that show light and shadow are ___.",
+     "options": [
+      "shading",
+      "texture",
+      "contrast"
+     ],
+     "answer": 0,
+     "reason": "Shading shows light and shadow."
+    },
+    {
+     "id": "L4U8Q5",
+     "skill": "vocabulary",
+     "prompt": "How a surface feels, rough or smooth, is its ___.",
+     "options": [
+      "texture",
+      "space",
+      "frame"
+     ],
+     "answer": 0,
+     "reason": "Texture is how it feels."
+    },
+    {
+     "id": "L4U8Q6",
+     "skill": "grammar",
+     "prompt": "___ I open the window?",
+     "options": [
+      "Shall",
+      "Do",
+      "Am"
+     ],
+     "answer": 0,
+     "reason": "Offers can start with Shall I."
+    },
+    {
+     "id": "L4U8Q7",
+     "skill": "grammar",
+     "prompt": "___ we visit the exhibition?",
+     "options": [
+      "Shall",
+      "Are",
+      "Do"
+     ],
+     "answer": 0,
+     "reason": "Suggestions with we start with Shall."
+    },
+    {
+     "id": "L4U8Q8",
+     "skill": "grammar",
+     "prompt": "I ___ carry the frame for you.",
+     "options": [
+      "'ll",
+      "am",
+      "do"
+     ],
+     "answer": 0,
+     "reason": "I'll makes a polite offer."
+    },
+    {
+     "id": "L4U8Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Shall I bring the paintbrushes?",
+      "Shall I to bring the paintbrushes?",
+      "Shall I bringing the paintbrushes?"
+     ],
+     "answer": 0,
+     "reason": "After shall we use the simple verb."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "Jakarta: A Big-City Snapshot",
+   "bigQuestion": {
+    "number": 5,
+    "text": "What is a city?",
+    "subject": "Social Studies: Society"
+   },
+   "grammar": {
+    "point": "Negative Indefinite Pronouns",
+    "rule": "no one / nobody · nothing · nowhere",
+    "explanation": "Negative indefinite pronouns already say no. Use them with a positive verb: No one was at the market. There is nothing in the box. We do not add not.",
+    "explanationAr": "no one / nothing / nowhere كفيلة بالنفي، فمابنحطش not معاها.",
+    "examples": [
+     "No one was at the market.",
+     "There is nothing in the box.",
+     "The vendor had nowhere to sit."
+    ],
+    "commonMistake": {
+     "wrong": "There wasn't nothing in the box.",
+     "right": "There was nothing in the box.",
+     "why": "Nothing already means not a thing, so we do not add not."
+    }
+   },
+   "words": [
+    {
+     "word": "antiques",
+     "arabic": "تحف / أشياء قديمة",
+     "definition": "old and valuable objects",
+     "example": "The shop sells antiques from long ago."
+    },
+    {
+     "word": "architecture",
+     "arabic": "العمارة / الطراز المعماري",
+     "definition": "the style of buildings",
+     "example": "The architecture of the old city is beautiful."
+    },
+    {
+     "word": "batik",
+     "arabic": "باتيك (قماش مصبوغ)",
+     "definition": "cloth with patterns made with wax and dye",
+     "example": "She bought a batik scarf."
+    },
+    {
+     "word": "canal",
+     "arabic": "ترعة / قناة مائية",
+     "definition": "a long channel of water made by people",
+     "example": "Boats travel along the canal."
+    },
+    {
+     "word": "exotic fruits",
+     "arabic": "فواكه غريبة / استوائية",
+     "definition": "unusual fruits from far places",
+     "example": "The market sells exotic fruits."
+    },
+    {
+     "word": "port",
+     "arabic": "ميناء",
+     "definition": "a place where ships stop to load and unload",
+     "example": "The port is full of big ships."
+    },
+    {
+     "word": "rickshaw",
+     "arabic": "توك توك / عربة بثلاث عجلات",
+     "definition": "a small vehicle pulled or driven for passengers",
+     "example": "We went round the city by rickshaw."
+    },
+    {
+     "word": "shrimp",
+     "arabic": "جمبري",
+     "definition": "a small sea animal with a shell that we eat",
+     "example": "The market has fresh shrimp."
+    },
+    {
+     "word": "souvenirs",
+     "arabic": "تذكارات",
+     "definition": "things you buy to remember a place",
+     "example": "She bought souvenirs for her family."
+    },
+    {
+     "word": "street vendor",
+     "arabic": "بائع متجول",
+     "definition": "a person who sells things in the street",
+     "example": "The street vendor sells fruit."
+    },
+    {
+     "word": "tuna",
+     "arabic": "تونة",
+     "definition": "a large sea fish that people eat",
+     "example": "The port sells fresh tuna."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "banned",
+     "arabic": "محظور"
+    },
+    {
+     "word": "congested",
+     "arabic": "مزدحم جدا"
+    },
+    {
+     "word": "countless",
+     "arabic": "لا يُعد"
+    },
+    {
+     "word": "haggle",
+     "arabic": "يفاصل في السعر"
+    }
+   ],
+   "readingWords": [
+    "castle",
+    "ceiling",
+    "cement",
+    "cinema",
+    "commerce",
+    "corner"
+   ],
+   "questions": [
+    {
+     "id": "L4U9Q1",
+     "skill": "vocabulary",
+     "prompt": "A place where ships stop is a ___.",
+     "options": [
+      "port",
+      "canal",
+      "suburb"
+     ],
+     "answer": 0,
+     "reason": "Ships stop at ports."
+    },
+    {
+     "id": "L4U9Q2",
+     "skill": "vocabulary",
+     "prompt": "A long channel of water made by people is a ___.",
+     "options": [
+      "canal",
+      "port",
+      "ravine"
+     ],
+     "answer": 0,
+     "reason": "Canals are made for boats and water."
+    },
+    {
+     "id": "L4U9Q3",
+     "skill": "vocabulary",
+     "prompt": "Things you buy to remember a place are ___.",
+     "options": [
+      "souvenirs",
+      "antiques",
+      "supplies"
+     ],
+     "answer": 0,
+     "reason": "Souvenirs remind you of a place."
+    },
+    {
+     "id": "L4U9Q4",
+     "skill": "vocabulary",
+     "prompt": "A person who sells things in the street is a ___.",
+     "options": [
+      "street vendor",
+      "rickshaw",
+      "publisher"
+     ],
+     "answer": 0,
+     "reason": "Street vendors sell in the street."
+    },
+    {
+     "id": "L4U9Q5",
+     "skill": "vocabulary",
+     "prompt": "The style of buildings in a place is its ___.",
+     "options": [
+      "architecture",
+      "texture",
+      "contrast"
+     ],
+     "answer": 0,
+     "reason": "Architecture is building style."
+    },
+    {
+     "id": "L4U9Q6",
+     "skill": "grammar",
+     "prompt": "___ was at the market. (nobody)",
+     "options": [
+      "No one",
+      "Anyone",
+      "Someone"
+     ],
+     "answer": 0,
+     "reason": "No one means nobody."
+    },
+    {
+     "id": "L4U9Q7",
+     "skill": "grammar",
+     "prompt": "There is ___ in the box. It is empty.",
+     "options": [
+      "nothing",
+      "anything",
+      "something"
+     ],
+     "answer": 0,
+     "reason": "Nothing means not a thing."
+    },
+    {
+     "id": "L4U9Q8",
+     "skill": "grammar",
+     "prompt": "The vendor had ___ to sit.",
+     "options": [
+      "nowhere",
+      "anywhere",
+      "somewhere"
+     ],
+     "answer": 0,
+     "reason": "Nowhere means no place."
+    },
+    {
+     "id": "L4U9Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Nobody bought the antiques.",
+      "Nobody didn't buy the antiques.",
+      "Anybody didn't buy the antiques."
+     ],
+     "answer": 0,
+     "reason": "Nobody already makes it negative."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "Mayor for a Day",
+   "bigQuestion": {
+    "number": 5,
+    "text": "What is a city?",
+    "subject": "Social Studies: Society"
+   },
+   "grammar": {
+    "point": "Tag Questions",
+    "rule": "positive sentence + negative tag · negative sentence + positive tag",
+    "explanation": "A tag question is a short question at the end of a sentence. If the sentence is positive, the tag is negative: You are the mayor, aren't you? If the sentence is negative, the tag is positive: You aren't the mayor, are you?",
+    "explanationAr": "السؤال الذيلي: جملة مثبتة + نفي قصير (aren't you?)، وجملة منفية + إثبات قصير (are you?).",
+    "examples": [
+     "You are the mayor, aren't you?",
+     "The playground is new, isn't it?",
+     "You don't like litter, do you?"
+    ],
+    "commonMistake": {
+     "wrong": "The playground is new, is it?",
+     "right": "The playground is new, isn't it?",
+     "why": "A positive sentence takes a negative tag."
+    }
+   },
+   "words": [
+    {
+     "word": "assistant",
+     "arabic": "مساعد",
+     "definition": "a person who helps someone in their work",
+     "example": "The mayor has an assistant."
+    },
+    {
+     "word": "citizens",
+     "arabic": "مواطنون",
+     "definition": "the people who live in a town or country",
+     "example": "The citizens voted for a mayor."
+    },
+    {
+     "word": "city council",
+     "arabic": "مجلس المدينة",
+     "definition": "the group of people who make decisions for a city",
+     "example": "The city council meets on Monday."
+    },
+    {
+     "word": "city hall",
+     "arabic": "مبنى البلدية",
+     "definition": "the building where a city is run",
+     "example": "The mayor works in city hall."
+    },
+    {
+     "word": "equipment",
+     "arabic": "معدات",
+     "definition": "the tools you need for a job",
+     "example": "The cleaner needs equipment."
+    },
+    {
+     "word": "garbage collector",
+     "arabic": "عامل نظافة / جامع قمامة",
+     "definition": "a person who takes away rubbish",
+     "example": "The garbage collector comes early."
+    },
+    {
+     "word": "mayor",
+     "arabic": "عمدة المدينة",
+     "definition": "the person in charge of a city",
+     "example": "The mayor opened the new playground."
+    },
+    {
+     "word": "news conference",
+     "arabic": "مؤتمر صحفي",
+     "definition": "a meeting where someone answers reporters' questions",
+     "example": "The mayor spoke at a news conference."
+    },
+    {
+     "word": "playground",
+     "arabic": "ملعب أطفال",
+     "definition": "an outside area where children play",
+     "example": "The playground has a new slide."
+    },
+    {
+     "word": "president",
+     "arabic": "رئيس",
+     "definition": "the leader of a country",
+     "example": "The president visited the city."
+    },
+    {
+     "word": "volunteer",
+     "arabic": "متطوع",
+     "definition": "a person who works without pay to help",
+     "example": "A volunteer cleaned the park."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "contest",
+     "arabic": "مسابقة"
+    },
+    {
+     "word": "members",
+     "arabic": "أعضاء"
+    },
+    {
+     "word": "ribbon",
+     "arabic": "شريط"
+    },
+    {
+     "word": "speech",
+     "arabic": "خطاب"
+    }
+   ],
+   "readingWords": [
+    "take after",
+    "take apart",
+    "take down",
+    "take in",
+    "take over",
+    "take up"
+   ],
+   "questions": [
+    {
+     "id": "L4U10Q1",
+     "skill": "vocabulary",
+     "prompt": "The person in charge of a city is the ___.",
+     "options": [
+      "mayor",
+      "president",
+      "assistant"
+     ],
+     "answer": 0,
+     "reason": "Mayors run cities."
+    },
+    {
+     "id": "L4U10Q2",
+     "skill": "vocabulary",
+     "prompt": "The people who live in a town are its ___.",
+     "options": [
+      "citizens",
+      "volunteers",
+      "assistants"
+     ],
+     "answer": 0,
+     "reason": "Citizens live in the place."
+    },
+    {
+     "id": "L4U10Q3",
+     "skill": "vocabulary",
+     "prompt": "A person who works without pay to help is a ___.",
+     "options": [
+      "volunteer",
+      "mayor",
+      "publisher"
+     ],
+     "answer": 0,
+     "reason": "Volunteers work for free."
+    },
+    {
+     "id": "L4U10Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ takes away rubbish.",
+     "options": [
+      "garbage collector",
+      "lifeguard",
+      "crossing guard"
+     ],
+     "answer": 0,
+     "reason": "Garbage collectors take rubbish."
+    },
+    {
+     "id": "L4U10Q5",
+     "skill": "vocabulary",
+     "prompt": "A meeting where someone answers reporters' questions is a ___.",
+     "options": [
+      "news conference",
+      "city council",
+      "contest"
+     ],
+     "answer": 0,
+     "reason": "News conferences are for reporters."
+    },
+    {
+     "id": "L4U10Q6",
+     "skill": "grammar",
+     "prompt": "You are the mayor, ___ you?",
+     "options": [
+      "aren't",
+      "are",
+      "don't"
+     ],
+     "answer": 0,
+     "reason": "A positive sentence takes a negative tag."
+    },
+    {
+     "id": "L4U10Q7",
+     "skill": "grammar",
+     "prompt": "The playground is new, ___ it?",
+     "options": [
+      "isn't",
+      "is",
+      "doesn't"
+     ],
+     "answer": 0,
+     "reason": "Is takes isn't in the tag."
+    },
+    {
+     "id": "L4U10Q8",
+     "skill": "grammar",
+     "prompt": "You don't like litter, ___ you?",
+     "options": [
+      "do",
+      "don't",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "A negative sentence takes a positive tag."
+    },
+    {
+     "id": "L4U10Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "She works at city hall, doesn't she?",
+      "She works at city hall, does she?",
+      "She works at city hall, isn't she?"
+     ],
+     "answer": 0,
+     "reason": "Works takes doesn't in the tag."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "Understanding Viruses with Max Axiom, Super Scientist",
+   "bigQuestion": {
+    "number": 6,
+    "text": "How do our bodies work?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Order of Adjectives",
+    "rule": "size + age + colour + noun",
+    "explanation": "When we use more than one adjective, they go in a set order: size, then age, then colour, then the noun. We say a tiny round green virus, not a green tiny round virus.",
+    "explanationAr": "ترتيب الصفات: الحجم ثم العمر ثم اللون ثم الاسم: a tiny round green virus.",
+    "examples": [
+     "It is a tiny round green virus.",
+     "She has a big old brown microscope.",
+     "He bought a small new blue bag."
+    ],
+    "commonMistake": {
+     "wrong": "a green tiny round virus",
+     "right": "a tiny round green virus",
+     "why": "Size comes before shape and colour."
+    }
+   },
+   "words": [
+    {
+     "word": "bacteria",
+     "arabic": "بكتيريا",
+     "definition": "very tiny living things, some of which make us ill",
+     "example": "Some bacteria are good for us."
+    },
+    {
+     "word": "cells",
+     "arabic": "خلايا",
+     "definition": "the smallest parts that living things are made of",
+     "example": "Our bodies are made of cells."
+    },
+    {
+     "word": "common cold",
+     "arabic": "نزلة برد",
+     "definition": "a usual illness with a runny nose and sneezing",
+     "example": "He has a common cold."
+    },
+    {
+     "word": "disease",
+     "arabic": "مرض",
+     "definition": "an illness of the body",
+     "example": "A virus can cause a disease."
+    },
+    {
+     "word": "infect",
+     "arabic": "يُعدي",
+     "definition": "to give an illness to someone",
+     "example": "The virus can infect people."
+    },
+    {
+     "word": "influenza",
+     "arabic": "إنفلونزا",
+     "definition": "a serious illness like a bad cold with fever",
+     "example": "Influenza makes you very tired."
+    },
+    {
+     "word": "microscope",
+     "arabic": "ميكروسكوب",
+     "definition": "a tool that makes tiny things look big",
+     "example": "We see the virus with a microscope."
+    },
+    {
+     "word": "mucus",
+     "arabic": "مخاط",
+     "definition": "the thick liquid in your nose when you have a cold",
+     "example": "A cold gives you mucus."
+    },
+    {
+     "word": "paralyze",
+     "arabic": "يشل / يُفقد الحركة",
+     "definition": "to stop something from moving or working",
+     "example": "The illness can paralyze the legs."
+    },
+    {
+     "word": "virus",
+     "arabic": "فيروس",
+     "definition": "a tiny living thing that makes people ill",
+     "example": "A virus is smaller than a cell."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "fluid",
+     "arabic": "سائل"
+    },
+    {
+     "word": "scrape (n)",
+     "arabic": "خدش"
+    },
+    {
+     "word": "suit (n)",
+     "arabic": "بدلة"
+    },
+    {
+     "word": "swallowed",
+     "arabic": "بلع"
+    }
+   ],
+   "readingWords": [
+    "dead",
+    "exhale",
+    "expand",
+    "inhale",
+    "live (adj)",
+    "shrink"
+   ],
+   "questions": [
+    {
+     "id": "L4U11Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ makes tiny things look big.",
+     "options": [
+      "microscope",
+      "telescope",
+      "stethoscope"
+     ],
+     "answer": 0,
+     "reason": "Microscopes magnify tiny things."
+    },
+    {
+     "id": "L4U11Q2",
+     "skill": "vocabulary",
+     "prompt": "The smallest parts that living things are made of are ___.",
+     "options": [
+      "cells",
+      "bacteria",
+      "viruses"
+     ],
+     "answer": 0,
+     "reason": "Cells are the smallest parts."
+    },
+    {
+     "id": "L4U11Q3",
+     "skill": "vocabulary",
+     "prompt": "An illness of the body is a ___.",
+     "options": [
+      "disease",
+      "mucus",
+      "pulse"
+     ],
+     "answer": 0,
+     "reason": "A disease is an illness."
+    },
+    {
+     "id": "L4U11Q4",
+     "skill": "vocabulary",
+     "prompt": "To give an illness to someone is to ___ them.",
+     "options": [
+      "infect",
+      "paralyze",
+      "swallow"
+     ],
+     "answer": 0,
+     "reason": "Infect means pass the illness on."
+    },
+    {
+     "id": "L4U11Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a tiny living thing that makes people ill.",
+     "options": [
+      "virus",
+      "cell",
+      "bacteria"
+     ],
+     "answer": 0,
+     "reason": "Viruses are tiny and cause illness."
+    },
+    {
+     "id": "L4U11Q6",
+     "skill": "grammar",
+     "prompt": "It is a ___ virus. (tiny, round, green)",
+     "options": [
+      "tiny round green",
+      "green tiny round",
+      "round green tiny"
+     ],
+     "answer": 0,
+     "reason": "The order is size, shape, colour."
+    },
+    {
+     "id": "L4U11Q7",
+     "skill": "grammar",
+     "prompt": "She has a ___ microscope. (big, old, brown)",
+     "options": [
+      "big old brown",
+      "brown big old",
+      "old brown big"
+     ],
+     "answer": 0,
+     "reason": "Size comes first, then age, then colour."
+    },
+    {
+     "id": "L4U11Q8",
+     "skill": "grammar",
+     "prompt": "He bought a ___ bag. (small, new, blue)",
+     "options": [
+      "small new blue",
+      "blue small new",
+      "new blue small"
+     ],
+     "answer": 0,
+     "reason": "Size, age, colour is the order."
+    },
+    {
+     "id": "L4U11Q9",
+     "skill": "grammar",
+     "prompt": "Which phrase is correct?",
+     "options": [
+      "a little red cell",
+      "a red little cell",
+      "red a little cell"
+     ],
+     "answer": 0,
+     "reason": "Size comes before colour."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "The Human Body: Systems",
+   "bigQuestion": {
+    "number": 6,
+    "text": "How do our bodies work?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Used To",
+    "rule": "used to + verb = something was true in the past but is not now",
+    "explanation": "Used to talks about the past. It means something happened before but not now: People used to walk everywhere. The verb after used to never changes.",
+    "explanationAr": "used to + الفعل معناها كان بيحصل زمان ومابقاش دلوقتي.",
+    "examples": [
+     "People used to walk everywhere.",
+     "She used to be a nurse.",
+     "They didn't use to have computers."
+    ],
+    "commonMistake": {
+     "wrong": "People used to walked everywhere.",
+     "right": "People used to walk everywhere.",
+     "why": "After used to we use the simple verb."
+    }
+   },
+   "words": [
+    {
+     "word": "arteries",
+     "arabic": "شرايين",
+     "definition": "the tubes that carry blood away from the heart",
+     "example": "Arteries carry blood from the heart."
+    },
+    {
+     "word": "blood",
+     "arabic": "دم",
+     "definition": "the red liquid that moves around your body",
+     "example": "Blood carries oxygen around the body."
+    },
+    {
+     "word": "capillary",
+     "arabic": "شعيرة دموية",
+     "definition": "a very thin tube that joins arteries and veins",
+     "example": "A capillary is very thin."
+    },
+    {
+     "word": "carbon dioxide",
+     "arabic": "ثاني أكسيد الكربون",
+     "definition": "the gas we breathe out",
+     "example": "We breathe out carbon dioxide."
+    },
+    {
+     "word": "diaphragm",
+     "arabic": "الحجاب الحاجز",
+     "definition": "the muscle under the lungs that helps you breathe",
+     "example": "The diaphragm moves when you breathe."
+    },
+    {
+     "word": "heart",
+     "arabic": "قلب",
+     "definition": "the organ that pumps blood",
+     "example": "The heart pumps blood."
+    },
+    {
+     "word": "lungs",
+     "arabic": "رئتان",
+     "definition": "the two organs you breathe with",
+     "example": "The lungs fill with air."
+    },
+    {
+     "word": "pulse (n)",
+     "arabic": "نبض",
+     "definition": "the beat you feel in your wrist",
+     "example": "The nurse checks your pulse."
+    },
+    {
+     "word": "system",
+     "arabic": "جهاز / نظام",
+     "definition": "a group of parts that work together",
+     "example": "The heart is part of the body system."
+    },
+    {
+     "word": "trachea",
+     "arabic": "القصبة الهوائية",
+     "definition": "the tube that carries air to your lungs",
+     "example": "Air goes down the trachea."
+    },
+    {
+     "word": "veins",
+     "arabic": "أوردة",
+     "definition": "the tubes that carry blood back to the heart",
+     "example": "Veins carry blood to the heart."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "major",
+     "arabic": "رئيسي"
+    },
+    {
+     "word": "pumps (v)",
+     "arabic": "يضخ"
+    },
+    {
+     "word": "squeezes",
+     "arabic": "يعصر / يضغط"
+    },
+    {
+     "word": "tubes",
+     "arabic": "أنابيب"
+    }
+   ],
+   "readingWords": [
+    "concentrate",
+    "duplicate",
+    "estimate",
+    "exaggerate",
+    "graduate",
+    "navigate"
+   ],
+   "questions": [
+    {
+     "id": "L4U12Q1",
+     "skill": "vocabulary",
+     "prompt": "The organ that pumps blood is the ___.",
+     "options": [
+      "heart",
+      "lung",
+      "diaphragm"
+     ],
+     "answer": 0,
+     "reason": "The heart pumps blood."
+    },
+    {
+     "id": "L4U12Q2",
+     "skill": "vocabulary",
+     "prompt": "The tubes that carry blood away from the heart are ___.",
+     "options": [
+      "arteries",
+      "veins",
+      "capillaries"
+     ],
+     "answer": 0,
+     "reason": "Arteries carry blood away."
+    },
+    {
+     "id": "L4U12Q3",
+     "skill": "vocabulary",
+     "prompt": "The two organs you breathe with are the ___.",
+     "options": [
+      "lungs",
+      "veins",
+      "cells"
+     ],
+     "answer": 0,
+     "reason": "Lungs fill with air."
+    },
+    {
+     "id": "L4U12Q4",
+     "skill": "vocabulary",
+     "prompt": "The gas we breathe out is ___.",
+     "options": [
+      "carbon dioxide",
+      "oxygen",
+      "steam"
+     ],
+     "answer": 0,
+     "reason": "We breathe out carbon dioxide."
+    },
+    {
+     "id": "L4U12Q5",
+     "skill": "vocabulary",
+     "prompt": "The beat you feel in your wrist is your ___.",
+     "options": [
+      "pulse",
+      "pumps",
+      "trachea"
+     ],
+     "answer": 0,
+     "reason": "The pulse is the beat you feel."
+    },
+    {
+     "id": "L4U12Q6",
+     "skill": "grammar",
+     "prompt": "People ___ walk everywhere long ago.",
+     "options": [
+      "used to",
+      "use to",
+      "used"
+     ],
+     "answer": 0,
+     "reason": "Used to talks about the past."
+    },
+    {
+     "id": "L4U12Q7",
+     "skill": "grammar",
+     "prompt": "She ___ be a nurse.",
+     "options": [
+      "used to",
+      "used",
+      "uses to"
+     ],
+     "answer": 0,
+     "reason": "Used to + verb for the past."
+    },
+    {
+     "id": "L4U12Q8",
+     "skill": "grammar",
+     "prompt": "They didn't ___ have computers.",
+     "options": [
+      "use to",
+      "used to",
+      "used"
+     ],
+     "answer": 0,
+     "reason": "After didn't we write use to."
+    },
+    {
+     "id": "L4U12Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He used to run every morning.",
+      "He used to ran every morning.",
+      "He used to running every morning."
+     ],
+     "answer": 0,
+     "reason": "After used to we use the simple verb."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "From Newspapers to Smartphones: The Rise of the Mass Media",
+   "bigQuestion": {
+    "number": 7,
+    "text": "What is the mass media?",
+    "subject": "Social Studies: Technology"
+   },
+   "grammar": {
+    "point": "Must, Mustn't, Have To, Don't Have To",
+    "rule": "must / have to = necessary · mustn't = not allowed · don't have to = not necessary",
+    "explanation": "Must and have to say something is necessary: You must check the news. Mustn't says it is not allowed: You mustn't share false news. Don't have to says it is not necessary: You don't have to buy a newspaper.",
+    "explanationAr": "must / have to = لازم، mustn't = ممنوع، don't have to = مش لازم.",
+    "examples": [
+     "You must check the news.",
+     "You mustn't share false news.",
+     "You don't have to buy a newspaper."
+    ],
+    "commonMistake": {
+     "wrong": "You don't must share false news.",
+     "right": "You mustn't share false news.",
+     "why": "The negative of must is mustn't."
+    }
+   },
+   "words": [
+    {
+     "word": "advertising",
+     "arabic": "إعلانات",
+     "definition": "telling people about things to buy",
+     "example": "Advertising is everywhere today."
+    },
+    {
+     "word": "blog",
+     "arabic": "مدونة",
+     "definition": "a website where someone writes regularly",
+     "example": "She writes a blog about school."
+    },
+    {
+     "word": "broadcast (v)",
+     "arabic": "يبث",
+     "definition": "to send out news or a programme by radio or TV",
+     "example": "They broadcast the match on TV."
+    },
+    {
+     "word": "magazine",
+     "arabic": "مجلة",
+     "definition": "a thin book with articles and pictures, sold every week or month",
+     "example": "My mother reads a magazine."
+    },
+    {
+     "word": "mass media",
+     "arabic": "وسائل الإعلام",
+     "definition": "all the ways news reaches many people",
+     "example": "Mass media changed the world."
+    },
+    {
+     "word": "newspaper",
+     "arabic": "جريدة",
+     "definition": "paper with the news printed on it",
+     "example": "My grandfather reads a newspaper."
+    },
+    {
+     "word": "printing press",
+     "arabic": "ماكينة الطباعة",
+     "definition": "a machine that prints books and newspapers",
+     "example": "The printing press was invented long ago."
+    },
+    {
+     "word": "publisher",
+     "arabic": "ناشر",
+     "definition": "a person or company that makes books and papers",
+     "example": "The publisher prints the magazine."
+    },
+    {
+     "word": "smartphone",
+     "arabic": "موبايل ذكي",
+     "definition": "a phone that also works like a small computer",
+     "example": "He reads the news on his smartphone."
+    },
+    {
+     "word": "social network",
+     "arabic": "شبكة تواصل اجتماعي",
+     "definition": "a website where people share with friends",
+     "example": "She shares photos on a social network."
+    },
+    {
+     "word": "the Web",
+     "arabic": "الويب / الإنترنت",
+     "definition": "the pages you can look at on the Internet",
+     "example": "We look for news on the Web."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "journalist",
+     "arabic": "صحفي"
+    },
+    {
+     "word": "latest",
+     "arabic": "الأحدث"
+    },
+    {
+     "word": "newsreels",
+     "arabic": "أفلام أخبار قديمة"
+    },
+    {
+     "word": "radio station",
+     "arabic": "محطة راديو"
+    }
+   ],
+   "readingWords": [
+    "kneel",
+    "knight",
+    "knit",
+    "knot",
+    "knowledge",
+    "knuckle"
+   ],
+   "questions": [
+    {
+     "id": "L4U13Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a website where someone writes regularly.",
+     "options": [
+      "blog",
+      "magazine",
+      "newspaper"
+     ],
+     "answer": 0,
+     "reason": "Blogs are regular online writing."
+    },
+    {
+     "id": "L4U13Q2",
+     "skill": "vocabulary",
+     "prompt": "A machine that prints books and newspapers is a ___.",
+     "options": [
+      "printing press",
+      "smartphone",
+      "radio station"
+     ],
+     "answer": 0,
+     "reason": "Printing presses print papers."
+    },
+    {
+     "id": "L4U13Q3",
+     "skill": "vocabulary",
+     "prompt": "All the ways news reaches many people are the ___.",
+     "options": [
+      "mass media",
+      "social network",
+      "advertising"
+     ],
+     "answer": 0,
+     "reason": "Mass media means media for many people."
+    },
+    {
+     "id": "L4U13Q4",
+     "skill": "vocabulary",
+     "prompt": "Telling people about things to buy is ___.",
+     "options": [
+      "advertising",
+      "broadcasting",
+      "publishing"
+     ],
+     "answer": 0,
+     "reason": "Advertising sells things."
+    },
+    {
+     "id": "L4U13Q5",
+     "skill": "vocabulary",
+     "prompt": "A phone that works like a small computer is a ___.",
+     "options": [
+      "smartphone",
+      "telescope",
+      "tablet"
+     ],
+     "answer": 0,
+     "reason": "Smartphones are phones and computers."
+    },
+    {
+     "id": "L4U13Q6",
+     "skill": "grammar",
+     "prompt": "You ___ check the news. (it is necessary)",
+     "options": [
+      "must",
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 0,
+     "reason": "Must says it is necessary."
+    },
+    {
+     "id": "L4U13Q7",
+     "skill": "grammar",
+     "prompt": "You ___ share false news. (not allowed)",
+     "options": [
+      "mustn't",
+      "must",
+      "don't have to"
+     ],
+     "answer": 0,
+     "reason": "Mustn't means not allowed."
+    },
+    {
+     "id": "L4U13Q8",
+     "skill": "grammar",
+     "prompt": "You ___ buy a newspaper. The news is free online. (not necessary)",
+     "options": [
+      "don't have to",
+      "mustn't",
+      "must"
+     ],
+     "answer": 0,
+     "reason": "Don't have to means not necessary."
+    },
+    {
+     "id": "L4U13Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "We have to be careful with news.",
+      "We has to be careful with news.",
+      "We have to being careful with news."
+     ],
+     "answer": 0,
+     "reason": "With we we use have to and the simple verb."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "From the Blog of Elsa B. Garcia,",
+   "bigQuestion": {
+    "number": 7,
+    "text": "What is the mass media?",
+    "subject": "Social Studies: Technology"
+   },
+   "grammar": {
+    "point": "Present Perfect",
+    "rule": "have / has + past participle (written, done, seen)",
+    "explanation": "The present perfect connects the past with now. We use have or has and the past participle: She has written a story. They have found the answer. We use it when the time is not important.",
+    "explanationAr": "have/has + التصريف الثالث للتعبير عن حاجة حصلت ومهمة دلوقتي.",
+    "examples": [
+     "She has written a story.",
+     "They have found the answer.",
+     "The editor hasn't read it yet."
+    ],
+    "commonMistake": {
+     "wrong": "She has wrote a story.",
+     "right": "She has written a story.",
+     "why": "After has we use the past participle written."
+    }
+   },
+   "words": [
+    {
+     "word": "decide",
+     "arabic": "يقرر",
+     "definition": "to choose what to do",
+     "example": "The editor decided to print the story."
+    },
+    {
+     "word": "discuss",
+     "arabic": "يناقش",
+     "definition": "to talk about something with others",
+     "example": "The reporters discuss the news."
+    },
+    {
+     "word": "editor",
+     "arabic": "محرر",
+     "definition": "the person who checks and chooses what goes in a paper",
+     "example": "The editor reads every story."
+    },
+    {
+     "word": "headline",
+     "arabic": "عنوان رئيسي",
+     "definition": "the big title above a news story",
+     "example": "The headline was in big letters."
+    },
+    {
+     "word": "hero",
+     "arabic": "بطل",
+     "definition": "a person people admire for doing something brave",
+     "example": "The firefighter is a hero."
+    },
+    {
+     "word": "interview",
+     "arabic": "مقابلة / يحاور",
+     "definition": "a meeting where someone answers questions",
+     "example": "The reporter has an interview with the mayor."
+    },
+    {
+     "word": "investigate",
+     "arabic": "يحقق / يتقصى",
+     "definition": "to find out the facts about something",
+     "example": "The reporter investigates the story."
+    },
+    {
+     "word": "mistake",
+     "arabic": "خطأ",
+     "definition": "something done wrong",
+     "example": "The newspaper made a mistake."
+    },
+    {
+     "word": "reporter",
+     "arabic": "مراسل / صحفي",
+     "definition": "a person who finds and writes news",
+     "example": "The reporter asked many questions."
+    },
+    {
+     "word": "search",
+     "arabic": "يبحث",
+     "definition": "to look for something carefully",
+     "example": "She searches for facts on the Web."
+    },
+    {
+     "word": "website",
+     "arabic": "موقع إلكتروني",
+     "definition": "a place on the Internet with pages about something",
+     "example": "The newspaper has a website."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "donated",
+     "arabic": "تبرع"
+    },
+    {
+     "word": "fair",
+     "arabic": "عادل"
+    },
+    {
+     "word": "mansion",
+     "arabic": "قصر"
+    },
+    {
+     "word": "terrible",
+     "arabic": "فظيع"
+    }
+   ],
+   "readingWords": [
+    "entire",
+    "huge",
+    "immense",
+    "special",
+    "unusual",
+    "whole"
+   ],
+   "questions": [
+    {
+     "id": "L4U14Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ finds and writes news.",
+     "options": [
+      "reporter",
+      "publisher",
+      "editor"
+     ],
+     "answer": 0,
+     "reason": "Reporters find and write news."
+    },
+    {
+     "id": "L4U14Q2",
+     "skill": "vocabulary",
+     "prompt": "The big title above a story is the ___.",
+     "options": [
+      "headline",
+      "magazine",
+      "blog"
+     ],
+     "answer": 0,
+     "reason": "Headlines are big titles."
+    },
+    {
+     "id": "L4U14Q3",
+     "skill": "vocabulary",
+     "prompt": "A person people admire for being brave is a ___.",
+     "options": [
+      "hero",
+      "victim",
+      "volunteer"
+     ],
+     "answer": 0,
+     "reason": "Heroes do brave things."
+    },
+    {
+     "id": "L4U14Q4",
+     "skill": "vocabulary",
+     "prompt": "To find out the facts about something is to ___.",
+     "options": [
+      "investigate",
+      "discuss",
+      "decide"
+     ],
+     "answer": 0,
+     "reason": "Investigating finds facts."
+    },
+    {
+     "id": "L4U14Q5",
+     "skill": "vocabulary",
+     "prompt": "A meeting where someone answers questions is an ___.",
+     "options": [
+      "interview",
+      "exhibition",
+      "emergency"
+     ],
+     "answer": 0,
+     "reason": "Interviews are question and answer meetings."
+    },
+    {
+     "id": "L4U14Q6",
+     "skill": "grammar",
+     "prompt": "She ___ written a story.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "With she we use has."
+    },
+    {
+     "id": "L4U14Q7",
+     "skill": "grammar",
+     "prompt": "They ___ found the answer.",
+     "options": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With they we use have."
+    },
+    {
+     "id": "L4U14Q8",
+     "skill": "grammar",
+     "prompt": "The editor hasn't ___ it yet. (read)",
+     "options": [
+      "read",
+      "reads",
+      "reading"
+     ],
+     "answer": 0,
+     "reason": "After hasn't we use the past participle read."
+    },
+    {
+     "id": "L4U14Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He has written a headline.",
+      "He has wrote a headline.",
+      "He have written a headline."
+     ],
+     "answer": 0,
+     "reason": "With he we use has + written."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "Forces of Nature",
+   "bigQuestion": {
+    "number": 8,
+    "text": "What can we learn from nature’s power?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Present Perfect with Ever and Never",
+    "rule": "Have you ever ...? · I have never ...",
+    "explanation": "We use ever in questions about your life until now: Have you ever seen a tornado? We use never in answers about all your life: I have never seen one.",
+    "explanationAr": "ever في السؤال عن أي وقت في حياتك، و never للنفي عن كل حياتك.",
+    "examples": [
+     "Have you ever seen a tornado?",
+     "I have never seen one.",
+     "She has never been in a flood."
+    ],
+    "commonMistake": {
+     "wrong": "I haven't never seen a tornado.",
+     "right": "I have never seen a tornado.",
+     "why": "Never is already negative, so we do not add not."
+    }
+   },
+   "words": [
+    {
+     "word": "blizzard",
+     "arabic": "عاصفة ثلجية",
+     "definition": "a snowstorm with strong wind",
+     "example": "The blizzard closed the roads."
+    },
+    {
+     "word": "collapse",
+     "arabic": "ينهار",
+     "definition": "to fall down suddenly",
+     "example": "The old roof collapsed in the storm."
+    },
+    {
+     "word": "earthquake",
+     "arabic": "زلزال",
+     "definition": "a sudden shaking of the ground",
+     "example": "The earthquake broke the windows."
+    },
+    {
+     "word": "flood",
+     "arabic": "فيضان / يغرق",
+     "definition": "a lot of water covering dry land",
+     "example": "The flood covered the streets."
+    },
+    {
+     "word": "hurricane",
+     "arabic": "إعصار",
+     "definition": "a very strong storm with heavy rain and wind",
+     "example": "The hurricane came from the sea."
+    },
+    {
+     "word": "power lines",
+     "arabic": "أسلاك الكهرباء",
+     "definition": "the wires that carry electricity",
+     "example": "The wind broke the power lines."
+    },
+    {
+     "word": "rescue worker",
+     "arabic": "عامل إنقاذ",
+     "definition": "a person who saves people in danger",
+     "example": "A rescue worker helped the family."
+    },
+    {
+     "word": "thunderstorm",
+     "arabic": "عاصفة رعدية",
+     "definition": "a storm with thunder and lightning",
+     "example": "A thunderstorm woke us at night."
+    },
+    {
+     "word": "tornado",
+     "arabic": "إعصار قمعي",
+     "definition": "a violent wind that spins in a funnel",
+     "example": "The tornado lifted the roof."
+    },
+    {
+     "word": "tsunami",
+     "arabic": "تسونامي / موج عاتٍ",
+     "definition": "a huge wave caused by an earthquake under the sea",
+     "example": "The tsunami hit the coast."
+    },
+    {
+     "word": "victim",
+     "arabic": "ضحية / مصاب",
+     "definition": "a person hurt by something bad",
+     "example": "The rescue workers helped every victim."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "forces",
+     "arabic": "قوى"
+    },
+    {
+     "word": "funnel",
+     "arabic": "قمع"
+    },
+    {
+     "word": "horizontally",
+     "arabic": "أفقيًا"
+    },
+    {
+     "word": "vertically",
+     "arabic": "رأسيًا"
+    }
+   ],
+   "readingWords": [
+    "bodyguard",
+    "haircut",
+    "landslide",
+    "raindrop",
+    "snowfall",
+    "teamwork"
+   ],
+   "questions": [
+    {
+     "id": "L4U15Q1",
+     "skill": "vocabulary",
+     "prompt": "A sudden shaking of the ground is an ___.",
+     "options": [
+      "earthquake",
+      "flood",
+      "hurricane"
+     ],
+     "answer": 0,
+     "reason": "Earthquakes shake the ground."
+    },
+    {
+     "id": "L4U15Q2",
+     "skill": "vocabulary",
+     "prompt": "A lot of water covering dry land is a ___.",
+     "options": [
+      "flood",
+      "blizzard",
+      "tornado"
+     ],
+     "answer": 0,
+     "reason": "Floods cover land with water."
+    },
+    {
+     "id": "L4U15Q3",
+     "skill": "vocabulary",
+     "prompt": "A very strong storm from the sea is a ___.",
+     "options": [
+      "hurricane",
+      "thunderstorm",
+      "tsunami"
+     ],
+     "answer": 0,
+     "reason": "Hurricanes come from the sea."
+    },
+    {
+     "id": "L4U15Q4",
+     "skill": "vocabulary",
+     "prompt": "A person hurt by something bad is a ___.",
+     "options": [
+      "victim",
+      "volunteer",
+      "hero"
+     ],
+     "answer": 0,
+     "reason": "Victims are hurt."
+    },
+    {
+     "id": "L4U15Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a snowstorm with strong wind.",
+     "options": [
+      "blizzard",
+      "flood",
+      "tsunami"
+     ],
+     "answer": 0,
+     "reason": "Blizzards are snowstorms."
+    },
+    {
+     "id": "L4U15Q6",
+     "skill": "grammar",
+     "prompt": "Have you ___ seen a tornado?",
+     "options": [
+      "ever",
+      "never",
+      "already"
+     ],
+     "answer": 0,
+     "reason": "Questions about your life use ever."
+    },
+    {
+     "id": "L4U15Q7",
+     "skill": "grammar",
+     "prompt": "I have ___ seen one.",
+     "options": [
+      "never",
+      "ever",
+      "yet"
+     ],
+     "answer": 0,
+     "reason": "Never means not in all my life."
+    },
+    {
+     "id": "L4U15Q8",
+     "skill": "grammar",
+     "prompt": "She has never ___ in a flood.",
+     "options": [
+      "been",
+      "be",
+      "was"
+     ],
+     "answer": 0,
+     "reason": "After has we use the past participle been."
+    },
+    {
+     "id": "L4U15Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I have never seen a blizzard.",
+      "I haven't never seen a blizzard.",
+      "I never have saw a blizzard."
+     ],
+     "answer": 0,
+     "reason": "Never is already negative."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "Staying Calm Before the Storm",
+   "bigQuestion": {
+    "number": 8,
+    "text": "What can we learn from nature’s power?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Present Perfect with Already, Just and Yet",
+    "rule": "already = before now · just = a moment ago · yet = in questions and negatives",
+    "explanation": "Already says something happened earlier than expected: They have already bought batteries. Just says it happened a moment ago: The storm has just started. Yet goes at the end of questions and negatives: Have you packed yet?",
+    "explanationAr": "already = خلاص حصل، just = حصل لسه دلوقتي، yet = في السؤال والنفي (لسه).",
+    "examples": [
+     "They have already bought batteries.",
+     "The storm has just started.",
+     "Have you packed yet?"
+    ],
+    "commonMistake": {
+     "wrong": "They already have bought batteries.",
+     "right": "They have already bought batteries.",
+     "why": "Already goes between have and the past participle."
+    }
+   },
+   "words": [
+    {
+     "word": "batteries",
+     "arabic": "بطاريات",
+     "definition": "small objects that store power for lights and radios",
+     "example": "We keep batteries for the flashlight."
+    },
+    {
+     "word": "bottled water",
+     "arabic": "مياه معبأة",
+     "definition": "water sold in plastic bottles",
+     "example": "The family has bottled water for the storm."
+    },
+    {
+     "word": "canned food",
+     "arabic": "طعام معلب",
+     "definition": "food kept in metal tins for a long time",
+     "example": "We keep canned food in the cupboard."
+    },
+    {
+     "word": "cash",
+     "arabic": "نقود كاش",
+     "definition": "money in notes and coins",
+     "example": "Take some cash in case the power is out."
+    },
+    {
+     "word": "emergency",
+     "arabic": "حالة طارئة",
+     "definition": "a sudden dangerous situation",
+     "example": "Call this number in an emergency."
+    },
+    {
+     "word": "first-aid kit",
+     "arabic": "شنطة إسعافات أولية",
+     "definition": "a box of things to help small injuries",
+     "example": "The first-aid kit has plasters and bandages."
+    },
+    {
+     "word": "flashlight",
+     "arabic": "كشاف",
+     "definition": "a small lamp you carry in your hand",
+     "example": "We use a flashlight when the power is out."
+    },
+    {
+     "word": "sleeping bag",
+     "arabic": "كيس نوم",
+     "definition": "a warm bag you sleep in",
+     "example": "He sleeps in a sleeping bag."
+    },
+    {
+     "word": "storm shelter",
+     "arabic": "ملجأ من العاصفة",
+     "definition": "a safe place to stay during a storm",
+     "example": "The family went to the storm shelter."
+    },
+    {
+     "word": "storm shutters",
+     "arabic": "ألواح حماية من العاصفة",
+     "definition": "strong covers for windows during a storm",
+     "example": "They closed the storm shutters."
+    },
+    {
+     "word": "supplies",
+     "arabic": "إمدادات / مؤن",
+     "definition": "the things you need for a situation",
+     "example": "We have enough supplies for three days."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "destroyed",
+     "arabic": "دمّر"
+    },
+    {
+     "word": "inland",
+     "arabic": "ناحية الداخل"
+    },
+    {
+     "word": "landfall",
+     "arabic": "وصول العاصفة لليابسة"
+    },
+    {
+     "word": "trunk",
+     "arabic": "صندوق السيارة"
+    }
+   ],
+   "readingWords": [
+    "turn back",
+    "turn down",
+    "turn in",
+    "turn on",
+    "turn over",
+    "turn up"
+   ],
+   "questions": [
+    {
+     "id": "L4U16Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a box of things to help small injuries.",
+     "options": [
+      "first-aid kit",
+      "sleeping bag",
+      "flashlight"
+     ],
+     "answer": 0,
+     "reason": "First-aid kits treat injuries."
+    },
+    {
+     "id": "L4U16Q2",
+     "skill": "vocabulary",
+     "prompt": "A small lamp you carry is a ___.",
+     "options": [
+      "flashlight",
+      "battery",
+      "shutter"
+     ],
+     "answer": 0,
+     "reason": "Flashlights are hand lamps."
+    },
+    {
+     "id": "L4U16Q3",
+     "skill": "vocabulary",
+     "prompt": "Food kept in metal tins is ___.",
+     "options": [
+      "canned food",
+      "bottled water",
+      "cash"
+     ],
+     "answer": 0,
+     "reason": "Canned food is in tins."
+    },
+    {
+     "id": "L4U16Q4",
+     "skill": "vocabulary",
+     "prompt": "The things you need for a situation are your ___.",
+     "options": [
+      "supplies",
+      "victims",
+      "shelters"
+     ],
+     "answer": 0,
+     "reason": "Supplies are what you need."
+    },
+    {
+     "id": "L4U16Q5",
+     "skill": "vocabulary",
+     "prompt": "A safe place to stay during a storm is a ___.",
+     "options": [
+      "storm shelter",
+      "playground",
+      "port"
+     ],
+     "answer": 0,
+     "reason": "Shelters keep you safe."
+    },
+    {
+     "id": "L4U16Q6",
+     "skill": "grammar",
+     "prompt": "They have ___ bought batteries. (before now)",
+     "options": [
+      "already",
+      "yet",
+      "just"
+     ],
+     "answer": 0,
+     "reason": "Already means before now."
+    },
+    {
+     "id": "L4U16Q7",
+     "skill": "grammar",
+     "prompt": "The storm has ___ started. (a moment ago)",
+     "options": [
+      "just",
+      "yet",
+      "already"
+     ],
+     "answer": 0,
+     "reason": "Just means a moment ago."
+    },
+    {
+     "id": "L4U16Q8",
+     "skill": "grammar",
+     "prompt": "Have you packed ___?",
+     "options": [
+      "yet",
+      "already",
+      "just"
+     ],
+     "answer": 0,
+     "reason": "Questions end with yet."
+    },
+    {
+     "id": "L4U16Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She has already closed the shutters.",
+      "She already has closed the shutters.",
+      "She has closed already the shutters."
+     ],
+     "answer": 0,
+     "reason": "Already goes between has and the past participle."
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "title": "The Natural Communities",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why are biomes important?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Present Perfect with For and Since",
+    "rule": "for + a length of time · since + a starting point",
+    "explanation": "We use for with how long: She has lived here for five years. We use since with when it started: She has lived here since 2020.",
+    "explanationAr": "for + مدة (five years)، و since + بداية الوقت (2020).",
+    "examples": [
+     "She has lived here for five years.",
+     "She has lived here since 2020.",
+     "The cactus has grown here for a long time."
+    ],
+    "commonMistake": {
+     "wrong": "She has lived here since five years.",
+     "right": "She has lived here for five years.",
+     "why": "A length of time takes for, not since."
+    }
+   },
+   "words": [
+    {
+     "word": "biome",
+     "arabic": "نطاق حيوي / بيئة طبيعية",
+     "definition": "a large area with its own plants and animals",
+     "example": "The desert is a dry biome."
+    },
+    {
+     "word": "cactus",
+     "arabic": "صبّار",
+     "definition": "a plant with thick stems that lives in dry places",
+     "example": "The cactus needs very little water."
+    },
+    {
+     "word": "desert",
+     "arabic": "صحراء",
+     "definition": "a very dry place with little rain",
+     "example": "Few plants grow in the desert."
+    },
+    {
+     "word": "equator",
+     "arabic": "خط الاستواء",
+     "definition": "the line around the middle of the Earth",
+     "example": "It is hot near the equator."
+    },
+    {
+     "word": "freshwater",
+     "arabic": "مياه عذبة",
+     "definition": "water with no salt in it",
+     "example": "Fish live in freshwater lakes."
+    },
+    {
+     "word": "grassland",
+     "arabic": "مراعي / سهول عشبية",
+     "definition": "a wide area covered with grass",
+     "example": "Lions live on the grassland."
+    },
+    {
+     "word": "sloth",
+     "arabic": "كسلان (حيوان)",
+     "definition": "a slow animal that hangs in trees",
+     "example": "The sloth moves very slowly."
+    },
+    {
+     "word": "taiga",
+     "arabic": "غابات الصنوبر الشمالية",
+     "definition": "a cold forest of pine trees",
+     "example": "The taiga is cold and full of pine trees."
+    },
+    {
+     "word": "temperate forest",
+     "arabic": "غابة معتدلة",
+     "definition": "a forest with warm summers and cold winters",
+     "example": "The temperate forest has four seasons."
+    },
+    {
+     "word": "tropical rainforest",
+     "arabic": "غابة استوائية مطيرة",
+     "definition": "a hot wet forest near the equator",
+     "example": "The tropical rainforest is full of life."
+    },
+    {
+     "word": "tundra",
+     "arabic": "التندرا (سهول متجمدة)",
+     "definition": "a very cold place where trees cannot grow",
+     "example": "Only small plants grow in the tundra."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "Arctic",
+     "arabic": "القطب الشمالي"
+    },
+    {
+     "word": "glides",
+     "arabic": "ينزلق"
+    },
+    {
+     "word": "hatches",
+     "arabic": "يفقس"
+    },
+    {
+     "word": "scenes",
+     "arabic": "مشاهد"
+    }
+   ],
+   "readingWords": [
+    "batch",
+    "catch",
+    "itch",
+    "patch",
+    "scratch",
+    "stitch"
+   ],
+   "questions": [
+    {
+     "id": "L4U17Q1",
+     "skill": "vocabulary",
+     "prompt": "A very dry place with little rain is a ___.",
+     "options": [
+      "desert",
+      "tundra",
+      "rainforest"
+     ],
+     "answer": 0,
+     "reason": "Deserts are very dry."
+    },
+    {
+     "id": "L4U17Q2",
+     "skill": "vocabulary",
+     "prompt": "A plant with thick stems that lives in dry places is a ___.",
+     "options": [
+      "cactus",
+      "vine",
+      "palm"
+     ],
+     "answer": 0,
+     "reason": "Cactuses store water."
+    },
+    {
+     "id": "L4U17Q3",
+     "skill": "vocabulary",
+     "prompt": "A wide area covered with grass is ___.",
+     "options": [
+      "grassland",
+      "tundra",
+      "taiga"
+     ],
+     "answer": 0,
+     "reason": "Grasslands are grassy areas."
+    },
+    {
+     "id": "L4U17Q4",
+     "skill": "vocabulary",
+     "prompt": "A very cold place where trees cannot grow is the ___.",
+     "options": [
+      "tundra",
+      "desert",
+      "rainforest"
+     ],
+     "answer": 0,
+     "reason": "The tundra is too cold for trees."
+    },
+    {
+     "id": "L4U17Q5",
+     "skill": "vocabulary",
+     "prompt": "The line around the middle of the Earth is the ___.",
+     "options": [
+      "equator",
+      "border",
+      "coast"
+     ],
+     "answer": 0,
+     "reason": "The equator circles the middle of Earth."
+    },
+    {
+     "id": "L4U17Q6",
+     "skill": "grammar",
+     "prompt": "She has lived here ___ five years.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 0,
+     "reason": "A length of time takes for."
+    },
+    {
+     "id": "L4U17Q7",
+     "skill": "grammar",
+     "prompt": "She has lived here ___ 2020.",
+     "options": [
+      "since",
+      "for",
+      "in"
+     ],
+     "answer": 0,
+     "reason": "A starting point takes since."
+    },
+    {
+     "id": "L4U17Q8",
+     "skill": "grammar",
+     "prompt": "The cactus has grown here ___ a long time.",
+     "options": [
+      "for",
+      "since",
+      "during"
+     ],
+     "answer": 0,
+     "reason": "A long time is a length, so we use for."
+    },
+    {
+     "id": "L4U17Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They have studied biomes for two weeks.",
+      "They have studied biomes since two weeks.",
+      "They have studied biomes for since two weeks."
+     ],
+     "answer": 0,
+     "reason": "Two weeks is a length of time, so we use for."
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "title": "Camila’s Journey",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why are biomes important?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Present Perfect and Simple Past",
+    "rule": "present perfect = no exact time · simple past = a finished time",
+    "explanation": "Use the present perfect when the time is not important: She has visited the marine park. Use the simple past when you say when: She visited it last year.",
+    "explanationAr": "المضارع التام لما الوقت مش مهم، والماضي البسيط لما بنقول إمتى.",
+    "examples": [
+     "She has visited the marine park.",
+     "She visited it last year.",
+     "They have signed the petition."
+    ],
+    "commonMistake": {
+     "wrong": "She has visited the park last year.",
+     "right": "She visited the park last year.",
+     "why": "Last year is a finished time, so we use the simple past."
+    }
+   },
+   "words": [
+    {
+     "word": "astonish",
+     "arabic": "يذهل",
+     "definition": "to surprise someone very much",
+     "example": "The sea turtle astonished the divers."
+    },
+    {
+     "word": "border (n)",
+     "arabic": "حدود",
+     "definition": "the line between two countries",
+     "example": "They crossed the border by boat."
+    },
+    {
+     "word": "law",
+     "arabic": "قانون",
+     "definition": "a rule made by a country that people must obey",
+     "example": "There is a law to protect sea turtles."
+    },
+    {
+     "word": "manta ray",
+     "arabic": "سمكة مانتا / شيطان البحر",
+     "definition": "a very big flat sea fish with wide fins",
+     "example": "The manta ray glided past us."
+    },
+    {
+     "word": "marine park",
+     "arabic": "محمية بحرية",
+     "definition": "an area of sea where animals are protected",
+     "example": "The marine park protects the coral."
+    },
+    {
+     "word": "parrot fish",
+     "arabic": "سمكة الببغاء",
+     "definition": "a colourful fish with a beak-like mouth",
+     "example": "The parrot fish eats coral."
+    },
+    {
+     "word": "petition",
+     "arabic": "عرائض / طلب موقع",
+     "definition": "a written request signed by many people",
+     "example": "They signed a petition to protect the park."
+    },
+    {
+     "word": "sea turtle",
+     "arabic": "سلحفاة بحرية",
+     "definition": "a large turtle that lives in the sea",
+     "example": "The sea turtle swam past us."
+    },
+    {
+     "word": "seahorse",
+     "arabic": "حصان البحر",
+     "definition": "a small sea animal with a head like a horse",
+     "example": "A seahorse hides in the seaweed."
+    },
+    {
+     "word": "snorkel",
+     "arabic": "غطس بالأنبوب",
+     "definition": "to swim with a tube so you can breathe at the surface",
+     "example": "We snorkel to see the fish."
+    },
+    {
+     "word": "speedboat",
+     "arabic": "قارب سريع",
+     "definition": "a fast boat with a strong engine",
+     "example": "The speedboat took us to the reef."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "difference",
+     "arabic": "فرق"
+    },
+    {
+     "word": "invited",
+     "arabic": "دعا"
+    },
+    {
+     "word": "manage",
+     "arabic": "ينجح في / يدير"
+    },
+    {
+     "word": "signed",
+     "arabic": "وقّع"
+    }
+   ],
+   "readingWords": [
+    "absence",
+    "absent",
+    "independence",
+    "independent",
+    "intelligence",
+    "intelligent"
+   ],
+   "questions": [
+    {
+     "id": "L4U18Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a large turtle that lives in the sea.",
+     "options": [
+      "sea turtle",
+      "seahorse",
+      "manta ray"
+     ],
+     "answer": 0,
+     "reason": "Sea turtles live in the sea."
+    },
+    {
+     "id": "L4U18Q2",
+     "skill": "vocabulary",
+     "prompt": "A very big flat sea fish with wide fins is a ___.",
+     "options": [
+      "manta ray",
+      "parrot fish",
+      "seahorse"
+     ],
+     "answer": 0,
+     "reason": "Manta rays are big and flat."
+    },
+    {
+     "id": "L4U18Q3",
+     "skill": "vocabulary",
+     "prompt": "An area of sea where animals are protected is a ___.",
+     "options": [
+      "marine park",
+      "port",
+      "canal"
+     ],
+     "answer": 0,
+     "reason": "Marine parks protect sea life."
+    },
+    {
+     "id": "L4U18Q4",
+     "skill": "vocabulary",
+     "prompt": "A written request signed by many people is a ___.",
+     "options": [
+      "petition",
+      "law",
+      "headline"
+     ],
+     "answer": 0,
+     "reason": "Petitions are signed requests."
+    },
+    {
+     "id": "L4U18Q5",
+     "skill": "vocabulary",
+     "prompt": "To swim with a tube so you can breathe at the surface is to ___.",
+     "options": [
+      "snorkel",
+      "dive",
+      "sail"
+     ],
+     "answer": 0,
+     "reason": "Snorkelling uses a breathing tube."
+    },
+    {
+     "id": "L4U18Q6",
+     "skill": "grammar",
+     "prompt": "She ___ visited the marine park. (no exact time)",
+     "options": [
+      "has",
+      "did",
+      "was"
+     ],
+     "answer": 0,
+     "reason": "No exact time takes the present perfect."
+    },
+    {
+     "id": "L4U18Q7",
+     "skill": "grammar",
+     "prompt": "She ___ it last year.",
+     "options": [
+      "visited",
+      "has visited",
+      "visits"
+     ],
+     "answer": 0,
+     "reason": "Last year is a finished time, so we use the past simple."
+    },
+    {
+     "id": "L4U18Q8",
+     "skill": "grammar",
+     "prompt": "They ___ signed the petition.",
+     "options": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With they we use have."
+    },
+    {
+     "id": "L4U18Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "We saw a manta ray yesterday.",
+      "We have seen a manta ray yesterday.",
+      "We have saw a manta ray yesterday."
+     ],
+     "answer": 0,
+     "reason": "Yesterday needs the simple past saw."
+    }
+   ]
+  }
+ ]
+}
