@@ -285,19 +285,32 @@ main{padding-bottom:70px}
   .pickgrid{grid-template-columns:repeat(2,1fr)}
   .pairs{grid-template-columns:repeat(4,1fr);gap:9px}
 }
-@media(max-width:560px){
+@media(max-width:640px){
   body.unit{font-size:18px}
-  .top__in{padding:8px 14px;gap:8px}
+  .top__in{padding:8px 12px;gap:6px;flex-wrap:wrap}
+  .brand{flex:1 1 auto;min-width:0}
   .brand b{font-size:.92rem}
-  .brand em{font-size:.62rem}
-  .topnav{width:100%;overflow-x:auto;margin-left:0;flex-wrap:nowrap;gap:2px}
-  .topnav a{padding:6px 10px;font-size:.86rem}
-  .u-acc{margin-left:0!important}
+  .brand em{font-size:.6rem;letter-spacing:.1em}
+  .brand img{width:36px;height:36px}
+  .u-acc{order:2;margin-left:auto!important;gap:4px!important}
+  .u-acc .u-btn{padding:5px 9px!important;font-size:.72rem!important}
+  .topnav{order:3;flex:1 1 100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;gap:0;scrollbar-width:none}
+  .topnav::-webkit-scrollbar{display:none}
+  .topnav a{white-space:nowrap;padding:6px 10px;font-size:.84rem}
+  .hero{padding:30px 0 40px}
+  .hero__art{min-height:180px}
+  .polaroid{max-width:132px;padding:7px 7px 20px}
+  .polaroid span{font-size:.76rem}
+  .chips li{font-size:.8rem;padding:6px 12px}
+  .u-btn{padding:12px 20px;font-size:.95rem}
   .wgrid{grid-template-columns:repeat(2,1fr);gap:12px}
   .wcard,.wcard__in{min-height:230px}
   .wcard__word{font-size:1.15rem}
   .game,.quiz,.gramcard{padding:18px}
   .finish{padding:26px}
   .pair__f--front{font-size:.86rem}
+  .pairs{gap:8px}
+  .sec{padding:38px 0 6px}
+  .sec__ico{width:46px;height:46px;border-radius:14px}
+  .sec__ico svg{width:24px;height:24px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
