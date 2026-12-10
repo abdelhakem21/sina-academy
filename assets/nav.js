@@ -4,6 +4,24 @@
 (function () {
     'use strict';
 
+    /* The stage register for a page that does not declare one. The shell reads it
+       for the card radius and depth, so a Primary 4 unit page is not dressed as a
+       Primary 1 one. Nothing else on the page depends on it. */
+    (function () {
+        var b = document.body;
+        if (!b || b.getAttribute('data-stage')) return;
+        var p = location.pathname, m, st = 'brand';
+        if (/(^|\/)kg[12]\//.test(p)) st = 'kg';
+        else if ((m = p.match(/\/primary-([1-6])\//))) st = (+m[1] <= 3) ? 'primary-lower' : 'primary-upper';
+        else if (/\/prep-[1-3]\//.test(p)) st = 'prep';
+        else if (/\/courses\/phonics\//.test(p)) st = 'kg';
+        else if (/\/courses\/oxford-discover\//.test(p)) {
+            m = p.match(/\/l([1-6])[-\/]/) || p.match(/level-([1-6])\.html/);
+            st = m ? ((+m[1] <= 3) ? 'primary-lower' : 'primary-upper') : 'primary-lower';
+        } else if (/\/courses\/(levels|grammar|og)\//.test(p)) st = 'adult';
+        b.setAttribute('data-stage', st);
+    })();
+
     function updateFades(nav) {
         var moreLeft = nav.scrollLeft > 4;
         var moreRight = nav.scrollLeft < nav.scrollWidth - nav.clientWidth - 4;
