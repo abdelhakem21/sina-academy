@@ -31,6 +31,7 @@ body.ph-ab {
     font-family: var(--ph-display), system-ui, sans-serif;
     font-size: clamp(28px, 8vw, 44px); line-height: 1.05; letter-spacing: -0.02em;
 }
+.ph-ab-role span { display: block; }
 .ph-ab-role { margin: 0.45rem 0 0; color: rgba(255, 255, 255, 0.9); font-weight: 600; font-size: 0.93rem; line-height: 1.45; }
 
 /* ---------- gold ornament: the divider, and the band's underline ---------- */
