@@ -1,0 +1,423 @@
+/* Sina Language Academy: the site shell.
+   The student login screen is the reference: a full-width navy topbar with the
+   logo in a white chip, a cream canvas, one white card at 18px, gold for the
+   active pill and the small marks, cream fields with a gold focus ring, and a
+   navy gradient button.
+
+   Every page wears this shell. What changes per stage is the register
+   (theme.css): radius, accent and depth. This file reads the register tokens
+   when theme.css is present and falls back to the neutral shell when it is not,
+   so a page can never end up with half a register.
+
+   Selectors are body-scoped so this file wins on specificity even when a page
+   loads it before its own stylesheet. It never touches a page's hero, its
+   section order, its path of stops or any of its wording. */
+
+:root{
+  /* the school's own palette, taken from the login screen */
+  --sk-navy:#0e1b3d;
+  --sk-navy-2:#16264f;
+  --sk-navy-3:#1e3161;
+  --sk-gold:#d4af37;
+  --sk-gold-soft:#f0d97a;
+  --sk-canvas:#fbf7ee;
+  --sk-ink:#1c2436;
+  --sk-muted:#6b7488;
+  --sk-line:#e4dcc9;
+  --sk-field:#fffdf8;
+  --sk-ok:#1f7a4d;
+  --sk-bad:#b3261e;
+
+  --sk-radius:18px;
+  --sk-shadow:0 10px 30px rgba(14,27,61,.10);
+  --sk-pad:20px;
+
+  --sk-font:"Segoe UI",Tahoma,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif;
+}
+
+@media (min-width:768px){
+  :root{ --sk-pad:36px; }
+}
+
+/* the register, when the page carries one */
+html body{
+  --sk-accent:var(--sn-accent, var(--sk-navy));
+  --sk-accent-2:var(--sn-accent2, var(--sk-gold));
+  --sk-card-radius:var(--sn-radius, var(--sk-radius));
+  --sk-card-shadow:var(--sn-shadow, var(--sk-shadow));
+}
+
+/* KG keeps its own warm paper; every other register sits on the school cream */
+html body[data-stage="kg"]{ --sk-canvas:#fff8ee; }
+
+/* ---------- canvas ---------- */
+html body{
+  background:
+    radial-gradient(1200px 500px at 100% -10%, #fff6dd 0%, rgba(255,246,221,0) 60%),
+    radial-gradient(900px 400px at 0% 0%, #eef1fa 0%, rgba(238,241,250,0) 55%),
+    var(--sk-canvas);
+  color:var(--sk-ink);
+  min-height:100vh;
+}
+
+/* ---------- the topbar ----------
+   On the stage, course and course-page family the header is a logo block
+   (.ph-brand) followed by the pill row (.ph-nav). Both take the navy band and
+   bleed to the edges of the window, so the page reads as the login screen:
+   brand row, then the nav row inside the same bar. */
+body .ph-brand,
+body .ph-nav{
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+  padding-left:calc(var(--sk-pad) + 50vw - 50%);
+  padding-right:calc(var(--sk-pad) + 50vw - 50%);
+  background:linear-gradient(120deg,var(--sk-navy) 0%,var(--sk-navy-2) 70%,var(--sk-navy-3) 100%);
+  color:#fff;
+  box-sizing:border-box;
+}
+
+body .ph-brand{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:flex-start;
+  text-align:left;
+  gap:12px;
+  margin-top:0;
+  margin-bottom:0;
+  padding-top:13px;
+  padding-bottom:9px;
+  border:0;
+  box-shadow:0 6px 22px rgba(14,27,61,.22);
+}
+
+body .ph-brand-logo{
+  width:46px;
+  height:46px;
+  flex:0 0 auto;
+  border-radius:13px;
+  background:#fff;
+  padding:3px;
+  object-fit:contain;
+  box-shadow:0 4px 12px rgba(0,0,0,.22), inset 0 -2px 0 rgba(0,0,0,.05);
+}
+
+body .ph-brand-text{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:1px;
+  min-width:0;
+}
+body .ph-brand-name{
+  font-family:var(--sk-font);
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:.2px;
+  line-height:1.2;
+  color:#fff;
+}
+body .ph-brand-line{
+  font-size:12px;
+  white-space:normal;
+  font-weight:400;
+  letter-spacing:0;
+  color:#c9d3ea;
+  max-width:none;
+  line-height:1.35;
+}
+@media (min-width:980px){ body .ph-brand-line{ white-space:nowrap; } }
+body .ph-brand-ar{
+  font-size:12.5px;
+  font-weight:500;
+  color:#c9d3ea;
+  direction:rtl;
+  unicode-bidi:isolate;
+}
+body .ph-brand-fact{ color:#c9d3ea; }
+
+body .ph-nav{
+  display:flex;
+  flex-wrap:wrap !important;
+  align-items:center;
+  gap:6px;
+  row-gap:6px;
+  margin-top:0;
+  margin-bottom:22px;
+  padding-top:0;
+  padding-bottom:11px;
+  width:auto;
+  max-width:none;
+  box-shadow:0 10px 22px rgba(14,27,61,.14);
+}
+body .ph-wrap .ph-nav a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:0;
+  min-height:38px;
+  padding:0 13px;
+  border:0;
+  border-radius:999px;
+  background:transparent;
+  color:#dfe6f5;
+  font-family:var(--sk-font);
+  font-size:14px;
+  font-weight:600;
+  text-decoration:none;
+  white-space:nowrap;
+}
+body .ph-wrap .ph-nav a:hover{ background:rgba(255,255,255,.10); color:#fff; }
+body .ph-wrap .ph-nav a[aria-current="page"]{
+  background:var(--sk-gold);
+  color:var(--sk-navy);
+  font-weight:700;
+}
+body .ph-wrap .ph-nav a[aria-current="page"]:hover{ background:var(--sk-gold-soft); color:var(--sk-navy); }
+
+/* the pill row no longer needs a sideways scroller: the bar wraps instead */
+@media (max-width:767px){
+  body .ph-nav{
+    flex-wrap:wrap !important;
+    overflow:visible;
+    margin-right:calc(50% - 50vw);
+    padding-right:calc(var(--sk-pad) + 50vw - 50%);
+    -webkit-mask-image:none;
+    mask-image:none;
+  }
+  body .ph-wrap .ph-nav a{ flex:0 0 auto; min-height:36px; font-size:13px; padding:0 11px; }
+  body .ph-brand-line{ display:none; }
+}
+
+@media (min-width:768px){
+  body .ph-nav{ justify-content:flex-end; }
+}
+
+/* ---------- cards ----------
+   One white card on the cream canvas. The register sets the radius and the
+   depth; the border and the fill stay the school's. */
+body .ph-stage,
+body .ph-level,
+body .ph-tile,
+body .ph-word,
+body .ph-res,
+body .ph-ox-unit,
+body .prep-do__card,
+body .prep-series__link,
+body .kg-album{
+  background:#fff;
+  border:1px solid var(--sk-line);
+  border-radius:var(--sk-card-radius, 18px);
+  box-shadow:var(--sk-card-shadow, 0 10px 30px rgba(14,27,61,.10));
+}
+body .ph-stage:hover,
+body .ph-level:hover,
+body .ph-tile:hover,
+body .ph-ox-unit:hover{
+  border-color:var(--sk-gold);
+  box-shadow:0 14px 34px rgba(14,27,61,.14);
+  transform:translateY(-2px);
+}
+body .ph-stage--soon{
+  background:transparent;
+  border-style:dashed;
+  box-shadow:none;
+}
+
+/* ---------- chips and small marks ---------- */
+body .ph-stage-chip,
+body .ph-ox-num,
+body .ph-level-label{
+  background:var(--sk-gold);
+  color:var(--sk-navy);
+  border-radius:999px;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+body .ph-level-label{ background:transparent; color:var(--sk-gold); }
+body[data-stage="kg"] body .ph-stage-chip{ background:var(--sk-gold); color:var(--sk-navy); }
+
+/* ---------- buttons ----------
+   The login screen's button: navy gradient, 12px corners, bold white label.
+   A gold variant for the one action a page wants to push. */
+body .ph-play,
+body .ph-ox-go,
+body .ph-dl,
+body .ph-back{
+  border-radius:12px;
+  font-family:var(--sk-font);
+  font-weight:700;
+}
+body .ph-play,
+body .ph-ox-go{
+  background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy));
+  color:#fff;
+  border:0;
+  box-shadow:0 8px 18px rgba(14,27,61,.22);
+}
+body .ph-play:hover,
+body .ph-ox-go:hover{ filter:brightness(1.08); box-shadow:0 10px 22px rgba(14,27,61,.26); }
+body .ph-play:active{ transform:translateY(1px); box-shadow:0 4px 10px rgba(14,27,61,.22); }
+body .ph-play--ww{
+  background:#fff;
+  color:var(--sk-navy);
+  box-shadow:inset 0 0 0 1.5px var(--sk-line);
+}
+body .ph-play--ww:hover{ background:#f7f2e6; }
+body .ph-play--off,
+body .ph-play--off:hover{
+  background:#f1ece0;
+  color:var(--sk-muted);
+  box-shadow:none;
+}
+body .ph-back,
+body .ph-dl{
+  background:transparent;
+  color:var(--sk-navy);
+  border:1.5px solid var(--sk-line);
+  box-shadow:none;
+}
+body .ph-back:hover,
+body .ph-dl:hover{ background:#f7f2e6; border-color:var(--sk-line); }
+body .ph-ox-go--alt{
+  background:transparent;
+  color:var(--sk-navy);
+  border:1.5px solid var(--sk-line);
+  box-shadow:none;
+}
+
+/* ---------- fields ---------- */
+body .ph-wrap input[type="text"],
+body .ph-wrap input[type="email"],
+body .ph-wrap input[type="password"],
+body .ph-wrap input[type="search"],
+body .ph-wrap input[type="number"],
+body .ph-wrap input[type="tel"],
+body .ph-wrap select,
+body .ph-wrap textarea,
+body input[type="text"],
+body input[type="email"],
+body input[type="password"],
+body select,
+body textarea{
+  background:var(--sk-field);
+  border:1.5px solid var(--sk-line);
+  border-radius:12px;
+  color:var(--sk-ink);
+  font-family:var(--sk-font);
+  font-size:16px;
+}
+body .ph-wrap input:focus,
+body .ph-wrap select:focus,
+body .ph-wrap textarea:focus,
+body input:focus,
+body select:focus,
+body textarea:focus{
+  outline:none;
+  border-color:var(--sk-gold);
+  box-shadow:0 0 0 4px rgba(212,175,55,.18);
+}
+
+/* ---------- links and the footer ---------- */
+body .ph-closing{
+  border-top:1px solid var(--sk-line);
+  padding-top:18px;
+  color:var(--sk-muted);
+  text-align:center;
+}
+body .ph-wrap a{ color:var(--sk-navy); }
+
+/* ---------- the teacher and support pages ----------
+   Those pages carry their own small set of classes; these rules give them the
+   login screen's card, field and button without touching their markup. */
+body .tw-card,
+body .tw-fold,
+body .tw-ex{
+  background:#fff;
+  border:1px solid var(--sk-line);
+  border-radius:var(--sk-card-radius, 18px);
+  box-shadow:var(--sk-card-shadow, 0 10px 30px rgba(14,27,61,.10));
+}
+body .tw-card,
+body .tw-fold{ padding:clamp(18px,3.5vw,30px); }
+body .tw-ex{ padding:18px; }
+body .tw-card h2,
+body .tw-fold summary,
+body .tw-title,
+body .tw-book h2,
+body .tw-ex h3{
+  font-family:var(--sk-font);
+  color:var(--sk-navy);
+}
+body .tw-title{ font-weight:700; letter-spacing:-.01em; }
+body .tw-kicker{ color:var(--sk-gold); }
+body .tw-note,
+body .tw-meta,
+body .tw-count,
+body .tw-who{ color:var(--sk-muted); }
+body .tw-input,
+body .tw-area{
+  background:var(--sk-field);
+  border:1.5px solid var(--sk-line);
+  border-radius:12px;
+  color:var(--sk-ink);
+  font-family:var(--sk-font);
+}
+body .tw-input:focus,
+body .tw-area:focus{
+  outline:none;
+  border-color:var(--sk-gold);
+  box-shadow:0 0 0 4px rgba(212,175,55,.18);
+}
+body .tw-btn{
+  border-radius:12px;
+  background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy));
+  color:#fff;
+  font-family:var(--sk-font);
+  font-weight:700;
+  box-shadow:0 8px 18px rgba(14,27,61,.22);
+}
+body .tw-btn:hover{ filter:brightness(1.08); background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy)); }
+body .tw-btn--ghost{
+  background:transparent;
+  color:var(--sk-navy);
+  border:1.5px solid var(--sk-line);
+  box-shadow:none;
+}
+body .tw-btn--ghost:hover{ background:#f7f2e6; }
+body .tw-eye{
+  border-radius:12px;
+  background:#f4efe2;
+  color:var(--sk-navy);
+}
+body .tw-eye:hover{ background:#ece3cf; }
+body .tw-eye.on{ background:var(--sk-navy); color:#fff; }
+body .tw-or{ color:var(--sk-muted); }
+body .tw-or::before,
+body .tw-or::after{ background:var(--sk-line); }
+body .tw-bar{
+  background:var(--sk-field);
+  border:1.5px solid var(--sk-line);
+  border-radius:12px;
+}
+body .tw-pill{
+  background:#eef2fb;
+  color:var(--sk-navy);
+  border-radius:999px;
+  font-weight:700;
+}
+body .tw-table th{
+  color:var(--sk-muted);
+  border-bottom:1px solid var(--sk-line);
+}
+body .tw-table td{ border-bottom:1px solid var(--sk-line); }
+body .tw-link{
+  color:var(--sk-navy);
+  border-bottom:1.5px solid var(--sk-gold);
+}
+body .tw-err{ color:var(--sk-bad); }
+body .tw-stat b{ font-family:var(--sk-font); color:var(--sk-navy); font-weight:700; }
+body .tw-stat span{ color:var(--sk-muted); }
+body .tw-miss{ color:var(--sk-muted); }
+body .tw-book h2{ border-bottom:1px solid var(--sk-line); }
