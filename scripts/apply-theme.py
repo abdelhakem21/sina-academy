@@ -24,8 +24,6 @@ for n in (4, 5, 6):
     PAGES["courses/oxford-discover/level-%d.html" % n] = "primary-upper"
 for n in (1, 2, 3):
     PAGES["prep-%d/index.html" % n] = "prep"
-    for f in ("index.html", "unit-1.html", "unit-2.html", "unit-3.html"):
-        PAGES["prep-%d/moe/%s" % (n, f)] = "prep"
 
 
 def rel_root(path):
