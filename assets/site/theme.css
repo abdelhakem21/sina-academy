@@ -116,3 +116,35 @@ body[data-stage="adult"] .ph-stage-chip{background:#f1f3f6;color:#3c4a5f}
   .ph-nav{gap:7px}
   .ph-nav a{min-height:44px;padding:0 14px;font-size:.9rem}
 }
+
+/* ---------- a level page lists its units the way a unit page looks ---------- */
+.ph-ox-unit{
+  background:var(--sn-card);border:var(--sn-border);border-radius:var(--sn-radius);
+  box-shadow:var(--sn-shadow);padding:20px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.ph-ox-unit:hover{transform:translateY(-3px);border-color:var(--sn-accent2)}
+.ph-ox-num{
+  display:inline-block;padding:4px 12px;border-radius:999px;background:var(--sn-accent2);color:#3a2504;
+  font-family:var(--sn-display);font-weight:900;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+}
+.ph-ox-title{font-family:var(--sn-display);font-weight:800;color:var(--sn-ink);font-size:1.3rem;margin:8px 0 12px}
+.ph-ox-thumbs img{width:84px;height:84px;border-radius:14px;object-fit:cover;background:#f4f8ff}
+.ph-ox-thumbs{gap:10px}
+.ph-ox-gram{font-weight:800;color:var(--sn-accent)}
+.ph-ox-label{font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem;color:var(--sn-ink2);margin:14px 0 6px}
+.ph-ox-word{background:#eef4fd;border-radius:999px;padding:3px 11px;font-weight:700;font-size:.86rem;color:var(--sn-ink)}
+.ph-ox-word--more{background:#f5f7fb;color:#5b6b82}
+.ph-ox-word--extra{background:transparent;border:1px dashed #c9d6e8;color:#5b6b82}
+.ph-ox-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.ph-ox-go{
+  background:var(--sn-accent);color:#fff;border-radius:999px;padding:12px 22px;font-weight:900;
+  text-decoration:none;box-shadow:0 10px 20px rgba(1,35,81,.18);
+}
+.ph-ox-go:hover{transform:translateY(-2px)}
+.ph-ox-go--alt{background:#fff;color:var(--sn-accent);border:2px solid var(--sn-line);box-shadow:none}
+.ph-ox-unitlink{font-weight:800;color:var(--sn-ink2)}
+.ph-sec-sub{color:var(--sn-accent);font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.76rem}
+.ph-sec-title{font-family:var(--sn-display);font-weight:800;color:var(--sn-ink);font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.ph-ox-wrap{background:#fff8e6;border-left:6px solid var(--sn-accent2);border-radius:12px;padding:12px 16px;font-weight:700;color:#6b4a06}
+body[data-stage="primary-upper"] .ph-ox-unit{border-radius:14px}
+body[data-stage="primary-upper"] .ph-ox-go{background:var(--sn-accent)}
