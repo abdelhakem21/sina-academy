@@ -10,34 +10,87 @@
       "title": "Families and Friends",
       "big_question": "Who are your family and friends?",
       "unit_page": "l1-unit-01.html",
-      "page": "l1-unit-01-vocab.html",
+      "page": "l1-unit-01.html",
       "groups": [
         {
           "label": "Words",
           "words": [
-            {"w": "brother", "ar": "أخ", "s": "My brother is ten years old."},
-            {"w": "family", "ar": "عائلة", "s": "My family is big."},
-            {"w": "father", "ar": "أب (بابا)", "s": "My father is a teacher."},
-            {"w": "friend", "ar": "صديق", "s": "Amira is my best friend."},
-            {"w": "grandfather", "ar": "جَدّ (جدو)", "s": "My grandfather is old."},
-            {"w": "grandmother", "ar": "جَدّة (تيتة)", "s": "My grandmother makes tasty food."},
-            {"w": "mother", "ar": "أم (ماما)", "s": "My mother is kind."},
-            {"w": "sister", "ar": "أخت", "s": "I have one sister."}
+            {
+              "w": "brother",
+              "ar": "أخ",
+              "s": "My brother is ten years old."
+            },
+            {
+              "w": "family",
+              "ar": "عائلة",
+              "s": "My family is big."
+            },
+            {
+              "w": "father",
+              "ar": "أب (بابا)",
+              "s": "My father is a teacher."
+            },
+            {
+              "w": "friend",
+              "ar": "صديق",
+              "s": "Amira is my best friend."
+            },
+            {
+              "w": "grandfather",
+              "ar": "جَدّ (جدو)",
+              "s": "My grandfather is old."
+            },
+            {
+              "w": "grandmother",
+              "ar": "جَدّة (تيتة)",
+              "s": "My grandmother makes tasty food."
+            },
+            {
+              "w": "mother",
+              "ar": "أم (ماما)",
+              "s": "My mother is kind."
+            },
+            {
+              "w": "sister",
+              "ar": "أخت",
+              "s": "I have one sister."
+            }
           ]
         },
         {
           "label": "More words in the unit",
           "words": [
-            {"w": "aunt", "ar": "خالة / عمة"},
-            {"w": "cousin", "ar": "ابن أو بنت العم والخال"},
-            {"w": "daughter", "ar": "ابنة"},
-            {"w": "parents", "ar": "الوالدان"},
-            {"w": "son", "ar": "ابن"},
-            {"w": "uncle", "ar": "عم / خال"}
+            {
+              "w": "aunt",
+              "ar": "خالة / عمة"
+            },
+            {
+              "w": "cousin",
+              "ar": "ابن أو بنت العم والخال"
+            },
+            {
+              "w": "daughter",
+              "ar": "ابنة"
+            },
+            {
+              "w": "parents",
+              "ar": "الوالدان"
+            },
+            {
+              "w": "son",
+              "ar": "ابن"
+            },
+            {
+              "w": "uncle",
+              "ar": "عم / خال"
+            }
           ]
         }
       ],
-      "links": {"wordwall": [], "baamboozle": ""}
+      "links": {
+        "wordwall": [],
+        "baamboozle": ""
+      }
     }
   ]
 }

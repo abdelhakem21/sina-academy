@@ -21,28 +21,28 @@ HEAD = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unit {unit} &middot; {title} &middot; Words and games &middot; {book_title} &middot; Sina Language Academy</title>
+<title>Unit {unit} &middot; {title} &middot; Games &middot; {book_title} &middot; Sina Language Academy</title>
 <meta name="description" content="{book_title}, Unit {unit}: {title}. Every word of the unit with a picture and its Arabic meaning, plus five picture games and links to Wordwall and Baamboozle.">
-<link rel="stylesheet" href="../../assets/site.css?v=3">
-<link rel="stylesheet" href="../../assets/courses.css?v=2">
-<link rel="stylesheet" href="../../assets/oxford.css?v=2">
-<link rel="stylesheet" href="../../assets/vocab.css?v=2">
+<link rel="stylesheet" href="../../../assets/site.css?v=3">
+<link rel="stylesheet" href="../../../assets/courses.css?v=2">
+<link rel="stylesheet" href="../../../assets/oxford.css?v=2">
+<link rel="stylesheet" href="../../../assets/vocab.css?v=2">
 </head>
 <body>
 <div class="ph-wrap">
-<div class="ph-brand"><img class="ph-brand-logo" src="../../assets/brand/logo.jpg" alt="Sina Language Academy logo"><span class="ph-brand-text"><span class="ph-brand-name">Sina Language Academy</span><span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span><span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span></span></div>
-<nav class="ph-nav" aria-label="Stages, courses and placement"><a href="../../index.html">Stages</a><a href="../../courses/index.html" aria-current="page">Courses</a><a href="../../placement/index.html">Placement test</a></nav>
+<div class="ph-brand"><img class="ph-brand-logo" src="../../../assets/brand/logo.jpg" alt="Sina Language Academy logo"><span class="ph-brand-text"><span class="ph-brand-name">Sina Language Academy</span><span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span><span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span></span></div>
+<nav class="ph-nav" aria-label="Stages, courses and placement"><a href="../../../index.html">Stages</a><a href="../../index.html" aria-current="page">Courses</a><a href="../../../placement/index.html">Placement test</a></nav>
 <main>
-<p class="ph-ox-crumb"><a href="../../index.html">All stages</a> / <a href="../primary-1/index.html">Primary 1</a> / <a href="level-1.html">{book_title}</a> / <a href="{unit_page}">Unit {unit}</a> / Words and games</p>
+<p class="ph-ox-crumb"><a href="../../../index.html">All stages</a> / <a href="../../primary-1/index.html">Primary 1</a> / <a href="../level-1.html">{book_title}</a> / <a href="../{unit_page}">Unit {unit}</a> / Games</p>
 <header class="ph-ox-head"><p class="ph-ox-kicker">{book_title} &middot; Big Question {unit}</p><h1>Unit {unit} &middot; {title}</h1>
 <p class="ph-ox-sub">{big_question}</p>
-<div class="ph-ox-unitnav"><a class="ph-link" href="{unit_page}">&larr; The unit page</a>{next_link}</div></header>
+<div class="ph-ox-unitnav"><a class="ph-link" href="../{unit_page}">&larr; The unit page</a>{next_link}</div></header>
 """
 
 TAIL = """<p class="ph-vocab-note">Pictures made for Sina Language Academy. Oxford&rsquo;s own book pages, pictures and audio are not used here.</p>
 </main>
 </div>
-<script src="../../assets/vocab/games.js?v=1"></script>
+<script src="../../../assets/vocab/games.js?v=1"></script>
 </body>
 </html>
 """
@@ -55,7 +55,7 @@ def slug(word):
 
 
 def img_rel(book_slug, unit, word):
-    return "../../assets/vocab/%s/unit-%02d/%s.webp" % (book_slug, unit, slug(word))
+    return "../../../assets/vocab/%s/unit-%02d/%s.webp" % (book_slug, unit, slug(word))
 
 
 def build_page(book, book_slug, unit, next_unit):
@@ -65,17 +65,27 @@ def build_page(book, book_slug, unit, next_unit):
         items = []
         for w in group["words"]:
             rel = img_rel(book_slug, unit["unit"], w["w"])
-            has = os.path.exists(os.path.join(ROOT, rel.replace("../../", "", 1)))
+            has = os.path.exists(os.path.join(ROOT, rel.replace("../", "")))
             items.append((w, rel, has))
             if has:
                 words.append({"word": w["w"], "ar": w.get("ar", ""), "img": rel})
         cards.append((group["label"], items))
 
-    next_link = ('<a class="ph-link" href="%s">Unit %d &rarr;</a>' % (next_unit["page"], next_unit["unit"])) if next_unit else ""
+    next_link = ('<a class="ph-link" href="%s">Unit %d games &rarr;</a>' % (next_unit["page"], next_unit["unit"])) if next_unit else ""
     out = [HEAD.format(
         unit=unit["unit"], title=unit["title"], book_title=book["title"],
         big_question=unit.get("big_question", ""), unit_page=unit["unit_page"],
         next_link=next_link)]
+
+    out.append('<section class="ph-ox-lesson"><h2>Games</h2>')
+    out.append('<p class="ph-vocab-note">Five games on the same words. Switch any time; the words stay the same.</p>')
+    out.append('<div class="ph-game-bar" data-game-bar role="tablist" aria-label="Choose a game">')
+    for key, label in [("match", "Picture match"), ("memory", "Memory"), ("quiz", "Picture quiz"),
+                       ("spell", "Word puzzle"), ("slide", "Slide puzzle")]:
+        out.append('<button class="ph-game-tab" type="button" role="tab" data-game="%s">%s</button>' % (key, label))
+    out.append('</div>')
+    out.append('<div id="game-host" aria-live="polite"></div>')
+    out.append('</section>')
 
     out.append('<section class="ph-ox-lesson"><h2>Words with pictures</h2>')
     out.append('<p class="ph-vocab-note">%d words. Tap a card to hear the word in English.</p>' % len(words))
@@ -96,16 +106,6 @@ def build_page(book, book_slug, unit, next_unit):
                     '<span class="ph-vocab-ar" lang="ar">%s</span></li>'
                     % (w["w"], w.get("ar", "")))
         out.append('</ul>')
-    out.append('</section>')
-
-    out.append('<section class="ph-ox-lesson"><h2>Games</h2>')
-    out.append('<p class="ph-vocab-note">Five games on the same words. Switch any time; the words stay the same.</p>')
-    out.append('<div class="ph-game-bar" data-game-bar role="tablist" aria-label="Choose a game">')
-    for key, label in [("match", "Picture match"), ("memory", "Memory"), ("quiz", "Picture quiz"),
-                       ("spell", "Word puzzle"), ("slide", "Slide puzzle")]:
-        out.append('<button class="ph-game-tab" type="button" role="tab" data-game="%s">%s</button>' % (key, label))
-    out.append('</div>')
-    out.append('<div id="game-host" aria-live="polite"></div>')
     out.append('</section>')
 
     links = unit.get("links") or {}
@@ -134,7 +134,7 @@ def add_unit_page_link(unit):
     html = open(path, encoding="utf-8").read()
     if unit["page"] in html:
         return False
-    link = '<a class="ph-ox-tool" href="%s">Words with pictures and games</a>' % unit["page"]
+    link = '<a class="ph-ox-tool" href="games/%s">Games: pictures, matching, memory, puzzle</a>' % unit["page"]
     marker = '<div class="ph-ox-toollist">'
     if marker not in html:
         return False
@@ -153,19 +153,19 @@ def main():
         for i, unit in enumerate(units):
             nxt = units[i + 1] if i + 1 < len(units) else None
             html = build_page(book, book_slug, unit, nxt)
-            out_path = os.path.join(ROOT, course_dir, unit["page"])
+            out_path = os.path.join(ROOT, course_dir, "games", unit["page"])
             open(out_path, "w", encoding="utf-8").write(html)
             add_unit_page_link(unit)
             files = []
             for group in unit["groups"]:
                 for w in group["words"]:
                     rel = img_rel(book_slug, unit["unit"], w["w"])
-                    if os.path.exists(os.path.join(ROOT, rel.replace("../../", "", 1))):
+                    if os.path.exists(os.path.join(ROOT, rel.replace("../", ""))):
                         files.append({"word": w["w"], "ar": w.get("ar", ""), "file": rel.replace("../../", ""),
                                       "source": "original illustration made for Sina Language Academy",
                                       "licence": "made for this site; no attribution required, no third-party rights"})
             book_entry["units"].append({"unit": unit["unit"], "title": unit["title"],
-                                        "page": course_dir + "/" + unit["page"], "words": files})
+                                        "page": course_dir + "/games/" + unit["page"], "words": files})
             print("built %s (%d pictures)" % (unit["page"], len(files)))
         manifest["books"].append(book_entry)
     with open(os.path.join(ROOT, "assets/vocab/manifest.json"), "w", encoding="utf-8") as fh:
