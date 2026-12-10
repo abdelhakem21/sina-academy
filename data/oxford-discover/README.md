@@ -16,7 +16,8 @@ For every unit:
   English word, its Arabic meaning, a definition a seven-year-old understands, and one
   example sentence.
 - `moreWords`: the book's listening text words for the unit, with Arabic meanings.
-- `readingWords`: words that appear in the unit's reading text (English only).
+- `readingWords`: words that appear in the unit's reading text, each with its Arabic meaning:
+  `[{ "word": "big", "arabic": "كبير" }]`.
 - `questions`: nine practice questions, five on vocabulary and four on grammar. Each has the
   prompt, three options, the index of the correct option (`answer`) and a one-line reason
   shown to the child after they answer.
@@ -51,7 +52,7 @@ For every unit:
         { "word": "brother", "arabic": "أخ", "definition": "a boy who has the same parents as you", "example": "My brother is ten years old." }
       ],
       "moreWords": [ { "word": "uncle", "arabic": "عم / خال" } ],
-      "readingWords": ["big", "live with", "old"],
+      "readingWords": [ { "word": "big", "arabic": "كبير" }, { "word": "live with", "arabic": "يعيش مع" } ],
       "questions": [
         { "id": "L1U1Q1", "skill": "vocabulary", "prompt": "My father's mother is my ___.", "options": ["grandmother", "sister", "friend"], "answer": 0, "reason": "Your father's mother is your grandmother." }
       ]
@@ -69,3 +70,10 @@ Unit titles, Big Questions, grammar points, target words and listening words are
 own, taken from the level's Scope and Sequence and the unit pages. The Arabic meanings,
 definitions, explanations and practice questions are written for this site, not copied from
 the book. No Oxford page images, audio, video or tests are stored here.
+
+## Arabic strings and bidi
+
+Arabic fields are stored plain, except that English tokens inside an Arabic sentence are wrapped in
+Unicode isolate characters (U+2068 first-strong isolate ... U+2069 pop directional isolate) so the
+sentence renders right to left with the English words in the right place. The characters are
+invisible; strip them only if your renderer handles bidi itself.

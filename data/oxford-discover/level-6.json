@@ -21,7 +21,7 @@
     "point": "Future Continuous",
     "rule": "will be + verb + ing",
     "explanation": "The future continuous says what will be happening at a certain time in the future: At noon I will be traveling. It does not say the action is finished.",
-    "explanationAr": "المستقبل المستمر: will be + الفعل + ing، لحاجة هتكون بتحصل في وقت معين في المستقبل.",
+    "explanationAr": "المستقبل المستمر: ⁨will be⁩ + الفعل + ⁨ing⁩، لحاجة هتكون بتحصل في وقت معين في المستقبل.",
     "examples": [
      "At noon I will be traveling.",
      "They will be waiting at the port.",
@@ -140,15 +140,42 @@
     }
    ],
    "readingWords": [
-    "biceps",
-    "bilingual",
-    "binoculars",
-    "bisect",
-    "triangular",
-    "tricolor",
-    "tricycle",
-    "triplets",
-    "fascinated/fascinating"
+    {
+     "word": "biceps",
+     "arabic": "عضلة الذراع"
+    },
+    {
+     "word": "bilingual",
+     "arabic": "ثنائي اللغة"
+    },
+    {
+     "word": "binoculars",
+     "arabic": "منظار"
+    },
+    {
+     "word": "bisect",
+     "arabic": "يقسم نصفين"
+    },
+    {
+     "word": "triangular",
+     "arabic": "ثلاثي الأضلاع"
+    },
+    {
+     "word": "tricolor",
+     "arabic": "ثلاثي الألوان"
+    },
+    {
+     "word": "tricycle",
+     "arabic": "دراجة ثلاثية"
+    },
+    {
+     "word": "triplets",
+     "arabic": "ثلاث توائم"
+    },
+    {
+     "word": "fascinated/fascinating",
+     "arabic": "مفتون / فاتن"
+    }
    ],
    "questions": [
     {
@@ -273,7 +300,7 @@
     "point": "Continuous Tenses",
     "rule": "past continuous (was + -ing) · present continuous (is + -ing) · future continuous (will be + -ing)",
     "explanation": "All continuous tenses use be + -ing. The time of be tells you when: They were building it in 1930. They are building it now. They will be building it next year.",
-    "explanationAr": "كل الأزمنة المستمرة be + ing، وزمن be بيحدد الوقت.",
+    "explanationAr": "كل الأزمنة المستمرة ⁨be⁩ + ⁨ing⁩، وزمن ⁨be⁩ بيحدد الوقت.",
     "examples": [
      "They were building the bridge in 1930.",
      "They are building a new road now.",
@@ -392,16 +419,46 @@
     }
    ],
    "readingWords": [
-    "accept",
-    "desert",
-    "dessert",
-    "except",
-    "knew",
-    "loose",
-    "lose",
-    "new",
-    "sight",
-    "site"
+    {
+     "word": "accept",
+     "arabic": "يقبل"
+    },
+    {
+     "word": "desert",
+     "arabic": "صحراء"
+    },
+    {
+     "word": "dessert",
+     "arabic": "حلوى"
+    },
+    {
+     "word": "except",
+     "arabic": "باستثناء"
+    },
+    {
+     "word": "knew",
+     "arabic": "عرف"
+    },
+    {
+     "word": "loose",
+     "arabic": "مرتخٍ"
+    },
+    {
+     "word": "lose",
+     "arabic": "يفقد"
+    },
+    {
+     "word": "new",
+     "arabic": "جديد"
+    },
+    {
+     "word": "sight",
+     "arabic": "بصر / منظر"
+    },
+    {
+     "word": "site",
+     "arabic": "موقع"
+    }
    ],
    "questions": [
     {
@@ -526,7 +583,7 @@
     "point": "Modals",
     "rule": "must / might / can / should + verb, for certainty, possibility, ability and advice",
     "explanation": "Modals change the meaning of the verb. Must says we are sure or it is necessary. Might says possible. Can says possible or able. Should gives advice. The verb after a modal never changes.",
-    "explanationAr": "الأفعال الناقصة بتغير المعنى: must (أكيد/لازم)، might (ممكن)، can (يقدر)، should (الأفضل). والفعل بعدهم ثابت.",
+    "explanationAr": "الأفعال الناقصة بتغير المعنى: ⁨must⁩ (أكيد/لازم)، ⁨might⁩ (ممكن)، ⁨can⁩ (يقدر)، ⁨should⁩ (الأفضل). والفعل بعدهم ثابت.",
     "examples": [
      "The Earth must be very hot inside.",
      "The plates might move suddenly.",
@@ -645,10 +702,22 @@
     }
    ],
    "readingWords": [
-    "bow",
-    "clear",
-    "match",
-    "tie"
+    {
+     "word": "bow",
+     "arabic": "ينحني / قوس"
+    },
+    {
+     "word": "clear",
+     "arabic": "واضح"
+    },
+    {
+     "word": "match",
+     "arabic": "يطابق / مباراة"
+    },
+    {
+     "word": "tie",
+     "arabic": "يربط / ربطة عنق"
+    }
    ],
    "questions": [
     {
@@ -773,7 +842,7 @@
     "point": "Past Perfect",
     "rule": "had + past participle for an action before another past action",
     "explanation": "The past perfect says something happened before another thing in the past: The town had disappeared before help arrived. Both actions are in the past, but had disappeared came first.",
-    "explanationAr": "الماضي التام had + التصريف الثالث لحاجة حصلت قبل حاجة تانية في الماضي.",
+    "explanationAr": "الماضي التام ⁨had⁩ + التصريف الثالث لحاجة حصلت قبل حاجة تانية في الماضي.",
     "examples": [
      "The town had disappeared before help arrived.",
      "They had left when the volcano erupted.",
@@ -892,14 +961,38 @@
     }
    ],
    "readingWords": [
-    "achieve",
-    "agree",
-    "believe",
-    "chief",
-    "degree",
-    "fleet",
-    "sleeve",
-    "sweet"
+    {
+     "word": "achieve",
+     "arabic": "يحقق"
+    },
+    {
+     "word": "agree",
+     "arabic": "يوافق"
+    },
+    {
+     "word": "believe",
+     "arabic": "يعتقد / يصدق"
+    },
+    {
+     "word": "chief",
+     "arabic": "رئيس / أساسي"
+    },
+    {
+     "word": "degree",
+     "arabic": "درجة"
+    },
+    {
+     "word": "fleet",
+     "arabic": "أسطول"
+    },
+    {
+     "word": "sleeve",
+     "arabic": "كم"
+    },
+    {
+     "word": "sweet",
+     "arabic": "حلو"
+    }
    ],
    "questions": [
     {
@@ -1024,7 +1117,7 @@
     "point": "Past Perfect Continuous",
     "rule": "had been + verb + ing for something going on before another past action",
     "explanation": "The past perfect continuous says something had been happening for some time before another past event: The leaves had been falling for weeks before the frost came.",
-    "explanationAr": "الماضي التام المستمر had been + ing لحاجة كانت مستمرة قبل حاجة تانية في الماضي.",
+    "explanationAr": "الماضي التام المستمر ⁨had been⁩ + ⁨ing⁩ لحاجة كانت مستمرة قبل حاجة تانية في الماضي.",
     "examples": [
      "The leaves had been falling for weeks before the frost came.",
      "She had been waiting an hour.",
@@ -1143,14 +1236,38 @@
     }
    ],
    "readingWords": [
-    "actor",
-    "builder",
-    "counselor",
-    "inventor",
-    "painter",
-    "plumber",
-    "surveyor",
-    "trainer"
+    {
+     "word": "actor",
+     "arabic": "ممثل"
+    },
+    {
+     "word": "builder",
+     "arabic": "بنّاء"
+    },
+    {
+     "word": "counselor",
+     "arabic": "مرشد"
+    },
+    {
+     "word": "inventor",
+     "arabic": "مخترع"
+    },
+    {
+     "word": "painter",
+     "arabic": "رسام"
+    },
+    {
+     "word": "plumber",
+     "arabic": "سباك"
+    },
+    {
+     "word": "surveyor",
+     "arabic": "مساح"
+    },
+    {
+     "word": "trainer",
+     "arabic": "مدرب"
+    }
    ],
    "questions": [
     {
@@ -1275,7 +1392,7 @@
     "point": "Defining Relative Clauses for People",
     "rule": "who for people: the performer who wears the mask",
     "explanation": "A defining relative clause tells us which person we mean. Use who: The performer who wears the mask is my uncle. We do not add a second pronoun: not the performer who he wears.",
-    "explanationAr": "who للتعريف عن شخص: The performer who wears the mask.",
+    "explanationAr": "⁨who⁩ للتعريف عن شخص: ⁨The performer who wears the mask⁩.",
     "examples": [
      "The performer who wears the mask is my uncle.",
      "The people who make masks are artists.",
@@ -1394,14 +1511,38 @@
     }
    ],
    "readingWords": [
-    "happiness",
-    "hopefulness",
-    "illness",
-    "laziness",
-    "softness",
-    "tiredness",
-    "ugliness",
-    "weakness"
+    {
+     "word": "happiness",
+     "arabic": "سعادة"
+    },
+    {
+     "word": "hopefulness",
+     "arabic": "أمل"
+    },
+    {
+     "word": "illness",
+     "arabic": "مرض"
+    },
+    {
+     "word": "laziness",
+     "arabic": "كسل"
+    },
+    {
+     "word": "softness",
+     "arabic": "نعومة"
+    },
+    {
+     "word": "tiredness",
+     "arabic": "تعب"
+    },
+    {
+     "word": "ugliness",
+     "arabic": "قبح"
+    },
+    {
+     "word": "weakness",
+     "arabic": "ضعف"
+    }
    ],
    "questions": [
     {
@@ -1526,7 +1667,7 @@
     "point": "Defining Relative Clauses for Objects",
     "rule": "that or which for things: the pattern that repeats",
     "explanation": "Use that or which to define a thing: The pattern that repeats is symmetrical. The lines which cross the middle are equal. Do not add it after that.",
-    "explanationAr": "that / which للتعريف عن الأشياء: The pattern that repeats.",
+    "explanationAr": "⁨that⁩ / ⁨which⁩ للتعريف عن الأشياء: ⁨The pattern that repeats⁩.",
     "examples": [
      "The pattern that repeats is symmetrical.",
      "The lines which cross the middle are equal.",
@@ -1645,14 +1786,38 @@
     }
    ],
    "readingWords": [
-    "interfere",
-    "intermission",
-    "intersection",
-    "transatlantic",
-    "transient",
-    "translate",
-    "translation",
-    "transport"
+    {
+     "word": "interfere",
+     "arabic": "يتدخل"
+    },
+    {
+     "word": "intermission",
+     "arabic": "استراحة"
+    },
+    {
+     "word": "intersection",
+     "arabic": "تقاطع"
+    },
+    {
+     "word": "transatlantic",
+     "arabic": "عبر الأطلسي"
+    },
+    {
+     "word": "transient",
+     "arabic": "عابر"
+    },
+    {
+     "word": "translate",
+     "arabic": "يترجم"
+    },
+    {
+     "word": "translation",
+     "arabic": "ترجمة"
+    },
+    {
+     "word": "transport",
+     "arabic": "نقل"
+    }
    ],
    "questions": [
     {
@@ -1777,7 +1942,7 @@
     "point": "Defining Relative Clauses with Whose",
     "rule": "whose shows something belongs to the person or thing",
     "explanation": "Whose replaces his, her or its in a relative clause: the girl whose drawing won the prize. It shows the drawing belongs to the girl.",
-    "explanationAr": "whose بتربط الملكية: the girl whose drawing won the prize.",
+    "explanationAr": "⁨whose⁩ بتربط الملكية: ⁨the girl whose drawing won the prize⁩.",
     "examples": [
      "The girl whose drawing won the prize is Lia.",
      "The scientist whose laboratory is cold studies snow.",
@@ -1896,14 +2061,38 @@
     }
    ],
    "readingWords": [
-    "chilled",
-    "chilling",
-    "intrigued",
-    "intriguing",
-    "pierced",
-    "piercing",
-    "troubled",
-    "troubling"
+    {
+     "word": "chilled",
+     "arabic": "مبرّد"
+    },
+    {
+     "word": "chilling",
+     "arabic": "مرعب"
+    },
+    {
+     "word": "intrigued",
+     "arabic": "مفتون / فضولي"
+    },
+    {
+     "word": "intriguing",
+     "arabic": "مثير للفضول"
+    },
+    {
+     "word": "pierced",
+     "arabic": "مثقوب"
+    },
+    {
+     "word": "piercing",
+     "arabic": "ثاقب / حاد"
+    },
+    {
+     "word": "troubled",
+     "arabic": "منزعج"
+    },
+    {
+     "word": "troubling",
+     "arabic": "مقلق"
+    }
    ],
    "questions": [
     {
@@ -2028,7 +2217,7 @@
     "point": "Non-defining Relative Clauses",
     "rule": "comma + who / which + extra information + comma",
     "explanation": "A non-defining clause adds extra information about something already clear. We put commas around it: My teacher, who speaks three languages, teaches us English. Without the clause the sentence still makes sense.",
-    "explanationAr": "الجملة الوصفية غير المحددة بتضيف معلومة إضافية بين فاصلتين: My teacher, who speaks three languages, ...",
+    "explanationAr": "الجملة الوصفية غير المحددة بتضيف معلومة إضافية بين فاصلتين: ⁨My teacher⁩, ⁨who speaks three languages⁩, ...",
     "examples": [
      "My teacher, who speaks three languages, teaches us English.",
      "The whistle, which is very old, still works.",
@@ -2147,16 +2336,46 @@
     }
    ],
    "readingWords": [
-    "asterisk",
-    "astrobiology",
-    "astrophysics",
-    "astronaut",
-    "astronomer",
-    "concept",
-    "conclude",
-    "concur",
-    "confident",
-    "connect"
+    {
+     "word": "asterisk",
+     "arabic": "نجمة صغيرة (*)"
+    },
+    {
+     "word": "astrobiology",
+     "arabic": "علم الأحياء الفلكي"
+    },
+    {
+     "word": "astrophysics",
+     "arabic": "الفيزياء الفلكية"
+    },
+    {
+     "word": "astronaut",
+     "arabic": "رائد فضاء"
+    },
+    {
+     "word": "astronomer",
+     "arabic": "عالم فلك"
+    },
+    {
+     "word": "concept",
+     "arabic": "فكرة / مفهوم"
+    },
+    {
+     "word": "conclude",
+     "arabic": "يستنتج"
+    },
+    {
+     "word": "concur",
+     "arabic": "يوافق في الرأي"
+    },
+    {
+     "word": "confident",
+     "arabic": "واثق"
+    },
+    {
+     "word": "connect",
+     "arabic": "يربط"
+    }
    ],
    "questions": [
     {
@@ -2281,7 +2500,7 @@
     "point": "Passive Statements (Present Perfect)",
     "rule": "has / have been + past participle",
     "explanation": "The present perfect passive says something has been done to a thing or person: The lights have been seen by many people. We use it when the action matters more than who did it.",
-    "explanationAr": "المبني للمجهول في المضارع التام: has/have been + التصريف الثالث.",
+    "explanationAr": "المبني للمجهول في المضارع التام: ⁨has⁩/⁨have been⁩ + التصريف الثالث.",
     "examples": [
      "The lights have been seen by many people.",
      "The trail has been marked with stones.",
@@ -2400,14 +2619,38 @@
     }
    ],
    "readingWords": [
-    "childish",
-    "economical",
-    "enthusiastic",
-    "fanatical",
-    "miserly",
-    "skinny",
-    "slender",
-    "youthful"
+    {
+     "word": "childish",
+     "arabic": "صبياني"
+    },
+    {
+     "word": "economical",
+     "arabic": "موفر"
+    },
+    {
+     "word": "enthusiastic",
+     "arabic": "متحمس"
+    },
+    {
+     "word": "fanatical",
+     "arabic": "متعصب"
+    },
+    {
+     "word": "miserly",
+     "arabic": "بخيل"
+    },
+    {
+     "word": "skinny",
+     "arabic": "نحيف جدا"
+    },
+    {
+     "word": "slender",
+     "arabic": "نحيل / رشيق"
+    },
+    {
+     "word": "youthful",
+     "arabic": "شبابي"
+    }
    ],
    "questions": [
     {
@@ -2532,7 +2775,7 @@
     "point": "Passive Questions (Present Perfect)",
     "rule": "has / have + subject + been + past participle?",
     "explanation": "To ask a passive question in the present perfect, put have or has before the subject: Has the summit been climbed? Have the ropes been checked?",
-    "explanationAr": "سؤال المبني للمجهول في المضارع التام: Has + الفاعل + been + التصريف الثالث؟",
+    "explanationAr": "سؤال المبني للمجهول في المضارع التام: ⁨Has⁩ + الفاعل + ⁨been⁩ + التصريف الثالث؟",
     "examples": [
      "Has the summit been climbed?",
      "Have the ropes been checked?",
@@ -2651,14 +2894,38 @@
     }
    ],
    "readingWords": [
-    "advice",
-    "advise",
-    "affect",
-    "coarse",
-    "course",
-    "effect",
-    "wander",
-    "wonder"
+    {
+     "word": "advice",
+     "arabic": "نصيحة"
+    },
+    {
+     "word": "advise",
+     "arabic": "ينصح"
+    },
+    {
+     "word": "affect",
+     "arabic": "يؤثر في"
+    },
+    {
+     "word": "coarse",
+     "arabic": "خشن"
+    },
+    {
+     "word": "course",
+     "arabic": "دورة / مسار"
+    },
+    {
+     "word": "effect",
+     "arabic": "تأثير"
+    },
+    {
+     "word": "wander",
+     "arabic": "يتجول"
+    },
+    {
+     "word": "wonder",
+     "arabic": "يتساءل"
+    }
    ],
    "questions": [
     {
@@ -2783,7 +3050,7 @@
     "point": "Passive (Past Perfect)",
     "rule": "had been + past participle",
     "explanation": "The past perfect passive says something had been done before another past event: The dinner had been cooked before the guests arrived.",
-    "explanationAr": "المبني للمجهول في الماضي التام: had been + التصريف الثالث.",
+    "explanationAr": "المبني للمجهول في الماضي التام: ⁨had been⁩ + التصريف الثالث.",
     "examples": [
      "The dinner had been cooked before the guests arrived.",
      "The jobs had been assigned by the cook.",
@@ -2902,14 +3169,38 @@
     }
    ],
    "readingWords": [
-    "almanac",
-    "bamboo",
-    "catastrophe",
-    "garage",
-    "pajamas",
-    "piano",
-    "tortilla",
-    "waffle"
+    {
+     "word": "almanac",
+     "arabic": "تقويم سنوي"
+    },
+    {
+     "word": "bamboo",
+     "arabic": "خيزران"
+    },
+    {
+     "word": "catastrophe",
+     "arabic": "كارثة"
+    },
+    {
+     "word": "garage",
+     "arabic": "جراج"
+    },
+    {
+     "word": "pajamas",
+     "arabic": "ملابس النوم"
+    },
+    {
+     "word": "piano",
+     "arabic": "بيانو"
+    },
+    {
+     "word": "tortilla",
+     "arabic": "خبز التورتيلا"
+    },
+    {
+     "word": "waffle",
+     "arabic": "وافل"
+    }
    ],
    "questions": [
     {
@@ -3034,7 +3325,7 @@
     "point": "Passive (Future)",
     "rule": "will be + past participle",
     "explanation": "The future passive says something will be done to a thing or person: The show will be performed tomorrow.",
-    "explanationAr": "المبني للمجهول في المستقبل: will be + التصريف الثالث.",
+    "explanationAr": "المبني للمجهول في المستقبل: ⁨will be⁩ + التصريف الثالث.",
     "examples": [
      "The show will be performed tomorrow.",
      "The tickets will be sold online.",
@@ -3153,14 +3444,38 @@
     }
    ],
    "readingWords": [
-    "albatross",
-    "always",
-    "bower",
-    "built",
-    "caterpillar",
-    "crow",
-    "have",
-    "heard"
+    {
+     "word": "albatross",
+     "arabic": "طائر القطرس"
+    },
+    {
+     "word": "always",
+     "arabic": "دائمًا"
+    },
+    {
+     "word": "bower",
+     "arabic": "عش الطائر"
+    },
+    {
+     "word": "built",
+     "arabic": "مبني"
+    },
+    {
+     "word": "caterpillar",
+     "arabic": "يرقة الفراشة"
+    },
+    {
+     "word": "crow",
+     "arabic": "غراب"
+    },
+    {
+     "word": "have",
+     "arabic": "يملك"
+    },
+    {
+     "word": "heard",
+     "arabic": "سمع"
+    }
    ],
    "questions": [
     {
@@ -3285,7 +3600,7 @@
     "point": "Passive Review",
     "rule": "be + past participle in any tense: is / was / has been / had been / will be + participle",
     "explanation": "Every passive is a form of be plus the past participle. Choose the tense of be to say when: The nest is inspected. The nest was inspected. The nest has been inspected. The nest will be inspected.",
-    "explanationAr": "كل المبني للمجهول be + التصريف الثالث، وزمن be بيحدد الوقت.",
+    "explanationAr": "كل المبني للمجهول ⁨be⁩ + التصريف الثالث، وزمن ⁨be⁩ بيحدد الوقت.",
     "examples": [
      "The nest is inspected every day.",
      "The nest was inspected yesterday.",
@@ -3404,14 +3719,38 @@
     }
    ],
    "readingWords": [
-    "antibacterial",
-    "anticipate",
-    "antidote",
-    "antipathy",
-    "cacophony",
-    "microphone",
-    "phonics",
-    "symphony"
+    {
+     "word": "antibacterial",
+     "arabic": "مضاد للبكتيريا"
+    },
+    {
+     "word": "anticipate",
+     "arabic": "يتوقع"
+    },
+    {
+     "word": "antidote",
+     "arabic": "ترياق"
+    },
+    {
+     "word": "antipathy",
+     "arabic": "نفور"
+    },
+    {
+     "word": "cacophony",
+     "arabic": "أصوات مزعجة"
+    },
+    {
+     "word": "microphone",
+     "arabic": "ميكروفون"
+    },
+    {
+     "word": "phonics",
+     "arabic": "أصوات الحروف"
+    },
+    {
+     "word": "symphony",
+     "arabic": "سيمفونية"
+    }
    ],
    "questions": [
     {
@@ -3536,7 +3875,7 @@
     "point": "Past Unreal Conditional",
     "rule": "If + past simple, would + verb (imagining a different past)",
     "explanation": "The past unreal conditional imagines something that did not happen: If animals could talk, they would tell us about danger. It is not real; it is an imagined situation.",
-    "explanationAr": "الشرط غير الحقيقي في الماضي: If + ماضي بسيط، would + الفعل، لتخيل حاجة مش حقيقية.",
+    "explanationAr": "الشرط غير الحقيقي في الماضي: ⁨If⁩ + ماضي بسيط، ⁨would⁩ + الفعل، لتخيل حاجة مش حقيقية.",
     "examples": [
      "If animals could talk, they would tell us about danger.",
      "If I were a bird, I would fly south.",
@@ -3655,14 +3994,38 @@
     }
    ],
    "readingWords": [
-    "acidic",
-    "allergic",
-    "cosmic",
-    "energetic",
-    "heroic",
-    "limbic",
-    "metallic",
-    "tragic"
+    {
+     "word": "acidic",
+     "arabic": "حمضي"
+    },
+    {
+     "word": "allergic",
+     "arabic": "لديه حساسية"
+    },
+    {
+     "word": "cosmic",
+     "arabic": "كوني"
+    },
+    {
+     "word": "energetic",
+     "arabic": "نشيط"
+    },
+    {
+     "word": "heroic",
+     "arabic": "بطولي"
+    },
+    {
+     "word": "limbic",
+     "arabic": "متعلق بالجهاز الحوفي"
+    },
+    {
+     "word": "metallic",
+     "arabic": "معدني"
+    },
+    {
+     "word": "tragic",
+     "arabic": "مأساوي"
+    }
    ],
    "questions": [
     {
@@ -3787,7 +4150,7 @@
     "point": "If Only and I Wish",
     "rule": "If only / I wish + past simple for a wish about now",
     "explanation": "If only and I wish show a wish that is not true now: I wish I were brave. If only the house were not so dark. We use the past form even though we mean now.",
-    "explanationAr": "If only و I wish + الماضي البسيط للتمني في الحاضر: I wish I were brave.",
+    "explanationAr": "⁨If only⁩ و ⁨I wish⁩ + الماضي البسيط للتمني في الحاضر: ⁨I wish I were brave⁩.",
     "examples": [
      "I wish I were brave.",
      "If only the house were not so dark.",
@@ -3906,15 +4269,42 @@
     }
    ],
    "readingWords": [
-    "arduous",
-    "aroma",
-    "challenging",
-    "difficult",
-    "inactive",
-    "lazy",
-    "odor",
-    "relaxed",
-    "stench"
+    {
+     "word": "arduous",
+     "arabic": "شاق"
+    },
+    {
+     "word": "aroma",
+     "arabic": "رائحة عطرة"
+    },
+    {
+     "word": "challenging",
+     "arabic": "مليء بالتحدي"
+    },
+    {
+     "word": "difficult",
+     "arabic": "صعب"
+    },
+    {
+     "word": "inactive",
+     "arabic": "خامل"
+    },
+    {
+     "word": "lazy",
+     "arabic": "كسول"
+    },
+    {
+     "word": "odor",
+     "arabic": "رائحة"
+    },
+    {
+     "word": "relaxed",
+     "arabic": "مرتاح"
+    },
+    {
+     "word": "stench",
+     "arabic": "رائحة كريهة"
+    }
    ],
    "questions": [
     {
@@ -4158,14 +4548,38 @@
     }
    ],
    "readingWords": [
-    "airless",
-    "helpless",
-    "hopeless",
-    "meaningless",
-    "restless",
-    "thoughtless",
-    "toothless",
-    "weightless"
+    {
+     "word": "airless",
+     "arabic": "بلا هواء"
+    },
+    {
+     "word": "helpless",
+     "arabic": "عاجز"
+    },
+    {
+     "word": "hopeless",
+     "arabic": "ميؤوس منه"
+    },
+    {
+     "word": "meaningless",
+     "arabic": "بلا معنى"
+    },
+    {
+     "word": "restless",
+     "arabic": "لا يهدأ"
+    },
+    {
+     "word": "thoughtless",
+     "arabic": "متهور"
+    },
+    {
+     "word": "toothless",
+     "arabic": "بلا أسنان"
+    },
+    {
+     "word": "weightless",
+     "arabic": "بلا وزن"
+    }
    ],
    "questions": [
     {
@@ -4290,7 +4704,7 @@
     "point": "Review of Future Forms",
     "rule": "will · going to · present continuous · future continuous for future meaning",
     "explanation": "Will for a decision or prediction: I will write a story. Going to for a plan: I am going to publish it. Present continuous for an arranged plan: I am meeting my editor tomorrow. Future continuous for something in progress: At noon I will be writing.",
-    "explanationAr": "مراجعة صيغ المستقبل: will للقرار، going to للخطة، المضارع المستمر للموعد المتفق عليه، والمستقبل المستمر لحاجة بتحصل.",
+    "explanationAr": "مراجعة صيغ المستقبل: ⁨will⁩ للقرار، ⁨going to⁩ للخطة، المضارع المستمر للموعد المتفق عليه، والمستقبل المستمر لحاجة بتحصل.",
     "examples": [
      "I will write a story.",
      "I am going to publish it.",
@@ -4409,14 +4823,38 @@
     }
    ],
    "readingWords": [
-    "content (n)",
-    "content (adj)",
-    "dove (adj)",
-    "dove (n)",
-    "object (n)",
-    "object (v)",
-    "refuse (v)",
-    "refuse (n)"
+    {
+     "word": "content (n)",
+     "arabic": "محتوى"
+    },
+    {
+     "word": "content (adj)",
+     "arabic": "راضٍ"
+    },
+    {
+     "word": "dove (adj)",
+     "arabic": "رمادي مائل للأزرق"
+    },
+    {
+     "word": "dove (n)",
+     "arabic": "حمامة"
+    },
+    {
+     "word": "object (n)",
+     "arabic": "شيء"
+    },
+    {
+     "word": "object (v)",
+     "arabic": "يعترض"
+    },
+    {
+     "word": "refuse (v)",
+     "arabic": "يرفض"
+    },
+    {
+     "word": "refuse (n)",
+     "arabic": "نفاية"
+    }
    ],
    "questions": [
     {

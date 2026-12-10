@@ -21,7 +21,7 @@
     "point": "Verb Be",
     "rule": "I am · You are · He / She / It is · We / They are",
     "explanation": "We use am, is and are to say who someone is or how they feel. I am. You are. He is. She is. It is. We are. They are. To say no, add not: I am not, he is not (isn't), they are not (aren't).",
-    "explanationAr": "بنستخدم am مع I، و is مع he و she و it، و are مع you و we و they.",
+    "explanationAr": "بنستخدم ⁨am⁩ مع ⁨I⁩، و ⁨is⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩، و ⁨are⁩ مع ⁨you⁩ و ⁨we⁩ و ⁨they⁩.",
     "examples": [
      "I am Ali.",
      "He's eight years old.",
@@ -110,17 +110,50 @@
     }
    ],
    "readingWords": [
-    "big",
-    "live with",
-    "old",
-    "play",
-    "share",
-    "small",
-    "together",
-    "young",
-    "cold",
-    "hot",
-    "help"
+    {
+     "word": "big",
+     "arabic": "كبير"
+    },
+    {
+     "word": "live with",
+     "arabic": "يعيش مع"
+    },
+    {
+     "word": "old",
+     "arabic": "قديم"
+    },
+    {
+     "word": "play",
+     "arabic": "يلعب"
+    },
+    {
+     "word": "share",
+     "arabic": "يتشارك"
+    },
+    {
+     "word": "small",
+     "arabic": "صغير"
+    },
+    {
+     "word": "together",
+     "arabic": "معًا"
+    },
+    {
+     "word": "young",
+     "arabic": "صغير السن"
+    },
+    {
+     "word": "cold",
+     "arabic": "بارد"
+    },
+    {
+     "word": "hot",
+     "arabic": "حار"
+    },
+    {
+     "word": "help",
+     "arabic": "يساعد"
+    }
    ],
    "questions": [
     {
@@ -245,7 +278,7 @@
     "point": "Demonstratives: This, That, These, Those",
     "rule": "This / That + one thing · These / Those + two or more things. This and these are near. That and those are far.",
     "explanation": "Use this for one thing near you and these for many things near you. Use that for one thing far from you and those for many things far from you. The verb changes too: This is ... / These are ...",
-    "explanationAr": "this و these للحاجة القريبة، that و those للحاجة البعيدة. this و that مع المفرد، these و those مع الجمع.",
+    "explanationAr": "⁨this⁩ و ⁨these⁩ للحاجة القريبة، ⁨that⁩ و ⁨those⁩ للحاجة البعيدة. ⁨this⁩ و ⁨that⁩ مع المفرد، ⁨these⁩ و ⁨those⁩ مع الجمع.",
     "examples": [
      "This is a zebra.",
      "Those are lions.",
@@ -334,9 +367,18 @@
     }
    ],
    "readingWords": [
-    "pet",
-    "run away",
-    "have fun"
+    {
+     "word": "pet",
+     "arabic": "حيوان أليف"
+    },
+    {
+     "word": "run away",
+     "arabic": "يهرب"
+    },
+    {
+     "word": "have fun",
+     "arabic": "يستمتع"
+    }
    ],
    "questions": [
     {
@@ -461,7 +503,7 @@
     "point": "There is … / There are …",
     "rule": "There is + one thing · There are + two or more things",
     "explanation": "Use There is to say one thing is somewhere. Use There are to say two or more things are somewhere. We often shorten it: There's a spider. For no, we say There isn't ... / There aren't ...",
-    "explanationAr": "There is مع المفرد، و There are مع الجمع. مثال: There's a spider / There are two kittens.",
+    "explanationAr": "⁨There is⁩ مع المفرد، و ⁨There are⁩ مع الجمع. مثال: ⁨There's a spider⁩ / ⁨There are two kittens⁩.",
     "examples": [
      "There's a black spider.",
      "There are two white kittens.",
@@ -550,13 +592,34 @@
     }
    ],
    "readingWords": [
-    "butterflies",
-    "cats",
-    "colors",
-    "dogs",
-    "spiders",
-    "sun",
-    "tree"
+    {
+     "word": "butterflies",
+     "arabic": "فراشات"
+    },
+    {
+     "word": "cats",
+     "arabic": "قطط"
+    },
+    {
+     "word": "colors",
+     "arabic": "ألوان"
+    },
+    {
+     "word": "dogs",
+     "arabic": "كلاب"
+    },
+    {
+     "word": "spiders",
+     "arabic": "عناكب"
+    },
+    {
+     "word": "sun",
+     "arabic": "شمس"
+    },
+    {
+     "word": "tree",
+     "arabic": "شجرة"
+    }
    ],
    "questions": [
     {
@@ -681,7 +744,7 @@
     "point": "Prepositions of Place: In, On, Under, Next To",
     "rule": "in = inside · on = on top of · under = below · next to = beside",
     "explanation": "We use in, on, under and next to to say where something is. In means inside something. On means on top of something. Under means below something. Next to means beside something.",
-    "explanationAr": "in = جوه، on = فوق، under = تحت، next to = جنب.",
+    "explanationAr": "⁨in⁩ = جوه، ⁨on⁩ = فوق، ⁨under⁩ = تحت، ⁨next to⁩ = جنب.",
     "examples": [
      "The starfish is under the seaweed.",
      "The seashells are on the sand.",
@@ -770,10 +833,22 @@
     }
    ],
    "readingWords": [
-    "clothes",
-    "paint",
-    "primary color",
-    "secondary color"
+    {
+     "word": "clothes",
+     "arabic": "ملابس"
+    },
+    {
+     "word": "paint",
+     "arabic": "يرسم بالألوان"
+    },
+    {
+     "word": "primary color",
+     "arabic": "لون أساسي"
+    },
+    {
+     "word": "secondary color",
+     "arabic": "لون ثانوي"
+    }
    ],
    "questions": [
     {
@@ -898,7 +973,7 @@
     "point": "Where Questions with Verb Be",
     "rule": "Where is + one thing? It's ... · Where are + two or more? They're ...",
     "explanation": "We ask Where to find out about a place. With one animal we say Where is ...? and answer It's in the nest. With many animals we say Where are ...? and answer They're in the pond.",
-    "explanationAr": "Where is مع المفرد والرد It's، و Where are مع الجمع والرد They're.",
+    "explanationAr": "⁨Where is⁩ مع المفرد والرد ⁨It's⁩، و ⁨Where are⁩ مع الجمع والرد ⁨They're⁩.",
     "examples": [
      "Where's the eagle?",
      "Where are the chicks?",
@@ -987,12 +1062,30 @@
     }
    ],
    "readingWords": [
-    "dry",
-    "home",
-    "leaves",
-    "live",
-    "safe",
-    "foxes"
+    {
+     "word": "dry",
+     "arabic": "جاف"
+    },
+    {
+     "word": "home",
+     "arabic": "منزل"
+    },
+    {
+     "word": "leaves",
+     "arabic": "أوراق"
+    },
+    {
+     "word": "live",
+     "arabic": "يعيش"
+    },
+    {
+     "word": "safe",
+     "arabic": "آمن"
+    },
+    {
+     "word": "foxes",
+     "arabic": "ثعالب"
+    }
    ],
    "questions": [
     {
@@ -1117,7 +1210,7 @@
     "point": "What and Who Questions with Verb Be",
     "rule": "What is ...? asks about a thing · Who is ...? asks about a person",
     "explanation": "We use What to ask about a thing or an animal and Who to ask about a person. The answer with one thing or person is It's ... or He's / She's ...",
-    "explanationAr": "What للسؤال عن شيء أو حيوان، و Who للسؤال عن شخص.",
+    "explanationAr": "⁨What⁩ للسؤال عن شيء أو حيوان، و ⁨Who⁩ للسؤال عن شخص.",
     "examples": [
      "What's that?",
      "Who's this?",
@@ -1206,10 +1299,22 @@
     }
    ],
    "readingWords": [
-    "baby",
-    "flowers",
-    "fruit",
-    "happy"
+    {
+     "word": "baby",
+     "arabic": "طفل"
+    },
+    {
+     "word": "flowers",
+     "arabic": "زهور"
+    },
+    {
+     "word": "fruit",
+     "arabic": "فاكهة"
+    },
+    {
+     "word": "happy",
+     "arabic": "سعيد"
+    }
    ],
    "questions": [
     {
@@ -1334,7 +1439,7 @@
     "point": "Simple Present with It",
     "rule": "It + verb + s · It doesn't + verb",
     "explanation": "When we talk about the weather we start with It. With he, she and it the verb takes s: It gets hot. It snows. To say no we use doesn't and the verb has no s: It doesn't snow.",
-    "explanationAr": "للكلام عن الطقس نبدأ بـ It والفعل بياخد s: It gets hot. وللنفي بنستخدم doesn't والفعل من غير s.",
+    "explanationAr": "للكلام عن الطقس نبدأ بـ ⁨It⁩ والفعل بياخد ⁨s⁩: ⁨It gets hot⁩. وللنفي بنستخدم ⁨doesn't⁩ والفعل من غير ⁨s⁩.",
     "examples": [
      "It gets hot in the summer.",
      "It snows in the winter.",
@@ -1423,15 +1528,42 @@
     }
    ],
    "readingWords": [
-    "after",
-    "buds",
-    "fall",
-    "grow",
-    "season",
-    "spring",
-    "summer",
-    "time",
-    "winter"
+    {
+     "word": "after",
+     "arabic": "بعد"
+    },
+    {
+     "word": "buds",
+     "arabic": "براعم"
+    },
+    {
+     "word": "fall",
+     "arabic": "يسقط"
+    },
+    {
+     "word": "grow",
+     "arabic": "ينمو"
+    },
+    {
+     "word": "season",
+     "arabic": "فصل"
+    },
+    {
+     "word": "spring",
+     "arabic": "ربيع / نابض"
+    },
+    {
+     "word": "summer",
+     "arabic": "صيف"
+    },
+    {
+     "word": "time",
+     "arabic": "وقت"
+    },
+    {
+     "word": "winter",
+     "arabic": "شتاء"
+    }
    ],
    "questions": [
     {
@@ -1556,7 +1688,7 @@
     "point": "Simple Present with I and You",
     "rule": "I / You + verb · Do you ...? Yes, I do. / No, I don't.",
     "explanation": "With I and you the verb does not take s: I build, you watch. To ask a question we start with Do: Do you watch honeybees? Answer Yes, I do. or No, I don't.",
-    "explanationAr": "مع I و you الفعل من غير s. وللسؤال نبدأ بـ Do: Do you watch ...? والرد Yes, I do / No, I don't.",
+    "explanationAr": "مع ⁨I⁩ و ⁨you⁩ الفعل من غير ⁨s⁩. وللسؤال نبدأ بـ ⁨Do⁩: ⁨Do you watch⁩ ...? والرد ⁨Yes⁩, ⁨I do⁩ / ⁨No⁩, ⁨I don't⁩.",
     "examples": [
      "In the summer, I build a tree house.",
      "Do you watch honeybees?",
@@ -1645,9 +1777,18 @@
     }
    ],
    "readingWords": [
-    "branches",
-    "collect",
-    "swim"
+    {
+     "word": "branches",
+     "arabic": "أغصان"
+    },
+    {
+     "word": "collect",
+     "arabic": "يجمع"
+    },
+    {
+     "word": "swim",
+     "arabic": "يسبح"
+    }
    ],
    "questions": [
     {
@@ -1772,7 +1913,7 @@
     "point": "Simple Present with Verb Have (I, You, We, They)",
     "rule": "I / You / We / They + have · I don't have ...",
     "explanation": "We use have with I, you, we and they: I have six shells. With he, she and it we use has. To say no we use don't have: They don't have a pet.",
-    "explanationAr": "have مع I و you و we و they، و has مع he و she و it. والنفي بـ don't have.",
+    "explanationAr": "⁨have⁩ مع ⁨I⁩ و ⁨you⁩ و ⁨we⁩ و ⁨they⁩، و ⁨has⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩. والنفي بـ ⁨don't have⁩.",
     "examples": [
      "I have six shells.",
      "You have four shells.",
@@ -1861,9 +2002,18 @@
     }
    ],
    "readingWords": [
-    "count",
-    "group",
-    "join"
+    {
+     "word": "count",
+     "arabic": "يعد"
+    },
+    {
+     "word": "group",
+     "arabic": "مجموعة"
+    },
+    {
+     "word": "join",
+     "arabic": "ينضم"
+    }
    ],
    "questions": [
     {
@@ -1988,7 +2138,7 @@
     "point": "Simple Present Questions with Verb Have (I, You, We, They)",
     "rule": "What do you have? · Do you have ...? Yes, I do. / No, I don't.",
     "explanation": "To ask about things people have, we start with Do: Do you have carrots? For the answer we say Yes, I do. or No, I don't. To ask about a thing we use What do you have?",
-    "explanationAr": "للسؤال عن اللي معانا بنقول Do you have ...? والرد Yes, I do / No, I don't. و What do you have? معناها إيه اللي معاك؟",
+    "explanationAr": "للسؤال عن اللي معانا بنقول ⁨Do you have⁩ ...? والرد ⁨Yes⁩, ⁨I do⁩ / ⁨No⁩, ⁨I don't⁩. و ⁨What do you have⁩? معناها إيه اللي معاك؟",
     "examples": [
      "What do you have? I have potatoes.",
      "Do you have carrots? Yes, I do.",
@@ -2077,12 +2227,30 @@
     }
    ],
    "readingWords": [
-    "enough",
-    "hungry",
-    "man",
-    "tasty",
-    "woman",
-    "walk"
+    {
+     "word": "enough",
+     "arabic": "كافٍ"
+    },
+    {
+     "word": "hungry",
+     "arabic": "جائع"
+    },
+    {
+     "word": "man",
+     "arabic": "رجل"
+    },
+    {
+     "word": "tasty",
+     "arabic": "لذيذ"
+    },
+    {
+     "word": "woman",
+     "arabic": "امرأة"
+    },
+    {
+     "word": "walk",
+     "arabic": "يمشي"
+    }
    ],
    "questions": [
     {
@@ -2207,7 +2375,7 @@
     "point": "Simple Present with Regular Verbs and Verb Have (He, She)",
     "rule": "He / She + verb + s · He / She has · He / She doesn't + verb",
     "explanation": "With he and she the verb takes s: needs, wants, works. With he and she we use has, not have. To say no we use doesn't and the verb has no s: She doesn't need a dress.",
-    "explanationAr": "مع he و she الفعل بياخد s وبنستخدم has. والنفي بـ doesn't والفعل من غير s.",
+    "explanationAr": "مع ⁨he⁩ و ⁨she⁩ الفعل بياخد ⁨s⁩ وبنستخدم ⁨has⁩. والنفي بـ ⁨doesn't⁩ والفعل من غير ⁨s⁩.",
     "examples": [
      "She needs a cow.",
      "She doesn't need a dress.",
@@ -2296,15 +2464,42 @@
     }
    ],
    "readingWords": [
-    "beautiful",
-    "dress",
-    "need",
-    "thirsty",
-    "town",
-    "want",
-    "wife",
-    "work",
-    "trade"
+    {
+     "word": "beautiful",
+     "arabic": "جميل"
+    },
+    {
+     "word": "dress",
+     "arabic": "فستان"
+    },
+    {
+     "word": "need",
+     "arabic": "يحتاج"
+    },
+    {
+     "word": "thirsty",
+     "arabic": "عطشان"
+    },
+    {
+     "word": "town",
+     "arabic": "بلدة"
+    },
+    {
+     "word": "want",
+     "arabic": "يريد"
+    },
+    {
+     "word": "wife",
+     "arabic": "زوجة"
+    },
+    {
+     "word": "work",
+     "arabic": "يعمل"
+    },
+    {
+     "word": "trade",
+     "arabic": "تجارة"
+    }
    ],
    "questions": [
     {
@@ -2429,7 +2624,7 @@
     "point": "Simple Present Questions with Regular Verbs and Verb Have (He, She)",
     "rule": "Does he / she + verb? · What does he / she have? · Yes, he does. / No, she doesn't.",
     "explanation": "To ask about he and she we start with Does, and the verb has no s: Does she work in a school? To ask about things we use What does he have? The short answers are Yes, she does. and No, he doesn't.",
-    "explanationAr": "للسؤال عن he و she بنبدأ بـ Does والفعل من غير s. والرد Yes, she does / No, he doesn't.",
+    "explanationAr": "للسؤال عن ⁨he⁩ و ⁨she⁩ بنبدأ بـ ⁨Does⁩ والفعل من غير ⁨s⁩. والرد ⁨Yes⁩, ⁨she does⁩ / ⁨No⁩, ⁨he doesn't⁩.",
     "examples": [
      "Does she work in a school? Yes, she does.",
      "What does Sana have? She has a doll.",
@@ -2518,10 +2713,22 @@
     }
    ],
    "readingWords": [
-    "drink",
-    "healthy",
-    "store",
-    "truck driver"
+    {
+     "word": "drink",
+     "arabic": "يشرب"
+    },
+    {
+     "word": "healthy",
+     "arabic": "صحي"
+    },
+    {
+     "word": "store",
+     "arabic": "يخزن / متجر"
+    },
+    {
+     "word": "truck driver",
+     "arabic": "سائق شاحنة"
+    }
    ],
    "questions": [
     {
@@ -2646,7 +2853,7 @@
     "point": "Possessive 's",
     "rule": "Name + 's + thing = the thing belongs to that person",
     "explanation": "We add 's to a name to show that something belongs to that person: Jenna's house means the house of Jenna. For a question we can say Is Ali's house in the city?",
-    "explanationAr": "بنحط 's على الاسم لما الحاجة تبقى بتاعته: Jenna's house يعني بيت جينا.",
+    "explanationAr": "بنحط '⁨s⁩ على الاسم لما الحاجة تبقى بتاعته: ⁨Jenna's house⁩ يعني بيت جينا.",
     "examples": [
      "Jenna's house is in the country.",
      "Is Ali's house in the city?",
@@ -2735,13 +2942,34 @@
     }
    ],
    "readingWords": [
-    "address",
-    "close together",
-    "far apart",
-    "farms",
-    "house",
-    "parks",
-    "community"
+    {
+     "word": "address",
+     "arabic": "عنوان"
+    },
+    {
+     "word": "close together",
+     "arabic": "متقاربان"
+    },
+    {
+     "word": "far apart",
+     "arabic": "متباعدان"
+    },
+    {
+     "word": "farms",
+     "arabic": "مزارع"
+    },
+    {
+     "word": "house",
+     "arabic": "منزل"
+    },
+    {
+     "word": "parks",
+     "arabic": "حدائق"
+    },
+    {
+     "word": "community",
+     "arabic": "مجتمع"
+    }
    ],
    "questions": [
     {
@@ -2866,7 +3094,7 @@
     "point": "Possessive Adjectives",
     "rule": "my · your · his · her · our · their + noun",
     "explanation": "Possessive adjectives show who something belongs to. My home, your home, his home, her home, our home, their home. They go before the noun.",
-    "explanationAr": "my بتاعي، your بتاعك، his بتاعه، her بتاعها، our بتاعنا، their بتاعهم. وبيجوا قبل الاسم.",
+    "explanationAr": "⁨my⁩ بتاعي، ⁨your⁩ بتاعك، ⁨his⁩ بتاعه، ⁨her⁩ بتاعها، ⁨our⁩ بتاعنا، ⁨their⁩ بتاعهم. وبيجوا قبل الاسم.",
     "examples": [
      "His home is in the city.",
      "Is your apartment big?",
@@ -2955,10 +3183,22 @@
     }
    ],
    "readingWords": [
-    "cars",
-    "dinner",
-    "school",
-    "train"
+    {
+     "word": "cars",
+     "arabic": "سيارات"
+    },
+    {
+     "word": "dinner",
+     "arabic": "عشاء"
+    },
+    {
+     "word": "school",
+     "arabic": "مدرسة"
+    },
+    {
+     "word": "train",
+     "arabic": "قطار / يدرب"
+    }
    ],
    "questions": [
     {
@@ -3083,7 +3323,7 @@
     "point": "Present Continuous",
     "rule": "am / is / are + verb + ing",
     "explanation": "We use the present continuous for something happening now. I'm playing the drum. She is shaking the tambourine. To say no we put not after am, is or are: She isn't shaking the tambourine.",
-    "explanationAr": "بنستخدم am/is/are + الفعل + ing للحاجة اللي بتحصل دلوقتي: I'm playing the drum. والنفي بـ isn't / aren't.",
+    "explanationAr": "بنستخدم ⁨am⁩/⁨is⁩/⁨are⁩ + الفعل + ⁨ing⁩ للحاجة اللي بتحصل دلوقتي: ⁨I'm playing the drum⁩. والنفي بـ ⁨isn't⁩ / ⁨aren't⁩.",
     "examples": [
      "I'm playing the drum.",
      "She isn't shaking the tambourine.",
@@ -3172,12 +3412,30 @@
     }
    ],
    "readingWords": [
-    "beat",
-    "clap",
-    "feet",
-    "hands",
-    "percussion",
-    "sounds"
+    {
+     "word": "beat",
+     "arabic": "يضرب / يهزم"
+    },
+    {
+     "word": "clap",
+     "arabic": "يصفق"
+    },
+    {
+     "word": "feet",
+     "arabic": "قدمان"
+    },
+    {
+     "word": "hands",
+     "arabic": "أيدٍ"
+    },
+    {
+     "word": "percussion",
+     "arabic": "آلات إيقاعية"
+    },
+    {
+     "word": "sounds",
+     "arabic": "أصوات"
+    }
    ],
    "questions": [
     {
@@ -3302,7 +3560,7 @@
     "point": "Present Continuous Questions",
     "rule": "Are you + verb + ing? Yes, I am. / No, I'm not. · Is she + verb + ing? Yes, she is. / No, she isn't.",
     "explanation": "To ask about now we put am, is or are first: Are you singing? Is she dancing? The short answers repeat the same verb: Yes, I am. No, she isn't.",
-    "explanationAr": "للسؤال عن حاجة بتحصل دلوقتي بنقدم am/is/are: Are you singing? والرد Yes, I am / No, she isn't.",
+    "explanationAr": "للسؤال عن حاجة بتحصل دلوقتي بنقدم ⁨am⁩/⁨is⁩/⁨are⁩: ⁨Are you singing⁩? والرد ⁨Yes⁩, ⁨I am⁩ / ⁨No⁩, ⁨she isn't⁩.",
     "examples": [
      "Are you singing? Yes, I am.",
      "Is she dancing? No, she isn't.",
@@ -3391,10 +3649,22 @@
     }
    ],
    "readingWords": [
-    "performance",
-    "problem",
-    "solution",
-    "think"
+    {
+     "word": "performance",
+     "arabic": "أداء"
+    },
+    {
+     "word": "problem",
+     "arabic": "مشكلة"
+    },
+    {
+     "word": "solution",
+     "arabic": "حل"
+    },
+    {
+     "word": "think",
+     "arabic": "يفكر"
+    }
    ],
    "questions": [
     {
@@ -3519,7 +3789,7 @@
     "point": "Can and Can't",
     "rule": "can + verb = it is possible · can't + verb = it is not possible",
     "explanation": "We use can to say something is possible: An animal can grow. We use can't (cannot) to say it is not possible: Sneakers can't breathe. After can and can't the verb never changes.",
-    "explanationAr": "can معناها يقدر، و can't معناها مايقدرش. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨can⁩ معناها يقدر، و ⁨can't⁩ معناها مايقدرش. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "An animal can grow.",
      "Sneakers can't breathe.",
@@ -3608,8 +3878,14 @@
     }
    ],
    "readingWords": [
-    "different",
-    "toy"
+    {
+     "word": "different",
+     "arabic": "مختلف"
+    },
+    {
+     "word": "toy",
+     "arabic": "لعبة"
+    }
    ],
    "questions": [
     {
@@ -3734,7 +4010,7 @@
     "point": "Should and Shouldn't",
     "rule": "should + verb = it is a good idea · shouldn't + verb = it is a bad idea",
     "explanation": "We use should to give good advice: You should run away! We use shouldn't to say something is a bad idea: You shouldn't stay here. After should and shouldn't the verb never changes.",
-    "explanationAr": "should معناها الأفضل تعمل، و shouldn't معناها الأفضل ماتعملش. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨should⁩ معناها الأفضل تعمل، و ⁨shouldn't⁩ معناها الأفضل ماتعملش. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "You should run away!",
      "You shouldn't stay here.",
@@ -3823,14 +4099,38 @@
     }
    ],
    "readingWords": [
-    "chicken",
-    "climb",
-    "hear",
-    "horse",
-    "jump",
-    "nose",
-    "river",
-    "same"
+    {
+     "word": "chicken",
+     "arabic": "دجاجة"
+    },
+    {
+     "word": "climb",
+     "arabic": "يتسلق"
+    },
+    {
+     "word": "hear",
+     "arabic": "يسمع"
+    },
+    {
+     "word": "horse",
+     "arabic": "حصان"
+    },
+    {
+     "word": "jump",
+     "arabic": "يقفز"
+    },
+    {
+     "word": "nose",
+     "arabic": "أنف"
+    },
+    {
+     "word": "river",
+     "arabic": "نهر"
+    },
+    {
+     "word": "same",
+     "arabic": "نفسه"
+    }
    ],
    "questions": [
     {

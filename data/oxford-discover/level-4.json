@@ -21,7 +21,7 @@
     "point": "Predictions with Will",
     "rule": "will + verb = what we think will happen · won't + verb",
     "explanation": "We use will to say what we think will happen in the future: The spacecraft will land on Mars. We use won't for what will not happen. After will and won't the verb never changes.",
-    "explanationAr": "بنستخدم will للتنبؤ بالمستقبل، و won't للنفي. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "بنستخدم ⁨will⁩ للتنبؤ بالمستقبل، و ⁨won't⁩ للنفي. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "The spacecraft will land on the moon.",
      "We will see many stars tonight.",
@@ -120,12 +120,30 @@
     }
    ],
    "readingWords": [
-    "eighty",
-    "freight",
-    "reins",
-    "sleigh",
-    "veil",
-    "weigh"
+    {
+     "word": "eighty",
+     "arabic": "ثمانون"
+    },
+    {
+     "word": "freight",
+     "arabic": "شحن"
+    },
+    {
+     "word": "reins",
+     "arabic": "لجام"
+    },
+    {
+     "word": "sleigh",
+     "arabic": "زحافة"
+    },
+    {
+     "word": "veil",
+     "arabic": "حجاب / غطاء"
+    },
+    {
+     "word": "weigh",
+     "arabic": "يزن"
+    }
    ],
    "questions": [
     {
@@ -250,7 +268,7 @@
     "point": "Future Real Conditional",
     "rule": "If + present simple, ... will + verb",
     "explanation": "We use if with the present simple to talk about a possible future. The other part uses will: If we look through a telescope, we will see the moon. Do not use will after if.",
-    "explanationAr": "بعد if بنستخدم المضارع البسيط، والجزء التاني بـ will: If we look, we will see.",
+    "explanationAr": "بعد ⁨if⁩ بنستخدم المضارع البسيط، والجزء التاني بـ ⁨will⁩: ⁨If we look⁩, ⁨we will see⁩.",
     "examples": [
      "If we look through a telescope, we will see the moon.",
      "If it is clear tonight, we will watch the stars.",
@@ -349,14 +367,38 @@
     }
    ],
    "readingWords": [
-    "abundance",
-    "abundant",
-    "arrogance",
-    "arrogant",
-    "fragrance",
-    "fragrant",
-    "ignorance",
-    "ignorant"
+    {
+     "word": "abundance",
+     "arabic": "وفرة"
+    },
+    {
+     "word": "abundant",
+     "arabic": "وفير"
+    },
+    {
+     "word": "arrogance",
+     "arabic": "تعالٍ"
+    },
+    {
+     "word": "arrogant",
+     "arabic": "متعجرف"
+    },
+    {
+     "word": "fragrance",
+     "arabic": "عطر"
+    },
+    {
+     "word": "fragrant",
+     "arabic": "عطري"
+    },
+    {
+     "word": "ignorance",
+     "arabic": "جهل"
+    },
+    {
+     "word": "ignorant",
+     "arabic": "جاهل"
+    }
    ],
    "questions": [
     {
@@ -481,7 +523,7 @@
     "point": "Verbs Followed by Infinitives",
     "rule": "want / need / decide / hope / try + to + verb",
     "explanation": "Some verbs are followed by to and the simple verb: The archaeologist wanted to find the tomb. She decided to dig there. The verb after to never takes s or ed.",
-    "explanationAr": "بعض الأفعال بييجي بعدها to + الفعل: wanted to find، decided to dig.",
+    "explanationAr": "بعض الأفعال بييجي بعدها ⁨to⁩ + الفعل: ⁨wanted to find⁩، ⁨decided to dig⁩.",
     "examples": [
      "The archaeologist wanted to find the tomb.",
      "She decided to dig in the field.",
@@ -580,12 +622,30 @@
     }
    ],
    "readingWords": [
-    "cartoonist",
-    "cyclist",
-    "dentist",
-    "florist",
-    "pianist",
-    "tourist"
+    {
+     "word": "cartoonist",
+     "arabic": "رسام كاريكاتير"
+    },
+    {
+     "word": "cyclist",
+     "arabic": "راكب دراجة"
+    },
+    {
+     "word": "dentist",
+     "arabic": "طبيب أسنان"
+    },
+    {
+     "word": "florist",
+     "arabic": "بائع زهور"
+    },
+    {
+     "word": "pianist",
+     "arabic": "عازف بيانو"
+    },
+    {
+     "word": "tourist",
+     "arabic": "سائح"
+    }
    ],
    "questions": [
     {
@@ -710,7 +770,7 @@
     "point": "Verbs Followed by Gerunds",
     "rule": "enjoy / finish / like / stop / keep + verb + ing",
     "explanation": "Some verbs are followed by the -ing form: She enjoys digging for fossils. He finished cleaning the bones. Do not use to after these verbs.",
-    "explanationAr": "بعض الأفعال بييجي بعدها الفعل + ing: enjoys digging، finished cleaning.",
+    "explanationAr": "بعض الأفعال بييجي بعدها الفعل + ⁨ing⁩: ⁨enjoys digging⁩، ⁨finished cleaning⁩.",
     "examples": [
      "She enjoys digging for fossils.",
      "He finished cleaning the bones.",
@@ -809,12 +869,30 @@
     }
    ],
    "readingWords": [
-    "brief",
-    "grief",
-    "niece",
-    "piece",
-    "relief",
-    "thief"
+    {
+     "word": "brief",
+     "arabic": "قصير / موجز"
+    },
+    {
+     "word": "grief",
+     "arabic": "حزن"
+    },
+    {
+     "word": "niece",
+     "arabic": "ابنة الأخ أو الأخت"
+    },
+    {
+     "word": "piece",
+     "arabic": "قطعة"
+    },
+    {
+     "word": "relief",
+     "arabic": "ارتياح"
+    },
+    {
+     "word": "thief",
+     "arabic": "لص"
+    }
    ],
    "questions": [
     {
@@ -939,7 +1017,7 @@
     "point": "Present Continuous for Future Plans",
     "rule": "am / is / are + verb + ing for plans we have already made",
     "explanation": "We can use the present continuous to talk about the future when the plan is already made: We are buying ingredients tomorrow. It is like going to.",
-    "explanationAr": "بنستخدم المضارع المستمر للخطط المستقبلية الجاهزة: We are buying ingredients tomorrow.",
+    "explanationAr": "بنستخدم المضارع المستمر للخطط المستقبلية الجاهزة: ⁨We are buying ingredients tomorrow⁩.",
     "examples": [
      "We are buying ingredients tomorrow.",
      "She is visiting the plantation next week.",
@@ -1038,10 +1116,22 @@
     }
    ],
    "readingWords": [
-    "drop back",
-    "drop by",
-    "drop off",
-    "drop out"
+    {
+     "word": "drop back",
+     "arabic": "يتراجع"
+    },
+    {
+     "word": "drop by",
+     "arabic": "يمر سريعًا"
+    },
+    {
+     "word": "drop off",
+     "arabic": "يوصل / ينزل"
+    },
+    {
+     "word": "drop out",
+     "arabic": "ينسحب"
+    }
    ],
    "questions": [
     {
@@ -1166,7 +1256,7 @@
     "point": "Polite Offers",
     "rule": "Would you like ...? · Can I get you ...? · Yes, please. / No, thank you.",
     "explanation": "We use Would you like ...? to offer something politely. The answer is Yes, please. or No, thank you. Can I get you ...? is another polite offer.",
-    "explanationAr": "Would you like ...? عرض مؤدب، والرد Yes, please / No, thank you.",
+    "explanationAr": "⁨Would you like⁩ ...? عرض مؤدب، والرد ⁨Yes⁩, ⁨please⁩ / ⁨No⁩, ⁨thank you⁩.",
     "examples": [
      "Would you like some bread? Yes, please.",
      "Would you like a drink? No, thank you.",
@@ -1265,12 +1355,30 @@
     }
    ],
    "readingWords": [
-    "conversation",
-    "dictionary",
-    "environment",
-    "geography",
-    "introduction",
-    "photographer"
+    {
+     "word": "conversation",
+     "arabic": "محادثة"
+    },
+    {
+     "word": "dictionary",
+     "arabic": "قاموس"
+    },
+    {
+     "word": "environment",
+     "arabic": "بيئة"
+    },
+    {
+     "word": "geography",
+     "arabic": "جغرافيا"
+    },
+    {
+     "word": "introduction",
+     "arabic": "مقدمة"
+    },
+    {
+     "word": "photographer",
+     "arabic": "مصور"
+    }
    ],
    "questions": [
     {
@@ -1395,7 +1503,7 @@
     "point": "Indefinite Pronouns",
     "rule": "someone / anyone / no one · something / anything / nothing · somewhere / anywhere / nowhere",
     "explanation": "Indefinite pronouns talk about people, things and places we do not name. Someone means a person, anyone in questions and negatives, no one means nobody. Something, anything and nothing work the same way for things.",
-    "explanationAr": "someone شخص، anything أي حاجة (في السؤال والنفي)، nothing ولا حاجة. وبتستخدم زي same way للأشياء والأماكن.",
+    "explanationAr": "⁨someone⁩ شخص، ⁨anything⁩ أي حاجة (في السؤال والنفي)، ⁨nothing⁩ ولا حاجة. وبتستخدم زي ⁨same way⁩ للأشياء والأماكن.",
     "examples": [
      "Someone is painting the wall.",
      "Is there anything in the box?",
@@ -1494,12 +1602,30 @@
     }
    ],
    "readingWords": [
-    "disability",
-    "dishonest",
-    "disorganized",
-    "disprove",
-    "dissatisfied",
-    "distrust"
+    {
+     "word": "disability",
+     "arabic": "إعاقة"
+    },
+    {
+     "word": "dishonest",
+     "arabic": "غير صادق"
+    },
+    {
+     "word": "disorganized",
+     "arabic": "غير منظم"
+    },
+    {
+     "word": "disprove",
+     "arabic": "يدحض"
+    },
+    {
+     "word": "dissatisfied",
+     "arabic": "غير راضٍ"
+    },
+    {
+     "word": "distrust",
+     "arabic": "عدم ثقة"
+    }
    ],
    "questions": [
     {
@@ -1624,7 +1750,7 @@
     "point": "Offers with Shall and Will",
     "rule": "Shall I ...? · Shall we ...? · I'll ... = offers and suggestions",
     "explanation": "We use Shall I ...? and Shall we ...? to offer help or suggest something: Shall I open the window? I'll carry that for you is a polite offer too.",
-    "explanationAr": "Shall I / Shall we للعرض أو الاقتراح، و I'll = هعمل كذا كعرض مساعدة.",
+    "explanationAr": "⁨Shall I⁩ / ⁨Shall we⁩ للعرض أو الاقتراح، و ⁨I'll⁩ = هعمل كذا كعرض مساعدة.",
     "examples": [
      "Shall I open the window?",
      "Shall we visit the exhibition?",
@@ -1723,12 +1849,30 @@
     }
    ],
    "readingWords": [
-    "beautiful",
-    "drab",
-    "dreary",
-    "gifted",
-    "pretty",
-    "talented"
+    {
+     "word": "beautiful",
+     "arabic": "جميل"
+    },
+    {
+     "word": "drab",
+     "arabic": "باهت"
+    },
+    {
+     "word": "dreary",
+     "arabic": "كئيب"
+    },
+    {
+     "word": "gifted",
+     "arabic": "موهوب"
+    },
+    {
+     "word": "pretty",
+     "arabic": "جميل"
+    },
+    {
+     "word": "talented",
+     "arabic": "موهوب"
+    }
    ],
    "questions": [
     {
@@ -1853,7 +1997,7 @@
     "point": "Negative Indefinite Pronouns",
     "rule": "no one / nobody · nothing · nowhere",
     "explanation": "Negative indefinite pronouns already say no. Use them with a positive verb: No one was at the market. There is nothing in the box. We do not add not.",
-    "explanationAr": "no one / nothing / nowhere كفيلة بالنفي، فمابنحطش not معاها.",
+    "explanationAr": "⁨no one⁩ / ⁨nothing⁩ / ⁨nowhere⁩ كفيلة بالنفي، فمابنحطش ⁨not⁩ معاها.",
     "examples": [
      "No one was at the market.",
      "There is nothing in the box.",
@@ -1952,12 +2096,30 @@
     }
    ],
    "readingWords": [
-    "castle",
-    "ceiling",
-    "cement",
-    "cinema",
-    "commerce",
-    "corner"
+    {
+     "word": "castle",
+     "arabic": "قلعة"
+    },
+    {
+     "word": "ceiling",
+     "arabic": "سقف"
+    },
+    {
+     "word": "cement",
+     "arabic": "أسمنت"
+    },
+    {
+     "word": "cinema",
+     "arabic": "سينما"
+    },
+    {
+     "word": "commerce",
+     "arabic": "تجارة"
+    },
+    {
+     "word": "corner",
+     "arabic": "زاوية"
+    }
    ],
    "questions": [
     {
@@ -2082,7 +2244,7 @@
     "point": "Tag Questions",
     "rule": "positive sentence + negative tag · negative sentence + positive tag",
     "explanation": "A tag question is a short question at the end of a sentence. If the sentence is positive, the tag is negative: You are the mayor, aren't you? If the sentence is negative, the tag is positive: You aren't the mayor, are you?",
-    "explanationAr": "السؤال الذيلي: جملة مثبتة + نفي قصير (aren't you?)، وجملة منفية + إثبات قصير (are you?).",
+    "explanationAr": "السؤال الذيلي: جملة مثبتة + نفي قصير (⁨aren't you⁩?)، وجملة منفية + إثبات قصير (⁨are you⁩?).",
     "examples": [
      "You are the mayor, aren't you?",
      "The playground is new, isn't it?",
@@ -2181,12 +2343,30 @@
     }
    ],
    "readingWords": [
-    "take after",
-    "take apart",
-    "take down",
-    "take in",
-    "take over",
-    "take up"
+    {
+     "word": "take after",
+     "arabic": "يشبه"
+    },
+    {
+     "word": "take apart",
+     "arabic": "يفكك"
+    },
+    {
+     "word": "take down",
+     "arabic": "ينزل / يسجل"
+    },
+    {
+     "word": "take in",
+     "arabic": "يستوعب"
+    },
+    {
+     "word": "take over",
+     "arabic": "يتولى"
+    },
+    {
+     "word": "take up",
+     "arabic": "يبدأ في ممارسة"
+    }
    ],
    "questions": [
     {
@@ -2311,7 +2491,7 @@
     "point": "Order of Adjectives",
     "rule": "size + age + colour + noun",
     "explanation": "When we use more than one adjective, they go in a set order: size, then age, then colour, then the noun. We say a tiny round green virus, not a green tiny round virus.",
-    "explanationAr": "ترتيب الصفات: الحجم ثم العمر ثم اللون ثم الاسم: a tiny round green virus.",
+    "explanationAr": "ترتيب الصفات: الحجم ثم العمر ثم اللون ثم الاسم: ⁨a tiny round green virus⁩.",
     "examples": [
      "It is a tiny round green virus.",
      "She has a big old brown microscope.",
@@ -2404,12 +2584,30 @@
     }
    ],
    "readingWords": [
-    "dead",
-    "exhale",
-    "expand",
-    "inhale",
-    "live (adj)",
-    "shrink"
+    {
+     "word": "dead",
+     "arabic": "ميت"
+    },
+    {
+     "word": "exhale",
+     "arabic": "يزفر"
+    },
+    {
+     "word": "expand",
+     "arabic": "يتوسع"
+    },
+    {
+     "word": "inhale",
+     "arabic": "يستنشق"
+    },
+    {
+     "word": "live (adj)",
+     "arabic": "مباشر"
+    },
+    {
+     "word": "shrink",
+     "arabic": "ينكمش"
+    }
    ],
    "questions": [
     {
@@ -2534,7 +2732,7 @@
     "point": "Used To",
     "rule": "used to + verb = something was true in the past but is not now",
     "explanation": "Used to talks about the past. It means something happened before but not now: People used to walk everywhere. The verb after used to never changes.",
-    "explanationAr": "used to + الفعل معناها كان بيحصل زمان ومابقاش دلوقتي.",
+    "explanationAr": "⁨used to⁩ + الفعل معناها كان بيحصل زمان ومابقاش دلوقتي.",
     "examples": [
      "People used to walk everywhere.",
      "She used to be a nurse.",
@@ -2633,12 +2831,30 @@
     }
    ],
    "readingWords": [
-    "concentrate",
-    "duplicate",
-    "estimate",
-    "exaggerate",
-    "graduate",
-    "navigate"
+    {
+     "word": "concentrate",
+     "arabic": "يركز"
+    },
+    {
+     "word": "duplicate",
+     "arabic": "نسخة مكررة"
+    },
+    {
+     "word": "estimate",
+     "arabic": "يقدّر"
+    },
+    {
+     "word": "exaggerate",
+     "arabic": "يبالغ"
+    },
+    {
+     "word": "graduate",
+     "arabic": "يتخرج"
+    },
+    {
+     "word": "navigate",
+     "arabic": "يتنقل / يبحر"
+    }
    ],
    "questions": [
     {
@@ -2763,7 +2979,7 @@
     "point": "Must, Mustn't, Have To, Don't Have To",
     "rule": "must / have to = necessary · mustn't = not allowed · don't have to = not necessary",
     "explanation": "Must and have to say something is necessary: You must check the news. Mustn't says it is not allowed: You mustn't share false news. Don't have to says it is not necessary: You don't have to buy a newspaper.",
-    "explanationAr": "must / have to = لازم، mustn't = ممنوع، don't have to = مش لازم.",
+    "explanationAr": "⁨must⁩ / ⁨have to⁩ = لازم، ⁨mustn't⁩ = ممنوع، ⁨don't have to⁩ = مش لازم.",
     "examples": [
      "You must check the news.",
      "You mustn't share false news.",
@@ -2862,12 +3078,30 @@
     }
    ],
    "readingWords": [
-    "kneel",
-    "knight",
-    "knit",
-    "knot",
-    "knowledge",
-    "knuckle"
+    {
+     "word": "kneel",
+     "arabic": "يركع"
+    },
+    {
+     "word": "knight",
+     "arabic": "فارس"
+    },
+    {
+     "word": "knit",
+     "arabic": "يحبك"
+    },
+    {
+     "word": "knot",
+     "arabic": "عقدة"
+    },
+    {
+     "word": "knowledge",
+     "arabic": "معرفة"
+    },
+    {
+     "word": "knuckle",
+     "arabic": "مفصل الأصبع"
+    }
    ],
    "questions": [
     {
@@ -2992,7 +3226,7 @@
     "point": "Present Perfect",
     "rule": "have / has + past participle (written, done, seen)",
     "explanation": "The present perfect connects the past with now. We use have or has and the past participle: She has written a story. They have found the answer. We use it when the time is not important.",
-    "explanationAr": "have/has + التصريف الثالث للتعبير عن حاجة حصلت ومهمة دلوقتي.",
+    "explanationAr": "⁨have⁩/⁨has⁩ + التصريف الثالث للتعبير عن حاجة حصلت ومهمة دلوقتي.",
     "examples": [
      "She has written a story.",
      "They have found the answer.",
@@ -3091,12 +3325,30 @@
     }
    ],
    "readingWords": [
-    "entire",
-    "huge",
-    "immense",
-    "special",
-    "unusual",
-    "whole"
+    {
+     "word": "entire",
+     "arabic": "كامل"
+    },
+    {
+     "word": "huge",
+     "arabic": "ضخم"
+    },
+    {
+     "word": "immense",
+     "arabic": "هائل"
+    },
+    {
+     "word": "special",
+     "arabic": "خاص"
+    },
+    {
+     "word": "unusual",
+     "arabic": "غير عادي"
+    },
+    {
+     "word": "whole",
+     "arabic": "كامل"
+    }
    ],
    "questions": [
     {
@@ -3221,7 +3473,7 @@
     "point": "Present Perfect with Ever and Never",
     "rule": "Have you ever ...? · I have never ...",
     "explanation": "We use ever in questions about your life until now: Have you ever seen a tornado? We use never in answers about all your life: I have never seen one.",
-    "explanationAr": "ever في السؤال عن أي وقت في حياتك، و never للنفي عن كل حياتك.",
+    "explanationAr": "⁨ever⁩ في السؤال عن أي وقت في حياتك، و ⁨never⁩ للنفي عن كل حياتك.",
     "examples": [
      "Have you ever seen a tornado?",
      "I have never seen one.",
@@ -3320,12 +3572,30 @@
     }
    ],
    "readingWords": [
-    "bodyguard",
-    "haircut",
-    "landslide",
-    "raindrop",
-    "snowfall",
-    "teamwork"
+    {
+     "word": "bodyguard",
+     "arabic": "حارس شخصي"
+    },
+    {
+     "word": "haircut",
+     "arabic": "قصة شعر"
+    },
+    {
+     "word": "landslide",
+     "arabic": "انهيار أرضي"
+    },
+    {
+     "word": "raindrop",
+     "arabic": "قطرة مطر"
+    },
+    {
+     "word": "snowfall",
+     "arabic": "تساقط ثلج"
+    },
+    {
+     "word": "teamwork",
+     "arabic": "عمل جماعي"
+    }
    ],
    "questions": [
     {
@@ -3450,7 +3720,7 @@
     "point": "Present Perfect with Already, Just and Yet",
     "rule": "already = before now · just = a moment ago · yet = in questions and negatives",
     "explanation": "Already says something happened earlier than expected: They have already bought batteries. Just says it happened a moment ago: The storm has just started. Yet goes at the end of questions and negatives: Have you packed yet?",
-    "explanationAr": "already = خلاص حصل، just = حصل لسه دلوقتي، yet = في السؤال والنفي (لسه).",
+    "explanationAr": "⁨already⁩ = خلاص حصل، ⁨just⁩ = حصل لسه دلوقتي، ⁨yet⁩ = في السؤال والنفي (لسه).",
     "examples": [
      "They have already bought batteries.",
      "The storm has just started.",
@@ -3549,12 +3819,30 @@
     }
    ],
    "readingWords": [
-    "turn back",
-    "turn down",
-    "turn in",
-    "turn on",
-    "turn over",
-    "turn up"
+    {
+     "word": "turn back",
+     "arabic": "يعود"
+    },
+    {
+     "word": "turn down",
+     "arabic": "يخفض / يرفض"
+    },
+    {
+     "word": "turn in",
+     "arabic": "يسلم"
+    },
+    {
+     "word": "turn on",
+     "arabic": "يشغل"
+    },
+    {
+     "word": "turn over",
+     "arabic": "يقلب"
+    },
+    {
+     "word": "turn up",
+     "arabic": "يرفع الصوت / يحضر"
+    }
    ],
    "questions": [
     {
@@ -3679,7 +3967,7 @@
     "point": "Present Perfect with For and Since",
     "rule": "for + a length of time · since + a starting point",
     "explanation": "We use for with how long: She has lived here for five years. We use since with when it started: She has lived here since 2020.",
-    "explanationAr": "for + مدة (five years)، و since + بداية الوقت (2020).",
+    "explanationAr": "⁨for⁩ + مدة (⁨five years⁩)، و ⁨since⁩ + بداية الوقت (2020).",
     "examples": [
      "She has lived here for five years.",
      "She has lived here since 2020.",
@@ -3778,12 +4066,30 @@
     }
    ],
    "readingWords": [
-    "batch",
-    "catch",
-    "itch",
-    "patch",
-    "scratch",
-    "stitch"
+    {
+     "word": "batch",
+     "arabic": "دفعة"
+    },
+    {
+     "word": "catch",
+     "arabic": "يمسك / يلتقط"
+    },
+    {
+     "word": "itch",
+     "arabic": "حكة"
+    },
+    {
+     "word": "patch",
+     "arabic": "رقعة"
+    },
+    {
+     "word": "scratch",
+     "arabic": "يخدش"
+    },
+    {
+     "word": "stitch",
+     "arabic": "غرزة"
+    }
    ],
    "questions": [
     {
@@ -4007,12 +4313,30 @@
     }
    ],
    "readingWords": [
-    "absence",
-    "absent",
-    "independence",
-    "independent",
-    "intelligence",
-    "intelligent"
+    {
+     "word": "absence",
+     "arabic": "غياب"
+    },
+    {
+     "word": "absent",
+     "arabic": "غائب"
+    },
+    {
+     "word": "independence",
+     "arabic": "استقلال"
+    },
+    {
+     "word": "independent",
+     "arabic": "مستقل"
+    },
+    {
+     "word": "intelligence",
+     "arabic": "ذكاء"
+    },
+    {
+     "word": "intelligent",
+     "arabic": "ذكي"
+    }
    ],
    "questions": [
     {

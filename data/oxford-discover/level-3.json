@@ -21,7 +21,7 @@
     "point": "Adjectives with -ed and -ing",
     "rule": "-ing describes the thing · -ed describes how a person feels",
     "explanation": "We add -ing to describe the thing that makes the feeling: a tiring race. We add -ed to say how a person feels: I am tired. Other pairs work the same way: interesting / interested, exciting / excited, boring / bored.",
-    "explanationAr": "الصفة بـ -ing بتوصف الحاجة نفسها (a tiring race)، و -ed بتوصف إحساس الشخص (I am tired).",
+    "explanationAr": "الصفة بـ -⁨ing⁩ بتوصف الحاجة نفسها (⁨a tiring race⁩)، و -⁨ed⁩ بتوصف إحساس الشخص (⁨I am tired⁩).",
     "examples": [
      "That race was really tiring.",
      "I'm so tired.",
@@ -114,12 +114,30 @@
     }
    ],
    "readingWords": [
-    "answer",
-    "end",
-    "laugh",
-    "paint",
-    "place",
-    "show"
+    {
+     "word": "answer",
+     "arabic": "جواب / يجيب"
+    },
+    {
+     "word": "end",
+     "arabic": "نهاية"
+    },
+    {
+     "word": "laugh",
+     "arabic": "يضحك"
+    },
+    {
+     "word": "paint",
+     "arabic": "يرسم بالألوان"
+    },
+    {
+     "word": "place",
+     "arabic": "مكان"
+    },
+    {
+     "word": "show",
+     "arabic": "يعرض"
+    }
    ],
    "questions": [
     {
@@ -244,7 +262,7 @@
     "point": "Gerunds",
     "rule": "verb + ing used as a noun: skipping, landing, playing",
     "explanation": "When a verb ends in -ing and names an activity, it works like a noun. It can be the subject: Skipping is fun. It can come after like and love: Maria likes landing on one foot.",
-    "explanationAr": "الفعل + ing لما بيبقى اسم لنشاط: Skipping is fun. وبييجي بعد like و love.",
+    "explanationAr": "الفعل + ⁨ing⁩ لما بيبقى اسم لنشاط: ⁨Skipping is fun⁩. وبييجي بعد ⁨like⁩ و ⁨love⁩.",
     "examples": [
      "Ashanti's friends like skipping.",
      "Maria likes landing on one foot.",
@@ -337,12 +355,30 @@
     }
    ],
    "readingWords": [
-    "get along",
-    "get around",
-    "get away",
-    "get by",
-    "get down",
-    "get over"
+    {
+     "word": "get along",
+     "arabic": "يتفاهم"
+    },
+    {
+     "word": "get around",
+     "arabic": "يتنقل"
+    },
+    {
+     "word": "get away",
+     "arabic": "يهرب"
+    },
+    {
+     "word": "get by",
+     "arabic": "يتدبر أمره"
+    },
+    {
+     "word": "get down",
+     "arabic": "ينزل"
+    },
+    {
+     "word": "get over",
+     "arabic": "يتجاوز"
+    }
    ],
    "questions": [
     {
@@ -467,7 +503,7 @@
     "point": "Can and Could",
     "rule": "can + verb = now · could + verb = in the past · can't / couldn't",
     "explanation": "Can says someone is able to do something now: Sati can ice skate. Could says they were able to do it in the past: Sati couldn't ice skate last year. After both we use the verb with no change.",
-    "explanationAr": "can = يقدر دلوقتي، و could = كان يقدر في الماضي. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨can⁩ = يقدر دلوقتي، و ⁨could⁩ = كان يقدر في الماضي. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "Sati can ice skate.",
      "Sati couldn't ice skate last year.",
@@ -560,12 +596,30 @@
     }
    ],
    "readingWords": [
-    "unbuttoned",
-    "uncovered",
-    "unplugged",
-    "untangled",
-    "untied",
-    "unwrapped"
+    {
+     "word": "unbuttoned",
+     "arabic": "مفتوح الأزرار"
+    },
+    {
+     "word": "uncovered",
+     "arabic": "مكشوف"
+    },
+    {
+     "word": "unplugged",
+     "arabic": "مفصول عن الكهرباء"
+    },
+    {
+     "word": "untangled",
+     "arabic": "مفكوك"
+    },
+    {
+     "word": "untied",
+     "arabic": "غير مربوط"
+    },
+    {
+     "word": "unwrapped",
+     "arabic": "غير ملفوف"
+    }
    ],
    "questions": [
     {
@@ -690,7 +744,7 @@
     "point": "Present Real Conditional",
     "rule": "If / When + present simple, ... present simple",
     "explanation": "We use if and when to talk about things that always happen. Both parts use the present simple: If I'm sleepy, I run to the park. When a city has good services, people want to move there.",
-    "explanationAr": "بنستخدم if و when للحاجات اللي بتحصل دايمًا، والجزئين في المضارع البسيط.",
+    "explanationAr": "بنستخدم ⁨if⁩ و ⁨when⁩ للحاجات اللي بتحصل دايمًا، والجزئين في المضارع البسيط.",
     "examples": [
      "If I'm sleepy, I run to the park.",
      "When another city has good services, people want to move there.",
@@ -783,12 +837,30 @@
     }
    ],
    "readingWords": [
-    "Australian",
-    "Brazilian",
-    "Chinese",
-    "Irish",
-    "Japanese",
-    "Swedish"
+    {
+     "word": "Australian",
+     "arabic": "أسترالي"
+    },
+    {
+     "word": "Brazilian",
+     "arabic": "برازيلي"
+    },
+    {
+     "word": "Chinese",
+     "arabic": "صيني"
+    },
+    {
+     "word": "Irish",
+     "arabic": "إيرلندي"
+    },
+    {
+     "word": "Japanese",
+     "arabic": "ياباني"
+    },
+    {
+     "word": "Swedish",
+     "arabic": "سويدي"
+    }
    ],
    "questions": [
     {
@@ -913,7 +985,7 @@
     "point": "Past Continuous",
     "rule": "was / were + verb + ing",
     "explanation": "The past continuous says what was happening at a time in the past. Use was with I, he, she, it and were with you, we, they: They were sitting at a table. For questions put was or were first: What were they doing?",
-    "explanationAr": "was/were + الفعل + ing للحاجة اللي كانت بتحصل في الماضي: They were sitting at a table.",
+    "explanationAr": "⁨was⁩/⁨were⁩ + الفعل + ⁨ing⁩ للحاجة اللي كانت بتحصل في الماضي: ⁨They were sitting at a table⁩.",
     "examples": [
      "What were they doing yesterday?",
      "They were sitting at a table.",
@@ -1006,12 +1078,30 @@
     }
    ],
    "readingWords": [
-    "article",
-    "bubble",
-    "gentle",
-    "handle",
-    "single",
-    "staple"
+    {
+     "word": "article",
+     "arabic": "مقال"
+    },
+    {
+     "word": "bubble",
+     "arabic": "فقاعة"
+    },
+    {
+     "word": "gentle",
+     "arabic": "لطيف / هادئ"
+    },
+    {
+     "word": "handle",
+     "arabic": "مقبض / يتعامل مع"
+    },
+    {
+     "word": "single",
+     "arabic": "واحد"
+    },
+    {
+     "word": "staple",
+     "arabic": "دبوس ورق"
+    }
    ],
    "questions": [
     {
@@ -1136,7 +1226,7 @@
     "point": "Past Continuous and Simple Past",
     "rule": "I was + verb + ing when I + past simple",
     "explanation": "We use the past continuous for the long action and the simple past for the short action that happened in the middle of it: I was walking to school when I saw an orange butterfly.",
-    "explanationAr": "الماضي المستمر للحاجة الطويلة، والماضي البسيط للحاجة القصيرة اللي حصلت في نصها: I was walking when I saw ...",
+    "explanationAr": "الماضي المستمر للحاجة الطويلة، والماضي البسيط للحاجة القصيرة اللي حصلت في نصها: ⁨I was walking when I saw⁩ ...",
     "examples": [
      "I was walking to school this morning when I saw an orange butterfly.",
      "She was writing when the bell rang.",
@@ -1229,12 +1319,30 @@
     }
    ],
    "readingWords": [
-    "automobile",
-    "calendar",
-    "secretary",
-    "television",
-    "thermometer",
-    "understand"
+    {
+     "word": "automobile",
+     "arabic": "سيارة"
+    },
+    {
+     "word": "calendar",
+     "arabic": "تقويم"
+    },
+    {
+     "word": "secretary",
+     "arabic": "سكرتير"
+    },
+    {
+     "word": "television",
+     "arabic": "تلفاز"
+    },
+    {
+     "word": "thermometer",
+     "arabic": "ميزان حرارة"
+    },
+    {
+     "word": "understand",
+     "arabic": "يفهم"
+    }
    ],
    "questions": [
     {
@@ -1359,7 +1467,7 @@
     "point": "Future Facts with Will",
     "rule": "will + verb · won't + verb",
     "explanation": "We use will for things that will happen in the future: In two hours, it will be noon. To say no we use won't: It won't be noon. After will and won't the verb never changes.",
-    "explanationAr": "will + الفعل للمستقبل، والنفي won't. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨will⁩ + الفعل للمستقبل، والنفي ⁨won't⁩. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "In two hours, it will be noon where you live.",
      "It won't be noon on the other side of the world.",
@@ -1452,12 +1560,30 @@
     }
    ],
    "readingWords": [
-    "celebrate",
-    "celebration",
-    "preparation",
-    "prepare",
-    "suggest",
-    "suggestion"
+    {
+     "word": "celebrate",
+     "arabic": "يحتفل"
+    },
+    {
+     "word": "celebration",
+     "arabic": "احتفال"
+    },
+    {
+     "word": "preparation",
+     "arabic": "تحضير"
+    },
+    {
+     "word": "prepare",
+     "arabic": "يجهز"
+    },
+    {
+     "word": "suggest",
+     "arabic": "يقترح"
+    },
+    {
+     "word": "suggestion",
+     "arabic": "اقتراح"
+    }
    ],
    "questions": [
     {
@@ -1582,7 +1708,7 @@
     "point": "Future Plans with Going to",
     "rule": "am / is / are + going to + verb",
     "explanation": "We use going to for plans we have already made: I'm going to take care of you all day. For questions we put am, is or are first: Are you going to travel?",
-    "explanationAr": "بنستخدم going to للخطط: I'm going to take care of you. والسؤال بـ Are you going to ...?",
+    "explanationAr": "بنستخدم ⁨going to⁩ للخطط: ⁨I'm going to take care of you⁩. والسؤال بـ ⁨Are you going to⁩ ...?",
     "examples": [
      "I'm going to take care of you all day.",
      "She is going to see the doctor.",
@@ -1675,18 +1801,54 @@
     }
    ],
    "readingWords": [
-    "he’ll",
-    "he’s",
-    "I’ll",
-    "I’m",
-    "she’ll",
-    "she’s",
-    "they’ll",
-    "they’re",
-    "we’ll",
-    "we’re",
-    "you’ll",
-    "you’re"
+    {
+     "word": "he’ll",
+     "arabic": "سوف (⁨he will⁩)"
+    },
+    {
+     "word": "he’s",
+     "arabic": "هو (⁨he is⁩)"
+    },
+    {
+     "word": "I’ll",
+     "arabic": "سوف (⁨I will⁩)"
+    },
+    {
+     "word": "I’m",
+     "arabic": "أنا (⁨I am⁩)"
+    },
+    {
+     "word": "she’ll",
+     "arabic": "سوف (⁨she will⁩)"
+    },
+    {
+     "word": "she’s",
+     "arabic": "هي (⁨she is⁩)"
+    },
+    {
+     "word": "they’ll",
+     "arabic": "سوف (⁨they will⁩)"
+    },
+    {
+     "word": "they’re",
+     "arabic": "هم (⁨they are⁩)"
+    },
+    {
+     "word": "we’ll",
+     "arabic": "سوف (⁨we will⁩)"
+    },
+    {
+     "word": "we’re",
+     "arabic": "نحن (⁨we are⁩)"
+    },
+    {
+     "word": "you’ll",
+     "arabic": "سوف (⁨you will⁩)"
+    },
+    {
+     "word": "you’re",
+     "arabic": "أنت (⁨you are⁩)"
+    }
    ],
    "questions": [
     {
@@ -1811,7 +1973,7 @@
     "point": "May and Might",
     "rule": "may / might + verb = it is possible, but not sure",
     "explanation": "May and might say that something is possible but we are not sure: Wind may make electricity. It might rain tomorrow. After may and might the verb never changes.",
-    "explanationAr": "may و might معناهم ممكن يحصل، من غير تأكيد. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨may⁩ و ⁨might⁩ معناهم ممكن يحصل، من غير تأكيد. والفعل بعدهم مابيتغيرش.",
     "examples": [
      "Wind may make electricity.",
      "It might rain tomorrow.",
@@ -1904,12 +2066,30 @@
     }
    ],
    "readingWords": [
-    "conserve",
-    "harm",
-    "harvest",
-    "plant",
-    "shield",
-    "waste"
+    {
+     "word": "conserve",
+     "arabic": "يحافظ على"
+    },
+    {
+     "word": "harm",
+     "arabic": "ضرر"
+    },
+    {
+     "word": "harvest",
+     "arabic": "حصاد"
+    },
+    {
+     "word": "plant",
+     "arabic": "نبات"
+    },
+    {
+     "word": "shield",
+     "arabic": "درع"
+    },
+    {
+     "word": "waste",
+     "arabic": "نفاية / يهدر"
+    }
    ],
    "questions": [
     {
@@ -2034,7 +2214,7 @@
     "point": "Quantifiers",
     "rule": "a lot of · some · a few · not enough",
     "explanation": "Quantifiers say how much or how many. A lot of means many. Some means more than a few. A few means a small number. Not enough means less than we need: There aren't enough buses, so people carpool.",
-    "explanationAr": "a lot of = كتير، some = شوية، a few = عدد قليل، not enough = مش كفاية.",
+    "explanationAr": "⁨a lot of⁩ = كتير، ⁨some⁩ = شوية، ⁨a few⁩ = عدد قليل، ⁨not enough⁩ = مش كفاية.",
     "examples": [
      "There are a lot of cars in the traffic jam.",
      "A few people take the subway.",
@@ -2127,12 +2307,30 @@
     }
    ],
    "readingWords": [
-    "rebuilt",
-    "recharged",
-    "repaints",
-    "replanted",
-    "retake",
-    "rewrite"
+    {
+     "word": "rebuilt",
+     "arabic": "أعيد بناؤه"
+    },
+    {
+     "word": "recharged",
+     "arabic": "أعيد شحنه"
+    },
+    {
+     "word": "repaints",
+     "arabic": "يعيد الطلاء"
+    },
+    {
+     "word": "replanted",
+     "arabic": "أعاد الزراعة"
+    },
+    {
+     "word": "retake",
+     "arabic": "يعيد الامتحان"
+    },
+    {
+     "word": "rewrite",
+     "arabic": "يعيد الكتابة"
+    }
    ],
    "questions": [
     {
@@ -2257,7 +2455,7 @@
     "point": "Comparative and Superlative Adjectives",
     "rule": "adjective + er / the + adjective + est · more / the most for long adjectives",
     "explanation": "We compare two things with er and than: The cello is bigger than the violin. We compare one thing with all the others with the and est: The timpani are the biggest drums. Long adjectives use more and the most.",
-    "explanationAr": "للمقارنة بين اتنين بنستخدم er + than، وللتفضيل بين واحد والكل the + est.",
+    "explanationAr": "للمقارنة بين اتنين بنستخدم ⁨er⁩ + ⁨than⁩، وللتفضيل بين واحد والكل ⁨the⁩ + ⁨est⁩.",
     "examples": [
      "The cello is bigger than the violin.",
      "The timpani are the biggest drums in the orchestra.",
@@ -2350,12 +2548,30 @@
     }
    ],
    "readingWords": [
-    "amaze",
-    "amazing",
-    "challenge",
-    "challenging",
-    "relax",
-    "relaxing"
+    {
+     "word": "amaze",
+     "arabic": "يذهل"
+    },
+    {
+     "word": "amazing",
+     "arabic": "مذهل"
+    },
+    {
+     "word": "challenge",
+     "arabic": "تحدٍّ"
+    },
+    {
+     "word": "challenging",
+     "arabic": "مليء بالتحدي"
+    },
+    {
+     "word": "relax",
+     "arabic": "يسترخي"
+    },
+    {
+     "word": "relaxing",
+     "arabic": "مريح"
+    }
    ],
    "questions": [
     {
@@ -2480,7 +2696,7 @@
     "point": "Comparative Adjectives with As",
     "rule": "as + adjective + as = the same · not as + adjective + as = less",
     "explanation": "We use as ... as to say two things are the same: The sound of the didgeridoo is as low as the tuba. We use not as ... as to say one is less: The didgeridoo is not as curved as the tuba.",
-    "explanationAr": "as ... as معناها زي بعض، و not as ... as معناها أقل من.",
+    "explanationAr": "⁨as⁩ ... ⁨as⁩ معناها زي بعض، و ⁨not as⁩ ... ⁨as⁩ معناها أقل من.",
     "examples": [
      "The sound of the didgeridoo is as low as the tuba.",
      "The didgeridoo is not as curved as the tuba.",
@@ -2573,12 +2789,30 @@
     }
    ],
    "readingWords": [
-    "badge",
-    "bridge",
-    "dodgeball",
-    "edge",
-    "hedge",
-    "partridge"
+    {
+     "word": "badge",
+     "arabic": "شارة"
+    },
+    {
+     "word": "bridge",
+     "arabic": "جسر"
+    },
+    {
+     "word": "dodgeball",
+     "arabic": "لعبة الكرة المراوغة"
+    },
+    {
+     "word": "edge",
+     "arabic": "حافة"
+    },
+    {
+     "word": "hedge",
+     "arabic": "سياج نباتي"
+    },
+    {
+     "word": "partridge",
+     "arabic": "حجل"
+    }
    ],
    "questions": [
     {
@@ -2703,7 +2937,7 @@
     "point": "Too and Either",
     "rule": "too = also, at the end of a positive sentence · either = also, at the end of a negative sentence",
     "explanation": "We use too at the end of a sentence that says yes: I like the slide too. We use either at the end of a sentence that says no: I don't like the seesaw either.",
-    "explanationAr": "too في آخر الجملة المثبتة، و either في آخر الجملة المنفية.",
+    "explanationAr": "⁨too⁩ في آخر الجملة المثبتة، و ⁨either⁩ في آخر الجملة المنفية.",
     "examples": [
      "I like the slide too.",
      "She doesn't like the seesaw either.",
@@ -2796,12 +3030,30 @@
     }
    ],
    "readingWords": [
-    "garbage bag",
-    "glasses",
-    "glider",
-    "globe",
-    "gramophone",
-    "gum"
+    {
+     "word": "garbage bag",
+     "arabic": "كيس قمامة"
+    },
+    {
+     "word": "glasses",
+     "arabic": "نظارة"
+    },
+    {
+     "word": "glider",
+     "arabic": "طائرة شراعية"
+    },
+    {
+     "word": "globe",
+     "arabic": "كرة أرضية"
+    },
+    {
+     "word": "gramophone",
+     "arabic": "جرامافون"
+    },
+    {
+     "word": "gum",
+     "arabic": "لثة / صمغ"
+    }
    ],
    "questions": [
     {
@@ -2926,7 +3178,7 @@
     "point": "Comparative and Superlative Adverbs",
     "rule": "adverb + er / the + adverb + est · more / the most for adverbs ending in -ly",
     "explanation": "Adverbs compare how we do things. Short adverbs take er and est: work harder, the hardest. Adverbs ending in -ly take more and the most: more carefully, the most carefully.",
-    "explanationAr": "بنقارن طريقة العمل: harder / the hardest للقصير، و more carefully / the most carefully للطويل.",
+    "explanationAr": "بنقارن طريقة العمل: ⁨harder⁩ / ⁨the hardest⁩ للقصير، و ⁨more carefully⁩ / ⁨the most carefully⁩ للطويل.",
     "examples": [
      "Clara works harder than her brother.",
      "She works the most carefully in the workshop.",
@@ -3019,12 +3271,30 @@
     }
    ],
    "readingWords": [
-    "careful",
-    "careless",
-    "fearful",
-    "fearless",
-    "harmful",
-    "harmless"
+    {
+     "word": "careful",
+     "arabic": "حذر"
+    },
+    {
+     "word": "careless",
+     "arabic": "مهمل"
+    },
+    {
+     "word": "fearful",
+     "arabic": "خائف"
+    },
+    {
+     "word": "fearless",
+     "arabic": "بلا خوف"
+    },
+    {
+     "word": "harmful",
+     "arabic": "ضار"
+    },
+    {
+     "word": "harmless",
+     "arabic": "غير ضار"
+    }
    ],
    "questions": [
     {
@@ -3149,7 +3419,7 @@
     "point": "Measure Words",
     "rule": "a piece of · a slice of · a cup of · a drop of · a grain of",
     "explanation": "We cannot count some things one by one, so we use a measure word: a drop of water, a cup of soil, a piece of paper. The measure word carries the number: two drops of water.",
-    "explanationAr": "بنستخدم كلمة قياس للحاجات اللي مابنعدهاش: a drop of water، a cup of soil.",
+    "explanationAr": "بنستخدم كلمة قياس للحاجات اللي مابنعدهاش: ⁨a drop of water⁩، ⁨a cup of soil⁩.",
     "examples": [
      "Add a cup of soil to the pot.",
      "The bee takes a drop of nectar.",
@@ -3242,12 +3512,30 @@
     }
    ],
    "readingWords": [
-    "length",
-    "long",
-    "strength",
-    "strong",
-    "wide",
-    "width"
+    {
+     "word": "length",
+     "arabic": "طول"
+    },
+    {
+     "word": "long",
+     "arabic": "طويل"
+    },
+    {
+     "word": "strength",
+     "arabic": "قوة"
+    },
+    {
+     "word": "strong",
+     "arabic": "قوي"
+    },
+    {
+     "word": "wide",
+     "arabic": "واسع"
+    },
+    {
+     "word": "width",
+     "arabic": "عرض"
+    }
    ],
    "questions": [
     {
@@ -3372,7 +3660,7 @@
     "point": "Adjectives with Prepositions",
     "rule": "good at · interested in · afraid of · proud of · full of",
     "explanation": "Some adjectives always go with the same preposition. We say good at, interested in, afraid of, proud of and full of. Learn the adjective and its preposition together.",
-    "explanationAr": "بعض الصفات بتيجي مع حرف جر ثابت: good at، interested in، afraid of، proud of.",
+    "explanationAr": "بعض الصفات بتيجي مع حرف جر ثابت: ⁨good at⁩، ⁨interested in⁩، ⁨afraid of⁩، ⁨proud of⁩.",
     "examples": [
      "The children are interested in gardening.",
      "She is good at growing beans.",
@@ -3465,12 +3753,30 @@
     }
    ],
    "readingWords": [
-    "brave",
-    "mature",
-    "raw",
-    "ripe",
-    "unafraid",
-    "uncooked"
+    {
+     "word": "brave",
+     "arabic": "شجاع"
+    },
+    {
+     "word": "mature",
+     "arabic": "ناضج"
+    },
+    {
+     "word": "raw",
+     "arabic": "نيئ"
+    },
+    {
+     "word": "ripe",
+     "arabic": "ناضج"
+    },
+    {
+     "word": "unafraid",
+     "arabic": "غير خائف"
+    },
+    {
+     "word": "uncooked",
+     "arabic": "غير مطبوخ"
+    }
    ],
    "questions": [
     {
@@ -3595,7 +3901,7 @@
     "point": "Prepositions of Movement",
     "rule": "across · through · around · into · out of · over · along",
     "explanation": "Prepositions of movement say how someone or something moves. Across means from one side to the other. Through means inside and out the other end. Around means in a circle. Into means going inside.",
-    "explanationAr": "across = عبر، through = من خلال، around = حول، into = لجوه.",
+    "explanationAr": "⁨across⁩ = عبر، ⁨through⁩ = من خلال، ⁨around⁩ = حول، ⁨into⁩ = لجوه.",
     "examples": [
      "The ship sailed across the ocean.",
      "They went through the strait.",
@@ -3688,12 +3994,30 @@
     }
    ],
    "readingWords": [
-    "look after",
-    "look around",
-    "look for",
-    "look out",
-    "look through",
-    "look up"
+    {
+     "word": "look after",
+     "arabic": "يعتني بـ"
+    },
+    {
+     "word": "look around",
+     "arabic": "ينظر حوله"
+    },
+    {
+     "word": "look for",
+     "arabic": "يبحث عن"
+    },
+    {
+     "word": "look out",
+     "arabic": "انتبه"
+    },
+    {
+     "word": "look through",
+     "arabic": "يتصفح"
+    },
+    {
+     "word": "look up",
+     "arabic": "يبحث عن معلومة"
+    }
    ],
    "questions": [
     {
@@ -3818,7 +4142,7 @@
     "point": "Want to / Need To / Have to",
     "rule": "want to + verb · need to + verb · have to + verb",
     "explanation": "Want to says we would like something: I want to dive. Need to says it is necessary: We need to wear goggles. Have to says someone makes us do it: He has to work carefully.",
-    "explanationAr": "want to = عايز، need to = محتاج، have to = لازم (مضطر). وبعدهم الفعل في أصله.",
+    "explanationAr": "⁨want to⁩ = عايز، ⁨need to⁩ = محتاج، ⁨have to⁩ = لازم (مضطر). وبعدهم الفعل في أصله.",
     "examples": [
      "I want to dive under the sea.",
      "We need to wear goggles.",
@@ -3911,12 +4235,30 @@
     }
    ],
    "readingWords": [
-    "clownfish",
-    "sandcastles",
-    "seafloor",
-    "seagull",
-    "shipwreck",
-    "swordfish"
+    {
+     "word": "clownfish",
+     "arabic": "سمكة المهرج"
+    },
+    {
+     "word": "sandcastles",
+     "arabic": "قلاع رملية"
+    },
+    {
+     "word": "seafloor",
+     "arabic": "قاع البحر"
+    },
+    {
+     "word": "seagull",
+     "arabic": "نورس"
+    },
+    {
+     "word": "shipwreck",
+     "arabic": "حطام سفينة"
+    },
+    {
+     "word": "swordfish",
+     "arabic": "سمكة أبو سيف"
+    }
    ],
    "questions": [
     {

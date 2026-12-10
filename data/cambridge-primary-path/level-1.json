@@ -21,7 +21,7 @@
     "point": "Verb to be: affirmative and negative",
     "rule": "am / is / are, and the negatives am not, isn't, aren't",
     "explanation": "We use am, is and are to say who someone is or where they are from: I'm seven years old. She's from Colombia. To say no, add not: I'm not eight years old. She isn't from Canada. They aren't from Japan.",
-    "explanationAr": "بنستخدم am / is / are للتعريف: I'm seven. والنفي بـ not: I'm not eight، She isn't، They aren't.",
+    "explanationAr": "بنستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ للتعريف: ⁨I'm seven⁩. والنفي بـ ⁨not⁩: ⁨I'm not eight⁩، ⁨She isn't⁩، ⁨They aren't⁩.",
     "examples": [
      "I'm seven years old.",
      "She's from Colombia. They're from Mongolia.",
@@ -294,7 +294,7 @@
     "point": "Demonstrative pronouns: this, that, these, those",
     "rule": "this / these for things near you, that / those for things far away",
     "explanation": "This is for one thing near you: This is a desk. These is for many things near you: These are tablets. That is for one thing far away: That is the auditorium. Those is for many far away: Those are uniforms.",
-    "explanationAr": "this / these للحاجات القريبة، و that / those للبعيدة. this و that للمفرد، these و those للجمع.",
+    "explanationAr": "⁨this⁩ / ⁨these⁩ للحاجات القريبة، و ⁨that⁩ / ⁨those⁩ للبعيدة. ⁨this⁩ و ⁨that⁩ للمفرد، ⁨these⁩ و ⁨those⁩ للجمع.",
     "examples": [
      "This is a desk.",
      "That is the auditorium.",
@@ -567,7 +567,7 @@
     "point": "There is / There are",
     "rule": "there is for one thing, there are for many",
     "explanation": "We use there is to say one thing is somewhere: There is a dragonfly. We use there are for many: There are plants. Prepositions of place tell you where: in, on, under, next to.",
-    "explanationAr": "There is لحاجة واحدة، There are لكذا حاجة. وحروف المكان: in, on, under, next to.",
+    "explanationAr": "⁨There is⁩ لحاجة واحدة، ⁨There are⁩ لكذا حاجة. وحروف المكان: ⁨in⁩, ⁨on⁩, ⁨under⁩, ⁨next to⁩.",
     "examples": [
      "There is a dragonfly.",
      "There are plants.",
@@ -840,7 +840,7 @@
     "point": "Present simple: affirmative and negative",
     "rule": "add -s with he, she, it; the negative is don't / doesn't + verb",
     "explanation": "We use the present simple for things we do often: I lend my pencils. He plays with me. With he, she and it the verb takes -s. To say no we use don't or doesn't: I don't ride my bike to school. He doesn't visit his friends.",
-    "explanationAr": "المضارع البسيط للعادات. مع he/she/it بنزود s على الفعل، والنفي بـ don't أو doesn't.",
+    "explanationAr": "المضارع البسيط للعادات. مع ⁨he⁩/⁨she⁩/⁨it⁩ بنزود ⁨s⁩ على الفعل، والنفي بـ ⁨don't⁩ أو ⁨doesn't⁩.",
     "examples": [
      "I lend my pencils. He plays with me.",
      "I don't ride my bike to school.",
@@ -1113,7 +1113,7 @@
     "point": "Present simple: like, likes, don't like, doesn't like",
     "rule": "like + verb-ing; he, she, it take likes / doesn't like",
     "explanation": "We say what we enjoy with like + verb-ing: Some children like playing with dolls. My mom likes collecting dolls. With he, she and it the verb is likes or doesn't like: My dad doesn't like collecting dolls.",
-    "explanationAr": "بنقول اللي بنحبه بـ like + الفعل + ing. ومع he/she/it بنستخدم likes أو doesn't like.",
+    "explanationAr": "بنقول اللي بنحبه بـ ⁨like⁩ + الفعل + ⁨ing⁩. ومع ⁨he⁩/⁨she⁩/⁨it⁩ بنستخدم ⁨likes⁩ أو ⁨doesn't like⁩.",
     "examples": [
      "Some children like playing with dolls.",
      "My mom likes collecting dolls.",
@@ -1386,7 +1386,7 @@
     "point": "Present simple: have, has, affirmative and negative",
     "rule": "have with I, you, we, they; has with he, she, it",
     "explanation": "We use have for things people own or do: The kids have a project every month. The bird feeder has seeds. With he, she and it the verb is has. The negative is don't have or doesn't have.",
-    "explanationAr": "have مع I/you/we/they، و has مع he/she/it. والنفي don't have أو doesn't have.",
+    "explanationAr": "⁨have⁩ مع ⁨I⁩/⁨you⁩/⁨we⁩/⁨they⁩، و ⁨has⁩ مع ⁨he⁩/⁨she⁩/⁨it⁩. والنفي ⁨don't have⁩ أو ⁨doesn't have⁩.",
     "examples": [
      "The kids have a project every month.",
      "The bird feeder has seeds.",
@@ -1659,7 +1659,7 @@
     "point": "Can / can't",
     "rule": "can + verb for what is possible; can't for what is not possible",
     "explanation": "We use can to say something is possible: Bats can fly. We use can't for something that is not possible: Bats can't see colors very well. The verb after can never changes.",
-    "explanationAr": "can + الفعل لإمكانية حاجة: Bats can fly. و can't لغير الممكن. والفعل بعد can ثابت.",
+    "explanationAr": "⁨can⁩ + الفعل لإمكانية حاجة: ⁨Bats can fly⁩. و ⁨can't⁩ لغير الممكن. والفعل بعد ⁨can⁩ ثابت.",
     "examples": [
      "Bats can fly.",
      "Bats can't see colors very well."
@@ -1931,7 +1931,7 @@
     "point": "Present simple: want / need, affirmative and negative",
     "rule": "want and need take -s with he, she, it; negatives are don't / doesn't want or need",
     "explanation": "We use want for things we would like and need for things we must have: She wants an alebrije. We need newspaper. With he, she and it the verb takes -s. The negative is doesn't want or don't need.",
-    "explanationAr": "want للحاجة اللي بنتمناها و need للحاجة اللي لازم نعملها. مع he/she/it بنزود s، والنفي doesn't want / don't need.",
+    "explanationAr": "⁨want⁩ للحاجة اللي بنتمناها و ⁨need⁩ للحاجة اللي لازم نعملها. مع ⁨he⁩/⁨she⁩/⁨it⁩ بنزود ⁨s⁩، والنفي ⁨doesn't want⁩ / ⁨don't need⁩.",
     "examples": [
      "She wants an alebrije.",
      "We need newspaper.",
@@ -2204,7 +2204,7 @@
     "point": "Present progressive: affirmative and negative",
     "rule": "am / is / are + verb-ing for what is happening now; negative adds not",
     "explanation": "We use the present progressive for what is happening now: I'm wearing a sweater. For the negative we add not: I'm not wearing a scarf. He's wearing a raincoat. He isn't wearing a hat.",
-    "explanationAr": "المضارع المستمر am/is/are + ing للحاجة اللي بتحصل دلوقتي، والنفي بنضيف not.",
+    "explanationAr": "المضارع المستمر ⁨am⁩/⁨is⁩/⁨are⁩ + ⁨ing⁩ للحاجة اللي بتحصل دلوقتي، والنفي بنضيف ⁨not⁩.",
     "examples": [
      "I'm wearing a sweater.",
      "I'm not wearing a scarf.",

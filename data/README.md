@@ -66,6 +66,8 @@ three tracks.
 - `words`: every word the unit teaches. Each has the English word, its Arabic meaning in modern
   standard Arabic with Egyptian-friendly phrasing, a definition a seven-year-old understands, and
   one example sentence.
+- `readingWords` (Oxford Discover): words from the unit's reading text, each with its Arabic meaning,
+  in the same `{word, arabic}` shape as `moreWords`.
 - `moreWords`: the unit's second word list, with Arabic meanings only. Power Up lists these as
   "Vocabulary 2"; Cambridge Primary Path key words all appear in `words` with full entries.
 - `questions`: nine per unit, five vocabulary and four grammar. Three options each, `answer` is the
@@ -79,3 +81,9 @@ Unit titles, word lists, grammar labels, model sentences, missions, Big Question
 taken from the course pages in this repo (`courses/oxford-discover/`, `primary-2/power-up/`,
 `primary-1/cambridge-primary-path/`). The Arabic, definitions, explanations and practice questions
 are written for Sina Academy. No page images, audio or tests from the books are reproduced.
+
+## Arabic strings and bidi
+
+English tokens inside an Arabic sentence are wrapped in Unicode isolate characters
+(U+2068 ... U+2069) so mixed strings render right to left with the English words in place. The
+characters are invisible; strip them only if your renderer does its own bidi handling.

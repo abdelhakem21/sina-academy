@@ -21,7 +21,7 @@
     "point": "Subject and Object Pronouns",
     "rule": "Subject: I, you, he, she, it, we, they · Object: me, you, him, her, it, us, them",
     "explanation": "A subject pronoun does the action: They have gills. An object pronoun receives the action: Gills help them breathe. We use he and him for a boy, she and her for a girl, it for a thing or an animal, they and them for more than one.",
-    "explanationAr": "ضمير الفاعل بيعمل الفعل (They have gills)، وضمير المفعول بيستقبل الفعل (Gills help them breathe).",
+    "explanationAr": "ضمير الفاعل بيعمل الفعل (⁨They have gills⁩)، وضمير المفعول بيستقبل الفعل (⁨Gills help them breathe⁩).",
     "examples": [
      "Fish have gills.",
      "They have gills.",
@@ -116,12 +116,30 @@
     }
    ],
    "readingWords": [
-    "amazing",
-    "bite",
-    "different",
-    "fin",
-    "group",
-    "tail"
+    {
+     "word": "amazing",
+     "arabic": "مذهل"
+    },
+    {
+     "word": "bite",
+     "arabic": "يعض / عضة"
+    },
+    {
+     "word": "different",
+     "arabic": "مختلف"
+    },
+    {
+     "word": "fin",
+     "arabic": "زعنفة"
+    },
+    {
+     "word": "group",
+     "arabic": "مجموعة"
+    },
+    {
+     "word": "tail",
+     "arabic": "ذيل"
+    }
    ],
    "questions": [
     {
@@ -246,7 +264,7 @@
     "point": "Adverbs of Frequency",
     "rule": "always · usually · often · sometimes · never",
     "explanation": "Adverbs of frequency say how often something happens. Always means every time, never means not at any time. They go before the main verb (Lily always escapes) but after the verb be (Lily is usually nervous).",
-    "explanationAr": "always دايمًا، usually غالبًا، sometimes أحيانًا، never أبدًا. وبيجوا قبل الفعل الأساسي وبعد فعل be.",
+    "explanationAr": "⁨always⁩ دايمًا، ⁨usually⁩ غالبًا، ⁨sometimes⁩ أحيانًا، ⁨never⁩ أبدًا. وبيجوا قبل الفعل الأساسي وبعد فعل ⁨be⁩.",
     "examples": [
      "Lily always escapes.",
      "Lily is usually very nervous.",
@@ -341,8 +359,14 @@
     }
    ],
    "readingWords": [
-    "adventure",
-    "brave"
+    {
+     "word": "adventure",
+     "arabic": "مغامرة"
+    },
+    {
+     "word": "brave",
+     "arabic": "شجاع"
+    }
    ],
    "questions": [
     {
@@ -467,7 +491,7 @@
     "point": "Simple Past of Verb To Be",
     "rule": "I / he / she / it + was · you / we / they + were · wasn't / weren't",
     "explanation": "Was and were are the past of am, is and are. Use was with I, he, she and it. Use were with you, we and they. To say no: wasn't and weren't.",
-    "explanationAr": "was هي الماضي لـ am/is، و were هي الماضي لـ are. والنفي wasn't و weren't.",
+    "explanationAr": "⁨was⁩ هي الماضي لـ ⁨am⁩/⁨is⁩، و ⁨were⁩ هي الماضي لـ ⁨are⁩. والنفي ⁨wasn't⁩ و ⁨weren't⁩.",
     "examples": [
      "It was a liquid. Now it's a gas.",
      "They were hard. Now they're soft.",
@@ -562,13 +586,34 @@
     }
    ],
    "readingWords": [
-    "container",
-    "drip",
-    "hard",
-    "shape",
-    "state",
-    "thick",
-    "thin"
+    {
+     "word": "container",
+     "arabic": "وعاء"
+    },
+    {
+     "word": "drip",
+     "arabic": "يقطر"
+    },
+    {
+     "word": "hard",
+     "arabic": "صعب / صلب"
+    },
+    {
+     "word": "shape",
+     "arabic": "شكل"
+    },
+    {
+     "word": "state",
+     "arabic": "حالة / ولاية"
+    },
+    {
+     "word": "thick",
+     "arabic": "سميك"
+    },
+    {
+     "word": "thin",
+     "arabic": "رفيع"
+    }
    ],
    "questions": [
     {
@@ -693,7 +738,7 @@
     "point": "Simple Past of Verb To Be (Questions)",
     "rule": "Was + he / she / it ...? Yes, it was. / No, it wasn't. · Were + you / we / they ...? Yes, they were. / No, they weren't.",
     "explanation": "To ask about the past we put was or were first: Was the freezer door open? For the answer we say Yes, it was. or No, they weren't.",
-    "explanationAr": "للسؤال في الماضي بنقدم was أو were: Was the door open? والرد Yes, it was / No, they weren't.",
+    "explanationAr": "للسؤال في الماضي بنقدم ⁨was⁩ أو ⁨were⁩: ⁨Was the door open⁩? والرد ⁨Yes⁩, ⁨it was⁩ / ⁨No⁩, ⁨they weren't⁩.",
     "examples": [
      "Was the freezer door open? Yes, it was.",
      "Were the students happy? No, they weren't.",
@@ -788,9 +833,18 @@
     }
    ],
    "readingWords": [
-    "great",
-    "ice cube",
-    "vanilla"
+    {
+     "word": "great",
+     "arabic": "عظيم"
+    },
+    {
+     "word": "ice cube",
+     "arabic": "مكعب ثلج"
+    },
+    {
+     "word": "vanilla",
+     "arabic": "فانيليا"
+    }
    ],
    "questions": [
     {
@@ -915,7 +969,7 @@
     "point": "Simple Past Regular Verbs",
     "rule": "verb + ed · didn't + verb",
     "explanation": "For the past we usually add ed to the verb: listen becomes listened, watch becomes watched. To say no we use didn't and the verb stays the same: They didn't watch TV.",
-    "explanationAr": "الماضي بنضيف ed على الفعل: listened. والنفي بـ didn't والفعل يفضل زي ما هو.",
+    "explanationAr": "الماضي بنضيف ⁨ed⁩ على الفعل: ⁨listened⁩. والنفي بـ ⁨didn't⁩ والفعل يفضل زي ما هو.",
     "examples": [
      "People listened to the news on the radio.",
      "They didn't watch the news on TV.",
@@ -1010,15 +1064,42 @@
     }
    ],
    "readingWords": [
-    "carry",
-    "deliver",
-    "difficult",
-    "listen",
-    "mail",
-    "nearby",
-    "print",
-    "ship",
-    "start"
+    {
+     "word": "carry",
+     "arabic": "يحمل"
+    },
+    {
+     "word": "deliver",
+     "arabic": "يوصل"
+    },
+    {
+     "word": "difficult",
+     "arabic": "صعب"
+    },
+    {
+     "word": "listen",
+     "arabic": "يستمع"
+    },
+    {
+     "word": "mail",
+     "arabic": "بريد"
+    },
+    {
+     "word": "nearby",
+     "arabic": "قريب"
+    },
+    {
+     "word": "print",
+     "arabic": "يطبع"
+    },
+    {
+     "word": "ship",
+     "arabic": "سفينة"
+    },
+    {
+     "word": "start",
+     "arabic": "يبدأ"
+    }
    ],
    "questions": [
     {
@@ -1143,7 +1224,7 @@
     "point": "Simple Past Regular Verbs (Questions)",
     "rule": "Did + subject + verb ...? Yes, they did. / No, they didn't.",
     "explanation": "To ask about the past we start with Did and the verb has no ed: Did they travel by ship? The short answers are Yes, they did. and No, they didn't.",
-    "explanationAr": "للسؤال في الماضي بنبدأ بـ Did والفعل من غير ed: Did they travel by ship?",
+    "explanationAr": "للسؤال في الماضي بنبدأ بـ ⁨Did⁩ والفعل من غير ⁨ed⁩: ⁨Did they travel by ship⁩?",
     "examples": [
      "Did they travel by ship? Yes, they did.",
      "Did they arrive in two days? No, they didn't.",
@@ -1238,9 +1319,18 @@
     }
    ],
    "readingWords": [
-    "happen",
-    "healthy",
-    "question"
+    {
+     "word": "happen",
+     "arabic": "يحدث"
+    },
+    {
+     "word": "healthy",
+     "arabic": "صحي"
+    },
+    {
+     "word": "question",
+     "arabic": "سؤال"
+    }
    ],
    "questions": [
     {
@@ -1365,7 +1455,7 @@
     "point": "Simple Past Irregular Verbs",
     "rule": "Irregular verbs change: buy - bought, give - gave, go - went, have - had",
     "explanation": "Some verbs do not take ed in the past. They change: buy becomes bought, give becomes gave, go becomes went. To say no we still use didn't and the verb goes back to its simple form: She didn't buy four.",
-    "explanationAr": "أفعال شاذة مابتاخدش ed: buy بتبقى bought، و give بتبقى gave. والنفي بـ didn't والفعل يرجع لأصله.",
+    "explanationAr": "أفعال شاذة مابتاخدش ⁨ed⁩: ⁨buy⁩ بتبقى ⁨bought⁩، و ⁨give⁩ بتبقى ⁨gave⁩. والنفي بـ ⁨didn't⁩ والفعل يرجع لأصله.",
     "examples": [
      "Alma bought five cookies.",
      "She didn't buy four.",
@@ -1460,7 +1550,10 @@
     }
    ],
    "readingWords": [
-    "backward"
+    {
+     "word": "backward",
+     "arabic": "إلى الخلف"
+    }
    ],
    "questions": [
     {
@@ -1585,7 +1678,7 @@
     "point": "Simple Past Irregular Verbs (Questions)",
     "rule": "Did + subject + verb ...? Yes, he did. / No, he didn't.",
     "explanation": "To ask about the past with an irregular verb we still start with Did and use the simple form: Did Bandar go to a candy store? The answer is Yes, he did. or No, he didn't.",
-    "explanationAr": "للسؤال بنبدأ بـ Did والفعل يرجع لأصله: Did Bandar go ...?",
+    "explanationAr": "للسؤال بنبدأ بـ ⁨Did⁩ والفعل يرجع لأصله: ⁨Did Bandar go⁩ ...?",
     "examples": [
      "Did Bandar go to a candy store? Yes, he did.",
      "Did he let go of the candy? No, he didn't.",
@@ -1680,8 +1773,14 @@
     }
    ],
    "readingWords": [
-    "decide",
-    "garden"
+    {
+     "word": "decide",
+     "arabic": "يقرر"
+    },
+    {
+     "word": "garden",
+     "arabic": "حديقة"
+    }
    ],
    "questions": [
     {
@@ -1806,7 +1905,7 @@
     "point": "Possessive Pronouns",
     "rule": "mine · yours · his · hers · ours · theirs",
     "explanation": "A possessive pronoun shows who owns something without repeating the noun. Those are your things means those things are yours. Whose book is this? It's hers means it is her book.",
-    "explanationAr": "ضمائر الملكية بتغني عن الاسم: yours = بتاعتك، hers = بتاعتها، theirs = بتاعهم.",
+    "explanationAr": "ضمائر الملكية بتغني عن الاسم: ⁨yours⁩ = بتاعتك، ⁨hers⁩ = بتاعتها، ⁨theirs⁩ = بتاعهم.",
     "examples": [
      "Those are your things. Those things are yours.",
      "Whose book is this? It's hers.",
@@ -1901,11 +2000,26 @@
     }
    ],
    "readingWords": [
-    "attention",
-    "bedtime",
-    "follow",
-    "unhealthy",
-    "wash"
+    {
+     "word": "attention",
+     "arabic": "انتباه"
+    },
+    {
+     "word": "bedtime",
+     "arabic": "وقت النوم"
+    },
+    {
+     "word": "follow",
+     "arabic": "يتبع"
+    },
+    {
+     "word": "unhealthy",
+     "arabic": "غير صحي"
+    },
+    {
+     "word": "wash",
+     "arabic": "يغسل"
+    }
    ],
    "questions": [
     {
@@ -2030,7 +2144,7 @@
     "point": "Can and May",
     "rule": "Can I ...? asks if it is OK · May I ...? is more polite · Yes, you can. / No, you may not.",
     "explanation": "We use Can I ...? to ask if we can do something: Can I play? We use May I ...? when we want to be very polite: May I come in? The answers are Yes, you can. and No, you may not.",
-    "explanationAr": "Can I ...? للسؤال لو مسموح، و May I ...? أرقى وأكثر تأدبًا. والرد Yes, you can / No, you may not.",
+    "explanationAr": "⁨Can I⁩ ...? للسؤال لو مسموح، و ⁨May I⁩ ...? أرقى وأكثر تأدبًا. والرد ⁨Yes⁩, ⁨you can⁩ / ⁨No⁩, ⁨you may not⁩.",
     "examples": [
      "Can I play? Yes, you can.",
      "May I come in? No, you may not.",
@@ -2125,14 +2239,38 @@
     }
    ],
    "readingWords": [
-    "anxious",
-    "careful",
-    "host",
-    "joke",
-    "reach",
-    "upset",
-    "weep",
-    "wrap"
+    {
+     "word": "anxious",
+     "arabic": "قلق"
+    },
+    {
+     "word": "careful",
+     "arabic": "حذر"
+    },
+    {
+     "word": "host",
+     "arabic": "مضيف"
+    },
+    {
+     "word": "joke",
+     "arabic": "نكتة"
+    },
+    {
+     "word": "reach",
+     "arabic": "يصل"
+    },
+    {
+     "word": "upset",
+     "arabic": "منزعج"
+    },
+    {
+     "word": "weep",
+     "arabic": "يبكي"
+    },
+    {
+     "word": "wrap",
+     "arabic": "يلف"
+    }
    ],
    "questions": [
     {
@@ -2257,7 +2395,7 @@
     "point": "Prepositions of Place: Above, Behind, In Front Of, Across From",
     "rule": "above = higher than · behind = at the back of · in front of = before · across from = on the other side",
     "explanation": "These words say where something is. Above means higher. Behind means at the back. In front of means before something. Across from means on the other side of the road or place.",
-    "explanationAr": "above = فوق، behind = ورا، in front of = قدام، across from = قبالة (في الناحية التانية).",
+    "explanationAr": "⁨above⁩ = فوق، ⁨behind⁩ = ورا، ⁨in front of⁩ = قدام، ⁨across from⁩ = قبالة (في الناحية التانية).",
     "examples": [
      "There's smoke in the air above the city.",
      "The landfill is across from the park.",
@@ -2352,12 +2490,30 @@
     }
    ],
    "readingWords": [
-    "bottom",
-    "factory",
-    "forever",
-    "furniture",
-    "important",
-    "special"
+    {
+     "word": "bottom",
+     "arabic": "أسفل"
+    },
+    {
+     "word": "factory",
+     "arabic": "مصنع"
+    },
+    {
+     "word": "forever",
+     "arabic": "للأبد"
+    },
+    {
+     "word": "furniture",
+     "arabic": "أثاث"
+    },
+    {
+     "word": "important",
+     "arabic": "مهم"
+    },
+    {
+     "word": "special",
+     "arabic": "خاص"
+    }
    ],
    "questions": [
     {
@@ -2482,7 +2638,7 @@
     "point": "Prepositions of Place (Questions)",
     "rule": "Where is ...? It's across from ... · Is there ... behind ...? Yes, there is.",
     "explanation": "We use the same place words in questions: Where's the fountain? It's across from the statue. Is there a trash can behind the tree? Yes, there is.",
-    "explanationAr": "بنستخدم كلمات المكان في السؤال: Where's the fountain? It's across from the statue.",
+    "explanationAr": "بنستخدم كلمات المكان في السؤال: ⁨Where's the fountain⁩? ⁨It's across from the statue⁩.",
     "examples": [
      "Where's the fountain? It's across from the statue.",
      "Is there a trash can behind the tree? Yes, there is.",
@@ -2577,9 +2733,18 @@
     }
    ],
    "readingWords": [
-    "busy",
-    "choose",
-    "picnic"
+    {
+     "word": "busy",
+     "arabic": "مشغول"
+    },
+    {
+     "word": "choose",
+     "arabic": "يختار"
+    },
+    {
+     "word": "picnic",
+     "arabic": "نزهة"
+    }
    ],
    "questions": [
     {
@@ -2704,7 +2869,7 @@
     "point": "Prepositions of Time",
     "rule": "at + clock time and night · in + morning, afternoon, evening · on + day",
     "explanation": "We use at with clock times and with night: at seven o'clock, at night. We use in with morning, afternoon and evening: in the morning. We use on with days: on Monday.",
-    "explanationAr": "at مع الساعة وكلمة night، و in مع morning/afternoon/evening، و on مع أيام الأسبوع.",
+    "explanationAr": "⁨at⁩ مع الساعة وكلمة ⁨night⁩، و ⁨in⁩ مع ⁨morning⁩/⁨afternoon⁩/⁨evening⁩، و ⁨on⁩ مع أيام الأسبوع.",
     "examples": [
      "Pedro listens to slow music at night.",
      "She listens in the morning.",
@@ -2799,10 +2964,22 @@
     }
    ],
    "readingWords": [
-    "flute",
-    "imagine",
-    "remember",
-    "thunder"
+    {
+     "word": "flute",
+     "arabic": "ناي"
+    },
+    {
+     "word": "imagine",
+     "arabic": "يتخيل"
+    },
+    {
+     "word": "remember",
+     "arabic": "يتذكر"
+    },
+    {
+     "word": "thunder",
+     "arabic": "رعد"
+    }
    ],
    "questions": [
     {
@@ -2927,7 +3104,7 @@
     "point": "Adverbs of Time",
     "rule": "this morning · yesterday · last week · now · first / then",
     "explanation": "Adverbs of time tell us when. This morning and yesterday are in the past. We often put them at the start or the end of the sentence: This morning, Olga goes to school early.",
-    "explanationAr": "ظروف الزمن بتقول إمتى: this morning النهاردة الصبح، yesterday إمبارح. وبيجوا في أول الجملة أو آخرها.",
+    "explanationAr": "ظروف الزمن بتقول إمتى: ⁨this morning⁩ النهاردة الصبح، ⁨yesterday⁩ إمبارح. وبيجوا في أول الجملة أو آخرها.",
     "examples": [
      "This morning, Olga goes to school early.",
      "When did Mark go to music class? He went yesterday morning.",
@@ -3022,12 +3199,30 @@
     }
    ],
    "readingWords": [
-    "dreamy",
-    "enjoy",
-    "laugh",
-    "popular",
-    "snowflake",
-    "tune"
+    {
+     "word": "dreamy",
+     "arabic": "حالم"
+    },
+    {
+     "word": "enjoy",
+     "arabic": "يستمتع"
+    },
+    {
+     "word": "laugh",
+     "arabic": "يضحك"
+    },
+    {
+     "word": "popular",
+     "arabic": "شائع"
+    },
+    {
+     "word": "snowflake",
+     "arabic": "ندفة ثلج"
+    },
+    {
+     "word": "tune",
+     "arabic": "لحن"
+    }
    ],
    "questions": [
     {
@@ -3152,7 +3347,7 @@
     "point": "Comparative Adjectives",
     "rule": "adjective + er + than · more + adjective + than (for long adjectives)",
     "explanation": "We use comparatives to compare two things. Short adjectives take er: light becomes lighter. Long adjectives take more: more difficult. We use than after the adjective: A ball is lighter than a desk.",
-    "explanationAr": "للمقارنة بين حاجتين: الصفة القصيرة بتاخد er (lighter)، والطويلة بتاخد more. وبنستخدم than بعدها.",
+    "explanationAr": "للمقارنة بين حاجتين: الصفة القصيرة بتاخد ⁨er⁩ (⁨lighter⁩)، والطويلة بتاخد ⁨more⁩. وبنستخدم ⁨than⁩ بعدها.",
     "examples": [
      "A ball is lighter than a desk.",
      "Is a desk heavier than a ball? Yes, it is.",
@@ -3247,10 +3442,22 @@
     }
    ],
    "readingWords": [
-    "force",
-    "narrow",
-    "patch",
-    "toward"
+    {
+     "word": "force",
+     "arabic": "قوة"
+    },
+    {
+     "word": "narrow",
+     "arabic": "ضيق"
+    },
+    {
+     "word": "patch",
+     "arabic": "رقعة"
+    },
+    {
+     "word": "toward",
+     "arabic": "نحو"
+    }
    ],
    "questions": [
     {
@@ -3375,7 +3582,7 @@
     "point": "Superlative Adjectives",
     "rule": "the + adjective + est · the most + long adjective",
     "explanation": "We use the superlative to compare one thing with all the others: the youngest, the juiciest, the most beautiful. Short adjectives take the and est. Long adjectives take the most.",
-    "explanationAr": "للتفضيل بين حاجة وكل الباقي: the + الصفة + est، أو the most للصفات الطويلة.",
+    "explanationAr": "للتفضيل بين حاجة وكل الباقي: ⁨the⁩ + الصفة + ⁨est⁩، أو ⁨the most⁩ للصفات الطويلة.",
     "examples": [
      "I'm the youngest person in my family.",
      "Is the juiciest grass on East Mountain? Yes, it is.",
@@ -3476,13 +3683,34 @@
     }
    ],
    "readingWords": [
-    "basket",
-    "bridge",
-    "court",
-    "goal",
-    "hoop",
-    "puck",
-    "riverbank"
+    {
+     "word": "basket",
+     "arabic": "سلة"
+    },
+    {
+     "word": "bridge",
+     "arabic": "جسر"
+    },
+    {
+     "word": "court",
+     "arabic": "ملعب / محكمة"
+    },
+    {
+     "word": "goal",
+     "arabic": "هدف"
+    },
+    {
+     "word": "hoop",
+     "arabic": "طوق"
+    },
+    {
+     "word": "puck",
+     "arabic": "قرص الهوكي"
+    },
+    {
+     "word": "riverbank",
+     "arabic": "ضفة النهر"
+    }
    ],
    "questions": [
     {
@@ -3607,7 +3835,7 @@
     "point": "Quantifiers",
     "rule": "a lot of · some · any (in questions and negatives)",
     "explanation": "We use a lot of for many things: There are a lot of shapes. We use any in questions and with not: There aren't any triangles. We use some for a few things we have: There are some circles.",
-    "explanationAr": "a lot of = كتير، some = شوية، any في السؤال والنفي: There aren't any triangles.",
+    "explanationAr": "⁨a lot of⁩ = كتير، ⁨some⁩ = شوية، ⁨any⁩ في السؤال والنفي: ⁨There aren't any triangles⁩.",
     "examples": [
      "There are a lot of shapes.",
      "There aren't any triangles.",
@@ -3702,11 +3930,26 @@
     }
    ],
    "readingWords": [
-    "corner",
-    "hang",
-    "length",
-    "point",
-    "speedboat"
+    {
+     "word": "corner",
+     "arabic": "زاوية"
+    },
+    {
+     "word": "hang",
+     "arabic": "يعلق"
+    },
+    {
+     "word": "length",
+     "arabic": "طول"
+    },
+    {
+     "word": "point",
+     "arabic": "نقطة"
+    },
+    {
+     "word": "speedboat",
+     "arabic": "قارب سريع"
+    }
    ],
    "questions": [
     {
@@ -3831,7 +4074,7 @@
     "point": "Quantifiers (Questions)",
     "rule": "Did ... have any ...? · How many ...? · How much ...?",
     "explanation": "We ask about things we can count with How many: How many seals were there? We ask about things we cannot count with How much: How much paper was there? We use any in questions: Did Maki have any pencils?",
-    "explanationAr": "How many للحاجات اللي بنعدها، و How much للحاجات اللي مابنعدهاش زي paper. و any في السؤال.",
+    "explanationAr": "⁨How many⁩ للحاجات اللي بنعدها، و ⁨How much⁩ للحاجات اللي مابنعدهاش زي ⁨paper⁩. و ⁨any⁩ في السؤال.",
     "examples": [
      "Did Maki have any pencils? No, she didn't.",
      "How many seals were there? There was one seal.",
@@ -3926,12 +4169,30 @@
     }
    ],
    "readingWords": [
-    "awake",
-    "bend",
-    "dive",
-    "hug",
-    "middle",
-    "voice"
+    {
+     "word": "awake",
+     "arabic": "مستيقظ"
+    },
+    {
+     "word": "bend",
+     "arabic": "ينحني / يثني"
+    },
+    {
+     "word": "dive",
+     "arabic": "يغوص"
+    },
+    {
+     "word": "hug",
+     "arabic": "يحضن"
+    },
+    {
+     "word": "middle",
+     "arabic": "وسط"
+    },
+    {
+     "word": "voice",
+     "arabic": "صوت"
+    }
    ],
    "questions": [
     {

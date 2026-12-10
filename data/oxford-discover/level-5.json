@@ -21,7 +21,7 @@
     "point": "Present Perfect and Present Perfect Continuous",
     "rule": "have / has + past participle · have / has been + verb + ing",
     "explanation": "The present perfect says something is finished: Scientists have found the bones. The present perfect continuous says something has been going on and may still be going on: Animals have been disappearing for years.",
-    "explanationAr": "المضارع التام لحاجة خلصت، و التام المستمر لحاجة مستمرة: have been disappearing.",
+    "explanationAr": "المضارع التام لحاجة خلصت، و التام المستمر لحاجة مستمرة: ⁨have been disappearing⁩.",
     "examples": [
      "Scientists have found the bones.",
      "Animals have been disappearing for years.",
@@ -134,14 +134,38 @@
     }
    ],
    "readingWords": [
-    "adjustable",
-    "adorable",
-    "avoidable",
-    "comfortable",
-    "dependable",
-    "excitable",
-    "preventable",
-    "solvable"
+    {
+     "word": "adjustable",
+     "arabic": "قابل للتعديل"
+    },
+    {
+     "word": "adorable",
+     "arabic": "محبوب / لطيف جدا"
+    },
+    {
+     "word": "avoidable",
+     "arabic": "يمكن تجنبه"
+    },
+    {
+     "word": "comfortable",
+     "arabic": "مريح"
+    },
+    {
+     "word": "dependable",
+     "arabic": "يمكن الاعتماد عليه"
+    },
+    {
+     "word": "excitable",
+     "arabic": "سريع الانفعال"
+    },
+    {
+     "word": "preventable",
+     "arabic": "يمكن منعه"
+    },
+    {
+     "word": "solvable",
+     "arabic": "قابل للحل"
+    }
    ],
    "questions": [
     {
@@ -379,14 +403,38 @@
     }
    ],
    "readingWords": [
-    "bright",
-    "error",
-    "injure",
-    "preserve",
-    "provide",
-    "starving",
-    "tale",
-    "timid"
+    {
+     "word": "bright",
+     "arabic": "ساطع"
+    },
+    {
+     "word": "error",
+     "arabic": "خطأ"
+    },
+    {
+     "word": "injure",
+     "arabic": "يصيب"
+    },
+    {
+     "word": "preserve",
+     "arabic": "يحافظ على"
+    },
+    {
+     "word": "provide",
+     "arabic": "يوفر"
+    },
+    {
+     "word": "starving",
+     "arabic": "جائع جدا"
+    },
+    {
+     "word": "tale",
+     "arabic": "حكاية"
+    },
+    {
+     "word": "timid",
+     "arabic": "خجول"
+    }
    ],
    "questions": [
     {
@@ -511,7 +559,7 @@
     "point": "Modals of Ability",
     "rule": "can / can't · could / couldn't · be able to",
     "explanation": "Can and can't talk about ability now: A dog can crush bones. Could and couldn't talk about ability in the past: It couldn't open the jar. Be able to works in every tense: It will be able to eat hard food.",
-    "explanationAr": "can للقدرة دلوقتي، could للقدرة في الماضي، و be able to في أي زمن.",
+    "explanationAr": "⁨can⁩ للقدرة دلوقتي، ⁨could⁩ للقدرة في الماضي، و ⁨be able to⁩ في أي زمن.",
     "examples": [
      "A dog can crush bones.",
      "It couldn't open the jar.",
@@ -624,14 +672,38 @@
     }
    ],
    "readingWords": [
-    "accurate",
-    "complete",
-    "credible",
-    "inaccurate",
-    "incomplete",
-    "incredible",
-    "invisible",
-    "visible"
+    {
+     "word": "accurate",
+     "arabic": "دقيق"
+    },
+    {
+     "word": "complete",
+     "arabic": "يكمل / كامل"
+    },
+    {
+     "word": "credible",
+     "arabic": "موثوق"
+    },
+    {
+     "word": "inaccurate",
+     "arabic": "غير دقيق"
+    },
+    {
+     "word": "incomplete",
+     "arabic": "غير مكتمل"
+    },
+    {
+     "word": "incredible",
+     "arabic": "لا يصدق"
+    },
+    {
+     "word": "invisible",
+     "arabic": "غير مرئي"
+    },
+    {
+     "word": "visible",
+     "arabic": "مرئي"
+    }
    ],
    "questions": [
     {
@@ -756,7 +828,7 @@
     "point": "Modals of Certainty",
     "rule": "must be = we are sure · might be / could be = possible · can't be = impossible",
     "explanation": "We use must be when we are sure: It must be a beaver, because it built a dam. Might be and could be mean possible: It might be a rat. Can't be means impossible: It can't be a fish, because it has fur.",
-    "explanationAr": "must be = أكيد، might be / could be = ممكن، can't be = مستحيل.",
+    "explanationAr": "⁨must be⁩ = أكيد، ⁨might be⁩ / ⁨could be⁩ = ممكن، ⁨can't be⁩ = مستحيل.",
     "examples": [
      "It must be a beaver, because it built a dam.",
      "It might be a rat.",
@@ -869,14 +941,38 @@
     }
    ],
    "readingWords": [
-    "agreement",
-    "assessment",
-    "encouragement",
-    "government",
-    "improvement",
-    "measurement",
-    "punishment",
-    "treatment"
+    {
+     "word": "agreement",
+     "arabic": "اتفاق"
+    },
+    {
+     "word": "assessment",
+     "arabic": "تقييم"
+    },
+    {
+     "word": "encouragement",
+     "arabic": "تشجيع"
+    },
+    {
+     "word": "government",
+     "arabic": "حكومة"
+    },
+    {
+     "word": "improvement",
+     "arabic": "تحسين"
+    },
+    {
+     "word": "measurement",
+     "arabic": "قياس"
+    },
+    {
+     "word": "punishment",
+     "arabic": "عقاب"
+    },
+    {
+     "word": "treatment",
+     "arabic": "علاج"
+    }
    ],
    "questions": [
     {
@@ -1001,7 +1097,7 @@
     "point": "Future with Will and Going To",
     "rule": "will = a prediction or decision now · going to = a plan already made",
     "explanation": "Will says what we think will happen or decide now: I think cars will fly. Going to says a plan already made: We are going to build a cart.",
-    "explanationAr": "will للتنبؤ أو قرار لحظي، و going to لخطة جاهزة.",
+    "explanationAr": "⁨will⁩ للتنبؤ أو قرار لحظي، و ⁨going to⁩ لخطة جاهزة.",
     "examples": [
      "I think cars will fly one day.",
      "We are going to build a cart.",
@@ -1114,14 +1210,38 @@
     }
    ],
    "readingWords": [
-    "daytime",
-    "doorbell",
-    "earring",
-    "footprint",
-    "handwriting",
-    "spaceship",
-    "suitcase",
-    "wheelchair"
+    {
+     "word": "daytime",
+     "arabic": "النهار"
+    },
+    {
+     "word": "doorbell",
+     "arabic": "جرس الباب"
+    },
+    {
+     "word": "earring",
+     "arabic": "حلق"
+    },
+    {
+     "word": "footprint",
+     "arabic": "أثر قدم"
+    },
+    {
+     "word": "handwriting",
+     "arabic": "خط اليد"
+    },
+    {
+     "word": "spaceship",
+     "arabic": "مركبة فضائية"
+    },
+    {
+     "word": "suitcase",
+     "arabic": "حقيبة سفر"
+    },
+    {
+     "word": "wheelchair",
+     "arabic": "كرسي متحرك"
+    }
    ],
    "questions": [
     {
@@ -1246,7 +1366,7 @@
     "point": "Future with Present Continuous",
     "rule": "am / is / are + verb + ing for fixed future arrangements",
     "explanation": "We use the present continuous for things arranged for the future: We are leaving for Planet SinRota tomorrow. The time is already set.",
-    "explanationAr": "المضارع المستمر للترتيبات المستقبلية المحددة: We are leaving tomorrow.",
+    "explanationAr": "المضارع المستمر للترتيبات المستقبلية المحددة: ⁨We are leaving tomorrow⁩.",
     "examples": [
      "We are leaving for Planet SinRota tomorrow.",
      "They are meeting at noon.",
@@ -1359,14 +1479,38 @@
     }
    ],
    "readingWords": [
-    "miscalculate",
-    "miscommunication",
-    "misdirect",
-    "misjudge",
-    "misread",
-    "misremember",
-    "mistreat",
-    "mistrust"
+    {
+     "word": "miscalculate",
+     "arabic": "يخطئ في الحساب"
+    },
+    {
+     "word": "miscommunication",
+     "arabic": "سوء تواصل"
+    },
+    {
+     "word": "misdirect",
+     "arabic": "يوجه خطأ"
+    },
+    {
+     "word": "misjudge",
+     "arabic": "يسيء الحكم"
+    },
+    {
+     "word": "misread",
+     "arabic": "يقرأ خطأ"
+    },
+    {
+     "word": "misremember",
+     "arabic": "يتذكر خطأ"
+    },
+    {
+     "word": "mistreat",
+     "arabic": "يعامل بقسوة"
+    },
+    {
+     "word": "mistrust",
+     "arabic": "عدم الثقة"
+    }
    ],
    "questions": [
     {
@@ -1491,7 +1635,7 @@
     "point": "Reported Speech with Said That",
     "rule": "He said that + the words move one tense back",
     "explanation": "When we repeat what someone said, the tense moves back: \"I am tired\" becomes He said that he was tired. \"I can swim\" becomes She said that she could swim.",
-    "explanationAr": "الكلام المنقول: الزمن يرجع خطوة للخلف: \"I am tired\" ← He said that he was tired.",
+    "explanationAr": "الكلام المنقول: الزمن يرجع خطوة للخلف: \"⁨I am tired⁩\" ← ⁨He said that he was tired⁩.",
     "examples": [
      "He said that he was tired.",
      "She said that she could swim.",
@@ -1604,14 +1748,38 @@
     }
    ],
    "readingWords": [
-    "cough",
-    "enough",
-    "fought",
-    "high",
-    "rough",
-    "though",
-    "through",
-    "tough"
+    {
+     "word": "cough",
+     "arabic": "يكح"
+    },
+    {
+     "word": "enough",
+     "arabic": "كافٍ"
+    },
+    {
+     "word": "fought",
+     "arabic": "قاتل"
+    },
+    {
+     "word": "high",
+     "arabic": "عالٍ"
+    },
+    {
+     "word": "rough",
+     "arabic": "خشن"
+    },
+    {
+     "word": "though",
+     "arabic": "رغم أن"
+    },
+    {
+     "word": "through",
+     "arabic": "عبر"
+    },
+    {
+     "word": "tough",
+     "arabic": "صعب / صلب"
+    }
    ],
    "questions": [
     {
@@ -1736,7 +1904,7 @@
     "point": "Reported Speech with Told or Asked",
     "rule": "told someone (that) ... · asked someone if / whether ...",
     "explanation": "Use told when there is a person we speak to: She told me that whales sing. Use asked for questions: He asked me if I could hear the whales. For questions we use if or whether, not a question word order.",
-    "explanationAr": "told + الشخص للكلام العادي، و asked + if/whether للسؤال المنقول.",
+    "explanationAr": "⁨told⁩ + الشخص للكلام العادي، و ⁨asked⁩ + ⁨if⁩/⁨whether⁩ للسؤال المنقول.",
     "examples": [
      "She told me that whales sing.",
      "He asked me if I could hear the whales.",
@@ -1849,14 +2017,38 @@
     }
    ],
    "readingWords": [
-    "collaboration",
-    "connection",
-    "decoration",
-    "education",
-    "location",
-    "migration",
-    "prevention",
-    "protection"
+    {
+     "word": "collaboration",
+     "arabic": "تعاون"
+    },
+    {
+     "word": "connection",
+     "arabic": "اتصال"
+    },
+    {
+     "word": "decoration",
+     "arabic": "زينة"
+    },
+    {
+     "word": "education",
+     "arabic": "تعليم"
+    },
+    {
+     "word": "location",
+     "arabic": "موقع"
+    },
+    {
+     "word": "migration",
+     "arabic": "هجرة"
+    },
+    {
+     "word": "prevention",
+     "arabic": "وقاية"
+    },
+    {
+     "word": "protection",
+     "arabic": "حماية"
+    }
    ],
    "questions": [
     {
@@ -2094,14 +2286,38 @@
     }
    ],
    "readingWords": [
-    "antibiotic",
-    "biologist",
-    "centigrade",
-    "centimeter",
-    "centipede",
-    "circumstance",
-    "telecommunication",
-    "telephone"
+    {
+     "word": "antibiotic",
+     "arabic": "مضاد حيوي"
+    },
+    {
+     "word": "biologist",
+     "arabic": "عالم أحياء"
+    },
+    {
+     "word": "centigrade",
+     "arabic": "مئوية"
+    },
+    {
+     "word": "centimeter",
+     "arabic": "سنتيمتر"
+    },
+    {
+     "word": "centipede",
+     "arabic": "أم أربعة وأربعين"
+    },
+    {
+     "word": "circumstance",
+     "arabic": "ظرف / حالة"
+    },
+    {
+     "word": "telecommunication",
+     "arabic": "اتصالات"
+    },
+    {
+     "word": "telephone",
+     "arabic": "هاتف"
+    }
    ],
    "questions": [
     {
@@ -2226,7 +2442,7 @@
     "point": "Short Answers",
     "rule": "Yes / No + the auxiliary + subject",
     "explanation": "Short answers repeat the auxiliary and not the whole sentence: Do you like chocolate? Yes, I do. Have you tasted it? No, I haven't. Is it spicy? Yes, it is. Never answer with just Yes or No in writing.",
-    "explanationAr": "الرد المختصر بيكرر الفعل المساعد: Yes, I do. / No, I haven't.",
+    "explanationAr": "الرد المختصر بيكرر الفعل المساعد: ⁨Yes⁩, ⁨I do⁩. / ⁨No⁩, ⁨I haven't⁩.",
     "examples": [
      "Do you like chocolate? Yes, I do.",
      "Have you tasted it? No, I haven't.",
@@ -2339,14 +2555,38 @@
     }
    ],
    "readingWords": [
-    "adventurous",
-    "carnivorous",
-    "envious",
-    "humorous",
-    "marvelous",
-    "mountainous",
-    "spacious",
-    "venomous"
+    {
+     "word": "adventurous",
+     "arabic": "مغامر"
+    },
+    {
+     "word": "carnivorous",
+     "arabic": "آكل لحوم"
+    },
+    {
+     "word": "envious",
+     "arabic": "حاسد"
+    },
+    {
+     "word": "humorous",
+     "arabic": "فكاهي"
+    },
+    {
+     "word": "marvelous",
+     "arabic": "رائع"
+    },
+    {
+     "word": "mountainous",
+     "arabic": "جبلي"
+    },
+    {
+     "word": "spacious",
+     "arabic": "واسع"
+    },
+    {
+     "word": "venomous",
+     "arabic": "سام"
+    }
    ],
    "questions": [
     {
@@ -2471,7 +2711,7 @@
     "point": "Passive",
     "rule": "be + past participle (is made, are grown)",
     "explanation": "In the passive we start with the thing that receives the action: Rice is grown on terraces. We use the passive when the action matters more than the person who does it. The be verb changes with the tense.",
-    "explanationAr": "المبني للمجهول: be + التصريف الثالث. Rice is grown on terraces.",
+    "explanationAr": "المبني للمجهول: ⁨be⁩ + التصريف الثالث. ⁨Rice is grown on terraces⁩.",
     "examples": [
      "Rice is grown on terraces.",
      "Water is stored in the soil.",
@@ -2584,14 +2824,38 @@
     }
    ],
    "readingWords": [
-    "impatient",
-    "imperfect",
-    "impolite",
-    "impossible",
-    "inactive",
-    "incorrect",
-    "indirect",
-    "inexpensive"
+    {
+     "word": "impatient",
+     "arabic": "غير صبور"
+    },
+    {
+     "word": "imperfect",
+     "arabic": "غير كامل"
+    },
+    {
+     "word": "impolite",
+     "arabic": "غير مهذب"
+    },
+    {
+     "word": "impossible",
+     "arabic": "مستحيل"
+    },
+    {
+     "word": "inactive",
+     "arabic": "خامل"
+    },
+    {
+     "word": "incorrect",
+     "arabic": "غير صحيح"
+    },
+    {
+     "word": "indirect",
+     "arabic": "غير مباشر"
+    },
+    {
+     "word": "inexpensive",
+     "arabic": "غير مكلف"
+    }
    ],
    "questions": [
     {
@@ -2716,7 +2980,7 @@
     "point": "Past Passive",
     "rule": "was / were + past participle",
     "explanation": "The past passive says something was done to the subject in the past: The bridge was built long ago. The stones were carried up the mountain.",
-    "explanationAr": "المبني للمجهول في الماضي: was/were + التصريف الثالث.",
+    "explanationAr": "المبني للمجهول في الماضي: ⁨was⁩/⁨were⁩ + التصريف الثالث.",
     "examples": [
      "The bridge was built long ago.",
      "The stones were carried up the mountain.",
@@ -2829,14 +3093,38 @@
     }
    ],
    "readingWords": [
-    "cautious",
-    "clever",
-    "frightened",
-    "gigantic",
-    "ill",
-    "shine",
-    "swift",
-    "weird"
+    {
+     "word": "cautious",
+     "arabic": "حذر / متحرز"
+    },
+    {
+     "word": "clever",
+     "arabic": "ذكي"
+    },
+    {
+     "word": "frightened",
+     "arabic": "خائف"
+    },
+    {
+     "word": "gigantic",
+     "arabic": "هائل"
+    },
+    {
+     "word": "ill",
+     "arabic": "مريض"
+    },
+    {
+     "word": "shine",
+     "arabic": "يلمع"
+    },
+    {
+     "word": "swift",
+     "arabic": "سريع"
+    },
+    {
+     "word": "weird",
+     "arabic": "غريب"
+    }
    ],
    "questions": [
     {
@@ -2961,7 +3249,7 @@
     "point": "Adjectives and Adverbs",
     "rule": "adjective describes a noun · adverb describes how the verb is done (-ly)",
     "explanation": "An adjective describes a noun: a fierce dog. An adverb describes how something happens: The dog barked fiercely. Most adverbs are made by adding -ly to the adjective.",
-    "explanationAr": "الصفة توصف الاسم، والحال (adverb) بيوصف طريقة الفعل وبيتكون بإضافة ly.",
+    "explanationAr": "الصفة توصف الاسم، والحال (⁨adverb⁩) بيوصف طريقة الفعل وبيتكون بإضافة ⁨ly⁩.",
     "examples": [
      "The dog is fierce.",
      "The dog barked fiercely.",
@@ -3074,14 +3362,38 @@
     }
    ],
    "readingWords": [
-    "break down",
-    "break into",
-    "break off",
-    "hand in",
-    "put on",
-    "stand up",
-    "take off",
-    "take out"
+    {
+     "word": "break down",
+     "arabic": "يتعطل"
+    },
+    {
+     "word": "break into",
+     "arabic": "يقتحم"
+    },
+    {
+     "word": "break off",
+     "arabic": "ينقطع"
+    },
+    {
+     "word": "hand in",
+     "arabic": "يسلم"
+    },
+    {
+     "word": "put on",
+     "arabic": "يلبس"
+    },
+    {
+     "word": "stand up",
+     "arabic": "يقف"
+    },
+    {
+     "word": "take off",
+     "arabic": "يقلع / يخلع"
+    },
+    {
+     "word": "take out",
+     "arabic": "يخرج"
+    }
    ],
    "questions": [
     {
@@ -3206,7 +3518,7 @@
     "point": "Unreal Conditional",
     "rule": "If + past simple, would + verb",
     "explanation": "We use the second conditional for things that are not real or not likely: If I had a lot of money, I would buy a boat. The if part takes the past simple, the other part takes would.",
-    "explanationAr": "الشرط غير الواقعي: If + ماضي بسيط، would + الفعل.",
+    "explanationAr": "الشرط غير الواقعي: ⁨If⁩ + ماضي بسيط، ⁨would⁩ + الفعل.",
     "examples": [
      "If I had a lot of money, I would buy a boat.",
      "If people did not have money, they would barter.",
@@ -3313,14 +3625,38 @@
     }
    ],
    "readingWords": [
-    "active",
-    "attractive",
-    "collaborative",
-    "cooperative",
-    "creative",
-    "decorative",
-    "possessive",
-    "protective"
+    {
+     "word": "active",
+     "arabic": "نشيط"
+    },
+    {
+     "word": "attractive",
+     "arabic": "جذاب"
+    },
+    {
+     "word": "collaborative",
+     "arabic": "تعاوني"
+    },
+    {
+     "word": "cooperative",
+     "arabic": "متعاون"
+    },
+    {
+     "word": "creative",
+     "arabic": "مبدع"
+    },
+    {
+     "word": "decorative",
+     "arabic": "للزينة"
+    },
+    {
+     "word": "possessive",
+     "arabic": "للملكية"
+    },
+    {
+     "word": "protective",
+     "arabic": "واقٍ"
+    }
    ],
    "questions": [
     {
@@ -3445,7 +3781,7 @@
     "point": "Sense Verb + Adjective",
     "rule": "look / feel / sound / taste / smell + adjective",
     "explanation": "After sense verbs we use an adjective, not an adverb: The building looks amazing. The water tastes salty. It sounds noisy.",
-    "explanationAr": "بعد أفعال الحواس بنستخدم صفة مش حال: It looks amazing.",
+    "explanationAr": "بعد أفعال الحواس بنستخدم صفة مش حال: ⁨It looks amazing⁩.",
     "examples": [
      "The building looks amazing.",
      "The water tastes salty.",
@@ -3558,16 +3894,46 @@
     }
    ],
    "readingWords": [
-    "hear",
-    "here",
-    "it’s",
-    "its",
-    "their",
-    "there",
-    "who’s",
-    "whose",
-    "you’re",
-    "your"
+    {
+     "word": "hear",
+     "arabic": "يسمع"
+    },
+    {
+     "word": "here",
+     "arabic": "هنا"
+    },
+    {
+     "word": "it’s",
+     "arabic": "إنه (⁨it is⁩)"
+    },
+    {
+     "word": "its",
+     "arabic": "ملكه (للجماد)"
+    },
+    {
+     "word": "their",
+     "arabic": "ملكهم"
+    },
+    {
+     "word": "there",
+     "arabic": "هناك"
+    },
+    {
+     "word": "who’s",
+     "arabic": "من هو (⁨who is⁩)"
+    },
+    {
+     "word": "whose",
+     "arabic": "لمن"
+    },
+    {
+     "word": "you’re",
+     "arabic": "أنت (⁨you are⁩)"
+    },
+    {
+     "word": "your",
+     "arabic": "ملكك"
+    }
    ],
    "questions": [
     {
@@ -3692,7 +4058,7 @@
     "point": "Infinitive as Subject",
     "rule": "To + verb can be the subject: To sail is hard.",
     "explanation": "An infinitive can be the subject of a sentence: To sail across the sea is dangerous. It takes a singular verb.",
-    "explanationAr": "المصدر بـ to ممكن يبقى فاعل الجملة: To sail is dangerous. والفعل بيبقى مفرد.",
+    "explanationAr": "المصدر بـ ⁨to⁩ ممكن يبقى فاعل الجملة: ⁨To sail is dangerous⁩. والفعل بيبقى مفرد.",
     "examples": [
      "To sail across the sea is dangerous.",
      "To write a play takes time.",
@@ -3805,14 +4171,38 @@
     }
    ],
    "readingWords": [
-    "apologize for",
-    "ask for",
-    "belong to",
-    "care for",
-    "study for",
-    "talk about",
-    "think about",
-    "work for"
+    {
+     "word": "apologize for",
+     "arabic": "يعتذر عن"
+    },
+    {
+     "word": "ask for",
+     "arabic": "يطلب"
+    },
+    {
+     "word": "belong to",
+     "arabic": "ينتمي إلى"
+    },
+    {
+     "word": "care for",
+     "arabic": "يعتني بـ"
+    },
+    {
+     "word": "study for",
+     "arabic": "يدرس من أجل"
+    },
+    {
+     "word": "talk about",
+     "arabic": "يتحدث عن"
+    },
+    {
+     "word": "think about",
+     "arabic": "يفكر في"
+    },
+    {
+     "word": "work for",
+     "arabic": "يعمل لدى"
+    }
    ],
    "questions": [
     {
@@ -3937,7 +4327,7 @@
     "point": "A, An, The and No Article",
     "rule": "a / an for one of many · the for a particular one · no article for general plurals",
     "explanation": "We use a or an for one thing we are not naming exactly: a tower, an office. We use the for a particular thing: the tower near my house. We use no article for general plural or uncountable ideas: Towers are tall.",
-    "explanationAr": "a/an لحاجة من نوعها، the لحاجة معينة، ومن غير أداة للجمع العام: Towers are tall.",
+    "explanationAr": "⁨a⁩/⁨an⁩ لحاجة من نوعها، ⁨the⁩ لحاجة معينة، ومن غير أداة للجمع العام: ⁨Towers are tall⁩.",
     "examples": [
      "The city has a stadium and an art gallery.",
      "The tower near my house is old.",
@@ -4050,14 +4440,38 @@
     }
    ],
    "readingWords": [
-    "catch up",
-    "fall off",
-    "go back",
-    "go on",
-    "go up",
-    "lie down",
-    "pick up",
-    "put down"
+    {
+     "word": "catch up",
+     "arabic": "يلحق بـ"
+    },
+    {
+     "word": "fall off",
+     "arabic": "يسقط عن"
+    },
+    {
+     "word": "go back",
+     "arabic": "يعود"
+    },
+    {
+     "word": "go on",
+     "arabic": "يستمر"
+    },
+    {
+     "word": "go up",
+     "arabic": "يصعد"
+    },
+    {
+     "word": "lie down",
+     "arabic": "يستلقي"
+    },
+    {
+     "word": "pick up",
+     "arabic": "يلتقط"
+    },
+    {
+     "word": "put down",
+     "arabic": "يضع"
+    }
    ],
    "questions": [
     {
@@ -4182,7 +4596,7 @@
     "point": "Review of Tenses and Future Forms",
     "rule": "past simple for events · past perfect for earlier events · will / going to for the future",
     "explanation": "In a story the past simple moves the events: She entered the hall. The past perfect says something happened before: The key had vanished. For what comes next we use will or going to: They will search the castle.",
-    "explanationAr": "الماضي البسيط للأحداث، والماضي التام لحاجة حصلت قبلها، و will / going to للمستقبل.",
+    "explanationAr": "الماضي البسيط للأحداث، والماضي التام لحاجة حصلت قبلها، و ⁨will⁩ / ⁨going to⁩ للمستقبل.",
     "examples": [
      "She entered the hall.",
      "The key had vanished before we arrived.",
@@ -4297,14 +4711,38 @@
     }
    ],
    "readingWords": [
-    "charming",
-    "confusing",
-    "daring",
-    "embarrassing",
-    "fascinating",
-    "frightening",
-    "pleasing",
-    "surprising"
+    {
+     "word": "charming",
+     "arabic": "ساحر"
+    },
+    {
+     "word": "confusing",
+     "arabic": "مربك"
+    },
+    {
+     "word": "daring",
+     "arabic": "جسور"
+    },
+    {
+     "word": "embarrassing",
+     "arabic": "محرج"
+    },
+    {
+     "word": "fascinating",
+     "arabic": "فاتن"
+    },
+    {
+     "word": "frightening",
+     "arabic": "مخيف"
+    },
+    {
+     "word": "pleasing",
+     "arabic": "مُرضٍ"
+    },
+    {
+     "word": "surprising",
+     "arabic": "مفاجئ"
+    }
    ],
    "questions": [
     {
