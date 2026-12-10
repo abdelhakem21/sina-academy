@@ -305,3 +305,10 @@ body::before {
     background-size: min(58vmin, 520px) auto;
     opacity: 0.06;
 }
+
+/* The header nav must never push the page sideways on a narrow phone.
+   Links wrap onto extra rows; every link stays visible and tappable. */
+.ph-nav { flex-wrap: wrap !important; row-gap: 8px; max-width: 100%; }
+.ph-nav a { flex: 0 0 auto; white-space: nowrap; max-width: 100%; }
+.ph-nav { width: 100%; box-sizing: border-box; }
+.tw-input, input[type="text"], input[type="search"], input[type="number"] { max-width: 100%; box-sizing: border-box; }

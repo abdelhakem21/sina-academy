@@ -107,3 +107,12 @@ body[data-stage="adult"] .ph-stage-chip{background:#f1f3f6;color:#3c4a5f}
   .ph-brand-logo{width:48px;height:48px}
   .ph-nav a{min-height:40px;padding:0 14px;font-size:.88rem}
 }
+
+/* header nav must never push the page sideways on a narrow phone:
+   the links wrap onto as many rows as they need and every link stays tappable */
+.ph-nav{flex-wrap:wrap!important;row-gap:8px;max-width:100%}
+.ph-nav a{flex:0 0 auto;white-space:nowrap;max-width:100%}
+@media (max-width:480px){
+  .ph-nav{gap:7px}
+  .ph-nav a{min-height:44px;padding:0 14px;font-size:.9rem}
+}
