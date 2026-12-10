@@ -40,6 +40,7 @@ TOPCANON = [  # the Oxford Discover unit pages keep their own header; same links
 ]
 TOPCANON = CANON
 TOPNAV_RE = re.compile(r'<nav class="topnav"[^>]*>.*?</nav>', re.S)
+ODNAV_RE = re.compile(r'<nav class="od-nav"[^>]*>.*?</nav>', re.S)
 LINK_RE = re.compile(r'<a\s([^>]*)>(.*?)</a>', re.S)
 TAG_RE = re.compile(r'<[^>]+>')
 
@@ -81,6 +82,8 @@ def nav_for(page, existing, cls="ph-nav"):
                 parts.append(anchor(t, h, c))
     if cls == "topnav":
         return '<nav class="topnav" aria-label="%s">%s</nav>' % (ARIA_LABEL, "".join(parts))
+    if cls == "od-nav":
+        return '<nav class="od-nav" aria-label="%s">%s</nav>' % (ARIA_LABEL, "".join(parts))
     return '<nav class="ph-nav" aria-label="%s">%s</nav>' % (ARIA_LABEL, "".join(parts))
 
 
@@ -96,10 +99,15 @@ def main(check):
             if rel.startswith(("students/", "placement/")):
                 continue  # their own agents own these pages and their app navs
             s = open(full, encoding="utf-8").read()
-            m = NAV_RE.search(s) or TOPNAV_RE.search(s)
+            m = NAV_RE.search(s) or TOPNAV_RE.search(s) or ODNAV_RE.search(s)
             if not m:
                 continue
-            cls = "topnav" if m.group(0).startswith('<nav class="topnav"') else "ph-nav"
+            if m.group(0).startswith('<nav class="topnav"'):
+                cls = "topnav"
+            elif m.group(0).startswith('<nav class="od-nav"'):
+                cls = "od-nav"
+            else:
+                cls = "ph-nav"
             new = nav_for(rel, m.group(0), cls)
             if new == m.group(0):
                 continue

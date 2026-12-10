@@ -66,6 +66,36 @@
     }, 'Hear this text'));
   });
 
+  /* ---- a word with no picture: a quiet placeholder, never a broken icon ---- */
+  function markMissing(img) {
+    var s = document.createElement('span');
+    s.className = 'od-nopic';
+    s.setAttribute('aria-hidden', 'true');
+    if (img.parentNode) img.parentNode.replaceChild(s, img);
+  }
+  function watchPictures(scope) {
+    var imgs = (scope || document).querySelectorAll('img[src*="/assets/od/"]');
+    Array.prototype.forEach.call(imgs, function (img) {
+      if (img.complete && img.naturalWidth === 0) { markMissing(img); return; }
+      img.addEventListener('error', function () { markMissing(img); });
+    });
+  }
+  window.odWatchPictures = watchPictures;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { watchPictures(); });
+  } else {
+    watchPictures();
+  }
+
+  /* ---- a word card with no picture keeps its shape, with a quiet tile ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.od-card'), function (card) {
+    if (card.querySelector('.od-card__pic')) return;
+    var pic = document.createElement('div');
+    pic.className = 'od-card__pic';
+    pic.innerHTML = '<span class="od-nopic" aria-hidden="true"></span>';
+    card.insertBefore(pic, card.firstChild);
+  });
+
   /* ---- quiz ---- */
   var root = document.getElementById('od-quiz');
   if (!root) return;

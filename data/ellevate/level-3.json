@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "course": "ellevate",
+  "book": "Ellevate English",
+  "edition": "McGraw Hill, Egypt prep course",
+  "level": 3,
+  "stage": "Prep 1",
+  "targetLanguage": "en",
+  "supportLanguage": "ar",
+  "unitCount": 12,
+  "units": [
+    {
+      "unit": 1,
+      "title": "Lifestyles",
+      "theme": "What makes you happy?",
+      "bigQuestion": {
+        "number": 1,
+        "text": "What does it take to have a healthy lifestyle?"
+      },
+      "grammar": {
+        "point": "Adverbs of frequency",
+        "rule": "always, usually, often, sometimes, rarely and never go between the subject and the main verb, and after the verb be.",
+        "explanation": "Adverbs of frequency tell how often something happens. Put them before the main verb but after am, is, are, was and were.",
+        "explanationAr": "ظروف التكرار مثل always و usually و never تأتي قبل الفعل الأساسي وبعد فعل be.",
+        "examples": [
+          "He is always on his tablet.",
+          "She rarely chats online.",
+          "They usually spend a lot of time on their phones."
+        ],
+        "commonMistake": {
+          "wrong": "She chats rarely online.",
+          "right": "She rarely chats online.",
+          "why": "The adverb of frequency goes before the main verb."
+        },
+        "secondary": {
+          "point": "How often, how frequently, how much time, how long",
+          "rule": "Use these question phrases to ask about frequency and about the time something takes.",
+          "examples": [
+            "How often do you play soccer?",
+            "How long does it take to build a website?"
+          ]
+        }
+      },
+      "words": [
+        {
+          "word": "chatting online",
+          "arabic": "الدردشة عبر الإنترنت",
+          "definition": "talking to people on the internet in real time",
+          "example": "She loves chatting online with her friends."
+        },
+        {
+          "word": "cooking",
+          "arabic": "الطبخ",
+          "definition": "making food ready to eat, usually hot",
+          "example": "He spends a lot of time cooking."
+        },
+        {
+          "word": "couch potato",
+          "arabic": "شخص يجلس أمام التلفاز كثيرا",
+          "definition": "someone who sits and watches TV instead of moving or playing sport",
+          "example": "Don't be a couch potato. Come and play with us."
+        },
+        {
+          "word": "Internet addict",
+          "arabic": "مدمن الإنترنت",
+          "definition": "someone who cannot stop using the internet",
+          "example": "Jesse is an Internet addict. He is always on his tablet."
+        },
+        {
+          "word": "minimalist",
+          "arabic": "شخص بسيط لا يحتفظ بالأشياء",
+          "definition": "a person who lives with very few things",
+          "example": "Barbara is a minimalist. She owns very little."
+        },
+        {
+          "word": "personality",
+          "arabic": "الشخصية",
+          "definition": "the way a person thinks, feels and behaves",
+          "example": "My sister has a kind personality."
+        },
+        {
+          "word": "season tickets",
+          "arabic": "تذاكر الموسم",
+          "definition": "tickets that let you go to every match in a season",
+          "example": "He buys season tickets to go to the stadium."
+        },
+        {
+          "word": "shopaholic",
+          "arabic": "مدمن الشراء",
+          "definition": "someone who loves shopping and cannot stop buying things",
+          "example": "She is a shopaholic. She buys new clothes every week."
+        },
+        {
+          "word": "sports fan",
+          "arabic": "مشجع رياضي",
+          "definition": "someone who likes a sport very much and watches it often",
+          "example": "He is a sports fan. He watches all kinds of sports on TV."
+        },
+        {
+          "word": "vegetarian",
+          "arabic": "نباتي",
+          "definition": "someone who does not eat meat",
+          "example": "Rose is a vegetarian. She doesn't eat any type of meat."
+        },
+        {
+          "word": "workaholic",
+          "arabic": "مدمن العمل",
+          "definition": "someone who works too much and cannot stop",
+          "example": "My uncle is a workaholic. He never stops working."
+        },
+        {
+          "word": "working out",
+          "arabic": "التمرين الرياضي",
+          "definition": "doing exercise to become fit and strong",
+          "example": "I spend an hour working out every day."
+        }
+      ],
+      "moreWords": [],
+      "questions": [
+        {
+          "id": "ELV3U1Q1",
+          "skill": "vocabulary",
+          "prompt": "Someone who does not eat meat is a ___.",
+          "options": [
+            "vegetarian",
+            "shopaholic",
+            "workaholic"
+          ],
+          "answer": 0,
+          "reason": "A vegetarian does not eat any type of meat."
+        },
+        {
+          "id": "ELV3U1Q2",
+          "skill": "vocabulary",
+          "prompt": "Someone who sits and watches TV all day is a ___.",
+          "options": [
+            "couch potato",
+            "sports fan",
+            "minimalist"
+          ],
+          "answer": 0,
+          "reason": "A couch potato sits and watches TV instead of moving."
+        },
+        {
+          "id": "ELV3U1Q3",
+          "skill": "vocabulary",
+          "prompt": "Barbara owns very few things. She is a ___.",
+          "options": [
+            "minimalist",
+            "shopaholic",
+            "workaholic"
+          ],
+          "answer": 0,
+          "reason": "A minimalist lives with very few things."
+        },
+        {
+          "id": "ELV3U1Q4",
+          "skill": "vocabulary",
+          "prompt": "Tickets for every match in a season are ___.",
+          "options": [
+            "season tickets",
+            "personality",
+            "working out"
+          ],
+          "answer": 0,
+          "reason": "Season tickets let you go to every match in a season."
+        },
+        {
+          "id": "ELV3U1Q5",
+          "skill": "vocabulary",
+          "prompt": "The way a person thinks and behaves is their ___.",
+          "options": [
+            "personality",
+            "perspective",
+            "tradition"
+          ],
+          "answer": 0,
+          "reason": "Personality is the way a person thinks, feels and behaves."
+        },
+        {
+          "id": "ELV3U1Q6",
+          "skill": "grammar",
+          "prompt": "He ___ on his tablet. (always)",
+          "options": [
+            "is always",
+            "always is",
+            "always"
+          ],
+          "answer": 0,
+          "reason": "After the verb be, the adverb of frequency comes after it."
+        },
+        {
+          "id": "ELV3U1Q7",
+          "skill": "grammar",
+          "prompt": "She ___ chats online late at night. (rarely)",
+          "options": [
+            "rarely",
+            "is rarely",
+            "rarely is"
+          ],
+          "answer": 0,
+          "reason": "Before the main verb, the adverb comes first."
+        },
+        {
+          "id": "ELV3U1Q8",
+          "skill": "grammar",
+          "prompt": "___ do you play soccer?",
+          "options": [
+            "How often",
+            "How long",
+            "How much"
+          ],
+          "answer": 0,
+          "reason": "How often asks about frequency."
+        },
+        {
+          "id": "ELV3U1Q9",
+          "skill": "grammar",
+          "prompt": "They ___ tired after school. (often)",
+          "options": [
+            "are often",
+            "often are",
+            "often"
+          ],
+          "answer": 0,
+          "reason": "With the verb be, put the adverb after be."
+        }
+      ],
+      "unitQuestion": "What does it take to have a healthy lifestyle?"
+    },
+    {
+      "unit": 2,
+      "title": "Good and Bad Times",
+      "theme": "What makes you happy?",
+      "bigQuestion": {
+        "number": 2,
+        "text": "What makes a time good or bad?"
+      },
+      "grammar": {
+        "point": "The simple past tense",
+        "rule": "Regular verbs add -ed (call, called). Irregular verbs change form (go, went; eat, ate).",
+        "explanation": "Use the simple past for actions that finished in the past. Regular verbs take -ed; irregular verbs have their own form.",
+        "explanationAr": "الماضي البسيط للأحداث التي انتهت. الأفعال المنتظمة نضيف لها ed وغير المنتظمة تتغير.",
+        "examples": [
+          "I called my mother last night.",
+          "She answered the wrong question.",
+          "We went to see the doctor."
+        ],
+        "commonMistake": {
+          "wrong": "She goed to the movies.",
+          "right": "She went to the movies.",
+          "why": "Go is irregular, so it does not take -ed."
+        },
+        "secondary": {
+          "point": "Cause and effect in reading",
+          "rule": "Words like so and consequently show that one thing is the result of another.",
+          "examples": [
+            "I had a bad accident, so I need to find a different hobby."
+          ]
+        }
+      },
+      "words": [
+        {
+          "word": "accident",
+          "arabic": "حادث",
+          "definition": "something bad that happens by chance and hurts someone",
+          "example": "He had a bad accident on the mountain."
+        },
+        {
+          "word": "assistance",
+          "arabic": "مساعدة",
+          "definition": "help from someone",
+          "example": "He can walk without assistance now."
+        },
+        {
+          "word": "depressed",
+          "arabic": "حزين ومحبط",
+          "definition": "very sad and without hope",
+          "example": "She felt depressed after the bad news."
+        },
+        {
+          "word": "developed",
+          "arabic": "بدأت تصيبه",
+          "definition": "started to have something, often something bad",
+          "example": "He developed a bad cough last winter."
+        },
+        {
+          "word": "excited",
+          "arabic": "متحمس",
+          "definition": "very happy and interested about something",
+          "example": "I am excited about the school trip."
+        },
+        {
+          "word": "fit in",
+          "arabic": "يتأقلم مع المجموعة",
+          "definition": "to feel that you belong with a group of people",
+          "example": "He tried hard to fit in at his new school."
+        },
+        {
+          "word": "perspective",
+          "arabic": "منظور ورؤية للأمور",
+          "definition": "the way you see and think about things",
+          "example": "The accident changed my perspective on life."
+        },
+        {
+          "word": "recover",
+          "arabic": "يتعافى",
+          "definition": "to get better after an illness or an injury",
+          "example": "It took a year to recover completely."
+        },
+        {
+          "word": "rough",
+          "arabic": "صعب وقاس",
+          "definition": "difficult or unpleasant",
+          "example": "He went through a rough time last year."
+        },
+        {
+          "word": "tradition",
+          "arabic": "تقليد",
+          "definition": "something people do in the same way for many years",
+          "example": "A family picnic is a tradition for us."
+        },
+        {
+          "word": "turning point",
+          "arabic": "نقطة تحول",
+          "definition": "a time when things change in an important way",
+          "example": "Meeting the other patients was a turning point."
+        },
+        {
+          "word": "worst",
+          "arabic": "الأسوأ",
+          "definition": "the most bad of all",
+          "example": "The worst part was that I couldn't play on the team."
+        }
+      ],
+      "moreWords": [],
+      "questions": [
+        {
+          "id": "ELV3U2Q1",
+          "skill": "vocabulary",
+          "prompt": "Something bad that happens by chance and hurts someone is an ___.",
+          "options": [
+            "accident",
+            "assistance",
+            "perspective"
+          ],
+          "answer": 0,
+          "reason": "An accident happens by chance and can hurt someone."
+        },
+        {
+          "id": "ELV3U2Q2",
+          "skill": "vocabulary",
+          "prompt": "A time when things change in an important way is a ___.",
+          "options": [
+            "turning point",
+            "tradition",
+            "accident"
+          ],
+          "answer": 0,
+          "reason": "A turning point is when things change in an important way."
+        },
+        {
+          "id": "ELV3U2Q3",
+          "skill": "vocabulary",
+          "prompt": "He can walk without ___.",
+          "options": [
+            "assistance",
+            "perspective",
+            "tradition"
+          ],
+          "answer": 0,
+          "reason": "Assistance means help."
+        },
+        {
+          "id": "ELV3U2Q4",
+          "skill": "vocabulary",
+          "prompt": "The ___ part was that I couldn't play on the team.",
+          "options": [
+            "worst",
+            "excited",
+            "rough"
+          ],
+          "answer": 0,
+          "reason": "Worst means the most bad of all."
+        },
+        {
+          "id": "ELV3U2Q5",
+          "skill": "vocabulary",
+          "prompt": "Something difficult or unpleasant is ___.",
+          "options": [
+            "rough",
+            "excited",
+            "depressed"
+          ],
+          "answer": 0,
+          "reason": "Rough means difficult or unpleasant."
+        },
+        {
+          "id": "ELV3U2Q6",
+          "skill": "grammar",
+          "prompt": "Laura ___ England on her last holiday. (visit)",
+          "options": [
+            "visited",
+            "visits",
+            "visit"
+          ],
+          "answer": 0,
+          "reason": "A regular verb adds -ed for the simple past."
+        },
+        {
+          "id": "ELV3U2Q7",
+          "skill": "grammar",
+          "prompt": "We ___ to see the doctor yesterday. (go)",
+          "options": [
+            "went",
+            "goed",
+            "go"
+          ],
+          "answer": 0,
+          "reason": "Go is irregular: go becomes went."
+        },
+        {
+          "id": "ELV3U2Q8",
+          "skill": "grammar",
+          "prompt": "She ___ the wrong question. (answer)",
+          "options": [
+            "answered",
+            "answers",
+            "answering"
+          ],
+          "answer": 0,
+          "reason": "Answered is the simple past of answer."
+        },
+        {
+          "id": "ELV3U2Q9",
+          "skill": "grammar",
+          "prompt": "I ___ my mother last night. (call)",
+          "options": [
+            "called",
+            "calls",
+            "call"
+          ],
+          "answer": 0,
+          "reason": "Called is the simple past of call."
+        }
+      ],
+      "unitQuestion": "What makes a time good or bad?"
+    },
+    {
+      "unit": 3,
+      "title": "Happiness",
+      "theme": "What makes you happy?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Gerunds"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 4,
+      "title": "Food Matters",
+      "theme": "How do you live a healthy life?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Expressions of quantity; indefinite pronouns"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 5,
+      "title": "Good Habits",
+      "theme": "How do you live a healthy life?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Present perfect; with for and since"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 6,
+      "title": "Quality of Life",
+      "theme": "How do you live a healthy life?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Comparative and superlative adjectives; as ... as; indirect questions"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 7,
+      "title": "Internet Manners",
+      "theme": "What does it mean to be responsible?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "The passive voice"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 8,
+      "title": "Save the Environment",
+      "theme": "What does it mean to be responsible?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Have to and don't have to; modals of certainty"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 9,
+      "title": "Global Citizenship",
+      "theme": "What does it mean to be responsible?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Past simple and past progressive; adverbs of manner"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 10,
+      "title": "Vacation",
+      "theme": "Where would you like to be?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "The first conditional"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 11,
+      "title": "Make a Wish",
+      "theme": "Where would you like to be?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "Relative pronouns"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    },
+    {
+      "unit": 12,
+      "title": "Getting Together",
+      "theme": "Where would you like to be?",
+      "status": "not-yet-available",
+      "grammar": {
+        "point": "The future tense"
+      },
+      "words": [],
+      "moreWords": [],
+      "questions": [],
+      "unitQuestion": null
+    }
+  ]
+}

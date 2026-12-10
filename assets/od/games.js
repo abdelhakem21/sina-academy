@@ -32,6 +32,7 @@
       b.addEventListener('click', function () { pick(b); });
       board.appendChild(b);
     });
+    if (window.odWatchPictures) window.odWatchPictures(board);
   }
 
   function pick(b) {

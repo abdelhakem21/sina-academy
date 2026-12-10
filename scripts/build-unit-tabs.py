@@ -135,7 +135,7 @@ def img_name(word):
     return word.replace(" ", "-") + ".svg"
 
 
-def hero(course, stage, unit, title, title_ar, words_n, gram_pill):
+def hero(course, stage, unit, title, title_ar, words_n, gram_pill, unit_q=""):
     return """<div class="od-top">
   <img class="od-logo" src="%(root)sassets/brand/logo.jpg" alt="Sina Language Academy">
   <div class="od-school">Sina Language Academy<span>%(course)s &middot; %(stage)s</span></div>
@@ -144,11 +144,12 @@ def hero(course, stage, unit, title, title_ar, words_n, gram_pill):
 <header class="od-hero">
   <p class="od-kicker">%(course)s &middot; Unit %(unit)d</p>
   <h1 class="od-h1">%(title)s</h1>
-  <p class="od-sub-ar od-ar">%(title_ar)s</p>
+%(unit_q)s  <p class="od-sub-ar od-ar">%(title_ar)s</p>
   <div class="od-metarow"><span class="od-pill">%(words_n)d words</span><span class="od-pill">%(gram)s</span><span class="od-pill">Unit %(unit)d</span></div>
 </header>
 """ % dict(root="../../../", course=esc(course), stage=esc(stage), unit=unit, title=esc(title),
-           title_ar=title_ar, words_n=words_n, gram=esc(gram_pill))
+           title_ar=title_ar, words_n=words_n, gram=esc(gram_pill),
+           unit_q=('  <p class="od-unitq">%s</p>\n' % esc(unit_q)) if unit_q else "")
 
 
 def tabs(active, words_n, gram_short, games_href="games.html"):
@@ -214,7 +215,7 @@ def page(title, desc, body, extra_js=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<link rel="stylesheet" href="../../../assets/od/od.css?v=2">
+<link rel="stylesheet" href="../../../assets/od/od.css?v=3">
 <script src="../../../assets/od/od.js" defer></script>
 </head>
 <body class="od">
@@ -236,7 +237,8 @@ def build(a):
     outdir = os.path.join(ROOT, a.out)
     os.makedirs(outdir, exist_ok=True)
 
-    head = hero(a.course, a.stage, a.unit, unit["title"], bidi(a.title_ar), len(words), gram["point"])
+    head = hero(a.course, a.stage, a.unit, unit["title"], bidi(a.title_ar), len(words), gram["point"],
+                unit.get("unitQuestion") or "")
     head = head.replace('src="../../../assets', 'src="../../../assets')
 
     vocab_q = [q for q in unit["questions"] if q.get("skill") == "vocabulary"]
