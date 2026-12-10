@@ -26,7 +26,7 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="../../assets/site.css?v=3">
 <link rel="stylesheet" href="../../assets/courses.css?v=2">
 <link rel="stylesheet" href="../../assets/oxford.css?v=2">
-<link rel="stylesheet" href="../../assets/vocab.css?v=1">
+<link rel="stylesheet" href="../../assets/vocab.css?v=2">
 </head>
 <body>
 <div class="ph-wrap">
