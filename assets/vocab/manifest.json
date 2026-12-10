@@ -2140,9 +2140,65 @@
      "wordCount": 15,
      "words": [
       {
+       "word": "closed",
+       "ar": "مغلق",
+       "file": "assets/vocab/oxford-discover-2/unit-04/closed.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cream",
+       "ar": "كريمة",
+       "file": "assets/vocab/oxford-discover-2/unit-04/cream.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "freezer",
+       "ar": "فريزر / مجمد",
+       "file": "assets/vocab/oxford-discover-2/unit-04/freezer.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mixture",
+       "ar": "خليط",
+       "file": "assets/vocab/oxford-discover-2/unit-04/mixture.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "open",
        "ar": "مفتوح / يفتح",
-       "file": "assets/vocab/words/open.webp",
+       "file": "assets/vocab/oxford-discover-2/unit-04/open.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plastic bags",
+       "ar": "أكياس بلاستيك",
+       "file": "assets/vocab/oxford-discover-2/unit-04/plastic-bags.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "pour",
+       "ar": "يصب",
+       "file": "assets/vocab/oxford-discover-2/unit-04/pour.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "salt",
+       "ar": "ملح",
+       "file": "assets/vocab/oxford-discover-2/unit-04/salt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sugar",
+       "ar": "سكر",
+       "file": "assets/vocab/oxford-discover-2/unit-04/sugar.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -2153,14 +2209,142 @@
      "title": "Then and Now",
      "page": "courses/oxford-discover/games/l2-unit-05.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "airplane",
+       "ar": "طائرة",
+       "file": "assets/vocab/oxford-discover-2/unit-05/airplane.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "communication",
+       "ar": "تواصل",
+       "file": "assets/vocab/oxford-discover-2/unit-05/communication.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "e-mail",
+       "ar": "بريد إلكتروني",
+       "file": "assets/vocab/oxford-discover-2/unit-05/e-mail.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "Internet",
+       "ar": "إنترنت",
+       "file": "assets/vocab/oxford-discover-2/unit-05/internet.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "letter",
+       "ar": "خطاب / رسالة ورقية",
+       "file": "assets/vocab/oxford-discover-2/unit-05/letter.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "news",
+       "ar": "أخبار",
+       "file": "assets/vocab/oxford-discover-2/unit-05/news.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "radio",
+       "ar": "راديو",
+       "file": "assets/vocab/oxford-discover-2/unit-05/radio.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "text message",
+       "ar": "رسالة نصية",
+       "file": "assets/vocab/oxford-discover-2/unit-05/text-message.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "travel",
+       "ar": "يسافر",
+       "file": "assets/vocab/oxford-discover-2/unit-05/travel.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 6,
      "title": "Tell Me a Story, Grandpa",
      "page": "courses/oxford-discover/games/l2-unit-06.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "arrive",
+       "ar": "يصل",
+       "file": "assets/vocab/oxford-discover-2/unit-06/arrive.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ask",
+       "ar": "يسأل",
+       "file": "assets/vocab/oxford-discover-2/unit-06/ask.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "check",
+       "ar": "يتأكد / يفحص",
+       "file": "assets/vocab/oxford-discover-2/unit-06/check.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "clerk",
+       "ar": "موظف",
+       "file": "assets/vocab/oxford-discover-2/unit-06/clerk.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "crowded",
+       "ar": "مزدحم",
+       "file": "assets/vocab/oxford-discover-2/unit-06/crowded.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "enter",
+       "ar": "يدخل",
+       "file": "assets/vocab/oxford-discover-2/unit-06/enter.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "poor",
+       "ar": "فقير",
+       "file": "assets/vocab/oxford-discover-2/unit-06/poor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "visit",
+       "ar": "يزور",
+       "file": "assets/vocab/oxford-discover-2/unit-06/visit.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sick",
+       "ar": "مريض",
+       "file": "assets/vocab/oxford-discover-2/unit-06/sick.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 7,
@@ -2349,6 +2533,13 @@
        "word": "doctor",
        "ar": "طبيب",
        "file": "assets/vocab/words/doctor.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sick",
+       "ar": "مريض",
+       "file": "assets/vocab/words/sick.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -3481,6 +3672,13 @@
        "word": "dance",
        "ar": "يرقص",
        "file": "assets/vocab/words/dance.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "travel",
+       "ar": "يسافر",
+       "file": "assets/vocab/words/travel.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
