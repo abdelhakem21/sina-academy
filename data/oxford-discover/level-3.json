@@ -1,0 +1,4033 @@
+{
+ "schemaVersion": 1,
+ "course": "oxford-discover",
+ "book": "Oxford Discover",
+ "edition": "2nd edition",
+ "level": 3,
+ "stage": "Primary 3",
+ "targetLanguage": "en",
+ "supportLanguage": "ar",
+ "unitCount": 18,
+ "units": [
+  {
+   "unit": 1,
+   "title": "Having Fun",
+   "bigQuestion": {
+    "number": 1,
+    "text": "How do people have fun?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Adjectives with -ed and -ing",
+    "rule": "-ing describes the thing · -ed describes how a person feels",
+    "explanation": "We add -ing to describe the thing that makes the feeling: a tiring race. We add -ed to say how a person feels: I am tired. Other pairs work the same way: interesting / interested, exciting / excited, boring / bored.",
+    "explanationAr": "الصفة بـ -ing بتوصف الحاجة نفسها (a tiring race)، و -ed بتوصف إحساس الشخص (I am tired).",
+    "examples": [
+     "That race was really tiring.",
+     "I'm so tired.",
+     "The film was boring, so the children were bored."
+    ],
+    "commonMistake": {
+     "wrong": "I am tiring after the race.",
+     "right": "I am tired after the race.",
+     "why": "A person feels tired; the race is tiring."
+    }
+   },
+   "words": [
+    {
+     "word": "fair (event)",
+     "arabic": "مهرجان / معرض",
+     "definition": "a big outdoor event with games, rides and food",
+     "example": "We go to the fair every summer."
+    },
+    {
+     "word": "family reunion",
+     "arabic": "لمة العائلة",
+     "definition": "a party when all the family meet together",
+     "example": "Our family reunion is at my grandmother's house."
+    },
+    {
+     "word": "festival",
+     "arabic": "مهرجان",
+     "definition": "a special time when people celebrate",
+     "example": "The music festival is in June."
+    },
+    {
+     "word": "folk dance",
+     "arabic": "رقصة شعبية",
+     "definition": "a traditional dance of a country",
+     "example": "They do a folk dance at the wedding."
+    },
+    {
+     "word": "player",
+     "arabic": "لاعب",
+     "definition": "a person who plays a game or sport",
+     "example": "He is a good football player."
+    },
+    {
+     "word": "race (n)",
+     "arabic": "سباق",
+     "definition": "a competition to see who is fastest",
+     "example": "That race was really tiring."
+    },
+    {
+     "word": "score",
+     "arabic": "نتيجة / يسجل هدف",
+     "definition": "the points in a game",
+     "example": "What was the score?"
+    },
+    {
+     "word": "team",
+     "arabic": "فريق",
+     "definition": "a group of people who play together",
+     "example": "Our team has six players."
+    },
+    {
+     "word": "wedding",
+     "arabic": "فرح / زفاف",
+     "definition": "the day two people get married",
+     "example": "The wedding was in the garden."
+    },
+    {
+     "word": "winner",
+     "arabic": "الفائز",
+     "definition": "the person who comes first",
+     "example": "She is the winner of the race."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "athlete",
+     "arabic": "رياضي"
+    },
+    {
+     "word": "band (musical)",
+     "arabic": "فرقة موسيقية"
+    },
+    {
+     "word": "championship",
+     "arabic": "بطولة"
+    },
+    {
+     "word": "envelope (n)",
+     "arabic": "ظرف"
+    }
+   ],
+   "readingWords": [
+    "answer",
+    "end",
+    "laugh",
+    "paint",
+    "place",
+    "show"
+   ],
+   "questions": [
+    {
+     "id": "L3U1Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a group of people who play a sport together.",
+     "options": [
+      "team",
+      "score",
+      "winner"
+     ],
+     "answer": 0,
+     "reason": "A team plays together."
+    },
+    {
+     "id": "L3U1Q2",
+     "skill": "vocabulary",
+     "prompt": "The ___ of the race is the person who comes first.",
+     "options": [
+      "winner",
+      "player",
+      "team"
+     ],
+     "answer": 0,
+     "reason": "The winner comes first."
+    },
+    {
+     "id": "L3U1Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a big outdoor event with rides and games.",
+     "options": [
+      "fair",
+      "wedding",
+      "festival"
+     ],
+     "answer": 0,
+     "reason": "Fairs have rides and games."
+    },
+    {
+     "id": "L3U1Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a party when all the family meet.",
+     "options": [
+      "family reunion",
+      "folk dance",
+      "race"
+     ],
+     "answer": 0,
+     "reason": "A reunion brings the family together."
+    },
+    {
+     "id": "L3U1Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a traditional dance of a country.",
+     "options": [
+      "folk dance",
+      "race",
+      "festival"
+     ],
+     "answer": 0,
+     "reason": "Folk dances belong to a country."
+    },
+    {
+     "id": "L3U1Q6",
+     "skill": "grammar",
+     "prompt": "That race was really ___.",
+     "options": [
+      "tiring",
+      "tired",
+      "tire"
+     ],
+     "answer": 0,
+     "reason": "The race makes people tired, so it is tiring."
+    },
+    {
+     "id": "L3U1Q7",
+     "skill": "grammar",
+     "prompt": "After the race, I was so ___.",
+     "options": [
+      "tired",
+      "tiring",
+      "tire"
+     ],
+     "answer": 0,
+     "reason": "A person feels tired."
+    },
+    {
+     "id": "L3U1Q8",
+     "skill": "grammar",
+     "prompt": "The long film was ___.",
+     "options": [
+      "boring",
+      "bored",
+      "bore"
+     ],
+     "answer": 0,
+     "reason": "The film causes the feeling, so it is boring."
+    },
+    {
+     "id": "L3U1Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The children were excited about the fair.",
+      "The children were exciting about the fair.",
+      "The children were excite about the fair."
+     ],
+     "answer": 0,
+     "reason": "People feel excited; the fair is exciting."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "The Red Rubber Ball",
+   "bigQuestion": {
+    "number": 1,
+    "text": "How do people have fun?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Gerunds",
+    "rule": "verb + ing used as a noun: skipping, landing, playing",
+    "explanation": "When a verb ends in -ing and names an activity, it works like a noun. It can be the subject: Skipping is fun. It can come after like and love: Maria likes landing on one foot.",
+    "explanationAr": "الفعل + ing لما بيبقى اسم لنشاط: Skipping is fun. وبييجي بعد like و love.",
+    "examples": [
+     "Ashanti's friends like skipping.",
+     "Maria likes landing on one foot.",
+     "Bouncing the ball is fun."
+    ],
+    "commonMistake": {
+     "wrong": "Maria likes land on one foot.",
+     "right": "Maria likes landing on one foot.",
+     "why": "After like, the activity takes the -ing form."
+    }
+   },
+   "words": [
+    {
+     "word": "bounce",
+     "arabic": "ينطط / يرتد",
+     "definition": "to go up and down after hitting something",
+     "example": "The ball bounces on the ground."
+    },
+    {
+     "word": "canyon",
+     "arabic": "وادي ضيق عميق",
+     "definition": "a deep valley with high sides",
+     "example": "The river runs through the canyon."
+    },
+    {
+     "word": "cliff",
+     "arabic": "جرف صخري",
+     "definition": "a high rock with a very steep side",
+     "example": "They stand on the cliff."
+    },
+    {
+     "word": "drop",
+     "arabic": "يسقط / يوقع",
+     "definition": "to let something fall",
+     "example": "Don't drop the ball."
+    },
+    {
+     "word": "kick",
+     "arabic": "يرفس",
+     "definition": "to hit something with your foot",
+     "example": "Kick the ball to me."
+    },
+    {
+     "word": "lake",
+     "arabic": "بحيرة",
+     "definition": "a big area of water with land around it",
+     "example": "We swim in the lake."
+    },
+    {
+     "word": "plain",
+     "arabic": "سهل واسع",
+     "definition": "a large flat area of land",
+     "example": "The plain is flat and wide."
+    },
+    {
+     "word": "skip",
+     "arabic": "ينطط بالحبل",
+     "definition": "to jump again and again, often with a rope",
+     "example": "Ashanti's friends like skipping."
+    },
+    {
+     "word": "stream",
+     "arabic": "جدول ماء",
+     "definition": "a small narrow river",
+     "example": "The stream is near the house."
+    },
+    {
+     "word": "tag",
+     "arabic": "لعبة الاستغماية بالجري",
+     "definition": "a game where one child runs after the others",
+     "example": "The children play tag in the playground."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "balance",
+     "arabic": "توازن"
+    },
+    {
+     "word": "boa constrictor",
+     "arabic": "أصلة عاصرة"
+    },
+    {
+     "word": "landing",
+     "arabic": "هبوط"
+    },
+    {
+     "word": "toss",
+     "arabic": "يرمي بلطف"
+    }
+   ],
+   "readingWords": [
+    "get along",
+    "get around",
+    "get away",
+    "get by",
+    "get down",
+    "get over"
+   ],
+   "questions": [
+    {
+     "id": "L3U2Q1",
+     "skill": "vocabulary",
+     "prompt": "To hit a ball with your foot is to ___ it.",
+     "options": [
+      "kick",
+      "bounce",
+      "drop"
+     ],
+     "answer": 0,
+     "reason": "Kicking uses your foot."
+    },
+    {
+     "id": "L3U2Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a small narrow river.",
+     "options": [
+      "stream",
+      "lake",
+      "canyon"
+     ],
+     "answer": 0,
+     "reason": "Streams are small and narrow."
+    },
+    {
+     "id": "L3U2Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a deep valley with high sides.",
+     "options": [
+      "canyon",
+      "plain",
+      "cliff"
+     ],
+     "answer": 0,
+     "reason": "Canyons are deep valleys."
+    },
+    {
+     "id": "L3U2Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a large flat area of land.",
+     "options": [
+      "plain",
+      "cliff",
+      "stream"
+     ],
+     "answer": 0,
+     "reason": "Plains are flat and wide."
+    },
+    {
+     "id": "L3U2Q5",
+     "skill": "vocabulary",
+     "prompt": "In the game of ___, one child runs after the others.",
+     "options": [
+      "tag",
+      "skip",
+      "bounce"
+     ],
+     "answer": 0,
+     "reason": "Tag is a running game."
+    },
+    {
+     "id": "L3U2Q6",
+     "skill": "grammar",
+     "prompt": "Ashanti's friends like ___.",
+     "options": [
+      "skipping",
+      "skip",
+      "skips"
+     ],
+     "answer": 0,
+     "reason": "After like we use the -ing form."
+    },
+    {
+     "id": "L3U2Q7",
+     "skill": "grammar",
+     "prompt": "Maria likes ___ on one foot.",
+     "options": [
+      "landing",
+      "land",
+      "lands"
+     ],
+     "answer": 0,
+     "reason": "After like the activity takes -ing."
+    },
+    {
+     "id": "L3U2Q8",
+     "skill": "grammar",
+     "prompt": "___ the ball is fun.",
+     "options": [
+      "Bouncing",
+      "Bounce",
+      "Bounces"
+     ],
+     "answer": 0,
+     "reason": "The -ing form can be the subject."
+    },
+    {
+     "id": "L3U2Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They love swimming in the lake.",
+      "They love swim in the lake.",
+      "They love swims in the lake."
+     ],
+     "answer": 0,
+     "reason": "After love we use the -ing form."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "Letters to a Friend",
+   "bigQuestion": {
+    "number": 2,
+    "text": "Why do people move to new places?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Can and Could",
+    "rule": "can + verb = now · could + verb = in the past · can't / couldn't",
+    "explanation": "Can says someone is able to do something now: Sati can ice skate. Could says they were able to do it in the past: Sati couldn't ice skate last year. After both we use the verb with no change.",
+    "explanationAr": "can = يقدر دلوقتي، و could = كان يقدر في الماضي. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "Sati can ice skate.",
+     "Sati couldn't ice skate last year.",
+     "Can you go fishing? Yes, I can."
+    ],
+    "commonMistake": {
+     "wrong": "Sati couldn't skated last year.",
+     "right": "Sati couldn't skate last year.",
+     "why": "After could we use the simple verb, not the -ed form."
+    }
+   },
+   "words": [
+    {
+     "word": "dancing",
+     "arabic": "الرقص",
+     "definition": "moving your body to music",
+     "example": "Sati can ice skate, and she loves dancing."
+    },
+    {
+     "word": "fishing",
+     "arabic": "صيد السمك",
+     "definition": "catching fish",
+     "example": "We go fishing at the lake."
+    },
+    {
+     "word": "ice skating",
+     "arabic": "التزحلق على الجليد",
+     "definition": "moving on ice with special boots",
+     "example": "Sati can ice skate."
+    },
+    {
+     "word": "meeting neighbors",
+     "arabic": "التعرف على الجيران",
+     "definition": "getting to know the people who live near you",
+     "example": "Meeting neighbors helps you in a new place."
+    },
+    {
+     "word": "moving",
+     "arabic": "الانتقال",
+     "definition": "going to live in a new home",
+     "example": "We are moving to a new city."
+    },
+    {
+     "word": "packing",
+     "arabic": "تجهيز الشنط",
+     "definition": "putting your things in boxes or bags",
+     "example": "She is packing her books."
+    },
+    {
+     "word": "raking leaves",
+     "arabic": "جمع أوراق الشجر",
+     "definition": "pulling fallen leaves into a pile with a rake",
+     "example": "In the fall we are raking leaves."
+    },
+    {
+     "word": "shopping",
+     "arabic": "التسوق",
+     "definition": "buying things in shops",
+     "example": "We are shopping for new clothes."
+    },
+    {
+     "word": "sledding",
+     "arabic": "التزحلق على الجليد بالزلاجة",
+     "definition": "riding on a sled over snow",
+     "example": "In winter the children go sledding."
+    },
+    {
+     "word": "throwing snowballs",
+     "arabic": "رمي كرات الثلج",
+     "definition": "making balls of snow and throwing them",
+     "example": "They love throwing snowballs in the snow."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "classmate",
+     "arabic": "زميل في الفصل"
+    },
+    {
+     "word": "curry",
+     "arabic": "كاري"
+    },
+    {
+     "word": "monsoon",
+     "arabic": "موسم الأمطار"
+    },
+    {
+     "word": "surgeon",
+     "arabic": "جراح"
+    }
+   ],
+   "readingWords": [
+    "unbuttoned",
+    "uncovered",
+    "unplugged",
+    "untangled",
+    "untied",
+    "unwrapped"
+   ],
+   "questions": [
+    {
+     "id": "L3U3Q1",
+     "skill": "vocabulary",
+     "prompt": "Putting your things in boxes before a move is ___.",
+     "options": [
+      "packing",
+      "shopping",
+      "sledding"
+     ],
+     "answer": 0,
+     "reason": "Packing means putting things in boxes."
+    },
+    {
+     "id": "L3U3Q2",
+     "skill": "vocabulary",
+     "prompt": "Moving on ice with special boots is ___.",
+     "options": [
+      "ice skating",
+      "sledding",
+      "dancing"
+     ],
+     "answer": 0,
+     "reason": "Ice skating is on ice with skates."
+    },
+    {
+     "id": "L3U3Q3",
+     "skill": "vocabulary",
+     "prompt": "Pulling fallen leaves into a pile is ___.",
+     "options": [
+      "raking leaves",
+      "throwing snowballs",
+      "fishing"
+     ],
+     "answer": 0,
+     "reason": "A rake pulls leaves together."
+    },
+    {
+     "id": "L3U3Q4",
+     "skill": "vocabulary",
+     "prompt": "Getting to know the people next door is ___.",
+     "options": [
+      "meeting neighbors",
+      "moving",
+      "packing"
+     ],
+     "answer": 0,
+     "reason": "Neighbors are the people who live near you."
+    },
+    {
+     "id": "L3U3Q5",
+     "skill": "vocabulary",
+     "prompt": "Riding on a sled over snow is ___.",
+     "options": [
+      "sledding",
+      "skating",
+      "fishing"
+     ],
+     "answer": 0,
+     "reason": "A sled goes over snow."
+    },
+    {
+     "id": "L3U3Q6",
+     "skill": "grammar",
+     "prompt": "Sati ___ ice skate now.",
+     "options": [
+      "can",
+      "could",
+      "cans"
+     ],
+     "answer": 0,
+     "reason": "Can is for now and never takes s."
+    },
+    {
+     "id": "L3U3Q7",
+     "skill": "grammar",
+     "prompt": "Last year Sati ___ ice skate. (she was not able)",
+     "options": [
+      "couldn't",
+      "can't",
+      "didn't could"
+     ],
+     "answer": 0,
+     "reason": "Couldn't is the past of can't."
+    },
+    {
+     "id": "L3U3Q8",
+     "skill": "grammar",
+     "prompt": "___ you go fishing yesterday?",
+     "options": [
+      "Could",
+      "Can",
+      "Do"
+     ],
+     "answer": 0,
+     "reason": "Yesterday needs could."
+    },
+    {
+     "id": "L3U3Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She could swim when she was five.",
+      "She could swam when she was five.",
+      "She could swims when she was five."
+     ],
+     "answer": 0,
+     "reason": "After could we use the simple verb."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Moving from Here . . . to There!",
+   "bigQuestion": {
+    "number": 2,
+    "text": "Why do people move to new places?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Present Real Conditional",
+    "rule": "If / When + present simple, ... present simple",
+    "explanation": "We use if and when to talk about things that always happen. Both parts use the present simple: If I'm sleepy, I run to the park. When a city has good services, people want to move there.",
+    "explanationAr": "بنستخدم if و when للحاجات اللي بتحصل دايمًا، والجزئين في المضارع البسيط.",
+    "examples": [
+     "If I'm sleepy, I run to the park.",
+     "When another city has good services, people want to move there.",
+     "If it rains, we stay at home."
+    ],
+    "commonMistake": {
+     "wrong": "If it will rain, we stay at home.",
+     "right": "If it rains, we stay at home.",
+     "why": "After if we use the present simple, not will."
+    }
+   },
+   "words": [
+    {
+     "word": "clinic",
+     "arabic": "عيادة",
+     "definition": "a small place where you see a doctor",
+     "example": "There is a clinic near our house."
+    },
+    {
+     "word": "country (nation)",
+     "arabic": "بلد / دولة",
+     "definition": "a place with its own government, like Egypt",
+     "example": "Which country do you come from?"
+    },
+    {
+     "word": "factory",
+     "arabic": "مصنع",
+     "definition": "a building where things are made",
+     "example": "The factory makes cars."
+    },
+    {
+     "word": "hospital",
+     "arabic": "مستشفى",
+     "definition": "a big place where sick people are treated",
+     "example": "The hospital is very big."
+    },
+    {
+     "word": "rural area",
+     "arabic": "منطقة ريفية",
+     "definition": "the countryside, with farms and few buildings",
+     "example": "My grandparents live in a rural area."
+    },
+    {
+     "word": "shopping mall",
+     "arabic": "مول تجاري",
+     "definition": "a big building with many shops inside",
+     "example": "We meet at the shopping mall."
+    },
+    {
+     "word": "suburb",
+     "arabic": "ضاحية",
+     "definition": "an area of houses outside a city",
+     "example": "They live in a quiet suburb."
+    },
+    {
+     "word": "university",
+     "arabic": "جامعة",
+     "definition": "a place where students study after school",
+     "example": "My sister studies at the university."
+    },
+    {
+     "word": "urban area",
+     "arabic": "منطقة حضرية",
+     "definition": "a city area with many buildings",
+     "example": "Traffic is heavy in urban areas."
+    },
+    {
+     "word": "zoo",
+     "arabic": "حديقة حيوان",
+     "definition": "a place where you can see wild animals",
+     "example": "We saw lions at the zoo."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "belongings",
+     "arabic": "أغراض الشخص"
+    },
+    {
+     "word": "experiences",
+     "arabic": "خبرات / تجارب"
+    },
+    {
+     "word": "immigrant",
+     "arabic": "مهاجر"
+    },
+    {
+     "word": "move abroad",
+     "arabic": "ينتقل للخارج"
+    }
+   ],
+   "readingWords": [
+    "Australian",
+    "Brazilian",
+    "Chinese",
+    "Irish",
+    "Japanese",
+    "Swedish"
+   ],
+   "questions": [
+    {
+     "id": "L3U4Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a big place where sick people are treated.",
+     "options": [
+      "hospital",
+      "clinic",
+      "factory"
+     ],
+     "answer": 0,
+     "reason": "Hospitals treat sick people."
+    },
+    {
+     "id": "L3U4Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a building where things are made.",
+     "options": [
+      "factory",
+      "zoo",
+      "suburb"
+     ],
+     "answer": 0,
+     "reason": "Factories make things."
+    },
+    {
+     "id": "L3U4Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is an area of houses outside a city.",
+     "options": [
+      "suburb",
+      "rural area",
+      "urban area"
+     ],
+     "answer": 0,
+     "reason": "Suburbs sit outside a city."
+    },
+    {
+     "id": "L3U4Q4",
+     "skill": "vocabulary",
+     "prompt": "An ___ has many buildings and busy streets.",
+     "options": [
+      "urban area",
+      "rural area",
+      "zoo"
+     ],
+     "answer": 0,
+     "reason": "Urban areas are city areas."
+    },
+    {
+     "id": "L3U4Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a big building with many shops inside.",
+     "options": [
+      "shopping mall",
+      "clinic",
+      "university"
+     ],
+     "answer": 0,
+     "reason": "Malls hold many shops."
+    },
+    {
+     "id": "L3U4Q6",
+     "skill": "grammar",
+     "prompt": "___ I'm sleepy, I run to the park.",
+     "options": [
+      "If",
+      "Because",
+      "So"
+     ],
+     "answer": 0,
+     "reason": "If introduces the condition."
+    },
+    {
+     "id": "L3U4Q7",
+     "skill": "grammar",
+     "prompt": "When a city ___ good services, people want to move there.",
+     "options": [
+      "has",
+      "have",
+      "will have"
+     ],
+     "answer": 0,
+     "reason": "After when we use the present simple."
+    },
+    {
+     "id": "L3U4Q8",
+     "skill": "grammar",
+     "prompt": "If it ___, we stay at home.",
+     "options": [
+      "rains",
+      "will rain",
+      "rained"
+     ],
+     "answer": 0,
+     "reason": "After if we use the present simple."
+    },
+    {
+     "id": "L3U4Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "If I am hungry, I eat fruit.",
+      "If I will be hungry, I eat fruit.",
+      "If I hungry, I eat fruit."
+     ],
+     "answer": 0,
+     "reason": "After if the verb is in the present simple."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "Three Poets",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Why do people write poems?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Past Continuous",
+    "rule": "was / were + verb + ing",
+    "explanation": "The past continuous says what was happening at a time in the past. Use was with I, he, she, it and were with you, we, they: They were sitting at a table. For questions put was or were first: What were they doing?",
+    "explanationAr": "was/were + الفعل + ing للحاجة اللي كانت بتحصل في الماضي: They were sitting at a table.",
+    "examples": [
+     "What were they doing yesterday?",
+     "They were sitting at a table.",
+     "She wasn't singing."
+    ],
+    "commonMistake": {
+     "wrong": "They was sitting at a table.",
+     "right": "They were sitting at a table.",
+     "why": "With they we use were."
+    }
+   },
+   "words": [
+    {
+     "word": "bee",
+     "arabic": "نحلة",
+     "definition": "a flying insect that makes honey",
+     "example": "A bee is on the flower."
+    },
+    {
+     "word": "beetle",
+     "arabic": "خنفساء",
+     "definition": "an insect with hard shiny wings",
+     "example": "The beetle is under the leaf."
+    },
+    {
+     "word": "butterfly",
+     "arabic": "فراشة",
+     "definition": "an insect with big coloured wings",
+     "example": "A butterfly lands on the flower."
+    },
+    {
+     "word": "cricket",
+     "arabic": "جدجد / صرصور الليل",
+     "definition": "a small insect that makes a loud sound at night",
+     "example": "The cricket sings at night."
+    },
+    {
+     "word": "grasshopper",
+     "arabic": "جراد",
+     "definition": "a green insect that jumps high",
+     "example": "The grasshopper jumps in the grass."
+    },
+    {
+     "word": "kangaroo",
+     "arabic": "كنغر",
+     "definition": "an animal from Australia that jumps on two legs",
+     "example": "A kangaroo carries its baby in a pouch."
+    },
+    {
+     "word": "katydid",
+     "arabic": "جندب أمريكي",
+     "definition": "a green insect that looks like a leaf",
+     "example": "The katydid is green like a leaf."
+    },
+    {
+     "word": "ladybug",
+     "arabic": "دعسوقة / أبو العيد",
+     "definition": "a small red insect with black spots",
+     "example": "A ladybug has seven spots."
+    },
+    {
+     "word": "raisin",
+     "arabic": "زبيب",
+     "definition": "a dried grape",
+     "example": "The ant carries a raisin."
+    },
+    {
+     "word": "thicket",
+     "arabic": "أجمة / شجيرات كثيفة",
+     "definition": "a group of bushes growing close together",
+     "example": "The rabbit hides in the thicket."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "escaped",
+     "arabic": "هرب"
+    },
+    {
+     "word": "insect",
+     "arabic": "حشرة"
+    },
+    {
+     "word": "leaping",
+     "arabic": "يقفز"
+    },
+    {
+     "word": "shooting star",
+     "arabic": "شهاب"
+    }
+   ],
+   "readingWords": [
+    "article",
+    "bubble",
+    "gentle",
+    "handle",
+    "single",
+    "staple"
+   ],
+   "questions": [
+    {
+     "id": "L3U5Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a small red insect with black spots.",
+     "options": [
+      "ladybug",
+      "beetle",
+      "bee"
+     ],
+     "answer": 0,
+     "reason": "Ladybugs are red with black spots."
+    },
+    {
+     "id": "L3U5Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ jumps high and is green.",
+     "options": [
+      "grasshopper",
+      "butterfly",
+      "bee"
+     ],
+     "answer": 0,
+     "reason": "Grasshoppers jump high."
+    },
+    {
+     "id": "L3U5Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ has big coloured wings.",
+     "options": [
+      "butterfly",
+      "cricket",
+      "beetle"
+     ],
+     "answer": 0,
+     "reason": "Butterflies have big coloured wings."
+    },
+    {
+     "id": "L3U5Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a dried grape.",
+     "options": [
+      "raisin",
+      "thicket",
+      "katydid"
+     ],
+     "answer": 0,
+     "reason": "Raisins are dried grapes."
+    },
+    {
+     "id": "L3U5Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a group of bushes growing close together.",
+     "options": [
+      "thicket",
+      "plain",
+      "stream"
+     ],
+     "answer": 0,
+     "reason": "A thicket is a group of bushes."
+    },
+    {
+     "id": "L3U5Q6",
+     "skill": "grammar",
+     "prompt": "They ___ sitting at a table.",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With they we use were."
+    },
+    {
+     "id": "L3U5Q7",
+     "skill": "grammar",
+     "prompt": "What ___ they doing yesterday?",
+     "options": [
+      "were",
+      "was",
+      "did"
+     ],
+     "answer": 0,
+     "reason": "Questions with they take were."
+    },
+    {
+     "id": "L3U5Q8",
+     "skill": "grammar",
+     "prompt": "She ___ singing. (saying no, in the past)",
+     "options": [
+      "wasn't",
+      "weren't",
+      "didn't"
+     ],
+     "answer": 0,
+     "reason": "The negative of she was is wasn't."
+    },
+    {
+     "id": "L3U5Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The bee was flying near the flower.",
+      "The bee were flying near the flower.",
+      "The bee was fly near the flower."
+     ],
+     "answer": 0,
+     "reason": "One bee takes was and the verb takes -ing."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "You Can Be a Poet",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Why do people write poems?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Past Continuous and Simple Past",
+    "rule": "I was + verb + ing when I + past simple",
+    "explanation": "We use the past continuous for the long action and the simple past for the short action that happened in the middle of it: I was walking to school when I saw an orange butterfly.",
+    "explanationAr": "الماضي المستمر للحاجة الطويلة، والماضي البسيط للحاجة القصيرة اللي حصلت في نصها: I was walking when I saw ...",
+    "examples": [
+     "I was walking to school this morning when I saw an orange butterfly.",
+     "She was writing when the bell rang.",
+     "They were playing when it started to rain."
+    ],
+    "commonMistake": {
+     "wrong": "I walked to school when I was seeing a butterfly.",
+     "right": "I was walking to school when I saw a butterfly.",
+     "why": "The long action takes was + -ing and the short action takes the simple past."
+    }
+   },
+   "words": [
+    {
+     "word": "adjective",
+     "arabic": "صفة",
+     "definition": "a word that describes a noun, like big or green",
+     "example": "Big is an adjective."
+    },
+    {
+     "word": "angelfish",
+     "arabic": "سمكة الملاك",
+     "definition": "a colourful fish with long fins",
+     "example": "The angelfish swims in the tank."
+    },
+    {
+     "word": "letter (alpha)",
+     "arabic": "حرف",
+     "definition": "one of the letters we use to write words",
+     "example": "The word cat has three letters."
+    },
+    {
+     "word": "noun",
+     "arabic": "اسم",
+     "definition": "a word for a person, place or thing",
+     "example": "Cat is a noun."
+    },
+    {
+     "word": "rhyming words",
+     "arabic": "كلمات متشابهة في النهاية",
+     "definition": "words that end with the same sound",
+     "example": "Cat and hat are rhyming words."
+    },
+    {
+     "word": "robin",
+     "arabic": "طائر أبو الحسن",
+     "definition": "a small bird with a red chest",
+     "example": "A robin sits on the branch."
+    },
+    {
+     "word": "sentence",
+     "arabic": "جملة",
+     "definition": "a group of words that makes sense",
+     "example": "Write a sentence about the bird."
+    },
+    {
+     "word": "snowflakes",
+     "arabic": "ندف الثلج",
+     "definition": "single small pieces of snow",
+     "example": "Snowflakes fall from the sky."
+    },
+    {
+     "word": "syllable",
+     "arabic": "مقطع صوتي",
+     "definition": "one beat in a word",
+     "example": "But-ter-fly has three syllables."
+    },
+    {
+     "word": "verb",
+     "arabic": "فعل",
+     "definition": "a word that shows an action",
+     "example": "Jump is a verb."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "describe",
+     "arabic": "يوصف"
+    },
+    {
+     "word": "exact",
+     "arabic": "مضبوط / دقيق"
+    },
+    {
+     "word": "imagine",
+     "arabic": "يتخيل"
+    },
+    {
+     "word": "observe",
+     "arabic": "يلاحظ"
+    }
+   ],
+   "readingWords": [
+    "automobile",
+    "calendar",
+    "secretary",
+    "television",
+    "thermometer",
+    "understand"
+   ],
+   "questions": [
+    {
+     "id": "L3U6Q1",
+     "skill": "vocabulary",
+     "prompt": "A word that describes a noun is an ___.",
+     "options": [
+      "adjective",
+      "verb",
+      "noun"
+     ],
+     "answer": 0,
+     "reason": "Adjectives describe nouns."
+    },
+    {
+     "id": "L3U6Q2",
+     "skill": "vocabulary",
+     "prompt": "A word that shows an action is a ___.",
+     "options": [
+      "verb",
+      "noun",
+      "syllable"
+     ],
+     "answer": 0,
+     "reason": "Verbs show actions."
+    },
+    {
+     "id": "L3U6Q3",
+     "skill": "vocabulary",
+     "prompt": "Cat and hat are ___.",
+     "options": [
+      "rhyming words",
+      "syllables",
+      "sentences"
+     ],
+     "answer": 0,
+     "reason": "They end with the same sound."
+    },
+    {
+     "id": "L3U6Q4",
+     "skill": "vocabulary",
+     "prompt": "But-ter-fly has three ___.",
+     "options": [
+      "syllables",
+      "letters",
+      "sentences"
+     ],
+     "answer": 0,
+     "reason": "Syllables are the beats in a word."
+    },
+    {
+     "id": "L3U6Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a group of words that makes sense.",
+     "options": [
+      "sentence",
+      "letter",
+      "verb"
+     ],
+     "answer": 0,
+     "reason": "A sentence makes sense on its own."
+    },
+    {
+     "id": "L3U6Q6",
+     "skill": "grammar",
+     "prompt": "I ___ walking to school when I saw a butterfly.",
+     "options": [
+      "was",
+      "were",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With I we use was + -ing for the long action."
+    },
+    {
+     "id": "L3U6Q7",
+     "skill": "grammar",
+     "prompt": "I was walking when I ___ a butterfly.",
+     "options": [
+      "saw",
+      "was seeing",
+      "see"
+     ],
+     "answer": 0,
+     "reason": "The short action takes the simple past saw."
+    },
+    {
+     "id": "L3U6Q8",
+     "skill": "grammar",
+     "prompt": "They ___ playing when it started to rain.",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With they we use were."
+    },
+    {
+     "id": "L3U6Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She was writing when the bell rang.",
+      "She wrote when the bell was ringing.",
+      "She was write when the bell rang."
+     ],
+     "answer": 0,
+     "reason": "The long action is was writing and the short one is rang."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Time and the Earth",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How do we measure time?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Future Facts with Will",
+    "rule": "will + verb · won't + verb",
+    "explanation": "We use will for things that will happen in the future: In two hours, it will be noon. To say no we use won't: It won't be noon. After will and won't the verb never changes.",
+    "explanationAr": "will + الفعل للمستقبل، والنفي won't. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "In two hours, it will be noon where you live.",
+     "It won't be noon on the other side of the world.",
+     "It will be 12:00 at night!"
+    ],
+    "commonMistake": {
+     "wrong": "It will is noon in two hours.",
+     "right": "It will be noon in two hours.",
+     "why": "After will we use the simple verb be."
+    }
+   },
+   "words": [
+    {
+     "word": "hour",
+     "arabic": "ساعة (60 دقيقة)",
+     "definition": "sixty minutes",
+     "example": "There are sixty minutes in an hour."
+    },
+    {
+     "word": "minute",
+     "arabic": "دقيقة",
+     "definition": "sixty seconds",
+     "example": "Wait one minute, please."
+    },
+    {
+     "word": "month",
+     "arabic": "شهر",
+     "definition": "about thirty days",
+     "example": "There are twelve months in a year."
+    },
+    {
+     "word": "multiply",
+     "arabic": "يضرب (في الحساب)",
+     "definition": "to times a number by another number",
+     "example": "Multiply four by three to get twelve."
+    },
+    {
+     "word": "noon",
+     "arabic": "الظهر",
+     "definition": "twelve o'clock in the middle of the day",
+     "example": "In two hours, it will be noon."
+    },
+    {
+     "word": "orbit",
+     "arabic": "يدور حول",
+     "definition": "to go around something in a circle",
+     "example": "The Earth orbits the sun."
+    },
+    {
+     "word": "second (time)",
+     "arabic": "ثانية",
+     "definition": "a very short time; sixty make a minute",
+     "example": "Wait a second."
+    },
+    {
+     "word": "spin",
+     "arabic": "يلف حول نفسه",
+     "definition": "to turn round and round",
+     "example": "The Earth spins all the time."
+    },
+    {
+     "word": "time zone",
+     "arabic": "منطقة زمنية",
+     "definition": "an area of the world with the same time",
+     "example": "Egypt is in one time zone."
+    },
+    {
+     "word": "year",
+     "arabic": "سنة",
+     "definition": "twelve months",
+     "example": "A year has 365 days."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "accurate",
+     "arabic": "دقيق"
+    },
+    {
+     "word": "axis",
+     "arabic": "محور"
+    },
+    {
+     "word": "opposite",
+     "arabic": "عكس"
+    },
+    {
+     "word": "planet",
+     "arabic": "كوكب"
+    }
+   ],
+   "readingWords": [
+    "celebrate",
+    "celebration",
+    "preparation",
+    "prepare",
+    "suggest",
+    "suggestion"
+   ],
+   "questions": [
+    {
+     "id": "L3U7Q1",
+     "skill": "vocabulary",
+     "prompt": "Sixty minutes make one ___.",
+     "options": [
+      "hour",
+      "minute",
+      "second"
+     ],
+     "answer": 0,
+     "reason": "An hour is sixty minutes."
+    },
+    {
+     "id": "L3U7Q2",
+     "skill": "vocabulary",
+     "prompt": "Twelve o'clock in the middle of the day is ___.",
+     "options": [
+      "noon",
+      "a time zone",
+      "an orbit"
+     ],
+     "answer": 0,
+     "reason": "Noon is twelve at midday."
+    },
+    {
+     "id": "L3U7Q3",
+     "skill": "vocabulary",
+     "prompt": "To go around something in a circle is to ___.",
+     "options": [
+      "orbit",
+      "spin",
+      "multiply"
+     ],
+     "answer": 0,
+     "reason": "Orbit means go around."
+    },
+    {
+     "id": "L3U7Q4",
+     "skill": "vocabulary",
+     "prompt": "An area of the world with the same time is a ___.",
+     "options": [
+      "time zone",
+      "month",
+      "year"
+     ],
+     "answer": 0,
+     "reason": "Time zones share one time."
+    },
+    {
+     "id": "L3U7Q5",
+     "skill": "vocabulary",
+     "prompt": "Twelve ___ make a year.",
+     "options": [
+      "months",
+      "hours",
+      "seconds"
+     ],
+     "answer": 0,
+     "reason": "A year has twelve months."
+    },
+    {
+     "id": "L3U7Q6",
+     "skill": "grammar",
+     "prompt": "In two hours, it ___ be noon.",
+     "options": [
+      "will",
+      "wills",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "Will never takes s."
+    },
+    {
+     "id": "L3U7Q7",
+     "skill": "grammar",
+     "prompt": "On the other side of the world it ___ be noon. (saying no)",
+     "options": [
+      "won't",
+      "willn't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "reason": "The negative of will is won't."
+    },
+    {
+     "id": "L3U7Q8",
+     "skill": "grammar",
+     "prompt": "It will ___ 12:00 at night.",
+     "options": [
+      "be",
+      "is",
+      "been"
+     ],
+     "answer": 0,
+     "reason": "After will we use be."
+    },
+    {
+     "id": "L3U7Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The Earth will spin all day.",
+      "The Earth will spins all day.",
+      "The Earth wills spin all day."
+     ],
+     "answer": 0,
+     "reason": "After will the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "Doctor Molly",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How do we measure time?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Future Plans with Going to",
+    "rule": "am / is / are + going to + verb",
+    "explanation": "We use going to for plans we have already made: I'm going to take care of you all day. For questions we put am, is or are first: Are you going to travel?",
+    "explanationAr": "بنستخدم going to للخطط: I'm going to take care of you. والسؤال بـ Are you going to ...?",
+    "examples": [
+     "I'm going to take care of you all day.",
+     "She is going to see the doctor.",
+     "Are you going to travel by plane?"
+    ],
+    "commonMistake": {
+     "wrong": "I going to take care of you.",
+     "right": "I'm going to take care of you.",
+     "why": "Going to needs am, is or are before it."
+    }
+   },
+   "words": [
+    {
+     "word": "airport",
+     "arabic": "مطار",
+     "definition": "a place where planes take off and land",
+     "example": "They meet at the airport."
+    },
+    {
+     "word": "destination",
+     "arabic": "وجهة / مكان الوصول",
+     "definition": "the place you are travelling to",
+     "example": "Our destination is Alexandria."
+    },
+    {
+     "word": "doctor",
+     "arabic": "طبيب",
+     "definition": "a person who helps sick people",
+     "example": "The doctor checks the boy."
+    },
+    {
+     "word": "earache",
+     "arabic": "ألم في الأذن",
+     "definition": "a pain in your ear",
+     "example": "He has an earache."
+    },
+    {
+     "word": "fever",
+     "arabic": "حرارة / سخونية",
+     "definition": "a body that is too hot because you are ill",
+     "example": "She has a fever."
+    },
+    {
+     "word": "headache",
+     "arabic": "صداع",
+     "definition": "a pain in your head",
+     "example": "I have a headache."
+    },
+    {
+     "word": "medicine",
+     "arabic": "دواء",
+     "definition": "something you take to get better",
+     "example": "Take this medicine after food."
+    },
+    {
+     "word": "passenger",
+     "arabic": "مسافر / راكب",
+     "definition": "a person travelling in a plane, bus or car",
+     "example": "The passengers wait at the airport."
+    },
+    {
+     "word": "passport",
+     "arabic": "جواز سفر",
+     "definition": "a small book you need to travel to another country",
+     "example": "Show your passport at the airport."
+    },
+    {
+     "word": "sick",
+     "arabic": "مريض",
+     "definition": "not well",
+     "example": "The boy is sick on the plane."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "forehead",
+     "arabic": "جبهة"
+    },
+    {
+     "word": "sneezing",
+     "arabic": "يعطس"
+    },
+    {
+     "word": "tissues",
+     "arabic": "مناديل ورقية"
+    },
+    {
+     "word": "washcloth",
+     "arabic": "فوطة صغيرة"
+    }
+   ],
+   "readingWords": [
+    "he’ll",
+    "he’s",
+    "I’ll",
+    "I’m",
+    "she’ll",
+    "she’s",
+    "they’ll",
+    "they’re",
+    "we’ll",
+    "we’re",
+    "you’ll",
+    "you’re"
+   ],
+   "questions": [
+    {
+     "id": "L3U8Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is the place you are travelling to.",
+     "options": [
+      "destination",
+      "passport",
+      "airport"
+     ],
+     "answer": 0,
+     "reason": "The destination is where you go."
+    },
+    {
+     "id": "L3U8Q2",
+     "skill": "vocabulary",
+     "prompt": "You need a ___ to travel to another country.",
+     "options": [
+      "passport",
+      "medicine",
+      "fever"
+     ],
+     "answer": 0,
+     "reason": "Passports are needed to cross borders."
+    },
+    {
+     "id": "L3U8Q3",
+     "skill": "vocabulary",
+     "prompt": "A pain in your head is a ___.",
+     "options": [
+      "headache",
+      "earache",
+      "fever"
+     ],
+     "answer": 0,
+     "reason": "A headache is in your head."
+    },
+    {
+     "id": "L3U8Q4",
+     "skill": "vocabulary",
+     "prompt": "A body that is too hot because you are ill is a ___.",
+     "options": [
+      "fever",
+      "headache",
+      "passport"
+     ],
+     "answer": 0,
+     "reason": "A fever means your body is too hot."
+    },
+    {
+     "id": "L3U8Q5",
+     "skill": "vocabulary",
+     "prompt": "A person travelling in a plane is a ___.",
+     "options": [
+      "passenger",
+      "doctor",
+      "clerk"
+     ],
+     "answer": 0,
+     "reason": "Passengers travel in planes."
+    },
+    {
+     "id": "L3U8Q6",
+     "skill": "grammar",
+     "prompt": "I ___ going to take care of you all day.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With I we use am."
+    },
+    {
+     "id": "L3U8Q7",
+     "skill": "grammar",
+     "prompt": "She is going to ___ the doctor.",
+     "options": [
+      "see",
+      "sees",
+      "saw"
+     ],
+     "answer": 0,
+     "reason": "After going to we use the simple verb."
+    },
+    {
+     "id": "L3U8Q8",
+     "skill": "grammar",
+     "prompt": "___ you going to travel by plane?",
+     "options": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": 0,
+     "reason": "Questions with you start with Are going to."
+    },
+    {
+     "id": "L3U8Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They are going to fly to Cairo.",
+      "They going to fly to Cairo.",
+      "They are going fly to Cairo."
+     ],
+     "answer": 0,
+     "reason": "Going to needs are before it and to after it."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "Green Energy For Today and Tomorrow",
+   "bigQuestion": {
+    "number": 5,
+    "text": "Where does energy come from?",
+    "subject": "Physical Science"
+   },
+   "grammar": {
+    "point": "May and Might",
+    "rule": "may / might + verb = it is possible, but not sure",
+    "explanation": "May and might say that something is possible but we are not sure: Wind may make electricity. It might rain tomorrow. After may and might the verb never changes.",
+    "explanationAr": "may و might معناهم ممكن يحصل، من غير تأكيد. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "Wind may make electricity.",
+     "It might rain tomorrow.",
+     "Coal might run out one day."
+    ],
+    "commonMistake": {
+     "wrong": "It might rains tomorrow.",
+     "right": "It might rain tomorrow.",
+     "why": "After might the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "coal",
+     "arabic": "فحم",
+     "definition": "a black rock that is burned to make power",
+     "example": "Coal is a fossil fuel."
+    },
+    {
+     "word": "electricity",
+     "arabic": "كهرباء",
+     "definition": "the power that comes through wires and lights our homes",
+     "example": "We use electricity every day."
+    },
+    {
+     "word": "natural gas",
+     "arabic": "غاز طبيعي",
+     "definition": "a gas from under the ground that burns for heat",
+     "example": "Some homes cook with natural gas."
+    },
+    {
+     "word": "oil",
+     "arabic": "بترول / زيت",
+     "definition": "a thick dark liquid from under the ground used for fuel",
+     "example": "Oil makes petrol for cars."
+    },
+    {
+     "word": "pollution",
+     "arabic": "تلوث",
+     "definition": "dirt in the air or water that is bad for us",
+     "example": "Pollution makes the air dirty."
+    },
+    {
+     "word": "power plant",
+     "arabic": "محطة كهرباء",
+     "definition": "a place where electricity is made",
+     "example": "The power plant makes electricity for the city."
+    },
+    {
+     "word": "sailboat",
+     "arabic": "قارب شراعي",
+     "definition": "a boat that moves with the wind",
+     "example": "The sailboat moves with the wind."
+    },
+    {
+     "word": "wind farm",
+     "arabic": "محطة رياح",
+     "definition": "a group of wind turbines in one place",
+     "example": "The wind farm makes clean electricity."
+    },
+    {
+     "word": "wind turbine",
+     "arabic": "توربينة هواء",
+     "definition": "a tall machine with blades that turns in the wind to make power",
+     "example": "A wind turbine turns in the wind."
+    },
+    {
+     "word": "windmill",
+     "arabic": "طاحونة هواء",
+     "definition": "an old machine with sails that the wind turns",
+     "example": "The windmill turns slowly in the wind."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "fossil fuels",
+     "arabic": "وقود أحفوري"
+    },
+    {
+     "word": "nonrenewable",
+     "arabic": "غير متجدد"
+    },
+    {
+     "word": "renewable",
+     "arabic": "متجدد"
+    },
+    {
+     "word": "source",
+     "arabic": "مصدر"
+    }
+   ],
+   "readingWords": [
+    "conserve",
+    "harm",
+    "harvest",
+    "plant",
+    "shield",
+    "waste"
+   ],
+   "questions": [
+    {
+     "id": "L3U9Q1",
+     "skill": "vocabulary",
+     "prompt": "___ is a black rock that is burned to make power.",
+     "options": [
+      "Coal",
+      "Oil",
+      "Wind"
+     ],
+     "answer": 0,
+     "reason": "Coal is a black rock fuel."
+    },
+    {
+     "id": "L3U9Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a place where electricity is made.",
+     "options": [
+      "power plant",
+      "windmill",
+      "sailboat"
+     ],
+     "answer": 0,
+     "reason": "Power plants make electricity."
+    },
+    {
+     "id": "L3U9Q3",
+     "skill": "vocabulary",
+     "prompt": "Dirt in the air or water is ___.",
+     "options": [
+      "pollution",
+      "electricity",
+      "coal"
+     ],
+     "answer": 0,
+     "reason": "Pollution makes air and water dirty."
+    },
+    {
+     "id": "L3U9Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ turns in the wind and makes power.",
+     "options": [
+      "wind turbine",
+      "sailboat",
+      "power plant"
+     ],
+     "answer": 0,
+     "reason": "Wind turbines turn in the wind."
+    },
+    {
+     "id": "L3U9Q5",
+     "skill": "vocabulary",
+     "prompt": "A group of wind turbines in one place is a ___.",
+     "options": [
+      "wind farm",
+      "windmill",
+      "factory"
+     ],
+     "answer": 0,
+     "reason": "A wind farm is many turbines together."
+    },
+    {
+     "id": "L3U9Q6",
+     "skill": "grammar",
+     "prompt": "Wind ___ make electricity. (possible)",
+     "options": [
+      "may",
+      "mays",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "May never takes s."
+    },
+    {
+     "id": "L3U9Q7",
+     "skill": "grammar",
+     "prompt": "It ___ rain tomorrow. (possible)",
+     "options": [
+      "might",
+      "mights",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "Might never takes s."
+    },
+    {
+     "id": "L3U9Q8",
+     "skill": "grammar",
+     "prompt": "Coal might ___ out one day.",
+     "options": [
+      "run",
+      "runs",
+      "ran"
+     ],
+     "answer": 0,
+     "reason": "After might the verb has no s."
+    },
+    {
+     "id": "L3U9Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The wind may turn the windmill.",
+      "The wind mays turn the windmill.",
+      "The wind may turns the windmill."
+     ],
+     "answer": 0,
+     "reason": "After may the verb is turn."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "Hector the Energy Saver!",
+   "bigQuestion": {
+    "number": 5,
+    "text": "Where does energy come from?",
+    "subject": "Physical Science"
+   },
+   "grammar": {
+    "point": "Quantifiers",
+    "rule": "a lot of · some · a few · not enough",
+    "explanation": "Quantifiers say how much or how many. A lot of means many. Some means more than a few. A few means a small number. Not enough means less than we need: There aren't enough buses, so people carpool.",
+    "explanationAr": "a lot of = كتير، some = شوية، a few = عدد قليل، not enough = مش كفاية.",
+    "examples": [
+     "There are a lot of cars in the traffic jam.",
+     "A few people take the subway.",
+     "There aren't enough buses, so people carpool."
+    ],
+    "commonMistake": {
+     "wrong": "There are a few car on the road.",
+     "right": "There are a few cars on the road.",
+     "why": "A few goes with plural nouns: cars."
+    }
+   },
+   "words": [
+    {
+     "word": "ambulance",
+     "arabic": "عربية إسعاف",
+     "definition": "a van that takes sick people to hospital",
+     "example": "The ambulance takes the boy to hospital."
+    },
+    {
+     "word": "carpool",
+     "arabic": "مشاركة السيارة",
+     "definition": "when people travel together in one car",
+     "example": "We carpool to school to save fuel."
+    },
+    {
+     "word": "elevator",
+     "arabic": "أسانسير",
+     "definition": "a small room that carries people up and down a building",
+     "example": "We take the elevator to the fifth floor."
+    },
+    {
+     "word": "escalator",
+     "arabic": "سلم كهربائي",
+     "definition": "moving stairs",
+     "example": "The escalator goes up to the shops."
+    },
+    {
+     "word": "fire engine",
+     "arabic": "عربية مطافي",
+     "definition": "a big red truck that carries firefighters and water",
+     "example": "The fire engine has a long ladder."
+    },
+    {
+     "word": "helicopter",
+     "arabic": "هليكوبتر",
+     "definition": "a flying machine with turning blades on top",
+     "example": "The helicopter lands on the roof."
+    },
+    {
+     "word": "subway",
+     "arabic": "مترو الأنفاق",
+     "definition": "a train that travels under the city",
+     "example": "The subway is fast and cheap."
+    },
+    {
+     "word": "taxi",
+     "arabic": "تاكسي",
+     "definition": "a car you pay to travel in",
+     "example": "We take a taxi to the station."
+    },
+    {
+     "word": "traffic jam",
+     "arabic": "زحمة مرور",
+     "definition": "many cars stopped and moving very slowly",
+     "example": "We were late because of the traffic jam."
+    },
+    {
+     "word": "train",
+     "arabic": "قطر",
+     "definition": "a long vehicle that runs on rails",
+     "example": "The train goes to Alexandria."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "blades",
+     "arabic": "ريش / شفرات"
+    },
+    {
+     "word": "button",
+     "arabic": "زرار"
+    },
+    {
+     "word": "mask",
+     "arabic": "كمامة"
+    },
+    {
+     "word": "pedal",
+     "arabic": "دواسة"
+    }
+   ],
+   "readingWords": [
+    "rebuilt",
+    "recharged",
+    "repaints",
+    "replanted",
+    "retake",
+    "rewrite"
+   ],
+   "questions": [
+    {
+     "id": "L3U10Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ carries sick people to hospital.",
+     "options": [
+      "ambulance",
+      "taxi",
+      "fire engine"
+     ],
+     "answer": 0,
+     "reason": "Ambulances carry sick people."
+    },
+    {
+     "id": "L3U10Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a train that travels under the city.",
+     "options": [
+      "subway",
+      "taxi",
+      "escalator"
+     ],
+     "answer": 0,
+     "reason": "Subways run underground."
+    },
+    {
+     "id": "L3U10Q3",
+     "skill": "vocabulary",
+     "prompt": "Moving stairs are an ___.",
+     "options": [
+      "escalator",
+      "elevator",
+      "ambulance"
+     ],
+     "answer": 0,
+     "reason": "Escalators are moving stairs."
+    },
+    {
+     "id": "L3U10Q4",
+     "skill": "vocabulary",
+     "prompt": "Many cars stopped and moving slowly is a ___.",
+     "options": [
+      "traffic jam",
+      "carpool",
+      "subway"
+     ],
+     "answer": 0,
+     "reason": "A traffic jam is slow, stopped traffic."
+    },
+    {
+     "id": "L3U10Q5",
+     "skill": "vocabulary",
+     "prompt": "When people travel together in one car it is called a ___.",
+     "options": [
+      "carpool",
+      "taxi",
+      "helicopter"
+     ],
+     "answer": 0,
+     "reason": "Carpooling means sharing one car."
+    },
+    {
+     "id": "L3U10Q6",
+     "skill": "grammar",
+     "prompt": "There are ___ cars in the traffic jam. (many)",
+     "options": [
+      "a lot of",
+      "a few",
+      "not enough"
+     ],
+     "answer": 0,
+     "reason": "A lot of means many."
+    },
+    {
+     "id": "L3U10Q7",
+     "skill": "grammar",
+     "prompt": "Only ___ people take the subway here. (a small number)",
+     "options": [
+      "a few",
+      "a lot of",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "A few means a small number."
+    },
+    {
+     "id": "L3U10Q8",
+     "skill": "grammar",
+     "prompt": "There aren't ___ buses, so people carpool.",
+     "options": [
+      "enough",
+      "a few",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Not enough means less than we need."
+    },
+    {
+     "id": "L3U10Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "There are a few cars on the road.",
+      "There are a few car on the road.",
+      "There is a few cars on the road."
+     ],
+     "answer": 0,
+     "reason": "A few goes with plural nouns and are."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "Mystery in the Gym",
+   "bigQuestion": {
+    "number": 6,
+    "text": "How do people make music?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Comparative and Superlative Adjectives",
+    "rule": "adjective + er / the + adjective + est · more / the most for long adjectives",
+    "explanation": "We compare two things with er and than: The cello is bigger than the violin. We compare one thing with all the others with the and est: The timpani are the biggest drums. Long adjectives use more and the most.",
+    "explanationAr": "للمقارنة بين اتنين بنستخدم er + than، وللتفضيل بين واحد والكل the + est.",
+    "examples": [
+     "The cello is bigger than the violin.",
+     "The timpani are the biggest drums in the orchestra.",
+     "The trombone is the loudest instrument here."
+    ],
+    "commonMistake": {
+     "wrong": "The cello is more big than the violin.",
+     "right": "The cello is bigger than the violin.",
+     "why": "Short adjectives take er, not more."
+    }
+   },
+   "words": [
+    {
+     "word": "astronaut",
+     "arabic": "رائد فضاء",
+     "definition": "a person who travels into space",
+     "example": "The astronaut walks in space."
+    },
+    {
+     "word": "bassoon",
+     "arabic": "باسون",
+     "definition": "a long wooden instrument with a low sound",
+     "example": "The bassoon is a woodwind instrument."
+    },
+    {
+     "word": "baton",
+     "arabic": "عصا القيادة",
+     "definition": "the small stick a conductor uses",
+     "example": "The conductor holds a baton."
+    },
+    {
+     "word": "cello",
+     "arabic": "تشيلو",
+     "definition": "a big string instrument you play sitting down",
+     "example": "She plays the cello in the orchestra."
+    },
+    {
+     "word": "circus trainer",
+     "arabic": "مدرب سيرك",
+     "definition": "a person who teaches animals to do tricks",
+     "example": "The circus trainer works with lions."
+    },
+    {
+     "word": "conductor",
+     "arabic": "قائد الأوركسترا",
+     "definition": "the person who leads an orchestra",
+     "example": "The conductor stands in front of the orchestra."
+    },
+    {
+     "word": "orchestra",
+     "arabic": "أوركسترا",
+     "definition": "a big group of musicians playing together",
+     "example": "The orchestra has many instruments."
+    },
+    {
+     "word": "scientist",
+     "arabic": "عالم",
+     "definition": "a person who studies science",
+     "example": "The scientist does experiments."
+    },
+    {
+     "word": "timpani",
+     "arabic": "طبول الأوركسترا",
+     "definition": "big drums that you hit with soft sticks",
+     "example": "The timpani make a deep sound."
+    },
+    {
+     "word": "trombone",
+     "arabic": "ترومبون",
+     "definition": "a long metal instrument with a slide",
+     "example": "He plays the trombone in the band."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "beekeeper",
+     "arabic": "مربي نحل"
+    },
+    {
+     "word": "deafening",
+     "arabic": "يصم الآذان"
+    },
+    {
+     "word": "gym",
+     "arabic": "صالة رياضية"
+    },
+    {
+     "word": "mystery",
+     "arabic": "لغز"
+    }
+   ],
+   "readingWords": [
+    "amaze",
+    "amazing",
+    "challenge",
+    "challenging",
+    "relax",
+    "relaxing"
+   ],
+   "questions": [
+    {
+     "id": "L3U11Q1",
+     "skill": "vocabulary",
+     "prompt": "A person who travels into space is an ___.",
+     "options": [
+      "astronaut",
+      "scientist",
+      "conductor"
+     ],
+     "answer": 0,
+     "reason": "Astronauts travel into space."
+    },
+    {
+     "id": "L3U11Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ leads an orchestra.",
+     "options": [
+      "conductor",
+      "scientist",
+      "circus trainer"
+     ],
+     "answer": 0,
+     "reason": "The conductor leads the orchestra."
+    },
+    {
+     "id": "L3U11Q3",
+     "skill": "vocabulary",
+     "prompt": "The ___ is a big string instrument you play sitting down.",
+     "options": [
+      "cello",
+      "trombone",
+      "timpani"
+     ],
+     "answer": 0,
+     "reason": "Cellos are big string instruments."
+    },
+    {
+     "id": "L3U11Q4",
+     "skill": "vocabulary",
+     "prompt": "Big drums you hit with soft sticks are ___.",
+     "options": [
+      "timpani",
+      "cymbals",
+      "panpipes"
+     ],
+     "answer": 0,
+     "reason": "Timpani are the orchestra drums."
+    },
+    {
+     "id": "L3U11Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ studies science and does experiments.",
+     "options": [
+      "scientist",
+      "conductor",
+      "astronaut"
+     ],
+     "answer": 0,
+     "reason": "Scientists study science."
+    },
+    {
+     "id": "L3U11Q6",
+     "skill": "grammar",
+     "prompt": "The cello is ___ than the violin.",
+     "options": [
+      "bigger",
+      "more big",
+      "biggest"
+     ],
+     "answer": 0,
+     "reason": "Short adjectives take er."
+    },
+    {
+     "id": "L3U11Q7",
+     "skill": "grammar",
+     "prompt": "The timpani are the ___ drums in the orchestra.",
+     "options": [
+      "biggest",
+      "bigger",
+      "most big"
+     ],
+     "answer": 0,
+     "reason": "The superlative of big is biggest."
+    },
+    {
+     "id": "L3U11Q8",
+     "skill": "grammar",
+     "prompt": "The trombone is the ___ instrument here. (loud)",
+     "options": [
+      "loudest",
+      "louder",
+      "more loud"
+     ],
+     "answer": 0,
+     "reason": "The superlative of loud is loudest."
+    },
+    {
+     "id": "L3U11Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The bassoon is longer than the flute.",
+      "The bassoon is more long than the flute.",
+      "The bassoon is longest than the flute."
+     ],
+     "answer": 0,
+     "reason": "Long takes er with than."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "The World of Instruments",
+   "bigQuestion": {
+    "number": 6,
+    "text": "How do people make music?",
+    "subject": "Social Studies: Culture"
+   },
+   "grammar": {
+    "point": "Comparative Adjectives with As",
+    "rule": "as + adjective + as = the same · not as + adjective + as = less",
+    "explanation": "We use as ... as to say two things are the same: The sound of the didgeridoo is as low as the tuba. We use not as ... as to say one is less: The didgeridoo is not as curved as the tuba.",
+    "explanationAr": "as ... as معناها زي بعض، و not as ... as معناها أقل من.",
+    "examples": [
+     "The sound of the didgeridoo is as low as the tuba.",
+     "The didgeridoo is not as curved as the tuba.",
+     "The flute is as long as the clarinet."
+    ],
+    "commonMistake": {
+     "wrong": "The flute is as long than the clarinet.",
+     "right": "The flute is as long as the clarinet.",
+     "why": "As ... as goes together; than belongs with comparatives."
+    }
+   },
+   "words": [
+    {
+     "word": "clarinet",
+     "arabic": "كلارينيت",
+     "definition": "a wooden instrument you blow with a single reed",
+     "example": "The clarinet makes a clear sound."
+    },
+    {
+     "word": "didgeridoo",
+     "arabic": "ديدجيريدو",
+     "definition": "a long wooden instrument from Australia",
+     "example": "The didgeridoo makes a deep sound."
+    },
+    {
+     "word": "djembe",
+     "arabic": "جيمبي",
+     "definition": "a tall drum played with the hands",
+     "example": "He plays the djembe with his hands."
+    },
+    {
+     "word": "erhu",
+     "arabic": "إيرهو",
+     "definition": "a Chinese instrument with two strings and a bow",
+     "example": "The erhu sounds like a voice."
+    },
+    {
+     "word": "flute",
+     "arabic": "فلوت",
+     "definition": "a long metal instrument you blow across",
+     "example": "She plays the flute in the school band."
+    },
+    {
+     "word": "panpipes",
+     "arabic": "ناي البان",
+     "definition": "tubes of different lengths joined together and blown",
+     "example": "The panpipes make a soft sound."
+    },
+    {
+     "word": "snare drum",
+     "arabic": "طبل صغير",
+     "definition": "a small drum you hit with sticks",
+     "example": "The snare drum is loud and sharp."
+    },
+    {
+     "word": "tuba",
+     "arabic": "توبا",
+     "definition": "a very big brass instrument with a low sound",
+     "example": "The tuba is the biggest brass instrument."
+    },
+    {
+     "word": "violin",
+     "arabic": "كمان",
+     "definition": "a small string instrument played with a bow",
+     "example": "She practices the violin every day."
+    },
+    {
+     "word": "zummara",
+     "arabic": "زمّارة",
+     "definition": "a traditional Egyptian wind instrument",
+     "example": "The zummara is played in Egyptian folk music."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "material",
+     "arabic": "خامة / مادة"
+    },
+    {
+     "word": "pitch",
+     "arabic": "درجة الصوت"
+    },
+    {
+     "word": "traditional",
+     "arabic": "تقليدي"
+    },
+    {
+     "word": "vibrate",
+     "arabic": "يهتز"
+    }
+   ],
+   "readingWords": [
+    "badge",
+    "bridge",
+    "dodgeball",
+    "edge",
+    "hedge",
+    "partridge"
+   ],
+   "questions": [
+    {
+     "id": "L3U12Q1",
+     "skill": "vocabulary",
+     "prompt": "A long wooden instrument from Australia is the ___.",
+     "options": [
+      "didgeridoo",
+      "clarinet",
+      "erhu"
+     ],
+     "answer": 0,
+     "reason": "The didgeridoo comes from Australia."
+    },
+    {
+     "id": "L3U12Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a tall drum played with the hands.",
+     "options": [
+      "djembe",
+      "snare drum",
+      "tuba"
+     ],
+     "answer": 0,
+     "reason": "Djembes are played by hand."
+    },
+    {
+     "id": "L3U12Q3",
+     "skill": "vocabulary",
+     "prompt": "The ___ is a very big brass instrument with a low sound.",
+     "options": [
+      "tuba",
+      "flute",
+      "violin"
+     ],
+     "answer": 0,
+     "reason": "Tubas are big and low."
+    },
+    {
+     "id": "L3U12Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a traditional Egyptian wind instrument.",
+     "options": [
+      "zummara",
+      "didgeridoo",
+      "djembe"
+     ],
+     "answer": 0,
+     "reason": "The zummara is Egyptian."
+    },
+    {
+     "id": "L3U12Q5",
+     "skill": "vocabulary",
+     "prompt": "The ___ is a small drum you hit with sticks.",
+     "options": [
+      "snare drum",
+      "djembe",
+      "timpani"
+     ],
+     "answer": 0,
+     "reason": "A snare drum is small and sharp."
+    },
+    {
+     "id": "L3U12Q6",
+     "skill": "grammar",
+     "prompt": "The didgeridoo is as ___ as the tuba. (low)",
+     "options": [
+      "low",
+      "lower",
+      "lowest"
+     ],
+     "answer": 0,
+     "reason": "As ... as takes the plain adjective."
+    },
+    {
+     "id": "L3U12Q7",
+     "skill": "grammar",
+     "prompt": "The didgeridoo is not as ___ as the tuba. (curved)",
+     "options": [
+      "curved",
+      "more curved",
+      "curving"
+     ],
+     "answer": 0,
+     "reason": "Not as ... as takes the plain adjective."
+    },
+    {
+     "id": "L3U12Q8",
+     "skill": "grammar",
+     "prompt": "The flute is as long ___ the clarinet.",
+     "options": [
+      "as",
+      "than",
+      "like"
+     ],
+     "answer": 0,
+     "reason": "As ... as goes together."
+    },
+    {
+     "id": "L3U12Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The violin is as small as the flute.",
+      "The violin is as small than the flute.",
+      "The violin is as smaller as the flute."
+     ],
+     "answer": 0,
+     "reason": "As ... as uses the plain adjective."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "Simple Machines in Our Daily Lives",
+   "bigQuestion": {
+    "number": 7,
+    "text": "How do inventions change our lives?",
+    "subject": "Physical Science"
+   },
+   "grammar": {
+    "point": "Too and Either",
+    "rule": "too = also, at the end of a positive sentence · either = also, at the end of a negative sentence",
+    "explanation": "We use too at the end of a sentence that says yes: I like the slide too. We use either at the end of a sentence that says no: I don't like the seesaw either.",
+    "explanationAr": "too في آخر الجملة المثبتة، و either في آخر الجملة المنفية.",
+    "examples": [
+     "I like the slide too.",
+     "She doesn't like the seesaw either.",
+     "We use machines at school too."
+    ],
+    "commonMistake": {
+     "wrong": "I don't like the seesaw too.",
+     "right": "I don't like the seesaw either.",
+     "why": "Negative sentences take either, not too."
+    }
+   },
+   "words": [
+    {
+     "word": "axe",
+     "arabic": "فأس / بلطة",
+     "definition": "a tool with a heavy blade for cutting wood",
+     "example": "The axe is a simple machine."
+    },
+    {
+     "word": "doorknob",
+     "arabic": "مقبض الباب",
+     "definition": "the round handle you turn to open a door",
+     "example": "Turn the doorknob to open the door."
+    },
+    {
+     "word": "lever",
+     "arabic": "رافعة",
+     "definition": "a bar you push or pull to move something",
+     "example": "A seesaw is a lever."
+    },
+    {
+     "word": "light bulb",
+     "arabic": "لمبة",
+     "definition": "the glass part that makes light",
+     "example": "The light bulb is broken."
+    },
+    {
+     "word": "ramp",
+     "arabic": "منحدر",
+     "definition": "a flat slope that helps you go up",
+     "example": "The ramp helps the wheelchair go up."
+    },
+    {
+     "word": "screw",
+     "arabic": "مسمار حلزوني",
+     "definition": "a metal pin you turn to hold things together",
+     "example": "The screw holds the shelf to the wall."
+    },
+    {
+     "word": "seesaw",
+     "arabic": "أرجوحة التوازن",
+     "definition": "a long board that goes up and down when two children sit on it",
+     "example": "We play on the seesaw."
+    },
+    {
+     "word": "slide",
+     "arabic": "زحليقة",
+     "definition": "a smooth slope children slide down",
+     "example": "The children go down the slide."
+    },
+    {
+     "word": "wedge",
+     "arabic": "إسفين",
+     "definition": "a piece of wood or metal with a sharp edge that splits things",
+     "example": "A wedge splits the wood."
+    },
+    {
+     "word": "wheel and axle",
+     "arabic": "عجلة ومحور",
+     "definition": "a wheel with a bar through the middle",
+     "example": "The wheel and axle help the cart move."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "board",
+     "arabic": "لوح"
+    },
+    {
+     "word": "hammers",
+     "arabic": "شواكيش"
+    },
+    {
+     "word": "jar lids",
+     "arabic": "أغطية برطمانات"
+    },
+    {
+     "word": "wheelchairs",
+     "arabic": "كراسي متحركة"
+    }
+   ],
+   "readingWords": [
+    "garbage bag",
+    "glasses",
+    "glider",
+    "globe",
+    "gramophone",
+    "gum"
+   ],
+   "questions": [
+    {
+     "id": "L3U13Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a flat slope that helps you go up.",
+     "options": [
+      "ramp",
+      "slide",
+      "lever"
+     ],
+     "answer": 0,
+     "reason": "Ramps are slopes for going up."
+    },
+    {
+     "id": "L3U13Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a bar you push or pull to move something.",
+     "options": [
+      "lever",
+      "screw",
+      "wedge"
+     ],
+     "answer": 0,
+     "reason": "Levers help move things."
+    },
+    {
+     "id": "L3U13Q3",
+     "skill": "vocabulary",
+     "prompt": "You turn the ___ to open a door.",
+     "options": [
+      "doorknob",
+      "light bulb",
+      "axe"
+     ],
+     "answer": 0,
+     "reason": "Doorknobs open doors."
+    },
+    {
+     "id": "L3U13Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ splits wood with a sharp edge.",
+     "options": [
+      "wedge",
+      "seesaw",
+      "slide"
+     ],
+     "answer": 0,
+     "reason": "Wedges split things."
+    },
+    {
+     "id": "L3U13Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ goes up and down when two children sit on it.",
+     "options": [
+      "seesaw",
+      "ramp",
+      "wheel and axle"
+     ],
+     "answer": 0,
+     "reason": "A seesaw balances up and down."
+    },
+    {
+     "id": "L3U13Q6",
+     "skill": "grammar",
+     "prompt": "I like the slide ___. (also)",
+     "options": [
+      "too",
+      "either",
+      "also too"
+     ],
+     "answer": 0,
+     "reason": "Positive sentences take too."
+    },
+    {
+     "id": "L3U13Q7",
+     "skill": "grammar",
+     "prompt": "She doesn't like the seesaw ___.",
+     "options": [
+      "either",
+      "too",
+      "also"
+     ],
+     "answer": 0,
+     "reason": "Negative sentences take either."
+    },
+    {
+     "id": "L3U13Q8",
+     "skill": "grammar",
+     "prompt": "We use machines at school ___.",
+     "options": [
+      "too",
+      "either",
+      "neither"
+     ],
+     "answer": 0,
+     "reason": "This sentence says yes, so we use too."
+    },
+    {
+     "id": "L3U13Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He doesn't like the slide either.",
+      "He doesn't like the slide too.",
+      "He don't like the slide either."
+     ],
+     "answer": 0,
+     "reason": "Negative sentence with doesn't takes either."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "Clara’s Invention",
+   "bigQuestion": {
+    "number": 7,
+    "text": "How do inventions change our lives?",
+    "subject": "Physical Science"
+   },
+   "grammar": {
+    "point": "Comparative and Superlative Adverbs",
+    "rule": "adverb + er / the + adverb + est · more / the most for adverbs ending in -ly",
+    "explanation": "Adverbs compare how we do things. Short adverbs take er and est: work harder, the hardest. Adverbs ending in -ly take more and the most: more carefully, the most carefully.",
+    "explanationAr": "بنقارن طريقة العمل: harder / the hardest للقصير، و more carefully / the most carefully للطويل.",
+    "examples": [
+     "Clara works harder than her brother.",
+     "She works the most carefully in the workshop.",
+     "He walks more slowly than his sister."
+    ],
+    "commonMistake": {
+     "wrong": "She works more hard than her brother.",
+     "right": "She works harder than her brother.",
+     "why": "Short adverbs take er, not more."
+    }
+   },
+   "words": [
+    {
+     "word": "eyeglasses",
+     "arabic": "نظارة",
+     "definition": "two glass lenses you wear to see better",
+     "example": "Before eyeglasses, people could not see well."
+    },
+    {
+     "word": "frames",
+     "arabic": "إطار النظارة",
+     "definition": "the part of the glasses that holds the lenses",
+     "example": "The frames are made of wire."
+    },
+    {
+     "word": "furnace",
+     "arabic": "فرن / موقد",
+     "definition": "a very hot oven that melts or heats things",
+     "example": "The glass is melted in a furnace."
+    },
+    {
+     "word": "glass",
+     "arabic": "زجاج",
+     "definition": "a hard clear material you can see through",
+     "example": "The vase is made of glass."
+    },
+    {
+     "word": "glassblower",
+     "arabic": "نفاخ زجاج",
+     "definition": "a person who shapes hot glass by blowing",
+     "example": "The glassblower makes a pitcher."
+    },
+    {
+     "word": "glassware",
+     "arabic": "أواني زجاجية",
+     "definition": "things made of glass, like cups and vases",
+     "example": "The shop sells glassware."
+    },
+    {
+     "word": "pitcher",
+     "arabic": "إبريق",
+     "definition": "a container for pouring water or juice",
+     "example": "She pours water from the pitcher."
+    },
+    {
+     "word": "vase",
+     "arabic": "مزهرية",
+     "definition": "a container for flowers",
+     "example": "The flowers are in a glass vase."
+    },
+    {
+     "word": "wire",
+     "arabic": "سلك",
+     "definition": "a thin metal thread",
+     "example": "The frames are made of thin wire."
+    },
+    {
+     "word": "workshop",
+     "arabic": "ورشة",
+     "definition": "a place where people make or fix things",
+     "example": "Clara works in her workshop."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bump",
+     "arabic": "يصطدم / يرتطم"
+    },
+    {
+     "word": "delicate",
+     "arabic": "حساس / رقيق"
+    },
+    {
+     "word": "footsteps",
+     "arabic": "خطوات"
+    },
+    {
+     "word": "pound",
+     "arabic": "يدق"
+    }
+   ],
+   "readingWords": [
+    "careful",
+    "careless",
+    "fearful",
+    "fearless",
+    "harmful",
+    "harmless"
+   ],
+   "questions": [
+    {
+     "id": "L3U14Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a very hot oven that melts things.",
+     "options": [
+      "furnace",
+      "workshop",
+      "pitcher"
+     ],
+     "answer": 0,
+     "reason": "Furnaces are very hot ovens."
+    },
+    {
+     "id": "L3U14Q2",
+     "skill": "vocabulary",
+     "prompt": "A person who shapes hot glass by blowing is a ___.",
+     "options": [
+      "glassblower",
+      "scientist",
+      "conductor"
+     ],
+     "answer": 0,
+     "reason": "Glassblowers blow hot glass."
+    },
+    {
+     "id": "L3U14Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a container for pouring water.",
+     "options": [
+      "pitcher",
+      "vase",
+      "frame"
+     ],
+     "answer": 0,
+     "reason": "Pitchers pour water."
+    },
+    {
+     "id": "L3U14Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a container for flowers.",
+     "options": [
+      "vase",
+      "pitcher",
+      "furnace"
+     ],
+     "answer": 0,
+     "reason": "Vases hold flowers."
+    },
+    {
+     "id": "L3U14Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a thin metal thread.",
+     "options": [
+      "wire",
+      "frame",
+      "glass"
+     ],
+     "answer": 0,
+     "reason": "Wire is thin metal."
+    },
+    {
+     "id": "L3U14Q6",
+     "skill": "grammar",
+     "prompt": "Clara works ___ than her brother. (hard)",
+     "options": [
+      "harder",
+      "more hard",
+      "hardest"
+     ],
+     "answer": 0,
+     "reason": "Short adverbs take er."
+    },
+    {
+     "id": "L3U14Q7",
+     "skill": "grammar",
+     "prompt": "She works the ___ carefully in the workshop.",
+     "options": [
+      "most",
+      "more",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Adverbs ending in -ly take the most."
+    },
+    {
+     "id": "L3U14Q8",
+     "skill": "grammar",
+     "prompt": "He walks more ___ than his sister.",
+     "options": [
+      "slowly",
+      "slow",
+      "slower"
+     ],
+     "answer": 0,
+     "reason": "After more we use the -ly adverb."
+    },
+    {
+     "id": "L3U14Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She blows the glass more carefully than he does.",
+      "She blows the glass carefullier than he does.",
+      "She blows the glass most carefully than he does."
+     ],
+     "answer": 0,
+     "reason": "Long adverbs take more ... than."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "The Life of a Sunflower",
+   "bigQuestion": {
+    "number": 8,
+    "text": "Why do we need plants?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Measure Words",
+    "rule": "a piece of · a slice of · a cup of · a drop of · a grain of",
+    "explanation": "We cannot count some things one by one, so we use a measure word: a drop of water, a cup of soil, a piece of paper. The measure word carries the number: two drops of water.",
+    "explanationAr": "بنستخدم كلمة قياس للحاجات اللي مابنعدهاش: a drop of water، a cup of soil.",
+    "examples": [
+     "Add a cup of soil to the pot.",
+     "The bee takes a drop of nectar.",
+     "I need a piece of paper."
+    ],
+    "commonMistake": {
+     "wrong": "two drop of water",
+     "right": "two drops of water",
+     "why": "The measure word becomes plural: drops."
+    }
+   },
+   "words": [
+    {
+     "word": "humans",
+     "arabic": "البشر",
+     "definition": "people",
+     "example": "Humans need oxygen to live."
+    },
+    {
+     "word": "leaves",
+     "arabic": "أوراق الشجر",
+     "definition": "the flat green parts of a plant",
+     "example": "The leaves make food for the plant."
+    },
+    {
+     "word": "nectar",
+     "arabic": "رحيق",
+     "definition": "the sweet liquid in flowers that bees take",
+     "example": "Bees take nectar from flowers."
+    },
+    {
+     "word": "oxygen",
+     "arabic": "أكسجين",
+     "definition": "the gas in the air that we need to breathe",
+     "example": "Plants give us oxygen."
+    },
+    {
+     "word": "petals",
+     "arabic": "بتلات الزهرة",
+     "definition": "the coloured parts of a flower",
+     "example": "The sunflower has yellow petals."
+    },
+    {
+     "word": "pollen",
+     "arabic": "حبوب اللقاح",
+     "definition": "the yellow dust in flowers",
+     "example": "Bees carry pollen from flower to flower."
+    },
+    {
+     "word": "roots",
+     "arabic": "جذور",
+     "definition": "the parts of a plant under the ground",
+     "example": "The roots take water from the soil."
+    },
+    {
+     "word": "seeds",
+     "arabic": "بذور",
+     "definition": "the small parts a new plant grows from",
+     "example": "The seeds are in the soil."
+    },
+    {
+     "word": "soil",
+     "arabic": "تربة",
+     "definition": "the earth that plants grow in",
+     "example": "The plant grows in good soil."
+    },
+    {
+     "word": "stem",
+     "arabic": "ساق النبات",
+     "definition": "the long part of a plant that holds the leaves",
+     "example": "The stem is tall and green."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "flat",
+     "arabic": "مسطح"
+    },
+    {
+     "word": "important",
+     "arabic": "مهم"
+    },
+    {
+     "word": "round",
+     "arabic": "مستدير"
+    },
+    {
+     "word": "sprout",
+     "arabic": "برعم / ينبت"
+    }
+   ],
+   "readingWords": [
+    "length",
+    "long",
+    "strength",
+    "strong",
+    "wide",
+    "width"
+   ],
+   "questions": [
+    {
+     "id": "L3U15Q1",
+     "skill": "vocabulary",
+     "prompt": "The gas in the air that we need to breathe is ___.",
+     "options": [
+      "oxygen",
+      "nectar",
+      "pollen"
+     ],
+     "answer": 0,
+     "reason": "Oxygen is what we breathe."
+    },
+    {
+     "id": "L3U15Q2",
+     "skill": "vocabulary",
+     "prompt": "The sweet liquid in flowers is ___.",
+     "options": [
+      "nectar",
+      "soil",
+      "oxygen"
+     ],
+     "answer": 0,
+     "reason": "Nectar is sweet and in flowers."
+    },
+    {
+     "id": "L3U15Q3",
+     "skill": "vocabulary",
+     "prompt": "The parts of a plant under the ground are the ___.",
+     "options": [
+      "roots",
+      "petals",
+      "leaves"
+     ],
+     "answer": 0,
+     "reason": "Roots grow under the ground."
+    },
+    {
+     "id": "L3U15Q4",
+     "skill": "vocabulary",
+     "prompt": "The coloured parts of a flower are the ___.",
+     "options": [
+      "petals",
+      "seeds",
+      "roots"
+     ],
+     "answer": 0,
+     "reason": "Petals are the coloured parts."
+    },
+    {
+     "id": "L3U15Q5",
+     "skill": "vocabulary",
+     "prompt": "The yellow dust in flowers is ___.",
+     "options": [
+      "pollen",
+      "soil",
+      "nectar"
+     ],
+     "answer": 0,
+     "reason": "Pollen is the yellow dust."
+    },
+    {
+     "id": "L3U15Q6",
+     "skill": "grammar",
+     "prompt": "Add a ___ of soil to the pot.",
+     "options": [
+      "cup",
+      "drop",
+      "grain"
+     ],
+     "answer": 0,
+     "reason": "Soil is measured in cups."
+    },
+    {
+     "id": "L3U15Q7",
+     "skill": "grammar",
+     "prompt": "The bee takes a ___ of nectar.",
+     "options": [
+      "drop",
+      "piece",
+      "slice"
+     ],
+     "answer": 0,
+     "reason": "Nectar is a liquid, so we say a drop."
+    },
+    {
+     "id": "L3U15Q8",
+     "skill": "grammar",
+     "prompt": "I need two ___ of paper.",
+     "options": [
+      "pieces",
+      "piece",
+      "cup"
+     ],
+     "answer": 0,
+     "reason": "The measure word becomes plural: pieces."
+    },
+    {
+     "id": "L3U15Q9",
+     "skill": "grammar",
+     "prompt": "Which phrase is correct?",
+     "options": [
+      "a grain of pollen",
+      "a grain of paper",
+      "a slice of water"
+     ],
+     "answer": 0,
+     "reason": "Pollen grains is the usual measure word."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "The Garden of Happiness",
+   "bigQuestion": {
+    "number": 8,
+    "text": "Why do we need plants?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Adjectives with Prepositions",
+    "rule": "good at · interested in · afraid of · proud of · full of",
+    "explanation": "Some adjectives always go with the same preposition. We say good at, interested in, afraid of, proud of and full of. Learn the adjective and its preposition together.",
+    "explanationAr": "بعض الصفات بتيجي مع حرف جر ثابت: good at، interested in، afraid of، proud of.",
+    "examples": [
+     "The children are interested in gardening.",
+     "She is good at growing beans.",
+     "The garden is full of flowers."
+    ],
+    "commonMistake": {
+     "wrong": "She is good in growing beans.",
+     "right": "She is good at growing beans.",
+     "why": "Good goes with at."
+    }
+   },
+   "words": [
+    {
+     "word": "beans",
+     "arabic": "فاصوليا",
+     "definition": "seeds we cook and eat",
+     "example": "We grow beans in the garden."
+    },
+    {
+     "word": "community",
+     "arabic": "مجتمع / أهل الحي",
+     "definition": "the people who live in one place together",
+     "example": "The community works in the garden together."
+    },
+    {
+     "word": "crowd",
+     "arabic": "حشد / زحمة ناس",
+     "definition": "a lot of people in one place",
+     "example": "A crowd came to see the garden."
+    },
+    {
+     "word": "garden",
+     "arabic": "حديقة / بستان",
+     "definition": "a place where plants grow",
+     "example": "The garden is full of vegetables."
+    },
+    {
+     "word": "gardener",
+     "arabic": "بستاني",
+     "definition": "a person who grows plants",
+     "example": "The gardener waters the plants."
+    },
+    {
+     "word": "haze",
+     "arabic": "ضباب خفيف",
+     "definition": "thin mist in the air",
+     "example": "There was a haze over the city."
+    },
+    {
+     "word": "shopping cart",
+     "arabic": "عربة تسوق",
+     "definition": "a small cart you push in a shop",
+     "example": "She pushes the shopping cart."
+    },
+    {
+     "word": "sweet potato",
+     "arabic": "بطاطا",
+     "definition": "a long orange vegetable that tastes sweet",
+     "example": "We plant sweet potato in the garden."
+    },
+    {
+     "word": "teenagers",
+     "arabic": "مراهقون",
+     "definition": "young people between thirteen and nineteen",
+     "example": "Teenagers help in the garden."
+    },
+    {
+     "word": "vines",
+     "arabic": "نباتات متسلقة",
+     "definition": "plants that climb up walls or sticks",
+     "example": "The vines climb up the wall."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bloom (v)",
+     "arabic": "يزهر"
+    },
+    {
+     "word": "curious",
+     "arabic": "فضولي"
+    },
+    {
+     "word": "empty",
+     "arabic": "فاضي"
+    },
+    {
+     "word": "water (v)",
+     "arabic": "يسقي"
+    }
+   ],
+   "readingWords": [
+    "brave",
+    "mature",
+    "raw",
+    "ripe",
+    "unafraid",
+    "uncooked"
+   ],
+   "questions": [
+    {
+     "id": "L3U16Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a person who grows plants.",
+     "options": [
+      "gardener",
+      "clerk",
+      "glassblower"
+     ],
+     "answer": 0,
+     "reason": "Gardeners grow plants."
+    },
+    {
+     "id": "L3U16Q2",
+     "skill": "vocabulary",
+     "prompt": "The people who live in one place together are a ___.",
+     "options": [
+      "community",
+      "crowd",
+      "team"
+     ],
+     "answer": 0,
+     "reason": "A community is the people of a place."
+    },
+    {
+     "id": "L3U16Q3",
+     "skill": "vocabulary",
+     "prompt": "Plants that climb up walls are ___.",
+     "options": [
+      "vines",
+      "beans",
+      "roots"
+     ],
+     "answer": 0,
+     "reason": "Vines climb."
+    },
+    {
+     "id": "L3U16Q4",
+     "skill": "vocabulary",
+     "prompt": "Thin mist in the air is ___.",
+     "options": [
+      "haze",
+      "hail",
+      "fog"
+     ],
+     "answer": 0,
+     "reason": "A haze is thin mist."
+    },
+    {
+     "id": "L3U16Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a long orange vegetable that tastes sweet.",
+     "options": [
+      "sweet potato",
+      "bean",
+      "vase"
+     ],
+     "answer": 0,
+     "reason": "Sweet potatoes are orange and sweet."
+    },
+    {
+     "id": "L3U16Q6",
+     "skill": "grammar",
+     "prompt": "She is good ___ growing beans.",
+     "options": [
+      "at",
+      "in",
+      "of"
+     ],
+     "answer": 0,
+     "reason": "Good goes with at."
+    },
+    {
+     "id": "L3U16Q7",
+     "skill": "grammar",
+     "prompt": "The children are interested ___ gardening.",
+     "options": [
+      "in",
+      "at",
+      "of"
+     ],
+     "answer": 0,
+     "reason": "Interested goes with in."
+    },
+    {
+     "id": "L3U16Q8",
+     "skill": "grammar",
+     "prompt": "The garden is full ___ flowers.",
+     "options": [
+      "of",
+      "in",
+      "at"
+     ],
+     "answer": 0,
+     "reason": "Full goes with of."
+    },
+    {
+     "id": "L3U16Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He is afraid of the dark.",
+      "He is afraid in the dark.",
+      "He is afraid at the dark."
+     ],
+     "answer": 0,
+     "reason": "Afraid goes with of."
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "title": "My Journey with Captain Magellan",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why do we explore?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Prepositions of Movement",
+    "rule": "across · through · around · into · out of · over · along",
+    "explanation": "Prepositions of movement say how someone or something moves. Across means from one side to the other. Through means inside and out the other end. Around means in a circle. Into means going inside.",
+    "explanationAr": "across = عبر، through = من خلال، around = حول، into = لجوه.",
+    "examples": [
+     "The ship sailed across the ocean.",
+     "They went through the strait.",
+     "The boat moved around the island."
+    ],
+    "commonMistake": {
+     "wrong": "The ship sailed through the ocean to the other side.",
+     "right": "The ship sailed across the ocean.",
+     "why": "Going from one side to the other is across."
+    }
+   },
+   "words": [
+    {
+     "word": "clouds",
+     "arabic": "سحاب",
+     "definition": "white or grey shapes in the sky",
+     "example": "Dark clouds mean rain is coming."
+    },
+    {
+     "word": "coast",
+     "arabic": "ساحل",
+     "definition": "the land next to the sea",
+     "example": "The boat sails along the coast."
+    },
+    {
+     "word": "fog",
+     "arabic": "شبورة / ضباب",
+     "definition": "thick cloud near the ground that is hard to see through",
+     "example": "The fog covered the road."
+    },
+    {
+     "word": "hail",
+     "arabic": "بَرَد",
+     "definition": "small balls of ice that fall like rain",
+     "example": "Hail hit the roof of the ship."
+    },
+    {
+     "word": "island",
+     "arabic": "جزيرة",
+     "definition": "land with water all around it",
+     "example": "They stopped at a small island."
+    },
+    {
+     "word": "lightning",
+     "arabic": "برق",
+     "definition": "the bright light in the sky during a storm",
+     "example": "Lightning lit the sky."
+    },
+    {
+     "word": "river",
+     "arabic": "نهر",
+     "definition": "a long line of water that flows to the sea",
+     "example": "The river runs to the sea."
+    },
+    {
+     "word": "storm",
+     "arabic": "عاصفة",
+     "definition": "very bad weather with wind and rain",
+     "example": "The storm lasted all night."
+    },
+    {
+     "word": "waterfall",
+     "arabic": "شلال",
+     "definition": "water that falls from a high place",
+     "example": "The waterfall is very tall."
+    },
+    {
+     "word": "windy",
+     "arabic": "عاصف / فيه رياح",
+     "definition": "with a lot of wind",
+     "example": "It was windy on the ship."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "healthy",
+     "arabic": "صحي"
+    },
+    {
+     "word": "journey",
+     "arabic": "رحلة"
+    },
+    {
+     "word": "sail",
+     "arabic": "يبحر"
+    },
+    {
+     "word": "strait",
+     "arabic": "مضيق"
+    }
+   ],
+   "readingWords": [
+    "look after",
+    "look around",
+    "look for",
+    "look out",
+    "look through",
+    "look up"
+   ],
+   "questions": [
+    {
+     "id": "L3U17Q1",
+     "skill": "vocabulary",
+     "prompt": "Land with water all around it is an ___.",
+     "options": [
+      "island",
+      "coast",
+      "river"
+     ],
+     "answer": 0,
+     "reason": "Islands are surrounded by water."
+    },
+    {
+     "id": "L3U17Q2",
+     "skill": "vocabulary",
+     "prompt": "The bright light in the sky during a storm is ___.",
+     "options": [
+      "lightning",
+      "hail",
+      "fog"
+     ],
+     "answer": 0,
+     "reason": "Lightning is the bright flash."
+    },
+    {
+     "id": "L3U17Q3",
+     "skill": "vocabulary",
+     "prompt": "Small balls of ice that fall like rain are ___.",
+     "options": [
+      "hail",
+      "fog",
+      "clouds"
+     ],
+     "answer": 0,
+     "reason": "Hail is ice."
+    },
+    {
+     "id": "L3U17Q4",
+     "skill": "vocabulary",
+     "prompt": "Water that falls from a high place is a ___.",
+     "options": [
+      "waterfall",
+      "river",
+      "storm"
+     ],
+     "answer": 0,
+     "reason": "Waterfalls fall from high places."
+    },
+    {
+     "id": "L3U17Q5",
+     "skill": "vocabulary",
+     "prompt": "The land next to the sea is the ___.",
+     "options": [
+      "coast",
+      "island",
+      "strait"
+     ],
+     "answer": 0,
+     "reason": "The coast is beside the sea."
+    },
+    {
+     "id": "L3U17Q6",
+     "skill": "grammar",
+     "prompt": "The ship sailed ___ the ocean. (from one side to the other)",
+     "options": [
+      "across",
+      "through",
+      "around"
+     ],
+     "answer": 0,
+     "reason": "Across means from one side to the other."
+    },
+    {
+     "id": "L3U17Q7",
+     "skill": "grammar",
+     "prompt": "They went ___ the strait. (inside and out the other end)",
+     "options": [
+      "through",
+      "across",
+      "over"
+     ],
+     "answer": 0,
+     "reason": "Through means inside and out the other end."
+    },
+    {
+     "id": "L3U17Q8",
+     "skill": "grammar",
+     "prompt": "The boat moved ___ the island. (in a circle)",
+     "options": [
+      "around",
+      "across",
+      "into"
+     ],
+     "answer": 0,
+     "reason": "Around means in a circle."
+    },
+    {
+     "id": "L3U17Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The boat went around the island.",
+      "The boat went around of the island.",
+      "The boat went around to island."
+     ],
+     "answer": 0,
+     "reason": "Around takes the place with no extra word."
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "title": "The Fantastic Undersea Life of Jacques Cousteau",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why do we explore?",
+    "subject": "Social Studies: Geography"
+   },
+   "grammar": {
+    "point": "Want to / Need To / Have to",
+    "rule": "want to + verb · need to + verb · have to + verb",
+    "explanation": "Want to says we would like something: I want to dive. Need to says it is necessary: We need to wear goggles. Have to says someone makes us do it: He has to work carefully.",
+    "explanationAr": "want to = عايز، need to = محتاج، have to = لازم (مضطر). وبعدهم الفعل في أصله.",
+    "examples": [
+     "I want to dive under the sea.",
+     "We need to wear goggles.",
+     "He has to work carefully."
+    ],
+    "commonMistake": {
+     "wrong": "I want to diving.",
+     "right": "I want to dive.",
+     "why": "After want to we use the simple verb."
+    }
+   },
+   "words": [
+    {
+     "word": "coral",
+     "arabic": "مرجان",
+     "definition": "a hard colourful sea animal that looks like a plant",
+     "example": "The coral is pink and orange."
+    },
+    {
+     "word": "dolphin",
+     "arabic": "دلفين",
+     "definition": "a clever sea animal that jumps out of the water",
+     "example": "A dolphin swam beside the boat."
+    },
+    {
+     "word": "goggles",
+     "arabic": "نظارة سباحة",
+     "definition": "glasses you wear to see under water",
+     "example": "He wears goggles to dive."
+    },
+    {
+     "word": "humpback whale",
+     "arabic": "الحوت الأحدب",
+     "definition": "a very big sea animal that sings",
+     "example": "The humpback whale is huge."
+    },
+    {
+     "word": "kelp",
+     "arabic": "عشب بحري طويل",
+     "definition": "a long brown plant that grows in the sea",
+     "example": "The kelp grows tall in the sea."
+    },
+    {
+     "word": "leafy sea dragon",
+     "arabic": "تنين البحر الورقي",
+     "definition": "a sea animal that looks like seaweed",
+     "example": "The leafy sea dragon hides in the kelp."
+    },
+    {
+     "word": "octopus",
+     "arabic": "أخطبوط",
+     "definition": "a sea animal with eight arms",
+     "example": "The octopus has eight arms."
+    },
+    {
+     "word": "otter",
+     "arabic": "قضاعة",
+     "definition": "a furry animal that swims and plays in water",
+     "example": "The otter floats on its back."
+    },
+    {
+     "word": "penguin",
+     "arabic": "بطريق",
+     "definition": "a black and white bird that swims but cannot fly",
+     "example": "The penguin swims very fast."
+    },
+    {
+     "word": "squid",
+     "arabic": "حبار / كاليماري",
+     "definition": "a sea animal with long arms and a soft body",
+     "example": "The squid swims away quickly."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "diver",
+     "arabic": "غواص"
+    },
+    {
+     "word": "freezing",
+     "arabic": "متجمد من البرد"
+    },
+    {
+     "word": "hose",
+     "arabic": "خرطوم"
+    },
+    {
+     "word": "tethered",
+     "arabic": "مربوط بحبل"
+    }
+   ],
+   "readingWords": [
+    "clownfish",
+    "sandcastles",
+    "seafloor",
+    "seagull",
+    "shipwreck",
+    "swordfish"
+   ],
+   "questions": [
+    {
+     "id": "L3U18Q1",
+     "skill": "vocabulary",
+     "prompt": "A sea animal with eight arms is an ___.",
+     "options": [
+      "octopus",
+      "otter",
+      "dolphin"
+     ],
+     "answer": 0,
+     "reason": "Octopuses have eight arms."
+    },
+    {
+     "id": "L3U18Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a black and white bird that swims but cannot fly.",
+     "options": [
+      "penguin",
+      "dolphin",
+      "squid"
+     ],
+     "answer": 0,
+     "reason": "Penguins swim but do not fly."
+    },
+    {
+     "id": "L3U18Q3",
+     "skill": "vocabulary",
+     "prompt": "You wear ___ to see under water.",
+     "options": [
+      "goggles",
+      "frames",
+      "eyeglasses"
+     ],
+     "answer": 0,
+     "reason": "Goggles protect your eyes in water."
+    },
+    {
+     "id": "L3U18Q4",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a furry animal that swims and floats on its back.",
+     "options": [
+      "otter",
+      "seal",
+      "penguin"
+     ],
+     "answer": 0,
+     "reason": "Otters float on their backs."
+    },
+    {
+     "id": "L3U18Q5",
+     "skill": "vocabulary",
+     "prompt": "A hard colourful sea animal that looks like a plant is ___.",
+     "options": [
+      "coral",
+      "kelp",
+      "pollen"
+     ],
+     "answer": 0,
+     "reason": "Coral is hard and colourful."
+    },
+    {
+     "id": "L3U18Q6",
+     "skill": "grammar",
+     "prompt": "I want ___ dive under the sea.",
+     "options": [
+      "to",
+      "to the",
+      "for"
+     ],
+     "answer": 0,
+     "reason": "Want is followed by to + verb."
+    },
+    {
+     "id": "L3U18Q7",
+     "skill": "grammar",
+     "prompt": "We need ___ wear goggles.",
+     "options": [
+      "to",
+      "for",
+      "the"
+     ],
+     "answer": 0,
+     "reason": "Need is followed by to + verb."
+    },
+    {
+     "id": "L3U18Q8",
+     "skill": "grammar",
+     "prompt": "He has ___ work carefully.",
+     "options": [
+      "to",
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "reason": "Have to means it is necessary."
+    },
+    {
+     "id": "L3U18Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I want to dive with the dolphins.",
+      "I want to diving with the dolphins.",
+      "I want dive with the dolphins."
+     ],
+     "answer": 0,
+     "reason": "After want to we use the simple verb."
+    }
+   ]
+  }
+ ]
+}
