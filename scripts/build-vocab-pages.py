@@ -74,7 +74,7 @@ HEAD = """<!doctype html>
 TAIL = """<p class="ph-vocab-note">Pictures made for Sina Language Academy. Oxford&rsquo;s own book pages, pictures and audio are not used here.</p>
 </main>
 </div>
-<script src="../../../assets/nav.js?v=2" defer></script>
+<script src="../../../assets/nav.js?v=3" defer></script>
 <script src="../../../assets/vocab/games.js?v=1"></script>
 </body>
 </html>
