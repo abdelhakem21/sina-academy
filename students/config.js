@@ -1,7 +1,7 @@
 /* Sina Language Academy - student account area settings. */
 window.SINA = {
   /* Google Apps Script web app (see the "Sina Students API" project). */
-  api: 'PASTE_EXEC_URL_HERE',
+  api: 'https://script.google.com/macros/s/AKfycbx-wLj1jaDFQm-s4BKzMZdi6KTH9of4nLABhyA4FMY92TO57yGnm03nA0bQVFJCtF4w/exec',
 
   /* Stage shown on the account page once a code is bound. */
   stages: {
