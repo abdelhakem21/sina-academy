@@ -280,6 +280,10 @@ body { background: #fff; color: var(--ph-ink); font-family: var(--ph-text); }
         scrollbar-width: none; -ms-overflow-style: none;
         -webkit-overflow-scrolling: touch;
         margin-right: -20px; padding: 4px 20px 6px 0;
+        /* the faded edge shows there is more of the row off-screen; nav.js sets the sides */
+        --ph-nav-fade-l: 0px; --ph-nav-fade-r: 0px;
+        -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--ph-nav-fade-l), #000 calc(100% - var(--ph-nav-fade-r)), transparent 100%);
+        mask-image: linear-gradient(to right, transparent 0, #000 var(--ph-nav-fade-l), #000 calc(100% - var(--ph-nav-fade-r)), transparent 100%);
     }
     .ph-nav::-webkit-scrollbar { display: none; }
     .ph-nav a { flex: 0 0 auto; }

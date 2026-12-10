@@ -55,7 +55,7 @@ HEAD = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unit {unit} &middot; {title} &middot; Games &middot; {book_title} &middot; Sina Language Academy</title>
 <meta name="description" content="{book_title}, Unit {unit}: {title}. Every word of the unit with a picture and its Arabic meaning, plus picture games and links to Wordwall and Baamboozle.">
-<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=5">
 <link rel="stylesheet" href="../../../assets/courses.css?v=2">
 <link rel="stylesheet" href="../../../assets/oxford.css?v=2">
 <link rel="stylesheet" href="../../../assets/vocab.css?v=3">
