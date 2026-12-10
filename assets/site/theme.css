@@ -1,0 +1,109 @@
+/* Sina Language Academy design system v1
+   One brand, five age registers. Every page keeps the same header, logo and nav;
+   the register only changes colour, shape, depth and typography weight.
+   Loaded after site.css. Set the register on <body data-stage="kg|primary-lower|primary-upper|prep|adult">. */
+
+:root{
+  --sn-ink:#012351;
+  --sn-ink2:#4f5b73;
+  --sn-gold:#f3b64a;
+  --sn-line:#e3e6ec;
+  --sn-bg:#f4f8ff;
+  --sn-card:#ffffff;
+  --sn-accent:#012351;
+  --sn-accent2:#f3b64a;
+  --sn-radius:18px;
+  --sn-shadow:0 10px 24px rgba(1,35,81,.08);
+  --sn-border:2px solid var(--sn-line);
+  --sn-display:"Baloo 2","Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --sn-text:"Nunito",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --sn-gap:clamp(12px,1.8vw,18px);
+}
+
+/* ---------- the five registers ---------- */
+body[data-stage="kg"]{
+  --sn-bg:#fff8ee; --sn-accent:#ff7a59; --sn-accent2:#36c9b0;
+  --sn-radius:28px; --sn-line:#f4e2cf;
+  --sn-shadow:0 14px 0 rgba(255,122,89,.12),0 18px 34px rgba(1,35,81,.10);
+}
+body[data-stage="primary-lower"]{
+  --sn-bg:#f4f8ff; --sn-accent:#012351; --sn-accent2:#f3b64a;
+  --sn-radius:20px; --sn-line:#dbe6f6;
+  --sn-shadow:0 12px 26px rgba(1,35,81,.10);
+}
+body[data-stage="primary-upper"]{
+  --sn-bg:#f6f9fc; --sn-accent:#2f6fa8; --sn-accent2:#7fb3d5;
+  --sn-radius:14px; --sn-line:#dde7f0;
+  --sn-shadow:0 8px 20px rgba(1,35,81,.07);
+}
+body[data-stage="prep"]{
+  --sn-bg:#f4f5f8; --sn-accent:#3f4a8a; --sn-accent2:#8b93c9;
+  --sn-radius:10px; --sn-line:#e0e2ea;
+  --sn-shadow:0 4px 12px rgba(1,35,81,.05);
+}
+body[data-stage="adult"]{
+  --sn-bg:#ffffff; --sn-accent:#012351; --sn-accent2:#c9a35a;
+  --sn-radius:8px; --sn-line:#e8eaee;
+  --sn-shadow:none;
+}
+
+/* ---------- page shell ---------- */
+body{background:var(--sn-bg);color:var(--sn-ink);font-family:var(--sn-text)}
+.ph-wrap{max-width:1120px;margin:0 auto}
+
+/* header: identical on every page, only the accent moves */
+.ph-brand{display:flex;align-items:center;gap:14px;padding:4px 0 18px;border-bottom:2px solid var(--sn-line)}
+.ph-brand-logo{width:58px;height:58px;border-radius:14px;object-fit:cover;box-shadow:0 6px 14px rgba(1,35,81,.16)}
+.ph-brand-name{font-family:var(--sn-display);font-size:1.22rem;font-weight:800;letter-spacing:-.01em}
+.ph-brand-line{display:block;font-size:.84rem;color:var(--sn-ink2);margin-top:2px}
+.ph-brand-ar{display:block;font-size:.95rem;color:var(--sn-accent);font-weight:700;margin-top:2px}
+
+.ph-nav{margin:18px 0 26px;gap:8px}
+.ph-nav a{
+  min-height:44px;padding:0 18px;border-radius:999px;background:var(--sn-card);
+  border:2px solid var(--sn-line);color:var(--sn-ink);font-weight:800;font-size:.95rem;
+  transition:transform .16s ease,background .16s ease,border-color .16s ease;
+}
+.ph-nav a:hover{transform:translateY(-1px);border-color:var(--sn-accent2);background:#fff}
+.ph-nav a[aria-current="page"]{background:var(--sn-accent);border-color:var(--sn-accent);color:#fff}
+
+/* page heading */
+.ph-head{margin:6px 0 22px}
+.ph-title{font-family:var(--sn-display);font-weight:800;letter-spacing:-.02em}
+body[data-stage="kg"] .ph-title{font-size:clamp(30px,4.2vw,44px)}
+.ph-sub{font-weight:800;color:var(--sn-accent)}
+.ph-intro{color:var(--sn-ink2);max-width:70ch;line-height:1.6}
+
+/* cards: stages, levels, tiles all take the register's shape */
+.ph-stage,.ph-level,.ph-tile{
+  background:var(--sn-card);border:var(--sn-border);border-radius:var(--sn-radius);
+  box-shadow:var(--sn-shadow);padding:20px 22px;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.ph-stage:hover,.ph-level:hover,.ph-tile:hover{transform:translateY(-3px);border-color:var(--sn-accent2)}
+.ph-stage-name,.ph-level-label,.ph-unit-head{font-family:var(--sn-display);font-weight:800}
+.ph-stage-chip{
+  border-radius:999px;background:var(--sn-accent2);color:#3a2504;
+  font-weight:900;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;
+}
+.ph-stage--soon{background:transparent;border-style:dashed;box-shadow:none}
+.ph-stages,.ph-levels{gap:var(--sn-gap)}
+.ph-play{
+  border-radius:999px;background:var(--sn-accent);color:#fff;font-weight:900;
+  padding:14px 26px;box-shadow:0 10px 22px rgba(1,35,81,.18);text-decoration:none;display:inline-block;
+}
+.ph-play:hover{transform:translateY(-2px)}
+
+/* register flourishes */
+body[data-stage="kg"] .ph-stage{padding:24px 24px 22px}
+body[data-stage="kg"] .ph-stage-name{font-size:clamp(26px,3.8vw,34px)}
+body[data-stage="kg"] .ph-stage-chip{background:#36c9b0;color:#053b34}
+body[data-stage="prep"] .ph-stage,body[data-stage="prep"] .ph-level{box-shadow:none;background:#fff}
+body[data-stage="prep"] .ph-stage-chip{background:#e6e8f5;color:#3f4a8a}
+body[data-stage="adult"] .ph-stage,body[data-stage="adult"] .ph-level{border-width:1px;border-radius:8px}
+body[data-stage="adult"] .ph-stage-chip{background:#f1f3f6;color:#3c4a5f}
+
+@media (max-width:640px){
+  .ph-brand-logo{width:48px;height:48px}
+  .ph-nav a{min-height:40px;padding:0 14px;font-size:.88rem}
+}
