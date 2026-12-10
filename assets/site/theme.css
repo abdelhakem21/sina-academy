@@ -194,3 +194,11 @@ body[data-stage="kg"] .ph-nav a{min-height:48px}
 @media (prefers-reduced-motion:reduce){.kg-hero__mascot{animation:none}}
 body[data-stage="prep"] .ph-play,body[data-stage="adult"] .ph-play{font-size:1rem;padding:12px 22px;box-shadow:none}
 body[data-stage="prep"] .ph-title{font-size:clamp(28px,3.4vw,38px)}
+
+/* the sticker moment on a phonics letter page */
+.kg-found{display:flex;align-items:center;gap:14px;margin:22px 0 6px;padding:16px 18px;background:#fff8ee;border:3px solid #ffe2c9;border-radius:24px;box-shadow:0 10px 0 rgba(255,122,89,.10)}
+.kg-found__mascot{width:74px;height:74px;flex:0 0 auto;animation:bob 3.2s ease-in-out infinite}
+.kg-found__title{margin:0;font-family:var(--sn-display);font-weight:900;font-size:1.35rem;color:#c2410c}
+.kg-found__sub{margin:4px 0 0;font-weight:700;color:#7a5638}
+.kg-found__sub a{color:#0f5c50;font-weight:900}
+@media (prefers-reduced-motion:reduce){.kg-found__mascot{animation:none}}
