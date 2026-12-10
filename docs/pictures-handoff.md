@@ -158,11 +158,25 @@ an extra word, as the user asked.
 
 ## Status
 
-Done and live: Oxford Discover 1 units 1-12, 171 pictures.
+Updated 11 December 2026, 00:30.
 
-Ready to run: Oxford Discover 1 units 13-18. The prompts for all six units are
-written in `data/vocab-prompts/oxford-discover-1-units-13-18.json`; run them as
-six batches of fourteen.
+Done and live:
+- Oxford Discover 1: all 18 units, 252 pictures, 14 of 14 on every unit. Level 1 is complete end to end.
+- Oxford Discover 2: units 1-7 target words drawn (9 each, 63 pictures).
+- Every games page of all three tracks exists and renders; pages without pictures show placeholder tiles.
+
+Left, in the agreed order: Oxford Discover 2 units 8-18 target words, then Oxford
+Discover 3, 4, 5, 6, Power Up 2, Cambridge Primary Path 1 target words, then the
+"More words" pass over every book.
+
+## Quota behaviour worth knowing
+
+The 210-a-day cap is on the account, not on this agent, and other agents draw
+from the same pot. On the night of 10-11 December the cap was hit after only
+about 121 of my own pictures, so expect to run out earlier than 210 if another
+agent is generating artwork that day. When it trips, `tools image create` fails
+with "daily image limit reached (210 per day); resets at the user's local
+midnight" and it resets at 00:00 Cairo. Do not queue work assuming a full 210.
 
 ## Order of work agreed with the user
 

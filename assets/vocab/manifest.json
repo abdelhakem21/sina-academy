@@ -2351,7 +2351,71 @@
      "title": "Subtraction",
      "page": "courses/oxford-discover/games/l2-unit-07.html",
      "wordCount": 15,
-     "words": []
+     "words": [
+      {
+       "word": "column",
+       "ar": "عمود",
+       "file": "assets/vocab/oxford-discover-2/unit-07/column.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "double-digit number",
+       "ar": "عدد من رقمين",
+       "file": "assets/vocab/oxford-discover-2/unit-07/double-digit-number.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "left",
+       "ar": "باقي / متبقي",
+       "file": "assets/vocab/oxford-discover-2/unit-07/left.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "minus sign",
+       "ar": "علامة الطرح -",
+       "file": "assets/vocab/oxford-discover-2/unit-07/minus-sign.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "row",
+       "ar": "صف",
+       "file": "assets/vocab/oxford-discover-2/unit-07/row.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "single-digit number",
+       "ar": "عدد من رقم واحد",
+       "file": "assets/vocab/oxford-discover-2/unit-07/single-digit-number.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "subtraction",
+       "ar": "طرح",
+       "file": "assets/vocab/oxford-discover-2/unit-07/subtraction.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "take away",
+       "ar": "يطرح / يأخذ",
+       "file": "assets/vocab/oxford-discover-2/unit-07/take-away.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "test score",
+       "ar": "درجة الاختبار",
+       "file": "assets/vocab/oxford-discover-2/unit-07/test-score.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 8,
