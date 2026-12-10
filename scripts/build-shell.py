@@ -33,6 +33,12 @@ TARGETS = [
     ("exam/exam.css", "../assets/fonts"),      # exam.css sits under exam/, so two levels up
 ]
 
+# stylesheets that get the typefaces but not the shell: the student login keeps
+# its own layout, it only takes the site's faces.
+FONTS_ONLY = [
+    ("students/styles.css", "../assets/fonts"),
+]
+
 START = ("/* ===== shell: generated from assets/site/shell.css by "
          "scripts/build-shell.py. Edit the source, then run the script. ===== */")
 END = "/* ===== end shell ===== */"
@@ -51,6 +57,19 @@ def fonts_block(prefix):
 
 
 def main():
+    for rel, prefix in FONTS_ONLY:
+        path = os.path.join(ROOT, rel)
+        if not os.path.isfile(path):
+            print("skip", rel)
+            continue
+        s = open(path, encoding="utf-8").read()
+        head = s.split(FONTS_START)[0].rstrip() + "\n"
+        s2 = head + "\n" + fonts_block(prefix)
+        if s2 != s:
+            open(path, "w", encoding="utf-8").write(s2)
+            print("updated", rel)
+        else:
+            print("unchanged", rel)
     for rel, prefix in TARGETS:
         path = os.path.join(ROOT, rel)
         if not os.path.isfile(path):
