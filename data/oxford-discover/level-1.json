@@ -1,0 +1,3947 @@
+{
+ "schemaVersion": 1,
+ "course": "oxford-discover",
+ "book": "Oxford Discover",
+ "edition": "2nd edition",
+ "level": 1,
+ "stage": "Primary 1",
+ "targetLanguage": "en",
+ "supportLanguage": "ar",
+ "unitCount": 18,
+ "units": [
+  {
+   "unit": 1,
+   "title": "Families and Friends",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Who are your family and friends?",
+    "subject": "Social Studies: Community"
+   },
+   "grammar": {
+    "point": "Verb Be",
+    "rule": "I am · You are · He / She / It is · We / They are",
+    "explanation": "We use am, is and are to say who someone is or how they feel. I am. You are. He is. She is. It is. We are. They are. To say no, add not: I am not, he is not (isn't), they are not (aren't).",
+    "explanationAr": "بنستخدم am مع I، و is مع he و she و it، و are مع you و we و they.",
+    "examples": [
+     "I am Ali.",
+     "He's eight years old.",
+     "They are my parents."
+    ],
+    "commonMistake": {
+     "wrong": "He are my brother.",
+     "right": "He is my brother.",
+     "why": "With he, she and it we use is, not are."
+    }
+   },
+   "words": [
+    {
+     "word": "brother",
+     "arabic": "أخ",
+     "definition": "a boy who has the same parents as you",
+     "example": "My brother is ten years old."
+    },
+    {
+     "word": "family",
+     "arabic": "عائلة",
+     "definition": "a group of people like parents, children and grandparents",
+     "example": "My family is big."
+    },
+    {
+     "word": "father",
+     "arabic": "أب",
+     "definition": "the man who is your parent",
+     "example": "My father is a teacher."
+    },
+    {
+     "word": "friend",
+     "arabic": "صديق",
+     "definition": "a person you like and play with",
+     "example": "Amira is my best friend."
+    },
+    {
+     "word": "grandfather",
+     "arabic": "جَدّ",
+     "definition": "the father of your mother or father",
+     "example": "My grandfather is old."
+    },
+    {
+     "word": "grandmother",
+     "arabic": "جَدّة",
+     "definition": "the mother of your mother or father",
+     "example": "My grandmother makes tasty food."
+    },
+    {
+     "word": "mother",
+     "arabic": "أم",
+     "definition": "the woman who is your parent",
+     "example": "My mother is kind."
+    },
+    {
+     "word": "sister",
+     "arabic": "أخت",
+     "definition": "a girl who has the same parents as you",
+     "example": "I have one sister."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "aunt",
+     "arabic": "عمة / خالة"
+    },
+    {
+     "word": "cousin",
+     "arabic": "ابن أو بنت العم أو الخال"
+    },
+    {
+     "word": "daughter",
+     "arabic": "ابنة"
+    },
+    {
+     "word": "parents",
+     "arabic": "الوالدان"
+    },
+    {
+     "word": "son",
+     "arabic": "ابن"
+    },
+    {
+     "word": "uncle",
+     "arabic": "عم / خال"
+    }
+   ],
+   "readingWords": [
+    "big",
+    "live with",
+    "old",
+    "play",
+    "share",
+    "small",
+    "together",
+    "young",
+    "cold",
+    "hot",
+    "help"
+   ],
+   "questions": [
+    {
+     "id": "L1U1Q1",
+     "skill": "vocabulary",
+     "prompt": "My father's mother is my ___.",
+     "options": [
+      "grandmother",
+      "sister",
+      "friend"
+     ],
+     "answer": 0,
+     "reason": "Your father's mother is your grandmother."
+    },
+    {
+     "id": "L1U1Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a person you like and play with.",
+     "options": [
+      "friend",
+      "family",
+      "father"
+     ],
+     "answer": 0,
+     "reason": "A friend is someone you like and play with."
+    },
+    {
+     "id": "L1U1Q3",
+     "skill": "vocabulary",
+     "prompt": "My mother, father and sister are my ___.",
+     "options": [
+      "family",
+      "friend",
+      "brother"
+     ],
+     "answer": 0,
+     "reason": "Parents and children together are a family."
+    },
+    {
+     "id": "L1U1Q4",
+     "skill": "vocabulary",
+     "prompt": "Which word means \"a boy who has the same parents as you\"?",
+     "options": [
+      "brother",
+      "sister",
+      "grandfather"
+     ],
+     "answer": 0,
+     "reason": "A brother is a boy in your family with the same parents."
+    },
+    {
+     "id": "L1U1Q5",
+     "skill": "vocabulary",
+     "prompt": "She is my parents' daughter. She is my ___.",
+     "options": [
+      "sister",
+      "mother",
+      "aunt"
+     ],
+     "answer": 0,
+     "reason": "A daughter of your parents is your sister."
+    },
+    {
+     "id": "L1U1Q6",
+     "skill": "grammar",
+     "prompt": "He ___ eight years old.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With he we use is."
+    },
+    {
+     "id": "L1U1Q7",
+     "skill": "grammar",
+     "prompt": "They ___ my parents.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With they we use are."
+    },
+    {
+     "id": "L1U1Q8",
+     "skill": "grammar",
+     "prompt": "I ___ Ali.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With I we always use am."
+    },
+    {
+     "id": "L1U1Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She is my sister.",
+      "She are my sister.",
+      "She am my sister."
+     ],
+     "answer": 0,
+     "reason": "She takes is."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "Elliot’s New Friend",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Who are your family and friends?",
+    "subject": "Social Studies: Community"
+   },
+   "grammar": {
+    "point": "Demonstratives: This, That, These, Those",
+    "rule": "This / That + one thing · These / Those + two or more things. This and these are near. That and those are far.",
+    "explanation": "Use this for one thing near you and these for many things near you. Use that for one thing far from you and those for many things far from you. The verb changes too: This is ... / These are ...",
+    "explanationAr": "this و these للحاجة القريبة، that و those للحاجة البعيدة. this و that مع المفرد، these و those مع الجمع.",
+    "examples": [
+     "This is a zebra.",
+     "Those are lions.",
+     "That is my friend."
+    ],
+    "commonMistake": {
+     "wrong": "This are a zebra.",
+     "right": "This is a zebra.",
+     "why": "This is for one thing, so it takes is. These takes are."
+    }
+   },
+   "words": [
+    {
+     "word": "eat",
+     "arabic": "يأكل",
+     "definition": "to put food in your mouth and swallow it",
+     "example": "Elephants eat grass."
+    },
+    {
+     "word": "elephant",
+     "arabic": "فيل",
+     "definition": "a very big grey animal with a long nose",
+     "example": "The elephant is big."
+    },
+    {
+     "word": "lonely",
+     "arabic": "وحيد / حزين لأنه لوحده",
+     "definition": "sad because you are alone",
+     "example": "The tortoise is lonely."
+    },
+    {
+     "word": "play",
+     "arabic": "يلعب",
+     "definition": "to have fun doing something",
+     "example": "I play with my friend."
+    },
+    {
+     "word": "sad",
+     "arabic": "حزين",
+     "definition": "not happy",
+     "example": "The boy is sad."
+    },
+    {
+     "word": "scared",
+     "arabic": "خائف",
+     "definition": "afraid of something",
+     "example": "The little bird is scared."
+    },
+    {
+     "word": "sleep",
+     "arabic": "ينام",
+     "definition": "to close your eyes and rest at night",
+     "example": "Cats sleep a lot."
+    },
+    {
+     "word": "tortoise",
+     "arabic": "سلحفاة",
+     "definition": "a slow animal with a hard shell on its back",
+     "example": "The tortoise is slow."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bird",
+     "arabic": "طائر"
+    },
+    {
+     "word": "goldfish",
+     "arabic": "سمكة ذهبية"
+    },
+    {
+     "word": "hamster",
+     "arabic": "هامستر"
+    },
+    {
+     "word": "kitten",
+     "arabic": "قطة صغيرة"
+    },
+    {
+     "word": "lizard",
+     "arabic": "سحلية"
+    },
+    {
+     "word": "rabbit",
+     "arabic": "أرنب"
+    }
+   ],
+   "readingWords": [
+    "pet",
+    "run away",
+    "have fun"
+   ],
+   "questions": [
+    {
+     "id": "L1U2Q1",
+     "skill": "vocabulary",
+     "prompt": "Which animal is very big and grey and has a long nose?",
+     "options": [
+      "elephant",
+      "tortoise",
+      "kitten"
+     ],
+     "answer": 0,
+     "reason": "The elephant is the big grey animal with a long nose."
+    },
+    {
+     "id": "L1U2Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ has a hard shell on its back and walks slowly.",
+     "options": [
+      "tortoise",
+      "bird",
+      "goldfish"
+     ],
+     "answer": 0,
+     "reason": "A tortoise has a shell and moves slowly."
+    },
+    {
+     "id": "L1U2Q3",
+     "skill": "vocabulary",
+     "prompt": "If you are ___ , you are not happy.",
+     "options": [
+      "sad",
+      "scared",
+      "lonely"
+     ],
+     "answer": 0,
+     "reason": "Sad means not happy."
+    },
+    {
+     "id": "L1U2Q4",
+     "skill": "vocabulary",
+     "prompt": "At night I go to bed and ___.",
+     "options": [
+      "sleep",
+      "eat",
+      "play"
+     ],
+     "answer": 0,
+     "reason": "You sleep at night in bed."
+    },
+    {
+     "id": "L1U2Q5",
+     "skill": "vocabulary",
+     "prompt": "The boy has no friends and he feels ___.",
+     "options": [
+      "lonely",
+      "scared",
+      "sad"
+     ],
+     "answer": 0,
+     "reason": "Lonely is the feeling of being alone with no friends."
+    },
+    {
+     "id": "L1U2Q6",
+     "skill": "grammar",
+     "prompt": "___ is a zebra. (one zebra near you)",
+     "options": [
+      "This",
+      "These",
+      "Those"
+     ],
+     "answer": 0,
+     "reason": "One thing near you takes this."
+    },
+    {
+     "id": "L1U2Q7",
+     "skill": "grammar",
+     "prompt": "___ are lions. (many lions far from you)",
+     "options": [
+      "Those",
+      "This",
+      "That"
+     ],
+     "answer": 0,
+     "reason": "Many things far away take those."
+    },
+    {
+     "id": "L1U2Q8",
+     "skill": "grammar",
+     "prompt": "___ is my friend. (one friend far from you)",
+     "options": [
+      "That",
+      "These",
+      "This"
+     ],
+     "answer": 0,
+     "reason": "One thing far away takes that."
+    },
+    {
+     "id": "L1U2Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "These are my books.",
+      "These is my books.",
+      "This are my books."
+     ],
+     "answer": 0,
+     "reason": "These is for many things and takes are."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "Who’s in the Tree?",
+   "bigQuestion": {
+    "number": 2,
+    "text": "Where can we see colors?",
+    "subject": "Art"
+   },
+   "grammar": {
+    "point": "There is … / There are …",
+    "rule": "There is + one thing · There are + two or more things",
+    "explanation": "Use There is to say one thing is somewhere. Use There are to say two or more things are somewhere. We often shorten it: There's a spider. For no, we say There isn't ... / There aren't ...",
+    "explanationAr": "There is مع المفرد، و There are مع الجمع. مثال: There's a spider / There are two kittens.",
+    "examples": [
+     "There's a black spider.",
+     "There are two white kittens.",
+     "There isn't a red bird."
+    ],
+    "commonMistake": {
+     "wrong": "There are a black spider.",
+     "right": "There is a black spider.",
+     "why": "One spider is singular, so it takes There is."
+    }
+   },
+   "words": [
+    {
+     "word": "black",
+     "arabic": "أسود",
+     "definition": "the colour of the night sky",
+     "example": "The cat is black."
+    },
+    {
+     "word": "blue",
+     "arabic": "أزرق",
+     "definition": "the colour of the sky on a sunny day",
+     "example": "The sky is blue."
+    },
+    {
+     "word": "brown",
+     "arabic": "بني",
+     "definition": "the colour of chocolate and wood",
+     "example": "The tree is brown."
+    },
+    {
+     "word": "green",
+     "arabic": "أخضر",
+     "definition": "the colour of grass and leaves",
+     "example": "The leaves are green."
+    },
+    {
+     "word": "purple",
+     "arabic": "بنفسجي",
+     "definition": "a colour between red and blue",
+     "example": "She has a purple bag."
+    },
+    {
+     "word": "red",
+     "arabic": "أحمر",
+     "definition": "the colour of a tomato",
+     "example": "The apple is red."
+    },
+    {
+     "word": "white",
+     "arabic": "أبيض",
+     "definition": "the colour of snow and milk",
+     "example": "The cloud is white."
+    },
+    {
+     "word": "yellow",
+     "arabic": "أصفر",
+     "definition": "the colour of the sun",
+     "example": "The sun is yellow."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "dark",
+     "arabic": "داكن / مظلم"
+    },
+    {
+     "word": "fireworks",
+     "arabic": "ألعاب نارية"
+    },
+    {
+     "word": "gray",
+     "arabic": "رمادي"
+    },
+    {
+     "word": "light",
+     "arabic": "فاتح"
+    },
+    {
+     "word": "orange",
+     "arabic": "برتقالي"
+    },
+    {
+     "word": "pink",
+     "arabic": "وردي"
+    }
+   ],
+   "readingWords": [
+    "butterflies",
+    "cats",
+    "colors",
+    "dogs",
+    "spiders",
+    "sun",
+    "tree"
+   ],
+   "questions": [
+    {
+     "id": "L1U3Q1",
+     "skill": "vocabulary",
+     "prompt": "The colour of grass and leaves is ___.",
+     "options": [
+      "green",
+      "brown",
+      "blue"
+     ],
+     "answer": 0,
+     "reason": "Grass and leaves are green."
+    },
+    {
+     "id": "L1U3Q2",
+     "skill": "vocabulary",
+     "prompt": "The colour of the sun is ___.",
+     "options": [
+      "yellow",
+      "purple",
+      "black"
+     ],
+     "answer": 0,
+     "reason": "The sun is yellow."
+    },
+    {
+     "id": "L1U3Q3",
+     "skill": "vocabulary",
+     "prompt": "The colour of milk and snow is ___.",
+     "options": [
+      "white",
+      "red",
+      "gray"
+     ],
+     "answer": 0,
+     "reason": "Milk and snow are white."
+    },
+    {
+     "id": "L1U3Q4",
+     "skill": "vocabulary",
+     "prompt": "The colour of chocolate is ___.",
+     "options": [
+      "brown",
+      "green",
+      "pink"
+     ],
+     "answer": 0,
+     "reason": "Chocolate is brown."
+    },
+    {
+     "id": "L1U3Q5",
+     "skill": "vocabulary",
+     "prompt": "Red and blue together make ___.",
+     "options": [
+      "purple",
+      "orange",
+      "white"
+     ],
+     "answer": 0,
+     "reason": "Red and blue mix to make purple."
+    },
+    {
+     "id": "L1U3Q6",
+     "skill": "grammar",
+     "prompt": "___ a black spider on the tree.",
+     "options": [
+      "There's",
+      "There are",
+      "There isn't"
+     ],
+     "answer": 0,
+     "reason": "One spider takes There is / There's."
+    },
+    {
+     "id": "L1U3Q7",
+     "skill": "grammar",
+     "prompt": "___ two white kittens under the tree.",
+     "options": [
+      "There are",
+      "There is",
+      "There's"
+     ],
+     "answer": 0,
+     "reason": "Two kittens take There are."
+    },
+    {
+     "id": "L1U3Q8",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "There are three red flowers.",
+      "There is three red flowers.",
+      "There are a red flower."
+     ],
+     "answer": 0,
+     "reason": "Three flowers is plural, so it takes There are."
+    },
+    {
+     "id": "L1U3Q9",
+     "skill": "grammar",
+     "prompt": "___ a yellow bird in the tree? Yes, there is.",
+     "options": [
+      "Is there",
+      "Are there",
+      "There is"
+     ],
+     "answer": 0,
+     "reason": "A question about one thing starts with Is there."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Let’s Make Colors!",
+   "bigQuestion": {
+    "number": 2,
+    "text": "Where can we see colors?",
+    "subject": "Art"
+   },
+   "grammar": {
+    "point": "Prepositions of Place: In, On, Under, Next To",
+    "rule": "in = inside · on = on top of · under = below · next to = beside",
+    "explanation": "We use in, on, under and next to to say where something is. In means inside something. On means on top of something. Under means below something. Next to means beside something.",
+    "explanationAr": "in = جوه، on = فوق، under = تحت، next to = جنب.",
+    "examples": [
+     "The starfish is under the seaweed.",
+     "The seashells are on the sand.",
+     "There's a starfish next to me."
+    ],
+    "commonMistake": {
+     "wrong": "The fish is in the table.",
+     "right": "The fish is on the table.",
+     "why": "The fish is on top of the table, so we use on."
+    }
+   },
+   "words": [
+    {
+     "word": "jellyfish",
+     "arabic": "قنديل البحر",
+     "definition": "a soft sea animal that can sting",
+     "example": "The jellyfish is in the sea."
+    },
+    {
+     "word": "mix",
+     "arabic": "يخلط",
+     "definition": "to put two or more things together",
+     "example": "Mix red and yellow to make orange."
+    },
+    {
+     "word": "mural",
+     "arabic": "جدارية / رسم على الحائط",
+     "definition": "a big picture painted on a wall",
+     "example": "We paint a mural at school."
+    },
+    {
+     "word": "ocean",
+     "arabic": "محيط",
+     "definition": "a very big sea",
+     "example": "The ocean is blue."
+    },
+    {
+     "word": "sand",
+     "arabic": "رمل",
+     "definition": "the tiny yellow pieces on the beach",
+     "example": "The children play in the sand."
+    },
+    {
+     "word": "seashell",
+     "arabic": "صَدفة",
+     "definition": "the hard house of a sea animal",
+     "example": "I have a pink seashell."
+    },
+    {
+     "word": "seaweed",
+     "arabic": "طحالب البحر",
+     "definition": "a green plant that grows in the sea",
+     "example": "The seaweed is green."
+    },
+    {
+     "word": "starfish",
+     "arabic": "نجم البحر",
+     "definition": "a sea animal shaped like a star",
+     "example": "The starfish is under the seaweed."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "hat",
+     "arabic": "قبعة"
+    },
+    {
+     "word": "jacket",
+     "arabic": "جاكيت"
+    },
+    {
+     "word": "pants",
+     "arabic": "بنطلون"
+    },
+    {
+     "word": "shorts",
+     "arabic": "شورت"
+    },
+    {
+     "word": "sneakers",
+     "arabic": "حذاء رياضي"
+    },
+    {
+     "word": "T-shirt",
+     "arabic": "تي شيرت"
+    }
+   ],
+   "readingWords": [
+    "clothes",
+    "paint",
+    "primary color",
+    "secondary color"
+   ],
+   "questions": [
+    {
+     "id": "L1U4Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a big picture painted on a wall.",
+     "options": [
+      "mural",
+      "seashell",
+      "sand"
+     ],
+     "answer": 0,
+     "reason": "A mural is a picture on a wall."
+    },
+    {
+     "id": "L1U4Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a sea animal shaped like a star.",
+     "options": [
+      "starfish",
+      "jellyfish",
+      "seashell"
+     ],
+     "answer": 0,
+     "reason": "A starfish looks like a star."
+    },
+    {
+     "id": "L1U4Q3",
+     "skill": "vocabulary",
+     "prompt": "You ___ red and yellow to make orange.",
+     "options": [
+      "mix",
+      "paint",
+      "eat"
+     ],
+     "answer": 0,
+     "reason": "Mix means to put colours together."
+    },
+    {
+     "id": "L1U4Q4",
+     "skill": "vocabulary",
+     "prompt": "The ___ is a very big sea.",
+     "options": [
+      "ocean",
+      "sand",
+      "seaweed"
+     ],
+     "answer": 0,
+     "reason": "The ocean is the very big sea."
+    },
+    {
+     "id": "L1U4Q5",
+     "skill": "vocabulary",
+     "prompt": "The beach is covered with yellow ___.",
+     "options": [
+      "sand",
+      "seaweed",
+      "mural"
+     ],
+     "answer": 0,
+     "reason": "Sand covers the beach."
+    },
+    {
+     "id": "L1U4Q6",
+     "skill": "grammar",
+     "prompt": "The starfish is ___ the seaweed. (below it)",
+     "options": [
+      "under",
+      "on",
+      "next to"
+     ],
+     "answer": 0,
+     "reason": "Under means below."
+    },
+    {
+     "id": "L1U4Q7",
+     "skill": "grammar",
+     "prompt": "The seashells are ___ the sand. (on top of it)",
+     "options": [
+      "on",
+      "in",
+      "under"
+     ],
+     "answer": 0,
+     "reason": "On means on top of something."
+    },
+    {
+     "id": "L1U4Q8",
+     "skill": "grammar",
+     "prompt": "My hat is ___ my head.",
+     "options": [
+      "on",
+      "in",
+      "under"
+     ],
+     "answer": 0,
+     "reason": "A hat sits on top of your head."
+    },
+    {
+     "id": "L1U4Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The jellyfish is in the ocean.",
+      "The jellyfish is on the ocean.",
+      "The jellyfish is under the ocean."
+     ],
+     "answer": 0,
+     "reason": "A sea animal lives inside the water, so we use in."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "Animal Homes",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Where do animals live?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Where Questions with Verb Be",
+    "rule": "Where is + one thing? It's ... · Where are + two or more? They're ...",
+    "explanation": "We ask Where to find out about a place. With one animal we say Where is ...? and answer It's in the nest. With many animals we say Where are ...? and answer They're in the pond.",
+    "explanationAr": "Where is مع المفرد والرد It's، و Where are مع الجمع والرد They're.",
+    "examples": [
+     "Where's the eagle?",
+     "Where are the chicks?",
+     "They're in the nest."
+    ],
+    "commonMistake": {
+     "wrong": "Where are the eagle?",
+     "right": "Where is the eagle?",
+     "why": "One eagle is singular, so we use Where is."
+    }
+   },
+   "words": [
+    {
+     "word": "chick",
+     "arabic": "كتكوت / فرخ",
+     "definition": "a baby bird",
+     "example": "The chick is in the nest."
+    },
+    {
+     "word": "crab",
+     "arabic": "سلطعون / كابوريا",
+     "definition": "a sea animal with a hard shell and big claws",
+     "example": "The crab lives under the rocks."
+    },
+    {
+     "word": "eagle",
+     "arabic": "نسر",
+     "definition": "a big bird that flies high",
+     "example": "The eagle is in the tree."
+    },
+    {
+     "word": "hive",
+     "arabic": "خلية نحل",
+     "definition": "the home of bees",
+     "example": "The bees live in a hive."
+    },
+    {
+     "word": "honeybee",
+     "arabic": "نحلة العسل",
+     "definition": "a bee that makes honey",
+     "example": "The honeybee makes honey."
+    },
+    {
+     "word": "nest",
+     "arabic": "عش",
+     "definition": "the home a bird makes for its eggs",
+     "example": "The bird is in its nest."
+    },
+    {
+     "word": "opossum",
+     "arabic": "أبوسوم",
+     "definition": "a small animal that lives in a tree hole",
+     "example": "The opossum sleeps in the day."
+    },
+    {
+     "word": "tree hollow",
+     "arabic": "تجويف في الشجرة",
+     "definition": "a hole inside a tree",
+     "example": "The opossum lives in a tree hollow."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "field",
+     "arabic": "حقل"
+    },
+    {
+     "word": "frog",
+     "arabic": "ضفدع"
+    },
+    {
+     "word": "mouse",
+     "arabic": "فأر"
+    },
+    {
+     "word": "pond",
+     "arabic": "بركة ماء"
+    },
+    {
+     "word": "squirrel",
+     "arabic": "سنجاب"
+    },
+    {
+     "word": "woods",
+     "arabic": "غابة"
+    }
+   ],
+   "readingWords": [
+    "dry",
+    "home",
+    "leaves",
+    "live",
+    "safe",
+    "foxes"
+   ],
+   "questions": [
+    {
+     "id": "L1U5Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a baby bird.",
+     "options": [
+      "chick",
+      "crab",
+      "frog"
+     ],
+     "answer": 0,
+     "reason": "A chick is a baby bird."
+    },
+    {
+     "id": "L1U5Q2",
+     "skill": "vocabulary",
+     "prompt": "Bees live in a ___.",
+     "options": [
+      "hive",
+      "nest",
+      "pond"
+     ],
+     "answer": 0,
+     "reason": "Bees live in a hive."
+    },
+    {
+     "id": "L1U5Q3",
+     "skill": "vocabulary",
+     "prompt": "A bird makes a ___ for its eggs.",
+     "options": [
+      "nest",
+      "hive",
+      "tree hollow"
+     ],
+     "answer": 0,
+     "reason": "Birds build nests for their eggs."
+    },
+    {
+     "id": "L1U5Q4",
+     "skill": "vocabulary",
+     "prompt": "The ___ is a big bird that flies very high.",
+     "options": [
+      "eagle",
+      "chick",
+      "honeybee"
+     ],
+     "answer": 0,
+     "reason": "The eagle flies high in the sky."
+    },
+    {
+     "id": "L1U5Q5",
+     "skill": "vocabulary",
+     "prompt": "The opossum sleeps in a ___ inside a tree.",
+     "options": [
+      "tree hollow",
+      "nest",
+      "field"
+     ],
+     "answer": 0,
+     "reason": "A tree hollow is the hole inside a tree."
+    },
+    {
+     "id": "L1U5Q6",
+     "skill": "grammar",
+     "prompt": "___ the eagle?",
+     "options": [
+      "Where's",
+      "Where are",
+      "Where"
+     ],
+     "answer": 0,
+     "reason": "One eagle takes Where is / Where's."
+    },
+    {
+     "id": "L1U5Q7",
+     "skill": "grammar",
+     "prompt": "Where ___ the chicks?",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "Chicks is plural, so it takes are."
+    },
+    {
+     "id": "L1U5Q8",
+     "skill": "grammar",
+     "prompt": "Where are the frogs? ___ in the pond.",
+     "options": [
+      "They're",
+      "It's",
+      "There"
+     ],
+     "answer": 0,
+     "reason": "Many frogs are answered with They're."
+    },
+    {
+     "id": "L1U5Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "Where is the mouse?",
+      "Where are the mouse?",
+      "Where the mouse is?"
+     ],
+     "answer": 0,
+     "reason": "One mouse is singular, so we use Where is."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "My Friend Anak",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Where do animals live?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "What and Who Questions with Verb Be",
+    "rule": "What is ...? asks about a thing · Who is ...? asks about a person",
+    "explanation": "We use What to ask about a thing or an animal and Who to ask about a person. The answer with one thing or person is It's ... or He's / She's ...",
+    "explanationAr": "What للسؤال عن شيء أو حيوان، و Who للسؤال عن شخص.",
+    "examples": [
+     "What's that?",
+     "Who's this?",
+     "Who's she? She's my teacher."
+    ],
+    "commonMistake": {
+     "wrong": "Who is that? It's a baby orangutan.",
+     "right": "What is that? It's a baby orangutan.",
+     "why": "An animal is a thing here, so the question uses What."
+    }
+   },
+   "words": [
+    {
+     "word": "miss",
+     "arabic": "يشتاق إلى",
+     "definition": "to feel sad because someone is not with you",
+     "example": "I miss my friend when she is away."
+    },
+    {
+     "word": "orangutan",
+     "arabic": "إنسان الغاب",
+     "definition": "a big brown ape from the rainforest",
+     "example": "The orangutan lives in the rainforest."
+    },
+    {
+     "word": "put out",
+     "arabic": "يُخرج / يضع في الخارج",
+     "definition": "to take something outside and leave it there",
+     "example": "They put out food for the animals."
+    },
+    {
+     "word": "rainforest",
+     "arabic": "الغابة المطيرة",
+     "definition": "a hot forest with lots of rain and trees",
+     "example": "Many animals live in the rainforest."
+    },
+    {
+     "word": "reserve",
+     "arabic": "محمية طبيعية",
+     "definition": "a safe place where animals are protected",
+     "example": "The orangutans live in a reserve."
+    },
+    {
+     "word": "take a nap",
+     "arabic": "يأخذ قيلولة",
+     "definition": "to sleep for a short time",
+     "example": "The baby takes a nap in the afternoon."
+    },
+    {
+     "word": "take care of",
+     "arabic": "يعتني بـ",
+     "definition": "to look after someone and keep them safe",
+     "example": "She takes care of the baby orangutan."
+    },
+    {
+     "word": "teach",
+     "arabic": "يُعلِّم",
+     "definition": "to help someone learn something",
+     "example": "They teach the young orangutans."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "afternoon",
+     "arabic": "بعد الظهر"
+    },
+    {
+     "word": "day",
+     "arabic": "نهار"
+    },
+    {
+     "word": "evening",
+     "arabic": "مساء"
+    },
+    {
+     "word": "midday",
+     "arabic": "منتصف النهار"
+    },
+    {
+     "word": "morning",
+     "arabic": "صباح"
+    },
+    {
+     "word": "night",
+     "arabic": "ليل"
+    }
+   ],
+   "readingWords": [
+    "baby",
+    "flowers",
+    "fruit",
+    "happy"
+   ],
+   "questions": [
+    {
+     "id": "L1U6Q1",
+     "skill": "vocabulary",
+     "prompt": "You ___ someone when you are sad they are not with you.",
+     "options": [
+      "miss",
+      "teach",
+      "put out"
+     ],
+     "answer": 0,
+     "reason": "To miss someone is to feel sad they are away."
+    },
+    {
+     "id": "L1U6Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a hot forest with lots of rain.",
+     "options": [
+      "rainforest",
+      "reserve",
+      "nest"
+     ],
+     "answer": 0,
+     "reason": "A rainforest is hot and very wet."
+    },
+    {
+     "id": "L1U6Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a safe place for animals.",
+     "options": [
+      "reserve",
+      "rainforest",
+      "hive"
+     ],
+     "answer": 0,
+     "reason": "A reserve protects the animals that live there."
+    },
+    {
+     "id": "L1U6Q4",
+     "skill": "vocabulary",
+     "prompt": "The baby is tired, so she will ___.",
+     "options": [
+      "take a nap",
+      "take care of",
+      "teach"
+     ],
+     "answer": 0,
+     "reason": "A nap is a short sleep."
+    },
+    {
+     "id": "L1U6Q5",
+     "skill": "vocabulary",
+     "prompt": "The mother ___ the baby and keeps her safe.",
+     "options": [
+      "takes care of",
+      "misses",
+      "puts out"
+     ],
+     "answer": 0,
+     "reason": "To take care of someone is to look after them."
+    },
+    {
+     "id": "L1U6Q6",
+     "skill": "grammar",
+     "prompt": "___ that? It's a big tree.",
+     "options": [
+      "What's",
+      "Who's",
+      "Where's"
+     ],
+     "answer": 0,
+     "reason": "A tree is a thing, so we ask What's."
+    },
+    {
+     "id": "L1U6Q7",
+     "skill": "grammar",
+     "prompt": "___ this? It's my teacher.",
+     "options": [
+      "Who's",
+      "What's",
+      "Where's"
+     ],
+     "answer": 0,
+     "reason": "A teacher is a person, so we ask Who's."
+    },
+    {
+     "id": "L1U6Q8",
+     "skill": "grammar",
+     "prompt": "___ she? She's my sister.",
+     "options": [
+      "Who's",
+      "What's",
+      "Where's"
+     ],
+     "answer": 0,
+     "reason": "A sister is a person, so we ask Who's."
+    },
+    {
+     "id": "L1U6Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "What is that animal?",
+      "Who is that animal?",
+      "What are that animal?"
+     ],
+     "answer": 0,
+     "reason": "For an animal we use What, and one animal takes is."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "The Four Seasons",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How are seasons different?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Simple Present with It",
+    "rule": "It + verb + s · It doesn't + verb",
+    "explanation": "When we talk about the weather we start with It. With he, she and it the verb takes s: It gets hot. It snows. To say no we use doesn't and the verb has no s: It doesn't snow.",
+    "explanationAr": "للكلام عن الطقس نبدأ بـ It والفعل بياخد s: It gets hot. وللنفي بنستخدم doesn't والفعل من غير s.",
+    "examples": [
+     "It gets hot in the summer.",
+     "It snows in the winter.",
+     "It doesn't snow in the summer."
+    ],
+    "commonMistake": {
+     "wrong": "It snow in the winter.",
+     "right": "It snows in the winter.",
+     "why": "With it the verb takes s: snows."
+    }
+   },
+   "words": [
+    {
+     "word": "cold",
+     "arabic": "بارد",
+     "definition": "not hot, like ice",
+     "example": "It is cold in the winter."
+    },
+    {
+     "word": "cool",
+     "arabic": "منعش البرودة",
+     "definition": "a little cold, but nice",
+     "example": "The evening is cool."
+    },
+    {
+     "word": "hot",
+     "arabic": "حار",
+     "definition": "very warm, like the sun in summer",
+     "example": "It gets hot in the summer."
+    },
+    {
+     "word": "long",
+     "arabic": "طويل",
+     "definition": "not short",
+     "example": "The days are long in the summer."
+    },
+    {
+     "word": "rain",
+     "arabic": "مطر",
+     "definition": "water that falls from the sky",
+     "example": "We get a lot of rain in the winter."
+    },
+    {
+     "word": "short",
+     "arabic": "قصير",
+     "definition": "not long",
+     "example": "The days are short in the winter."
+    },
+    {
+     "word": "snow",
+     "arabic": "ثلج",
+     "definition": "soft white flakes that fall when it is very cold",
+     "example": "It snows in the winter."
+    },
+    {
+     "word": "warm",
+     "arabic": "دافئ",
+     "definition": "a little hot, in a nice way",
+     "example": "Spring is warm."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "cloudy",
+     "arabic": "غائم"
+    },
+    {
+     "word": "rainy",
+     "arabic": "ممطر"
+    },
+    {
+     "word": "snowy",
+     "arabic": "مثلج"
+    },
+    {
+     "word": "sunny",
+     "arabic": "مشمس"
+    },
+    {
+     "word": "weather",
+     "arabic": "الطقس"
+    },
+    {
+     "word": "windy",
+     "arabic": "عاصف"
+    }
+   ],
+   "readingWords": [
+    "after",
+    "buds",
+    "fall",
+    "grow",
+    "season",
+    "spring",
+    "summer",
+    "time",
+    "winter"
+   ],
+   "questions": [
+    {
+     "id": "L1U7Q1",
+     "skill": "vocabulary",
+     "prompt": "Water that falls from the sky is ___.",
+     "options": [
+      "rain",
+      "snow",
+      "wind"
+     ],
+     "answer": 0,
+     "reason": "Rain is water falling from the sky."
+    },
+    {
+     "id": "L1U7Q2",
+     "skill": "vocabulary",
+     "prompt": "In the summer the sun is very strong. It gets ___.",
+     "options": [
+      "hot",
+      "cold",
+      "cool"
+     ],
+     "answer": 0,
+     "reason": "Strong summer sun makes it hot."
+    },
+    {
+     "id": "L1U7Q3",
+     "skill": "vocabulary",
+     "prompt": "___ is soft and white and falls when it is very cold.",
+     "options": [
+      "Snow",
+      "Rain",
+      "Sand"
+     ],
+     "answer": 0,
+     "reason": "Snow is white and falls in very cold weather."
+    },
+    {
+     "id": "L1U7Q4",
+     "skill": "vocabulary",
+     "prompt": "In summer the days are ___, and in winter they are ___.",
+     "options": [
+      "long / short",
+      "short / long",
+      "hot / cold"
+     ],
+     "answer": 0,
+     "reason": "Summer days are long and winter days are short."
+    },
+    {
+     "id": "L1U7Q5",
+     "skill": "vocabulary",
+     "prompt": "Spring is not hot and not cold. It is ___.",
+     "options": [
+      "warm",
+      "cold",
+      "cool"
+     ],
+     "answer": 0,
+     "reason": "Warm is a little hot in a nice way."
+    },
+    {
+     "id": "L1U7Q6",
+     "skill": "grammar",
+     "prompt": "It ___ hot in the summer.",
+     "options": [
+      "gets",
+      "get",
+      "getting"
+     ],
+     "answer": 0,
+     "reason": "With it the verb takes s: gets."
+    },
+    {
+     "id": "L1U7Q7",
+     "skill": "grammar",
+     "prompt": "It ___ in the winter.",
+     "options": [
+      "snows",
+      "snow",
+      "snowing"
+     ],
+     "answer": 0,
+     "reason": "With it the verb takes s: snows."
+    },
+    {
+     "id": "L1U7Q8",
+     "skill": "grammar",
+     "prompt": "It ___ snow in the summer.",
+     "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 0,
+     "reason": "To say no with it we use doesn't + verb."
+    },
+    {
+     "id": "L1U7Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "It rains a lot in the winter.",
+      "It rain a lot in the winter.",
+      "It raining a lot in the winter."
+     ],
+     "answer": 0,
+     "reason": "With it the verb takes s: rains."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "The Seasons of Arnold’s Apple Tree",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How are seasons different?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Simple Present with I and You",
+    "rule": "I / You + verb · Do you ...? Yes, I do. / No, I don't.",
+    "explanation": "With I and you the verb does not take s: I build, you watch. To ask a question we start with Do: Do you watch honeybees? Answer Yes, I do. or No, I don't.",
+    "explanationAr": "مع I و you الفعل من غير s. وللسؤال نبدأ بـ Do: Do you watch ...? والرد Yes, I do / No, I don't.",
+    "examples": [
+     "In the summer, I build a tree house.",
+     "Do you watch honeybees?",
+     "No, I don't."
+    ],
+    "commonMistake": {
+     "wrong": "I builds a tree house.",
+     "right": "I build a tree house.",
+     "why": "With I the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "bring",
+     "arabic": "يجلب",
+     "definition": "to take something with you to a place",
+     "example": "I bring my bag to school."
+    },
+    {
+     "word": "build a snowman",
+     "arabic": "يبني رجل ثلج",
+     "definition": "to make a person out of snow",
+     "example": "In the winter, I build a snowman."
+    },
+    {
+     "word": "build a tree house",
+     "arabic": "يبني بيت على الشجرة",
+     "definition": "to make a little house in a tree",
+     "example": "In the summer, I build a tree house."
+    },
+    {
+     "word": "fall",
+     "arabic": "يتساقط / يسقط",
+     "definition": "to drop down",
+     "example": "The leaves fall in the fall."
+    },
+    {
+     "word": "grow",
+     "arabic": "ينمو / يزرع",
+     "definition": "to get bigger, or to make a plant get bigger",
+     "example": "Apples grow on the tree."
+    },
+    {
+     "word": "make a swing",
+     "arabic": "يصنع أرجوحة",
+     "definition": "to make a seat that hangs and moves back and forth",
+     "example": "My father makes a swing for me."
+    },
+    {
+     "word": "make apple pie",
+     "arabic": "يصنع فطيرة تفاح",
+     "definition": "to cook a pie with apples in it",
+     "example": "In the fall, we make apple pie."
+    },
+    {
+     "word": "watch",
+     "arabic": "يراقب / يشاهد",
+     "definition": "to look at something for a long time",
+     "example": "I watch the birds in the tree."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "drink hot chocolate",
+     "arabic": "يشرب شوكولاتة ساخنة"
+    },
+    {
+     "word": "eat ice cream",
+     "arabic": "يأكل آيس كريم"
+    },
+    {
+     "word": "fly a kite",
+     "arabic": "يطيّر طائرة ورقية"
+    },
+    {
+     "word": "go to the beach",
+     "arabic": "يذهب إلى الشاطئ"
+    },
+    {
+     "word": "plant flowers",
+     "arabic": "يزرع زهور"
+    },
+    {
+     "word": "ride a bicycle",
+     "arabic": "يركب الدراجة"
+    }
+   ],
+   "readingWords": [
+    "branches",
+    "collect",
+    "swim"
+   ],
+   "questions": [
+    {
+     "id": "L1U8Q1",
+     "skill": "vocabulary",
+     "prompt": "In winter, when snow falls, you can ___.",
+     "options": [
+      "build a snowman",
+      "make apple pie",
+      "plant flowers"
+     ],
+     "answer": 0,
+     "reason": "A snowman is made from snow."
+    },
+    {
+     "id": "L1U8Q2",
+     "skill": "vocabulary",
+     "prompt": "Apples ___ on the tree.",
+     "options": [
+      "grow",
+      "fall",
+      "bring"
+     ],
+     "answer": 0,
+     "reason": "Fruit grows on the tree."
+    },
+    {
+     "id": "L1U8Q3",
+     "skill": "vocabulary",
+     "prompt": "In the fall, leaves ___ from the trees.",
+     "options": [
+      "fall",
+      "grow",
+      "bring"
+     ],
+     "answer": 0,
+     "reason": "Leaves drop down in the fall."
+    },
+    {
+     "id": "L1U8Q4",
+     "skill": "vocabulary",
+     "prompt": "Please ___ your book to school tomorrow.",
+     "options": [
+      "bring",
+      "fall",
+      "watch"
+     ],
+     "answer": 0,
+     "reason": "To bring is to take something with you."
+    },
+    {
+     "id": "L1U8Q5",
+     "skill": "vocabulary",
+     "prompt": "You sit on a ___ and go up and down.",
+     "options": [
+      "swing",
+      "snowman",
+      "pie"
+     ],
+     "answer": 0,
+     "reason": "A swing hangs and moves back and forth."
+    },
+    {
+     "id": "L1U8Q6",
+     "skill": "grammar",
+     "prompt": "In the summer, I ___ a tree house.",
+     "options": [
+      "build",
+      "builds",
+      "building"
+     ],
+     "answer": 0,
+     "reason": "With I the verb has no s."
+    },
+    {
+     "id": "L1U8Q7",
+     "skill": "grammar",
+     "prompt": "___ you watch honeybees?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "answer": 0,
+     "reason": "Questions with you start with Do."
+    },
+    {
+     "id": "L1U8Q8",
+     "skill": "grammar",
+     "prompt": "Do you make apple pie? No, I ___.",
+     "options": [
+      "don't",
+      "doesn't",
+      "not"
+     ],
+     "answer": 0,
+     "reason": "The short answer to Do you ...? is No, I don't."
+    },
+    {
+     "id": "L1U8Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "You bring your bag to school.",
+      "You brings your bag to school.",
+      "You bringing your bag to school."
+     ],
+     "answer": 0,
+     "reason": "With you the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "Working with Numbers",
+   "bigQuestion": {
+    "number": 5,
+    "text": "How do numbers help us?",
+    "subject": "Math"
+   },
+   "grammar": {
+    "point": "Simple Present with Verb Have (I, You, We, They)",
+    "rule": "I / You / We / They + have · I don't have ...",
+    "explanation": "We use have with I, you, we and they: I have six shells. With he, she and it we use has. To say no we use don't have: They don't have a pet.",
+    "explanationAr": "have مع I و you و we و they، و has مع he و she و it. والنفي بـ don't have.",
+    "examples": [
+     "I have six shells.",
+     "You have four shells.",
+     "They don't have a pet."
+    ],
+    "commonMistake": {
+     "wrong": "I has six shells.",
+     "right": "I have six shells.",
+     "why": "Has is only for he, she and it. With I we use have."
+    }
+   },
+   "words": [
+    {
+     "word": "addition",
+     "arabic": "الجمع",
+     "definition": "putting numbers together to find a total",
+     "example": "In addition we put numbers together."
+    },
+    {
+     "word": "answer",
+     "arabic": "الإجابة",
+     "definition": "what you get after you work something out",
+     "example": "The answer is ten."
+    },
+    {
+     "word": "equals sign",
+     "arabic": "علامة يساوي =",
+     "definition": "the sign = that shows the answer",
+     "example": "The equals sign shows the answer."
+    },
+    {
+     "word": "even numbers",
+     "arabic": "أرقام زوجية",
+     "definition": "numbers like 2, 4 and 6 that come in pairs",
+     "example": "Two, four and six are even numbers."
+    },
+    {
+     "word": "numbers",
+     "arabic": "أرقام",
+     "definition": "the words and signs we count with, like 1, 2, 3",
+     "example": "We count with numbers."
+    },
+    {
+     "word": "odd numbers",
+     "arabic": "أرقام فردية",
+     "definition": "numbers like 1, 3 and 5 that do not come in pairs",
+     "example": "One, three and five are odd numbers."
+    },
+    {
+     "word": "plus sign",
+     "arabic": "علامة الجمع +",
+     "definition": "the sign + that means add",
+     "example": "The plus sign means add."
+    },
+    {
+     "word": "problem",
+     "arabic": "مسألة / مشكلة",
+     "definition": "a question in maths that you must answer",
+     "example": "This maths problem is easy."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "backpack",
+     "arabic": "حقيبة ظهر"
+    },
+    {
+     "word": "eraser",
+     "arabic": "أستيكة"
+    },
+    {
+     "word": "notebook",
+     "arabic": "كشكول"
+    },
+    {
+     "word": "pen",
+     "arabic": "قلم جاف"
+    },
+    {
+     "word": "pencil",
+     "arabic": "قلم رصاص"
+    },
+    {
+     "word": "ruler",
+     "arabic": "مسطرة"
+    }
+   ],
+   "readingWords": [
+    "count",
+    "group",
+    "join"
+   ],
+   "questions": [
+    {
+     "id": "L1U9Q1",
+     "skill": "vocabulary",
+     "prompt": "The sign + is the ___.",
+     "options": [
+      "plus sign",
+      "equals sign",
+      "answer"
+     ],
+     "answer": 0,
+     "reason": "The plus sign means add."
+    },
+    {
+     "id": "L1U9Q2",
+     "skill": "vocabulary",
+     "prompt": "The sign = is the ___.",
+     "options": [
+      "equals sign",
+      "plus sign",
+      "odd numbers"
+     ],
+     "answer": 0,
+     "reason": "The equals sign shows the answer."
+    },
+    {
+     "id": "L1U9Q3",
+     "skill": "vocabulary",
+     "prompt": "In ___, we put numbers together.",
+     "options": [
+      "addition",
+      "numbers",
+      "problem"
+     ],
+     "answer": 0,
+     "reason": "Addition means putting numbers together."
+    },
+    {
+     "id": "L1U9Q4",
+     "skill": "vocabulary",
+     "prompt": "2, 4 and 6 are ___.",
+     "options": [
+      "even numbers",
+      "odd numbers",
+      "answers"
+     ],
+     "answer": 0,
+     "reason": "Even numbers come in pairs."
+    },
+    {
+     "id": "L1U9Q5",
+     "skill": "vocabulary",
+     "prompt": "1, 3 and 5 are ___.",
+     "options": [
+      "odd numbers",
+      "even numbers",
+      "problems"
+     ],
+     "answer": 0,
+     "reason": "Odd numbers do not come in pairs."
+    },
+    {
+     "id": "L1U9Q6",
+     "skill": "grammar",
+     "prompt": "I ___ six shells.",
+     "options": [
+      "have",
+      "has",
+      "haves"
+     ],
+     "answer": 0,
+     "reason": "With I we use have."
+    },
+    {
+     "id": "L1U9Q7",
+     "skill": "grammar",
+     "prompt": "They ___ a pet.",
+     "options": [
+      "don't have",
+      "doesn't have",
+      "hasn't"
+     ],
+     "answer": 0,
+     "reason": "With they we say don't have."
+    },
+    {
+     "id": "L1U9Q8",
+     "skill": "grammar",
+     "prompt": "We ___ ten shells together.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "With we we use have."
+    },
+    {
+     "id": "L1U9Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "You have four shells.",
+      "You has four shells.",
+      "You haves four shells."
+     ],
+     "answer": 0,
+     "reason": "With you we use have."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "Stone Soup",
+   "bigQuestion": {
+    "number": 5,
+    "text": "How do numbers help us?",
+    "subject": "Math"
+   },
+   "grammar": {
+    "point": "Simple Present Questions with Verb Have (I, You, We, They)",
+    "rule": "What do you have? · Do you have ...? Yes, I do. / No, I don't.",
+    "explanation": "To ask about things people have, we start with Do: Do you have carrots? For the answer we say Yes, I do. or No, I don't. To ask about a thing we use What do you have?",
+    "explanationAr": "للسؤال عن اللي معانا بنقول Do you have ...? والرد Yes, I do / No, I don't. و What do you have? معناها إيه اللي معاك؟",
+    "examples": [
+     "What do you have? I have potatoes.",
+     "Do you have carrots? Yes, I do.",
+     "Do they have onions? No, they don't."
+    ],
+    "commonMistake": {
+     "wrong": "Do you have carrots? Yes, I have.",
+     "right": "Do you have carrots? Yes, I do.",
+     "why": "Short answers to Do questions use do, not the verb have."
+    }
+   },
+   "words": [
+    {
+     "word": "carrots",
+     "arabic": "جزر",
+     "definition": "long orange vegetables",
+     "example": "Cut the carrots into small pieces."
+    },
+    {
+     "word": "food",
+     "arabic": "طعام",
+     "definition": "the things we eat",
+     "example": "We need food every day."
+    },
+    {
+     "word": "onions",
+     "arabic": "بصل",
+     "definition": "round vegetables that make you cry when you cut them",
+     "example": "The onions are in the pot."
+    },
+    {
+     "word": "pot",
+     "arabic": "حَلّة / إناء طبخ",
+     "definition": "a deep round container for cooking",
+     "example": "Put the water in the pot."
+    },
+    {
+     "word": "potatoes",
+     "arabic": "بطاطس",
+     "definition": "round vegetables that grow under the ground",
+     "example": "I have potatoes in my bag."
+    },
+    {
+     "word": "sausages",
+     "arabic": "سجق",
+     "definition": "long thin meat that we cook",
+     "example": "I like sausages in my soup."
+    },
+    {
+     "word": "soup",
+     "arabic": "شوربة",
+     "definition": "hot food made of water and vegetables or meat",
+     "example": "The soup is hot and tasty."
+    },
+    {
+     "word": "stone",
+     "arabic": "حجر",
+     "definition": "a hard grey thing from the ground",
+     "example": "There is a stone in the soup."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "avocado",
+     "arabic": "أفوكادو"
+    },
+    {
+     "word": "cucumber",
+     "arabic": "خيار"
+    },
+    {
+     "word": "mango",
+     "arabic": "مانجو"
+    },
+    {
+     "word": "orange",
+     "arabic": "برتقال"
+    },
+    {
+     "word": "peach",
+     "arabic": "خوخ"
+    },
+    {
+     "word": "tomato",
+     "arabic": "طماطم"
+    }
+   ],
+   "readingWords": [
+    "enough",
+    "hungry",
+    "man",
+    "tasty",
+    "woman",
+    "walk"
+   ],
+   "questions": [
+    {
+     "id": "L1U10Q1",
+     "skill": "vocabulary",
+     "prompt": "You cook soup in a ___.",
+     "options": [
+      "pot",
+      "stone",
+      "market"
+     ],
+     "answer": 0,
+     "reason": "A pot is the deep container for cooking."
+    },
+    {
+     "id": "L1U10Q2",
+     "skill": "vocabulary",
+     "prompt": "___ are long orange vegetables.",
+     "options": [
+      "Carrots",
+      "Onions",
+      "Potatoes"
+     ],
+     "answer": 0,
+     "reason": "Carrots are long and orange."
+    },
+    {
+     "id": "L1U10Q3",
+     "skill": "vocabulary",
+     "prompt": "___ are round vegetables that grow under the ground.",
+     "options": [
+      "Potatoes",
+      "Carrots",
+      "Sausages"
+     ],
+     "answer": 0,
+     "reason": "Potatoes grow under the ground."
+    },
+    {
+     "id": "L1U10Q4",
+     "skill": "vocabulary",
+     "prompt": "___ is hot food made of water and vegetables.",
+     "options": [
+      "Soup",
+      "Stone",
+      "Food"
+     ],
+     "answer": 0,
+     "reason": "Soup is the hot food in a pot."
+    },
+    {
+     "id": "L1U10Q5",
+     "skill": "vocabulary",
+     "prompt": "___ are long and made of meat.",
+     "options": [
+      "Sausages",
+      "Carrots",
+      "Onions"
+     ],
+     "answer": 0,
+     "reason": "Sausages are long meat food."
+    },
+    {
+     "id": "L1U10Q6",
+     "skill": "grammar",
+     "prompt": "___ do you have in your bag?",
+     "options": [
+      "What",
+      "Who",
+      "Where"
+     ],
+     "answer": 0,
+     "reason": "We ask What do you have about things."
+    },
+    {
+     "id": "L1U10Q7",
+     "skill": "grammar",
+     "prompt": "___ you have carrots?",
+     "options": [
+      "Do",
+      "Does",
+      "Are"
+     ],
+     "answer": 0,
+     "reason": "Questions with you start with Do."
+    },
+    {
+     "id": "L1U10Q8",
+     "skill": "grammar",
+     "prompt": "Do you have potatoes? Yes, I ___.",
+     "options": [
+      "do",
+      "have",
+      "don't"
+     ],
+     "answer": 0,
+     "reason": "The short answer is Yes, I do."
+    },
+    {
+     "id": "L1U10Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "Do they have onions?",
+      "Does they have onions?",
+      "They do have onions?"
+     ],
+     "answer": 0,
+     "reason": "With they the question starts with Do."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "The Farmer and the Hat",
+   "bigQuestion": {
+    "number": 6,
+    "text": "What do we need?",
+    "subject": "Social Studies: Economics"
+   },
+   "grammar": {
+    "point": "Simple Present with Regular Verbs and Verb Have (He, She)",
+    "rule": "He / She + verb + s · He / She has · He / She doesn't + verb",
+    "explanation": "With he and she the verb takes s: needs, wants, works. With he and she we use has, not have. To say no we use doesn't and the verb has no s: She doesn't need a dress.",
+    "explanationAr": "مع he و she الفعل بياخد s وبنستخدم has. والنفي بـ doesn't والفعل من غير s.",
+    "examples": [
+     "She needs a cow.",
+     "She doesn't need a dress.",
+     "He has a cow."
+    ],
+    "commonMistake": {
+     "wrong": "She need a cow.",
+     "right": "She needs a cow.",
+     "why": "With she the verb takes s."
+    }
+   },
+   "words": [
+    {
+     "word": "buy",
+     "arabic": "يشتري",
+     "definition": "to get something by giving money for it",
+     "example": "I buy a hat at the market."
+    },
+    {
+     "word": "cow",
+     "arabic": "بقرة",
+     "definition": "a big farm animal that gives milk",
+     "example": "The cow gives us milk."
+    },
+    {
+     "word": "fancy",
+     "arabic": "مزخرف / فاخر",
+     "definition": "special and decorated",
+     "example": "She likes a fancy dress."
+    },
+    {
+     "word": "farmer",
+     "arabic": "مزارع",
+     "definition": "a person who works on a farm and grows food",
+     "example": "The farmer has a cow."
+    },
+    {
+     "word": "market",
+     "arabic": "سوق",
+     "definition": "a place where people buy and sell things",
+     "example": "We buy vegetables at the market."
+    },
+    {
+     "word": "milk",
+     "arabic": "لبن",
+     "definition": "the white drink that comes from a cow",
+     "example": "I drink milk in the morning."
+    },
+    {
+     "word": "plain",
+     "arabic": "سادة / بسيط",
+     "definition": "simple, with no colour or pattern",
+     "example": "He wants a plain hat."
+    },
+    {
+     "word": "sell",
+     "arabic": "يبيع",
+     "definition": "to give something to someone for money",
+     "example": "They sell milk at the market."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "board game",
+     "arabic": "لعبة لوحية"
+    },
+    {
+     "word": "comic book",
+     "arabic": "كتاب كوميكس"
+    },
+    {
+     "word": "doll",
+     "arabic": "عروسة"
+    },
+    {
+     "word": "games",
+     "arabic": "ألعاب"
+    },
+    {
+     "word": "pins",
+     "arabic": "دبابيس"
+    },
+    {
+     "word": "stickers",
+     "arabic": "استيكرات"
+    }
+   ],
+   "readingWords": [
+    "beautiful",
+    "dress",
+    "need",
+    "thirsty",
+    "town",
+    "want",
+    "wife",
+    "work",
+    "trade"
+   ],
+   "questions": [
+    {
+     "id": "L1U11Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ works on a farm.",
+     "options": [
+      "farmer",
+      "clerk",
+      "teacher"
+     ],
+     "answer": 0,
+     "reason": "A farmer works on a farm."
+    },
+    {
+     "id": "L1U11Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ gives us milk.",
+     "options": [
+      "cow",
+      "pot",
+      "hen"
+     ],
+     "answer": 0,
+     "reason": "Cows give milk."
+    },
+    {
+     "id": "L1U11Q3",
+     "skill": "vocabulary",
+     "prompt": "People ___ things at the market.",
+     "options": [
+      "sell",
+      "sleep",
+      "teach"
+     ],
+     "answer": 0,
+     "reason": "At a market people buy and sell."
+    },
+    {
+     "id": "L1U11Q4",
+     "skill": "vocabulary",
+     "prompt": "A hat with no colour or pattern is ___.",
+     "options": [
+      "plain",
+      "fancy",
+      "new"
+     ],
+     "answer": 0,
+     "reason": "Plain means simple, with nothing on it."
+    },
+    {
+     "id": "L1U11Q5",
+     "skill": "vocabulary",
+     "prompt": "A dress with flowers and gold buttons is ___.",
+     "options": [
+      "fancy",
+      "plain",
+      "old"
+     ],
+     "answer": 0,
+     "reason": "Fancy means special and decorated."
+    },
+    {
+     "id": "L1U11Q6",
+     "skill": "grammar",
+     "prompt": "She ___ a cow.",
+     "options": [
+      "needs",
+      "need",
+      "needing"
+     ],
+     "answer": 0,
+     "reason": "With she the verb takes s: needs."
+    },
+    {
+     "id": "L1U11Q7",
+     "skill": "grammar",
+     "prompt": "He ___ a cow.",
+     "options": [
+      "has",
+      "have",
+      "haves"
+     ],
+     "answer": 0,
+     "reason": "With he we use has."
+    },
+    {
+     "id": "L1U11Q8",
+     "skill": "grammar",
+     "prompt": "She ___ need a dress.",
+     "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 0,
+     "reason": "To say no with she we use doesn't + verb."
+    },
+    {
+     "id": "L1U11Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The farmer sells milk.",
+      "The farmer sell milk.",
+      "The farmer selling milk."
+     ],
+     "answer": 0,
+     "reason": "With he, she or it the verb takes s: sells."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "Wants and Needs",
+   "bigQuestion": {
+    "number": 6,
+    "text": "What do we need?",
+    "subject": "Social Studies: Economics"
+   },
+   "grammar": {
+    "point": "Simple Present Questions with Regular Verbs and Verb Have (He, She)",
+    "rule": "Does he / she + verb? · What does he / she have? · Yes, he does. / No, she doesn't.",
+    "explanation": "To ask about he and she we start with Does, and the verb has no s: Does she work in a school? To ask about things we use What does he have? The short answers are Yes, she does. and No, he doesn't.",
+    "explanationAr": "للسؤال عن he و she بنبدأ بـ Does والفعل من غير s. والرد Yes, she does / No, he doesn't.",
+    "examples": [
+     "Does she work in a school? Yes, she does.",
+     "What does Sana have? She has a doll.",
+     "Does he have a job? No, he doesn't."
+    ],
+    "commonMistake": {
+     "wrong": "Does she works in a school?",
+     "right": "Does she work in a school?",
+     "why": "After does the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "clothes",
+     "arabic": "ملابس",
+     "definition": "the things we wear, like shirts and trousers",
+     "example": "She needs warm clothes in winter."
+    },
+    {
+     "word": "doctor",
+     "arabic": "طبيب",
+     "definition": "a person who helps sick people",
+     "example": "The doctor helps sick people."
+    },
+    {
+     "word": "help",
+     "arabic": "يساعد",
+     "definition": "to do something good for someone",
+     "example": "We help our mother at home."
+    },
+    {
+     "word": "job",
+     "arabic": "وظيفة",
+     "definition": "the work a person does every day",
+     "example": "My father has a job in a school."
+    },
+    {
+     "word": "money",
+     "arabic": "فلوس",
+     "definition": "coins and notes we use to buy things",
+     "example": "We need money to buy food."
+    },
+    {
+     "word": "police officer",
+     "arabic": "ضابط شرطة",
+     "definition": "a person who keeps people safe and stops crime",
+     "example": "The police officer helps people."
+    },
+    {
+     "word": "teacher",
+     "arabic": "مدرس",
+     "definition": "a person who teaches children at school",
+     "example": "The teacher works in a school."
+    },
+    {
+     "word": "water",
+     "arabic": "ماء",
+     "definition": "the clear drink we need every day",
+     "example": "We need water every day."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "chips",
+     "arabic": "شيبسي"
+    },
+    {
+     "word": "cookie",
+     "arabic": "بسكوتة"
+    },
+    {
+     "word": "grapes",
+     "arabic": "عنب"
+    },
+    {
+     "word": "juice",
+     "arabic": "عصير"
+    },
+    {
+     "word": "sandwich",
+     "arabic": "ساندوتش"
+    },
+    {
+     "word": "soda",
+     "arabic": "مياه غازية"
+    }
+   ],
+   "readingWords": [
+    "drink",
+    "healthy",
+    "store",
+    "truck driver"
+   ],
+   "questions": [
+    {
+     "id": "L1U12Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ helps sick people.",
+     "options": [
+      "doctor",
+      "farmer",
+      "clerk"
+     ],
+     "answer": 0,
+     "reason": "Doctors help sick people."
+    },
+    {
+     "id": "L1U12Q2",
+     "skill": "vocabulary",
+     "prompt": "A ___ works in a school and teaches children.",
+     "options": [
+      "teacher",
+      "doctor",
+      "police officer"
+     ],
+     "answer": 0,
+     "reason": "A teacher teaches at school."
+    },
+    {
+     "id": "L1U12Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ keeps people safe in the street.",
+     "options": [
+      "police officer",
+      "farmer",
+      "teacher"
+     ],
+     "answer": 0,
+     "reason": "A police officer keeps people safe."
+    },
+    {
+     "id": "L1U12Q4",
+     "skill": "vocabulary",
+     "prompt": "We need ___ to buy food.",
+     "options": [
+      "money",
+      "water",
+      "clothes"
+     ],
+     "answer": 0,
+     "reason": "We pay for food with money."
+    },
+    {
+     "id": "L1U12Q5",
+     "skill": "vocabulary",
+     "prompt": "In winter she needs warm ___.",
+     "options": [
+      "clothes",
+      "water",
+      "money"
+     ],
+     "answer": 0,
+     "reason": "Clothes keep you warm."
+    },
+    {
+     "id": "L1U12Q6",
+     "skill": "grammar",
+     "prompt": "___ she work in a school?",
+     "options": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "answer": 0,
+     "reason": "Questions about she start with Does."
+    },
+    {
+     "id": "L1U12Q7",
+     "skill": "grammar",
+     "prompt": "Does she work in a school? Yes, she ___.",
+     "options": [
+      "does",
+      "do",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "The short answer is Yes, she does."
+    },
+    {
+     "id": "L1U12Q8",
+     "skill": "grammar",
+     "prompt": "What ___ he have?",
+     "options": [
+      "does",
+      "do",
+      "has"
+     ],
+     "answer": 0,
+     "reason": "What does he have? uses does."
+    },
+    {
+     "id": "L1U12Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "Does the doctor help people?",
+      "Does the doctor helps people?",
+      "Do the doctor help people?"
+     ],
+     "answer": 0,
+     "reason": "After does the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "Where’s Your Home?",
+   "bigQuestion": {
+    "number": 7,
+    "text": "Where do we live?",
+    "subject": "Social Studies: Community"
+   },
+   "grammar": {
+    "point": "Possessive 's",
+    "rule": "Name + 's + thing = the thing belongs to that person",
+    "explanation": "We add 's to a name to show that something belongs to that person: Jenna's house means the house of Jenna. For a question we can say Is Ali's house in the city?",
+    "explanationAr": "بنحط 's على الاسم لما الحاجة تبقى بتاعته: Jenna's house يعني بيت جينا.",
+    "examples": [
+     "Jenna's house is in the country.",
+     "Is Ali's house in the city?",
+     "My friend's apartment is big."
+    ],
+    "commonMistake": {
+     "wrong": "Jenna house is in the country.",
+     "right": "Jenna's house is in the country.",
+     "why": "The house belongs to Jenna, so we need 's."
+    }
+   },
+   "words": [
+    {
+     "word": "apartment",
+     "arabic": "شقة",
+     "definition": "a home inside a big building",
+     "example": "We live in an apartment."
+    },
+    {
+     "word": "building",
+     "arabic": "مبنى / عمارة",
+     "definition": "a place with walls and a roof, like a house or a school",
+     "example": "That building is very tall."
+    },
+    {
+     "word": "city",
+     "arabic": "مدينة كبيرة",
+     "definition": "a very big town with many people and buildings",
+     "example": "Cairo is a big city."
+    },
+    {
+     "word": "neighborhood",
+     "arabic": "الحي / المنطقة",
+     "definition": "the area around your home",
+     "example": "My neighborhood has a park."
+    },
+    {
+     "word": "street",
+     "arabic": "شارع",
+     "definition": "a road in a town with houses on it",
+     "example": "I live on a quiet street."
+    },
+    {
+     "word": "the country",
+     "arabic": "الريف",
+     "definition": "land outside towns and cities, with farms",
+     "example": "Jenna's house is in the country."
+    },
+    {
+     "word": "town",
+     "arabic": "بلدة",
+     "definition": "a place with houses and shops, smaller than a city",
+     "example": "Our town is near the sea."
+    },
+    {
+     "word": "world",
+     "arabic": "العالم",
+     "definition": "all the countries and places on Earth",
+     "example": "Children live all over the world."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "boring",
+     "arabic": "ممل"
+    },
+    {
+     "word": "dangerous",
+     "arabic": "خطر"
+    },
+    {
+     "word": "interesting",
+     "arabic": "ممتع / مثير للاهتمام"
+    },
+    {
+     "word": "noisy",
+     "arabic": "صاخب"
+    },
+    {
+     "word": "quiet",
+     "arabic": "هادئ"
+    },
+    {
+     "word": "safe",
+     "arabic": "آمن"
+    }
+   ],
+   "readingWords": [
+    "address",
+    "close together",
+    "far apart",
+    "farms",
+    "house",
+    "parks",
+    "community"
+   ],
+   "questions": [
+    {
+     "id": "L1U13Q1",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a road with houses in a town.",
+     "options": [
+      "street",
+      "world",
+      "building"
+     ],
+     "answer": 0,
+     "reason": "A street is a road in a town."
+    },
+    {
+     "id": "L1U13Q2",
+     "skill": "vocabulary",
+     "prompt": "The area around your home is your ___.",
+     "options": [
+      "neighborhood",
+      "city",
+      "country"
+     ],
+     "answer": 0,
+     "reason": "Your neighborhood is the area near your home."
+    },
+    {
+     "id": "L1U13Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is smaller than a city.",
+     "options": [
+      "town",
+      "country",
+      "world"
+     ],
+     "answer": 0,
+     "reason": "A town is smaller than a city."
+    },
+    {
+     "id": "L1U13Q4",
+     "skill": "vocabulary",
+     "prompt": "Farms and fields are in ___.",
+     "options": [
+      "the country",
+      "the city",
+      "an apartment"
+     ],
+     "answer": 0,
+     "reason": "The country is the land outside towns and cities."
+    },
+    {
+     "id": "L1U13Q5",
+     "skill": "vocabulary",
+     "prompt": "We live in an ___ on the third floor.",
+     "options": [
+      "apartment",
+      "street",
+      "orchard"
+     ],
+     "answer": 0,
+     "reason": "An apartment is a home inside a building."
+    },
+    {
+     "id": "L1U13Q6",
+     "skill": "grammar",
+     "prompt": "___ house is in the country. (the house of Jenna)",
+     "options": [
+      "Jenna's",
+      "Jenna",
+      "Jennas"
+     ],
+     "answer": 0,
+     "reason": "We add 's to the name of the owner."
+    },
+    {
+     "id": "L1U13Q7",
+     "skill": "grammar",
+     "prompt": "Is ___ house in the city? (the house of Ali)",
+     "options": [
+      "Ali's",
+      "Ali",
+      "Alis"
+     ],
+     "answer": 0,
+     "reason": "Ali's shows the house belongs to Ali."
+    },
+    {
+     "id": "L1U13Q8",
+     "skill": "grammar",
+     "prompt": "My ___ apartment is very big. (the apartment of my friend)",
+     "options": [
+      "friend's",
+      "friends",
+      "friend"
+     ],
+     "answer": 0,
+     "reason": "Add 's to show who owns the apartment."
+    },
+    {
+     "id": "L1U13Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Sara's street is quiet.",
+      "Sara street is quiet.",
+      "Saras street is quiet."
+     ],
+     "answer": 0,
+     "reason": "We write 's after the name."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "City Mouse and Country Mouse",
+   "bigQuestion": {
+    "number": 7,
+    "text": "Where do we live?",
+    "subject": "Social Studies: Community"
+   },
+   "grammar": {
+    "point": "Possessive Adjectives",
+    "rule": "my · your · his · her · our · their + noun",
+    "explanation": "Possessive adjectives show who something belongs to. My home, your home, his home, her home, our home, their home. They go before the noun.",
+    "explanationAr": "my بتاعي، your بتاعك، his بتاعه، her بتاعها، our بتاعنا، their بتاعهم. وبيجوا قبل الاسم.",
+    "examples": [
+     "His home is in the city.",
+     "Is your apartment big?",
+     "Our street is quiet."
+    ],
+    "commonMistake": {
+     "wrong": "Her home is in the city. He is a mouse.",
+     "right": "His home is in the city. He is a mouse.",
+     "why": "For a boy or man we use his, not her."
+    }
+   },
+   "words": [
+    {
+     "word": "cornfield",
+     "arabic": "حقل ذرة",
+     "definition": "a field where corn grows",
+     "example": "The cornfield is near the farm."
+    },
+    {
+     "word": "department store",
+     "arabic": "متجر كبير متعدد الأقسام",
+     "definition": "a big shop with many different parts",
+     "example": "The department store has toys and clothes."
+    },
+    {
+     "word": "hotel",
+     "arabic": "فندق",
+     "definition": "a building where people pay to sleep when they travel",
+     "example": "They sleep in a hotel on holiday."
+    },
+    {
+     "word": "movie theater",
+     "arabic": "سينما",
+     "definition": "a place where you watch films",
+     "example": "We watch a film at the movie theater."
+    },
+    {
+     "word": "new",
+     "arabic": "جديد",
+     "definition": "made a short time ago, not old",
+     "example": "My shoes are new."
+    },
+    {
+     "word": "old",
+     "arabic": "قديم",
+     "definition": "from a long time ago, not new",
+     "example": "The city mouse's house is old."
+    },
+    {
+     "word": "orchard",
+     "arabic": "بستان فواكه",
+     "definition": "a place where fruit trees grow",
+     "example": "We pick apples in the orchard."
+    },
+    {
+     "word": "restaurant",
+     "arabic": "مطعم",
+     "definition": "a place where you buy and eat food",
+     "example": "We eat in a restaurant."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bakery",
+     "arabic": "مخبز"
+    },
+    {
+     "word": "drugstore",
+     "arabic": "صيدلية"
+    },
+    {
+     "word": "library",
+     "arabic": "مكتبة"
+    },
+    {
+     "word": "museum",
+     "arabic": "متحف"
+    },
+    {
+     "word": "park",
+     "arabic": "حديقة عامة"
+    },
+    {
+     "word": "supermarket",
+     "arabic": "سوبر ماركت"
+    }
+   ],
+   "readingWords": [
+    "cars",
+    "dinner",
+    "school",
+    "train"
+   ],
+   "questions": [
+    {
+     "id": "L1U14Q1",
+     "skill": "vocabulary",
+     "prompt": "You watch a film at the ___.",
+     "options": [
+      "movie theater",
+      "orchard",
+      "bakery"
+     ],
+     "answer": 0,
+     "reason": "Films are shown at a movie theater."
+    },
+    {
+     "id": "L1U14Q2",
+     "skill": "vocabulary",
+     "prompt": "A big shop with many parts is a ___.",
+     "options": [
+      "department store",
+      "restaurant",
+      "hotel"
+     ],
+     "answer": 0,
+     "reason": "A department store has many different parts."
+    },
+    {
+     "id": "L1U14Q3",
+     "skill": "vocabulary",
+     "prompt": "Apples grow in an ___.",
+     "options": [
+      "orchard",
+      "apartment",
+      "orchestra"
+     ],
+     "answer": 0,
+     "reason": "An orchard is where fruit trees grow."
+    },
+    {
+     "id": "L1U14Q4",
+     "skill": "vocabulary",
+     "prompt": "Corn grows in a ___.",
+     "options": [
+      "cornfield",
+      "hotel",
+      "library"
+     ],
+     "answer": 0,
+     "reason": "A cornfield is a field of corn."
+    },
+    {
+     "id": "L1U14Q5",
+     "skill": "vocabulary",
+     "prompt": "When you travel you can sleep in a ___.",
+     "options": [
+      "hotel",
+      "museum",
+      "bakery"
+     ],
+     "answer": 0,
+     "reason": "Hotels are places to sleep when you travel."
+    },
+    {
+     "id": "L1U14Q6",
+     "skill": "grammar",
+     "prompt": "___ home is in the city. (the home of the city mouse, a he)",
+     "options": [
+      "His",
+      "Her",
+      "My"
+     ],
+     "answer": 0,
+     "reason": "For a boy or man we use his."
+    },
+    {
+     "id": "L1U14Q7",
+     "skill": "grammar",
+     "prompt": "Is ___ apartment big? (you are asking me)",
+     "options": [
+      "your",
+      "my",
+      "his"
+     ],
+     "answer": 0,
+     "reason": "When we ask you about your home we say your."
+    },
+    {
+     "id": "L1U14Q8",
+     "skill": "grammar",
+     "prompt": "The country mouse likes ___ home in the country. (the home of the country mouse, a she)",
+     "options": [
+      "her",
+      "his",
+      "their"
+     ],
+     "answer": 0,
+     "reason": "For a girl or woman we use her."
+    },
+    {
+     "id": "L1U14Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Our street is quiet.",
+      "Us street is quiet.",
+      "We street is quiet."
+     ],
+     "answer": 0,
+     "reason": "Our is the possessive adjective for we."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "Percussion Instruments",
+   "bigQuestion": {
+    "number": 8,
+    "text": "How can we make music?",
+    "subject": "Music"
+   },
+   "grammar": {
+    "point": "Present Continuous",
+    "rule": "am / is / are + verb + ing",
+    "explanation": "We use the present continuous for something happening now. I'm playing the drum. She is shaking the tambourine. To say no we put not after am, is or are: She isn't shaking the tambourine.",
+    "explanationAr": "بنستخدم am/is/are + الفعل + ing للحاجة اللي بتحصل دلوقتي: I'm playing the drum. والنفي بـ isn't / aren't.",
+    "examples": [
+     "I'm playing the drum.",
+     "She isn't shaking the tambourine.",
+     "They are singing now."
+    ],
+    "commonMistake": {
+     "wrong": "She playing the drum.",
+     "right": "She is playing the drum.",
+     "why": "The present continuous needs is, am or are before the -ing verb."
+    }
+   },
+   "words": [
+    {
+     "word": "cymbals",
+     "arabic": "صنوج",
+     "definition": "two round metal plates you hit together",
+     "example": "He hits the cymbals."
+    },
+    {
+     "word": "drum",
+     "arabic": "طبل",
+     "definition": "a round instrument you hit with sticks or hands",
+     "example": "I'm playing the drum."
+    },
+    {
+     "word": "instruments",
+     "arabic": "آلات موسيقية",
+     "definition": "things you use to make music, like drums",
+     "example": "We play instruments in music class."
+    },
+    {
+     "word": "shake",
+     "arabic": "يرج / يهز",
+     "definition": "to move something quickly from side to side",
+     "example": "Shake the tambourine."
+    },
+    {
+     "word": "strike",
+     "arabic": "يضرب",
+     "definition": "to hit something",
+     "example": "Strike the drum with the stick."
+    },
+    {
+     "word": "tambourine",
+     "arabic": "دف",
+     "definition": "a small drum with metal rings you shake",
+     "example": "She shakes the tambourine."
+    },
+    {
+     "word": "triangle",
+     "arabic": "مثلث موسيقي",
+     "definition": "a metal triangle you hit with a small stick",
+     "example": "The triangle makes a soft sound."
+    },
+    {
+     "word": "xylophone",
+     "arabic": "زيلوفون",
+     "definition": "a set of bars you hit to make different notes",
+     "example": "The xylophone makes a high sound."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "awful",
+     "arabic": "سيئ جدا"
+    },
+    {
+     "word": "fast",
+     "arabic": "سريع"
+    },
+    {
+     "word": "loud",
+     "arabic": "عالي"
+    },
+    {
+     "word": "lovely",
+     "arabic": "جميل"
+    },
+    {
+     "word": "slow",
+     "arabic": "بطيء"
+    },
+    {
+     "word": "soft",
+     "arabic": "هادئ"
+    }
+   ],
+   "readingWords": [
+    "beat",
+    "clap",
+    "feet",
+    "hands",
+    "percussion",
+    "sounds"
+   ],
+   "questions": [
+    {
+     "id": "L1U15Q1",
+     "skill": "vocabulary",
+     "prompt": "You hit two metal plates together. They are ___.",
+     "options": [
+      "cymbals",
+      "drums",
+      "triangles"
+     ],
+     "answer": 0,
+     "reason": "Cymbals are two metal plates."
+    },
+    {
+     "id": "L1U15Q2",
+     "skill": "vocabulary",
+     "prompt": "You shake a ___ and the little metal rings make a sound.",
+     "options": [
+      "tambourine",
+      "xylophone",
+      "drum"
+     ],
+     "answer": 0,
+     "reason": "A tambourine is shaken."
+    },
+    {
+     "id": "L1U15Q3",
+     "skill": "vocabulary",
+     "prompt": "The ___ has bars and you hit them to make notes.",
+     "options": [
+      "xylophone",
+      "triangle",
+      "cymbals"
+     ],
+     "answer": 0,
+     "reason": "A xylophone has bars for different notes."
+    },
+    {
+     "id": "L1U15Q4",
+     "skill": "vocabulary",
+     "prompt": "You ___ the tambourine from side to side.",
+     "options": [
+      "shake",
+      "strike",
+      "sing"
+     ],
+     "answer": 0,
+     "reason": "To shake is to move it side to side."
+    },
+    {
+     "id": "L1U15Q5",
+     "skill": "vocabulary",
+     "prompt": "You ___ a drum with a stick.",
+     "options": [
+      "strike",
+      "shake",
+      "dance"
+     ],
+     "answer": 0,
+     "reason": "To strike is to hit."
+    },
+    {
+     "id": "L1U15Q6",
+     "skill": "grammar",
+     "prompt": "I ___ playing the drum.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With I we use am."
+    },
+    {
+     "id": "L1U15Q7",
+     "skill": "grammar",
+     "prompt": "She ___ shaking the tambourine. (saying no)",
+     "options": [
+      "isn't",
+      "aren't",
+      "don't"
+     ],
+     "answer": 0,
+     "reason": "The negative of she is is isn't."
+    },
+    {
+     "id": "L1U15Q8",
+     "skill": "grammar",
+     "prompt": "They ___ singing now.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With they we use are."
+    },
+    {
+     "id": "L1U15Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He is striking the triangle.",
+      "He striking the triangle.",
+      "He is strike the triangle."
+     ],
+     "answer": 0,
+     "reason": "We need is and the -ing form."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "Let’s Make Music!",
+   "bigQuestion": {
+    "number": 8,
+    "text": "How can we make music?",
+    "subject": "Music"
+   },
+   "grammar": {
+    "point": "Present Continuous Questions",
+    "rule": "Are you + verb + ing? Yes, I am. / No, I'm not. · Is she + verb + ing? Yes, she is. / No, she isn't.",
+    "explanation": "To ask about now we put am, is or are first: Are you singing? Is she dancing? The short answers repeat the same verb: Yes, I am. No, she isn't.",
+    "explanationAr": "للسؤال عن حاجة بتحصل دلوقتي بنقدم am/is/are: Are you singing? والرد Yes, I am / No, she isn't.",
+    "examples": [
+     "Are you singing? Yes, I am.",
+     "Is she dancing? No, she isn't.",
+     "Are they clapping? Yes, they are."
+    ],
+    "commonMistake": {
+     "wrong": "Are you singing? Yes, I do.",
+     "right": "Are you singing? Yes, I am.",
+     "why": "The answer repeats am, is or are, not do."
+    }
+   },
+   "words": [
+    {
+     "word": "buy tickets",
+     "arabic": "يشتري تذاكر",
+     "definition": "to pay for a place at a show",
+     "example": "We buy tickets for the concert."
+    },
+    {
+     "word": "clap",
+     "arabic": "يصفق",
+     "definition": "to hit your hands together to show you like something",
+     "example": "The children clap after the song."
+    },
+    {
+     "word": "dance",
+     "arabic": "يرقص",
+     "definition": "to move your body to music",
+     "example": "She is dancing to the music."
+    },
+    {
+     "word": "get an idea",
+     "arabic": "تخطر له فكرة",
+     "definition": "to think of a new plan",
+     "example": "I get an idea for a song."
+    },
+    {
+     "word": "give money",
+     "arabic": "يعطي فلوس",
+     "definition": "to hand money to someone",
+     "example": "They give money to the musicians."
+    },
+    {
+     "word": "practice an instrument",
+     "arabic": "يتدرب على آلة موسيقية",
+     "definition": "to play an instrument many times to get better",
+     "example": "He practices the drum every day."
+    },
+    {
+     "word": "sing",
+     "arabic": "يغني",
+     "definition": "to make music with your voice",
+     "example": "Are you singing?"
+    },
+    {
+     "word": "take pictures",
+     "arabic": "يصور",
+     "definition": "to make photos with a camera",
+     "example": "My mother takes pictures at the concert."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "ballet",
+     "arabic": "باليه"
+    },
+    {
+     "word": "circus",
+     "arabic": "سيرك"
+    },
+    {
+     "word": "concert",
+     "arabic": "حفلة موسيقية"
+    },
+    {
+     "word": "parade",
+     "arabic": "استعراض / موكب"
+    },
+    {
+     "word": "play",
+     "arabic": "مسرحية"
+    },
+    {
+     "word": "puppet show",
+     "arabic": "مسرح عرائس"
+    }
+   ],
+   "readingWords": [
+    "performance",
+    "problem",
+    "solution",
+    "think"
+   ],
+   "questions": [
+    {
+     "id": "L1U16Q1",
+     "skill": "vocabulary",
+     "prompt": "To make music with your voice is to ___.",
+     "options": [
+      "sing",
+      "dance",
+      "clap"
+     ],
+     "answer": 0,
+     "reason": "Singing uses your voice."
+    },
+    {
+     "id": "L1U16Q2",
+     "skill": "vocabulary",
+     "prompt": "To move your body to music is to ___.",
+     "options": [
+      "dance",
+      "sing",
+      "strike"
+     ],
+     "answer": 0,
+     "reason": "Dancing is moving your body to music."
+    },
+    {
+     "id": "L1U16Q3",
+     "skill": "vocabulary",
+     "prompt": "You ___ your hands together when you like a song.",
+     "options": [
+      "clap",
+      "shake",
+      "buy"
+     ],
+     "answer": 0,
+     "reason": "Clapping is hitting your hands together."
+    },
+    {
+     "id": "L1U16Q4",
+     "skill": "vocabulary",
+     "prompt": "You ___ for a concert so you can go in.",
+     "options": [
+      "buy tickets",
+      "take pictures",
+      "give money"
+     ],
+     "answer": 0,
+     "reason": "Tickets let you into a show."
+    },
+    {
+     "id": "L1U16Q5",
+     "skill": "vocabulary",
+     "prompt": "To get better on the drum, you must ___ every day.",
+     "options": [
+      "practice an instrument",
+      "get an idea",
+      "take pictures"
+     ],
+     "answer": 0,
+     "reason": "Practice makes you better."
+    },
+    {
+     "id": "L1U16Q6",
+     "skill": "grammar",
+     "prompt": "___ you singing?",
+     "options": [
+      "Are",
+      "Is",
+      "Do"
+     ],
+     "answer": 0,
+     "reason": "Questions with you start with Are in the present continuous."
+    },
+    {
+     "id": "L1U16Q7",
+     "skill": "grammar",
+     "prompt": "Are you singing? Yes, I ___.",
+     "options": [
+      "am",
+      "do",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "The short answer repeats am."
+    },
+    {
+     "id": "L1U16Q8",
+     "skill": "grammar",
+     "prompt": "Is she dancing? No, she ___.",
+     "options": [
+      "isn't",
+      "aren't",
+      "doesn't"
+     ],
+     "answer": 0,
+     "reason": "The short answer repeats isn't."
+    },
+    {
+     "id": "L1U16Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "Are they clapping?",
+      "They are clapping?",
+      "Do they clapping?"
+     ],
+     "answer": 0,
+     "reason": "The question puts Are first."
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "title": "Living and Nonliving Things",
+   "bigQuestion": {
+    "number": 9,
+    "text": "What are living things?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Can and Can't",
+    "rule": "can + verb = it is possible · can't + verb = it is not possible",
+    "explanation": "We use can to say something is possible: An animal can grow. We use can't (cannot) to say it is not possible: Sneakers can't breathe. After can and can't the verb never changes.",
+    "explanationAr": "can معناها يقدر، و can't معناها مايقدرش. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "An animal can grow.",
+     "Sneakers can't breathe.",
+     "People can move from place to place."
+    ],
+    "commonMistake": {
+     "wrong": "An animal cans grow.",
+     "right": "An animal can grow.",
+     "why": "Can never takes s. It stays can with he, she and it."
+    }
+   },
+   "words": [
+    {
+     "word": "air",
+     "arabic": "هواء",
+     "definition": "the gas around us that we breathe",
+     "example": "We need air to breathe."
+    },
+    {
+     "word": "breathe",
+     "arabic": "يتنفس",
+     "definition": "to take air in and out of your body",
+     "example": "Animals breathe air."
+    },
+    {
+     "word": "change",
+     "arabic": "يتغير",
+     "definition": "to become different",
+     "example": "Animals change as they grow."
+    },
+    {
+     "word": "living",
+     "arabic": "حي / كائن حي",
+     "definition": "alive, like people, animals and plants",
+     "example": "Animals and plants are living things."
+    },
+    {
+     "word": "move",
+     "arabic": "يتحرك",
+     "definition": "to go from one place to another",
+     "example": "Living things can move."
+    },
+    {
+     "word": "nonliving",
+     "arabic": "غير حي",
+     "definition": "not alive, like a rock or a chair",
+     "example": "A rock is a nonliving thing."
+    },
+    {
+     "word": "people",
+     "arabic": "ناس",
+     "definition": "men, women and children",
+     "example": "People are living things."
+    },
+    {
+     "word": "plant",
+     "arabic": "نبات / يزرع",
+     "definition": "a living thing that grows in the ground",
+     "example": "A plant needs water and sun."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "bench",
+     "arabic": "مقعد"
+    },
+    {
+     "word": "bush",
+     "arabic": "شجيرة"
+    },
+    {
+     "word": "fountain",
+     "arabic": "نافورة"
+    },
+    {
+     "word": "grass",
+     "arabic": "نجيل"
+    },
+    {
+     "word": "rose",
+     "arabic": "وردة"
+    },
+    {
+     "word": "statue",
+     "arabic": "تمثال"
+    }
+   ],
+   "readingWords": [
+    "different",
+    "toy"
+   ],
+   "questions": [
+    {
+     "id": "L1U17Q1",
+     "skill": "vocabulary",
+     "prompt": "Things that are alive are ___ things.",
+     "options": [
+      "living",
+      "nonliving",
+      "old"
+     ],
+     "answer": 0,
+     "reason": "Living things are alive."
+    },
+    {
+     "id": "L1U17Q2",
+     "skill": "vocabulary",
+     "prompt": "A chair is a ___ thing.",
+     "options": [
+      "nonliving",
+      "living",
+      "new"
+     ],
+     "answer": 0,
+     "reason": "A chair is not alive."
+    },
+    {
+     "id": "L1U17Q3",
+     "skill": "vocabulary",
+     "prompt": "We ___ air to stay alive.",
+     "options": [
+      "breathe",
+      "move",
+      "change"
+     ],
+     "answer": 0,
+     "reason": "Breathe means to take air in and out."
+    },
+    {
+     "id": "L1U17Q4",
+     "skill": "vocabulary",
+     "prompt": "The gas around us is ___.",
+     "options": [
+      "air",
+      "water",
+      "sand"
+     ],
+     "answer": 0,
+     "reason": "Air is the gas we breathe."
+    },
+    {
+     "id": "L1U17Q5",
+     "skill": "vocabulary",
+     "prompt": "A ___ grows in the ground and needs water.",
+     "options": [
+      "plant",
+      "statue",
+      "bench"
+     ],
+     "answer": 0,
+     "reason": "Plants grow in the ground."
+    },
+    {
+     "id": "L1U17Q6",
+     "skill": "grammar",
+     "prompt": "An animal ___ grow.",
+     "options": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "answer": 0,
+     "reason": "Can never takes s."
+    },
+    {
+     "id": "L1U17Q7",
+     "skill": "grammar",
+     "prompt": "Sneakers ___ breathe.",
+     "options": [
+      "can't",
+      "don't can",
+      "can't to"
+     ],
+     "answer": 0,
+     "reason": "Can't shows it is not possible."
+    },
+    {
+     "id": "L1U17Q8",
+     "skill": "grammar",
+     "prompt": "People ___ move from place to place.",
+     "options": [
+      "can",
+      "cans",
+      "are can"
+     ],
+     "answer": 0,
+     "reason": "Can stays the same with every subject."
+    },
+    {
+     "id": "L1U17Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "A plant can grow.",
+      "A plant cans grow.",
+      "A plant can grows."
+     ],
+     "answer": 0,
+     "reason": "After can the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "title": "The Gingerbread Man",
+   "bigQuestion": {
+    "number": 9,
+    "text": "What are living things?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Should and Shouldn't",
+    "rule": "should + verb = it is a good idea · shouldn't + verb = it is a bad idea",
+    "explanation": "We use should to give good advice: You should run away! We use shouldn't to say something is a bad idea: You shouldn't stay here. After should and shouldn't the verb never changes.",
+    "explanationAr": "should معناها الأفضل تعمل، و shouldn't معناها الأفضل ماتعملش. والفعل بعدهم مابيتغيرش.",
+    "examples": [
+     "You should run away!",
+     "You shouldn't stay here.",
+     "You should eat healthy food."
+    ],
+    "commonMistake": {
+     "wrong": "You should runs away.",
+     "right": "You should run away.",
+     "why": "After should the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "bake",
+     "arabic": "يخبز",
+     "definition": "to cook food like bread in an oven",
+     "example": "We bake bread in the oven."
+    },
+    {
+     "word": "catch",
+     "arabic": "يمسك",
+     "definition": "to take hold of something moving",
+     "example": "Can you catch the ball?"
+    },
+    {
+     "word": "chase",
+     "arabic": "يطارد",
+     "definition": "to run after someone to catch them",
+     "example": "The fox chases the gingerbread man."
+    },
+    {
+     "word": "cross",
+     "arabic": "يعبر",
+     "definition": "to go from one side to the other",
+     "example": "They cross the river."
+    },
+    {
+     "word": "open",
+     "arabic": "يفتح",
+     "definition": "to make something not closed",
+     "example": "Open the door, please."
+    },
+    {
+     "word": "run away",
+     "arabic": "يهرب / يجري بعيد",
+     "definition": "to run from a place to be safe",
+     "example": "You should run away!"
+    },
+    {
+     "word": "smell",
+     "arabic": "يشم",
+     "definition": "to notice something with your nose",
+     "example": "I can smell the cake."
+    },
+    {
+     "word": "stop",
+     "arabic": "يتوقف",
+     "definition": "to not move any more",
+     "example": "The gingerbread man doesn't stop."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "early",
+     "arabic": "مبكر"
+    },
+    {
+     "word": "go to bed",
+     "arabic": "يذهب لينام"
+    },
+    {
+     "word": "healthy food",
+     "arabic": "أكل صحي"
+    },
+    {
+     "word": "junk food",
+     "arabic": "أكل غير صحي"
+    },
+    {
+     "word": "late",
+     "arabic": "متأخر"
+    },
+    {
+     "word": "play outside",
+     "arabic": "يلعب برة"
+    }
+   ],
+   "readingWords": [
+    "chicken",
+    "climb",
+    "hear",
+    "horse",
+    "jump",
+    "nose",
+    "river",
+    "same"
+   ],
+   "questions": [
+    {
+     "id": "L1U18Q1",
+     "skill": "vocabulary",
+     "prompt": "To run after someone is to ___ them.",
+     "options": [
+      "chase",
+      "catch",
+      "cross"
+     ],
+     "answer": 0,
+     "reason": "To chase is to run after someone."
+    },
+    {
+     "id": "L1U18Q2",
+     "skill": "vocabulary",
+     "prompt": "To take hold of something is to ___ it.",
+     "options": [
+      "catch",
+      "chase",
+      "stop"
+     ],
+     "answer": 0,
+     "reason": "Catch means to take hold of it."
+    },
+    {
+     "id": "L1U18Q3",
+     "skill": "vocabulary",
+     "prompt": "We ___ bread and cakes in the oven.",
+     "options": [
+      "bake",
+      "cross",
+      "smell"
+     ],
+     "answer": 0,
+     "reason": "Baking cooks food in an oven."
+    },
+    {
+     "id": "L1U18Q4",
+     "skill": "vocabulary",
+     "prompt": "I can ___ the cake with my nose.",
+     "options": [
+      "smell",
+      "open",
+      "stop"
+     ],
+     "answer": 0,
+     "reason": "We smell with our nose."
+    },
+    {
+     "id": "L1U18Q5",
+     "skill": "vocabulary",
+     "prompt": "To go from one side of the river to the other is to ___ it.",
+     "options": [
+      "cross",
+      "catch",
+      "chase"
+     ],
+     "answer": 0,
+     "reason": "Cross means go from one side to the other."
+    },
+    {
+     "id": "L1U18Q6",
+     "skill": "grammar",
+     "prompt": "You ___ run away! (good advice)",
+     "options": [
+      "should",
+      "shouldn't",
+      "should to"
+     ],
+     "answer": 0,
+     "reason": "Should gives good advice."
+    },
+    {
+     "id": "L1U18Q7",
+     "skill": "grammar",
+     "prompt": "You ___ stay here. It is dangerous.",
+     "options": [
+      "shouldn't",
+      "should",
+      "don't should"
+     ],
+     "answer": 0,
+     "reason": "Shouldn't says it is a bad idea."
+    },
+    {
+     "id": "L1U18Q8",
+     "skill": "grammar",
+     "prompt": "You should ___ healthy food.",
+     "options": [
+      "eat",
+      "eats",
+      "eating"
+     ],
+     "answer": 0,
+     "reason": "After should the verb has no s."
+    },
+    {
+     "id": "L1U18Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "You should open the door.",
+      "You should opens the door.",
+      "You should to open the door."
+     ],
+     "answer": 0,
+     "reason": "After should we use the verb with no change."
+    }
+   ]
+  }
+ ]
+}
