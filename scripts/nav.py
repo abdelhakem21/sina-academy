@@ -29,6 +29,17 @@ PILL_BEFORE = "Support"
 ARIA_LABEL = "Main navigation"
 
 NAV_RE = re.compile(r'<nav class="ph-nav".*?</nav>', re.S)
+TOPCANON = [  # the Oxford Discover unit pages keep their own header; same links, same order
+    ("Stages", "index.html"),
+    ("KG1", "kg1/index.html"),
+    ("Courses", "courses/index.html"),
+    ("Placement test", "placement/index.html"),
+    ("About the teacher", "about.html"),
+    ("Teacher", "teacher/index.html"),
+    ("Support", "support.html"),
+]
+TOPCANON = CANON
+TOPNAV_RE = re.compile(r'<nav class="topnav"[^>]*>.*?</nav>', re.S)
 LINK_RE = re.compile(r'<a\s([^>]*)>(.*?)</a>', re.S)
 TAG_RE = re.compile(r'<[^>]+>')
 
@@ -42,7 +53,7 @@ def attr(attrs, name):
     return m.group(1) if m else None
 
 
-def nav_for(page, existing):
+def nav_for(page, existing, cls="ph-nav"):
     """page: path from repo root. existing: the nav markup already on the page."""
     depth = page.count("/")
     root = "../" * depth
@@ -68,6 +79,8 @@ def nav_for(page, existing):
         if label == "KG1":
             for t, h, c in extras:
                 parts.append(anchor(t, h, c))
+    if cls == "topnav":
+        return '<nav class="topnav" aria-label="%s">%s</nav>' % (ARIA_LABEL, "".join(parts))
     return '<nav class="ph-nav" aria-label="%s">%s</nav>' % (ARIA_LABEL, "".join(parts))
 
 
@@ -80,11 +93,14 @@ def main(check):
                 continue
             full = os.path.join(dirpath, name)
             rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
+            if rel.startswith(("students/", "placement/")):
+                continue  # their own agents own these pages and their app navs
             s = open(full, encoding="utf-8").read()
-            m = NAV_RE.search(s)
+            m = NAV_RE.search(s) or TOPNAV_RE.search(s)
             if not m:
                 continue
-            new = nav_for(rel, m.group(0))
+            cls = "topnav" if m.group(0).startswith('<nav class="topnav"') else "ph-nav"
+            new = nav_for(rel, m.group(0), cls)
             if new == m.group(0):
                 continue
             changed += 1

@@ -300,7 +300,7 @@ main{padding-bottom:70px}
   .brand img{width:36px;height:36px}
   .u-acc{order:2;margin-left:auto!important;gap:4px!important}
   .u-acc .u-btn{padding:5px 9px!important;font-size:.72rem!important}
-  .topnav{order:3;flex:1 1 100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;gap:0;scrollbar-width:none}
+  .topnav{order:3;flex:1 1 100%;margin-left:0;overflow:visible;flex-wrap:wrap;gap:6px;scrollbar-width:none}
   .topnav::-webkit-scrollbar{display:none}
   .topnav a{white-space:nowrap;padding:6px 10px;font-size:.84rem}
   .hero{padding:30px 0 40px}
