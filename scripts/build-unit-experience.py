@@ -234,6 +234,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <a href="{rel_root}placement/index.html">Placement test</a>
       <a href="{rel_root}about.html">About the teacher</a>
       <a href="{rel_root}teacher/index.html">Teacher</a>
+      <a href="{rel_root}support.html">Support</a>
     </nav>
     <div class="u-acc" style="display:flex;gap:6px;margin-left:10px">
       <button type="button" data-acc="US" class="u-btn u-btn--ghost u-btn--sm" style="padding:6px 12px;font-size:.8rem">US voice</button>
