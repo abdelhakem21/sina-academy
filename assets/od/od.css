@@ -170,3 +170,15 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
 .od-wrong{background:var(--no-bg);color:#8e2418}
 .od-right{background:var(--ok-bg);color:#1c5c31}
 .od-wrong span,.od-right span{font-size:1.3rem}
+
+/* accent switch (US / UK) + speaker buttons */
+.od-acc{display:inline-flex;gap:3px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;margin-left:auto}
+.od-acc button{border:0;background:none;font-family:"Nunito",sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.04em;padding:6px 12px;border-radius:999px;color:var(--muted);cursor:pointer}
+.od-acc button.is-on{background:var(--navy);color:#fff}
+.od-spk{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-left:8px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--gram);font-size:.95rem;line-height:1;cursor:pointer;vertical-align:middle;flex:0 0 auto}
+.od-spk:hover{background:var(--gram-bg);border-color:var(--gram)}
+.od-qspk{margin-left:10px}
+.od-chip{display:inline-flex;align-items:center}
+.od-chip .od-spk{width:24px;height:24px;font-size:.8rem;margin-left:6px}
+.od-bubble .od-spk{margin-top:8px}
+.od-ar bdi{unicode-bidi:isolate;font-family:"Nunito","Cairo",sans-serif;font-weight:800}

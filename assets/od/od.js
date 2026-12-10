@@ -1,9 +1,76 @@
-/* Sina Academy - Oxford Discover unit quiz: one question at a time, progress bar, score screen */
+/* Sina Academy - Oxford Discover unit pages: quiz (options shuffled at render), speech with US/UK accent */
 (function () {
+  var ACCENT_KEY = 'od-accent';
+  function accent() {
+    try { return localStorage.getItem(ACCENT_KEY) === 'UK' ? 'en-GB' : 'en-US'; } catch (e) { return 'en-US'; }
+  }
+  function say(text, lang) {
+    if (!('speechSynthesis' in window) || !text) return;
+    var u = new SpeechSynthesisUtterance(String(text).replace(/\s+/g, ' ').trim());
+    u.lang = lang || accent();
+    u.rate = 0.82;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
+  }
+  window.odSay = say;
+  window.odAccent = accent;
+
+  /* ---- accent switch (US / UK), remembered ---- */
+  var accBox = document.getElementById('od-acc');
+  if (accBox) {
+    var cur = accent() === 'en-GB' ? 'UK' : 'US';
+    var accBtns = accBox.querySelectorAll('button');
+    function paintAcc() {
+      Array.prototype.forEach.call(accBtns, function (b) {
+        var on = b.getAttribute('data-acc') === cur;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    Array.prototype.forEach.call(accBtns, function (b) {
+      b.addEventListener('click', function () {
+        cur = b.getAttribute('data-acc');
+        try { localStorage.setItem(ACCENT_KEY, cur); } catch (e) {}
+        paintAcc();
+      });
+    });
+    paintAcc();
+  }
+
+  function speakerButton(getText, label, cls) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'od-spk' + (cls ? ' ' + cls : '');
+    b.innerHTML = '&#9834;';
+    b.setAttribute('aria-label', label || 'Hear this');
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      say(getText());
+    });
+    return b;
+  }
+
+  /* ---- every word card ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-say]'), function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      say(btn.getAttribute('data-say'));
+    });
+  });
+
+  /* ---- any text marked .od-enh gets a speaker button ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.od-enh'), function (el) {
+    if (el.querySelector('.od-spk')) return;
+    el.appendChild(speakerButton(function () {
+      return el.getAttribute('data-say') || el.textContent;
+    }, 'Hear this text'));
+  });
+
+  /* ---- quiz ---- */
   var root = document.getElementById('od-quiz');
   if (!root) return;
   var data = JSON.parse(document.getElementById('od-quiz-data').textContent);
-  var i = 0, score = 0, locked = false;
+  var i = 0, score = 0, locked = false, lastPos = -1;
   var elCount = document.getElementById('od-qcount');
   var elFill = document.getElementById('od-progfill');
   var elText = document.getElementById('od-qtext');
@@ -13,9 +80,23 @@
   var elEnd = document.getElementById('od-quizend');
 
   function paintProgress() {
-    var pct = Math.round((i / data.length) * 100);
-    elFill.style.width = pct + '%';
+    elFill.style.width = Math.round((i / data.length) * 100) + '%';
     elCount.textContent = 'Question ' + Math.min(i + 1, data.length) + ' of ' + data.length;
+  }
+
+  /* shuffle the option order at render; the answer stays attached to its option */
+  function order(n, correct) {
+    var arr = [], k;
+    for (k = 0; k < n; k++) arr.push(k);
+    for (var tries = 0; tries < 20; tries++) {
+      for (k = n - 1; k > 0; k--) {
+        var j = Math.floor(Math.random() * (k + 1));
+        var t = arr[k]; arr[k] = arr[j]; arr[j] = t;
+      }
+      if (n < 2 || arr.indexOf(correct) !== lastPos) break;
+    }
+    lastPos = arr.indexOf(correct);
+    return arr;
   }
 
   function render() {
@@ -24,31 +105,36 @@
     elFb.textContent = '';
     var q = data[i];
     paintProgress();
-    elText.innerHTML = q.q + (q.ar ? ' <span class="od-qar od-ar">' + q.ar + '</span>' : '');
+    elText.textContent = q.q;
+    elText.appendChild(speakerButton(function () {
+      return q.q.replace(/_{2,}/g, ' blank ');
+    }, 'Hear the question', 'od-qspk'));
     elAns.innerHTML = '';
-    q.c.forEach(function (choice, j) {
+    var ord = order(q.c.length, q.a);
+    ord.forEach(function (optIndex) {
       var b = document.createElement('button');
       b.type = 'button';
       b.className = 'od-answer';
-      b.textContent = choice;
-      b.addEventListener('click', function () { answer(j, b); });
+      b.setAttribute('data-opt', optIndex);
+      b.textContent = q.c[optIndex];
+      b.addEventListener('click', function () { answer(optIndex, b, q); });
       elAns.appendChild(b);
     });
   }
 
-  function answer(j, btn) {
+  function answer(optIndex, btn, q) {
     if (locked) return;
     locked = true;
-    var q = data[i];
     var buttons = elAns.querySelectorAll('.od-answer');
-    if (j === q.a) {
+    var rightBtn = elAns.querySelector('.od-answer[data-opt="' + q.a + '"]');
+    if (optIndex === q.a) {
       score++;
       btn.classList.add('is-right');
       elFb.className = 'od-fb od-fb--ok is-on';
       elFb.textContent = 'Correct! ' + (q.why || '');
     } else {
       btn.classList.add('is-wrong');
-      buttons[q.a].classList.add('is-right');
+      if (rightBtn) rightBtn.classList.add('is-right');
       elFb.className = 'od-fb od-fb--no is-on';
       elFb.textContent = 'Not quite. The answer is "' + q.c[q.a] + '". ' + (q.why || '');
     }
@@ -72,24 +158,10 @@
   }
 
   document.getElementById('od-again').addEventListener('click', function () {
-    i = 0; score = 0;
+    i = 0; score = 0; lastPos = -1;
     elEnd.hidden = true;
     elBody.hidden = false;
     render();
   });
   render();
-})();
-
-/* tap a word card to hear it (browser speech, no downloads) */
-(function () {
-  if (!('speechSynthesis' in window)) return;
-  document.querySelectorAll('.od-say').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var w = btn.getAttribute('data-say') || '';
-      var u = new SpeechSynthesisUtterance(w);
-      u.lang = 'en-GB'; u.rate = 0.85;
-      window.speechSynthesis.cancel();
-      window.speechSynthesis.speak(u);
-    });
-  });
 })();
