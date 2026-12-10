@@ -122,7 +122,10 @@ main{padding-bottom:70px}
 .wcard__word{margin:6px 0 0;font-size:1.42rem;font-weight:800;color:var(--navy);line-height:1.1;padding:0 10px}
 .wcard__ar{margin:1px 0 0;font-size:1.05rem;color:var(--gold-d);font-weight:700}
 .wcard__face--back{transform:rotateY(180deg);background:linear-gradient(170deg,#012351,#0b3c74);color:#fff;padding:20px 18px;justify-content:center;gap:10px}
-.wcard__face--back .wcard__word{color:#fff;font-size:1.2rem}
+.wcard__face--back .wcard__word{color:#fff;font-size:1.5rem;padding:0}
+.wcard__badge{position:absolute;top:12px;left:14px;font-size:.64rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:#0b3c74;background:var(--gold);border-radius:999px;padding:3px 10px}
+.wcard__arback{margin:2px 0 8px;font-size:1.15rem;color:var(--gold-soft);font-weight:700;text-align:left}
 .wcard__def{margin:0;font-size:.98rem;line-height:1.45;color:#e8eefb}
 .wcard__ex{margin:0;font-size:.95rem;color:var(--gold-soft);font-weight:700}
 .wcard__ex:before{content:"“"}.wcard__ex:after{content:"”"}
@@ -222,7 +225,11 @@ main{padding-bottom:70px}
 .pair.is-open .pair__in,.pair.is-done .pair__in{transform:rotateY(180deg)}
 .pair__f{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;display:grid;place-items:center;
   border:3px solid #fff;box-shadow:var(--sh);overflow:hidden}
-.pair__f--back{background:linear-gradient(160deg,#0b3c74,#012351);color:var(--gold);font-size:1.9rem;font-family:"Baloo 2",sans-serif}
+.pair__f--back{background:
+   radial-gradient(circle at 22% 26%,rgba(243,182,74,.30) 0 8px,transparent 9px),
+   radial-gradient(circle at 74% 68%,rgba(46,196,182,.28) 0 6px,transparent 7px),
+   linear-gradient(160deg,#0b3c74,#012351);
+  color:var(--gold);font-size:1.9rem;font-family:"Baloo 2",sans-serif}
 .pair__f--front{transform:rotateY(180deg);background:#fff;padding:8px;font-family:"Baloo 2",sans-serif;color:var(--navy);font-weight:800;font-size:1.05rem;text-align:center}
 .pair__f--front img{max-height:78%;object-fit:contain;mix-blend-mode:multiply}
 .pair.is-done .pair__f--front{border-color:var(--leaf);background:#f4fcef}
@@ -280,7 +287,12 @@ main{padding-bottom:70px}
 }
 @media(max-width:560px){
   body.unit{font-size:18px}
-  .topnav{width:100%;overflow-x:auto;margin-left:0}
+  .top__in{padding:8px 14px;gap:8px}
+  .brand b{font-size:.92rem}
+  .brand em{font-size:.62rem}
+  .topnav{width:100%;overflow-x:auto;margin-left:0;flex-wrap:nowrap;gap:2px}
+  .topnav a{padding:6px 10px;font-size:.86rem}
+  .u-acc{margin-left:0!important}
   .wgrid{grid-template-columns:repeat(2,1fr);gap:12px}
   .wcard,.wcard__in{min-height:230px}
   .wcard__word{font-size:1.15rem}

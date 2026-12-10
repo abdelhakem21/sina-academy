@@ -129,7 +129,9 @@
             '<p class="wcard__ar ar">' + (w.ar || '') + '</p>' +
           '</div>' +
           '<div class="wcard__face wcard__face--back">' +
-            '<p class="wcard__word">' + w.word + ' <span class="ar" style="color:#ffd27a;font-size:.95rem">' + (w.ar || '') + '</span></p>' +
+            '<span class="wcard__badge">meaning</span>' +
+            '<p class="wcard__word">' + w.word + '</p>' +
+            (w.ar ? '<p class="wcard__arback ar">' + w.ar + '</p>' : '') +
             '<p class="wcard__def">' + (w.def || '') + '</p>' +
             (w.ex ? '<p class="wcard__ex">' + w.ex + '</p>' : '') +
           '</div>' +
