@@ -119,6 +119,11 @@ nav, breadcrumb ending in "/ Games", kicker reading "<Book> · Big Question <N>"
 and "Unit N+1 →". Do not restyle the shell; only the inside of the cards is
 ours.
 
+Stylesheet version: `assets/vocab.css?v=4` (the builder writes it). v4 raised the
+picture-match tile picture from 86px to 130px because the new navy-header site
+layout made them look tiny. If you change vocab.css, bump the `?v=` in
+`scripts/build-vocab-pages.py` so browsers pick it up.
+
 ## The hard limit
 
 `tools image create` allows **210 pictures per day**, then fails with "daily
