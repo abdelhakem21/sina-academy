@@ -21,6 +21,12 @@
 .tw-input { width: 100%; margin-top: 6px; padding: 13px 14px; border: 2px solid var(--ph-line); border-radius: 14px; font: inherit; font-size: 16px; color: var(--ph-ink); background: #fff; }
 .tw-input:focus { outline: none; border-color: var(--ph-ink); }
 
+.tw-keyrow { position: relative; display: block; margin-top: 6px; }
+.tw-keyrow .tw-input { margin-top: 0; padding-right: 58px; }
+.tw-eye { position: absolute; top: 50%; right: 8px; transform: translateY(-50%); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 12px; background: #eef1f6; color: var(--ph-ink); cursor: pointer; }
+.tw-eye:hover { background: #e2e7f0; }
+.tw-eye.on { background: var(--ph-ink); color: #fff; }
+.tw-eye svg { width: 20px; height: 20px; display: block; }
 .tw-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; margin-top: 14px; border: 0; border-radius: 14px; background: var(--ph-ink); color: #fff; font: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer; }
 .tw-btn:hover { background: #00203f; }
 .tw-btn--ghost { background: #eef1f6; color: var(--ph-ink); }
@@ -85,7 +91,12 @@
       <h2>Open the teacher area</h2>
       <p class="tw-note">Type the teacher key once on this device. It stays saved here.</p>
       <label class="tw-field" for="key">Teacher key
-        <input class="tw-input" id="key" type="password" autocomplete="current-password" placeholder="Teacher key">
+        <span class="tw-keyrow">
+          <input class="tw-input" id="key" type="password" autocomplete="current-password" placeholder="Teacher key">
+          <button class="tw-eye" id="eye" type="button" aria-label="Show the key" aria-pressed="false" title="Show the key">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12S5.2 5.5 12 5.5 22.2 12 22.2 12 18.8 18.5 12 18.5 1.8 12 1.8 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+          </button>
+        </span>
       </label>
       <button class="tw-btn" id="unlock" type="button">Open</button>
       <p class="tw-err" id="gateErr" hidden></p>
@@ -312,6 +323,19 @@
       gateMsg("That key was not accepted.");
     });
   }
+
+  el("eye").addEventListener("click", function () {
+    var i = el("key"), show = i.type === "password";
+    i.type = show ? "text" : "password";
+    this.classList.toggle("on", show);
+    this.setAttribute("aria-pressed", show ? "true" : "false");
+    this.setAttribute("aria-label", show ? "Hide the key" : "Show the key");
+    this.title = show ? "Hide the key" : "Show the key";
+    this.innerHTML = show
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.7 9.7 0 0 1 12 6c6.8 0 10.2 6 10.2 6a17 17 0 0 1-3.3 3.8"/><path d="M6.4 8.1A17 17 0 0 0 1.8 12S5.2 18 12 18a9.6 9.6 0 0 0 3.4-.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.8 12S5.2 5.5 12 5.5 22.2 12 22.2 12 18.8 18.5 12 18.5 1.8 12 1.8 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>';
+    i.focus();
+  });
 
   el("unlock").addEventListener("click", function () { tryOpen(el("key").value.trim()); });
   el("key").addEventListener("keydown", function (e) { if (e.key === "Enter") el("unlock").click(); });
