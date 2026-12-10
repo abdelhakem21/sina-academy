@@ -2,67 +2,121 @@
    Loaded after site.css, courses.css and oxford.css: same palette, no new colours.
    Class prefix: ph-ab- */
 
-.ph-ab-hero {
-    display: grid; gap: 14px; grid-template-columns: 1fr;
-    background: #fff; border: 1px solid #dbe3ec; border-radius: 14px;
-    padding: 1rem 1.1rem; margin: 0 0 1rem;
-}
-@media (min-width: 760px) {
-    .ph-ab-hero { grid-template-columns: 190px 1fr; gap: 22px; align-items: start; }
-}
-
-.ph-ab-photo {
-    display: block; width: 160px; height: 160px; object-fit: cover;
-    border-radius: 16px; border: 3px solid #012351; background: #eef1f6;
-}
-@media (min-width: 760px) {
-    .ph-ab-photo { width: 190px; height: 190px; }
+/* ---------- page ground: a fine navy diamond lattice, barely there ---------- */
+body.ph-ab {
+    background-color: #fff;
+    background-image:
+        repeating-linear-gradient(45deg, rgba(1, 35, 81, 0.032) 0 1px, transparent 1px 15px),
+        repeating-linear-gradient(-45deg, rgba(1, 35, 81, 0.032) 0 1px, transparent 1px 15px);
 }
 
-.ph-ab-lead { margin: 0; color: #1d2b3a; line-height: 1.6; }
-
-/* Arabic runs: same text, set right to left under the English. */
-.ph-ab-ar {
-    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
-    direction: rtl; text-align: right; unicode-bidi: isolate;
-    color: #3d4b5c; font-size: 0.95rem; line-height: 1.95; margin: 0.45rem 0 0;
+/* ---------- the name band ---------- */
+.ph-ab-band {
+    position: relative; overflow: hidden;
+    margin: 0 0 18px; padding: 24px 20px 22px;
+    border-radius: 18px; color: #fff;
+    background:
+        radial-gradient(120% 130% at 88% -25%, rgba(229, 166, 71, 0.26), rgba(229, 166, 71, 0) 62%),
+        repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 11px),
+        repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.045) 0 1px, transparent 1px 11px),
+        linear-gradient(135deg, #012351 0%, #013066 62%, #0a4176 100%);
+    box-shadow: 0 10px 26px rgba(1, 35, 81, 0.16);
 }
-.ph-ab-sub-ar { font-size: 1.02rem; color: #3d4b5c; margin: 0.35rem 0 0; }
+.ph-ab-kicker {
+    margin: 0 0 8px; color: #f3b64a; font-weight: 800;
+    font-size: 0.72rem; letter-spacing: 0.17em; text-transform: uppercase;
+}
+.ph-ab-name {
+    margin: 0; color: #fff !important;
+    font-family: var(--ph-display), system-ui, sans-serif;
+    font-size: clamp(30px, 8.6vw, 46px); line-height: 1.04; letter-spacing: -0.02em;
+}
+.ph-ab-role { margin: 0.5rem 0 0; color: rgba(255, 255, 255, 0.9); font-weight: 600; font-size: 0.98rem; line-height: 1.45; }
 
-.ph-ab-h-ar {
-    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
-    font-weight: 700; font-size: 0.92rem; color: #b0721a;
-    margin-left: 0.45rem; white-space: nowrap;
+/* ---------- gold ornament: the divider, and the band's underline ---------- */
+.ph-ab-orn { display: block; width: 100%; height: 20px; color: #d8b26a; }
+.ph-ab-orn--band { width: 150px; margin: 14px 0 0; color: #e5a647; }
+.ph-ab-div { margin: 20px 0; padding: 0 4px; }
+.ph-ab-div .ph-ab-orn { max-width: 260px; margin: 0 auto; }
+
+/* ---------- intro: photo badge and the lead ---------- */
+.ph-ab-lead-card {
+    display: grid; grid-template-columns: 1fr; justify-items: center; gap: 14px;
+    background: #fff; border: 1px solid #e3e6ec; border-radius: 18px;
+    padding: 18px 16px 16px; margin: 0 0 4px;
+    box-shadow: 0 2px 10px rgba(1, 35, 81, 0.05);
+}
+.ph-ab-badge {
+    width: 116px; height: 116px; padding: 4px; border-radius: 50%;
+    background: linear-gradient(135deg, #e5a647 0%, #b0721a 70%);
+    box-shadow: 0 6px 18px rgba(1, 35, 81, 0.18);
+}
+.ph-ab-badge img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid #fff; }
+.ph-ab-lead { margin: 0; color: #1d2b3a; line-height: 1.62; }
+.ph-ab-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; }
+.ph-ab-facts li {
+    background: #f7f2e6; border: 1px solid #efe2c6; color: #8a5a12;
+    border-radius: 999px; padding: 0.24rem 0.72rem; font-size: 0.79rem; font-weight: 700;
 }
 
-.ph-ab-role {
-    background: #f7fafd; border: 1px solid #e2e9f1; border-radius: 10px;
-    padding: 0.6rem 0.8rem; margin: 0 0 0.5rem;
+/* ---------- sections ---------- */
+.ph-ab-sec { margin: 0; }
+.ph-ab-sec-head { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+.ph-ab-ico {
+    width: 34px; height: 34px; flex: 0 0 auto; border-radius: 11px;
+    display: grid; place-items: center;
+    background: #fdf6ec; border: 1px solid #f0e0c4; color: #b0721a;
 }
-.ph-ab-role h3 { margin: 0; font-size: 1rem; line-height: 1.35; color: #012351; }
-.ph-ab-org { margin: 0.15rem 0 0; color: #33414f; font-size: 0.9rem; }
-.ph-ab-when { margin: 0.2rem 0 0; color: #b0721a; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.02em; }
+.ph-ab-ico svg { width: 19px; height: 19px; }
+.ph-ab-sec h2 { margin: 0; font-size: 1.06rem; letter-spacing: 0.01em; }
+.ph-ab-text { margin: 12px 0 0; color: #33414f; line-height: 1.62; }
+
+/* ---------- cards ---------- */
+.ph-ab-card {
+    display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start;
+    background: #fff; border: 1px solid #e3e6ec; border-radius: 14px;
+    padding: 12px 14px; margin: 0 0 10px;
+    box-shadow: 0 1px 2px rgba(1, 35, 81, 0.04);
+}
+.ph-ab-card--now { border-color: #e8d3a8; box-shadow: 0 2px 12px rgba(176, 114, 26, 0.1); }
+.ph-ab-mark { color: #b0721a; opacity: 0.9; margin-top: 1px; }
+.ph-ab-mark svg { width: 18px; height: 18px; display: block; }
+.ph-ab-card-body h3 { margin: 0; font-size: 1rem; line-height: 1.32; color: #012351; }
+.ph-ab-org { margin: 0.15rem 0 0; color: #4a5866; font-size: 0.9rem; line-height: 1.45; }
+.ph-ab-when { margin: 0.28rem 0 0; color: #b0721a; font-weight: 800; font-size: 0.79rem; letter-spacing: 0.02em; }
 .ph-ab-now {
-    display: inline-block; background: #e9f7ee; color: #1c5c31; border-radius: 999px;
-    padding: 0.05rem 0.5rem; font-size: 0.68rem; font-weight: 800;
-    letter-spacing: 0.08em; text-transform: uppercase; vertical-align: 0.12em; margin-left: 0.4rem;
+    display: inline-block; background: #fdf6ec; border: 1px solid #efe2c6; color: #8a5a12;
+    border-radius: 999px; padding: 0.04rem 0.48rem; font-size: 0.66rem; font-weight: 800;
+    letter-spacing: 0.09em; text-transform: uppercase; vertical-align: 0.14em; margin-left: 0.4rem;
 }
 
-.ph-ab-certs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
-.ph-ab-cert { background: #f7fafd; border: 1px solid #e2e9f1; border-radius: 10px; padding: 0.6rem 0.8rem; }
-.ph-ab-cert b { display: block; color: #012351; font-size: 0.97rem; line-height: 1.35; }
-.ph-ab-cert span { display: block; color: #4a5866; font-size: 0.85rem; line-height: 1.45; margin-top: 0.1rem; }
-.ph-ab-cert .ph-ab-when { margin-top: 0.25rem; }
-
-.ph-ab-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.1rem 0 0; }
-.ph-ab-chip { background: #eef1f6; color: #012351; border-radius: 999px; padding: 0.3rem 0.8rem; font-size: 0.85rem; font-weight: 600; }
-
-.ph-ab-langs { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
+/* ---------- chips and languages ---------- */
+.ph-ab-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.ph-ab-chip {
+    background: #eef1f6; color: #012351; border: 1px solid #e3e6ec;
+    border-radius: 999px; padding: 0.34rem 0.85rem; font-size: 0.86rem; font-weight: 600;
+}
+.ph-ab-langs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .ph-ab-langs li {
     display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem;
-    border-bottom: 1px dashed #e2e9f1; padding-bottom: 0.3rem; font-size: 0.92rem; color: #33414f;
+    border-bottom: 1px solid #eef1f6; padding: 0.42rem 0; font-size: 0.92rem; color: #4a5866;
 }
+.ph-ab-langs li:last-child { border-bottom: 0; }
 .ph-ab-langs b { color: #012351; }
-.ph-ab-langs span { font-family: "Cairo", "Segoe UI", Tahoma, sans-serif; }
+.ph-ab-langs li span { position: relative; padding-left: 0; }
+.ph-ab-note { margin: 18px 0 0; font-size: 0.8rem; color: #5b6b80; }
 
-.ph-ab-note { font-size: 0.8rem; color: #5b6b80; margin: 0.9rem 0 0; }
+/* ---------- tablet and up: side by side, bigger badge, wider band ---------- */
+@media (min-width: 620px) {
+    .ph-ab-band { padding: 30px 28px 26px; }
+    .ph-ab-lead-card { grid-template-columns: 168px 1fr; justify-items: stretch; align-items: center; gap: 20px; padding: 20px; }
+    .ph-ab-badge { width: 156px; height: 156px; }
+    .ph-ab-facts { margin-top: 14px; }
+}
+@media (min-width: 900px) {
+    .ph-ab-band { padding: 34px 34px 28px; border-radius: 20px; }
+    .ph-ab-badge { width: 180px; height: 180px; }
+    .ph-ab-lead-card { grid-template-columns: 200px 1fr; padding: 24px; }
+    .ph-ab-lead { font-size: 1.02rem; }
+    .ph-ab-card { padding: 14px 16px; }
+}
