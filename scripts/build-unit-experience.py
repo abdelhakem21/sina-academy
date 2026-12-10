@@ -236,7 +236,12 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 
     has_pics = any(w["img"] for w in words)
     hero_pics = [w for w in words if w["img"]][:3]
-    if hero_pics:
+    cover_rel = "assets/unit/od%d-u%02d-cover.png" % (level, unit["unit"])
+    if os.path.exists(os.path.join(ROOT, cover_rel)):
+        art = ('<figure class="hero__cover">'
+               f'<img src="{rel_root}{cover_rel}" alt="{esc(title)} unit cover">'
+               '</figure>')
+    elif hero_pics:
         art = "".join(
             f'<div class="polaroid"><img src="{w["img"]}" alt="{esc(w["word"])}"><span>{esc(w["word"])}</span></div>'
             for w in hero_pics
