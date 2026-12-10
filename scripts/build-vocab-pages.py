@@ -66,9 +66,9 @@ HEAD = """<!doctype html>
 <nav class="ph-nav" aria-label="Stages, courses and placement"><a href="../../../index.html">Stages</a><a href="../../index.html" aria-current="page">Courses</a><a href="../../../placement/index.html">Placement test</a></nav>
 <main>
 <p class="ph-ox-crumb"><a href="../../../index.html">All stages</a> / <a href="../../{stage_dir}/index.html">{stage}</a> / <a href="../{level_page}">{book_title}</a> / <a href="../{unit_page}">Unit {unit}</a> / Games</p>
-<header class="ph-ox-head"><p class="ph-ox-kicker">{book_title} &middot; Unit {unit}</p><h1>Unit {unit} &middot; {title}</h1>
+<header class="ph-ox-head"><p class="ph-ox-kicker">{book_title} &middot; Big Question {bq_number}</p><h1>Unit {unit} &middot; {title}</h1>
 <p class="ph-ox-sub">{big_question}</p>
-<div class="ph-ox-unitnav"><a class="ph-link" href="../{unit_page}">&larr; The unit page</a>{next_link}</div></header>
+<div class="ph-ox-unitnav">{prev_link}<a class="ph-link" href="../{unit_page}">The unit page</a>{next_link}</div></header>
 """
 
 TAIL = """<p class="ph-vocab-note">Pictures made for Sina Language Academy. Oxford&rsquo;s own book pages, pictures and audio are not used here.</p>
@@ -123,7 +123,7 @@ def unit_groups(book, unit):
     return groups
 
 
-def build_page(book, unit, next_unit):
+def build_page(book, unit, next_unit, prev_unit=None):
     groups = unit_groups(book, unit)
     pictured = [{"word": w, "ar": ar, "img": rel}
                 for label, items in groups for w, ar, s, (rel, abs_) in items if rel]
@@ -132,15 +132,18 @@ def build_page(book, unit, next_unit):
     def page_of(u):
         return book["page"].format(n=u["unit"], nn="%02d" % u["unit"])
 
-    next_link = ('<a class="ph-link" href="%s">Unit %d games &rarr;</a>' % (page_of(next_unit), next_unit["unit"])) if next_unit else ""
+    next_link = ('<a class="ph-link" href="%s">Unit %d &rarr;</a>' % (page_of(next_unit), next_unit["unit"])) if next_unit else ""
+    prev_link = ('<a class="ph-link" href="%s">&larr; Unit %d</a>' % (page_of(prev_unit), prev_unit["unit"])) if prev_unit else ""
     bq = unit.get("bigQuestion")
+    bq_number = ""
     if isinstance(bq, dict):
+        bq_number = bq.get("number", "")
         bq = bq.get("text", "")
     out = [HEAD.format(
         unit=unit["unit"], title=unit["title"], book_title=book["title"],
-        big_question=bq or "", unit_page=page_of(unit),
+        big_question=bq or "", bq_number=bq_number, unit_page=page_of(unit),
         stage=book["stage"], stage_dir=book["stage"].lower().replace(" ", "-"),
-        level_page=book["level_page"], next_link=next_link)]
+        level_page=book["level_page"], next_link=next_link, prev_link=prev_link)]
 
     out.append('<section class="ph-ox-lesson"><h2>Games</h2>')
     if len(pictured) >= 4:
@@ -238,8 +241,9 @@ def main():
             if overrides.get(unit["unit"], {}).get("links"):
                 unit["links"] = overrides[unit["unit"]]["links"]
             nxt = units[i + 1] if i + 1 < len(units) else None
+            prv = units[i - 1] if i > 0 else None
             page_name = book["page"].format(n=unit["unit"], nn="%02d" % unit["unit"])
-            html, pictured, total = build_page(book, unit, nxt)
+            html, pictured, total = build_page(book, unit, nxt, prv)
             open(os.path.join(games_dir, page_name), "w", encoding="utf-8").write(html)
             add_unit_page_link(book, page_name, page_name)
             entry["units"].append({
