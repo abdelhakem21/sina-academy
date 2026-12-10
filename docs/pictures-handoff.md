@@ -152,9 +152,11 @@ six batches of fourteen.
 Do not spend a picture on a "More words" entry while any unit in any book is
 still missing one of its 8 target words.
 
-## Known data problem, not mine to fix
+## Not a bug: two units share one big question
 
-`data/oxford-discover/level-1.json` unit 10 "Stone Soup" carries unit 9's big
-question, "How do numbers help us?". Unit 9 is "Working with Numbers". It shows
-on the games page and probably on the unit page. The file belongs to the agent
-who built the unit pages.
+Oxford Discover pairs its 18 units into nine big questions, so every two units
+carry the same one. In level 1, units 9 "Working with Numbers" and 10 "Stone
+Soup" are both Big Question 5, "How do numbers help us?", and the same holds for
+1-2, 3-4, 5-6, 7-8, 11-12, 13-14, 15-16 and 17-18. The data was checked against
+the scope and sequence and the pairing is correct. Do not "fix" a repeated big
+question: it is the book's structure, and changing it breaks the pairing.
