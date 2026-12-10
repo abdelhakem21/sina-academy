@@ -290,7 +290,7 @@
     "point": "Review of Tenses",
     "rule": "present simple for facts · present continuous for now · past simple for finished past · present perfect for past and now",
     "explanation": "Choose the tense by meaning. Facts take the present simple: Tigers live in Asia. Something happening now takes the present continuous: The tracker is following a tiger. A finished past action takes the past simple: They found a cub yesterday. A past action that matters now takes the present perfect: The population has grown.",
-    "explanationAr": "اختار الزمن حسب المعنى: حقائق (مضارع بسيط)، دلوقتي (مستمر)، ماضي خلص (بسيط)، ماضي مهم دلوقتي (تام).",
+    "explanationAr": "اختر الزمن حسب المعنى: الحقائق (مضارع بسيط)، والآن (مستمر)، وماضٍ انتهى (بسيط)، وماضٍ مهم الآن (تام).",
     "examples": [
      "Tigers live in Asia.",
      "The tracker is following a tiger.",
@@ -347,7 +347,7 @@
     },
     {
      "word": "population",
-     "arabic": "عدد السكان / الجماعة",
+     "arabic": "تعداد الجماعة",
      "definition": "the number of animals or people in a place",
      "example": "The tiger population is growing."
     },
@@ -559,7 +559,7 @@
     "point": "Modals of Ability",
     "rule": "can / can't · could / couldn't · be able to",
     "explanation": "Can and can't talk about ability now: A dog can crush bones. Could and couldn't talk about ability in the past: It couldn't open the jar. Be able to works in every tense: It will be able to eat hard food.",
-    "explanationAr": "⁨can⁩ للقدرة دلوقتي، ⁨could⁩ للقدرة في الماضي، و ⁨be able to⁩ في أي زمن.",
+    "explanationAr": "⁨can⁩ للقدرة الآن، و ⁨could⁩ للقدرة في الماضي، و ⁨be able to⁩ في أي زمن.",
     "examples": [
      "A dog can crush bones.",
      "It couldn't open the jar.",
@@ -2493,7 +2493,7 @@
     },
     {
      "word": "runny",
-     "arabic": "سائل / مايع",
+     "arabic": "سائل / مائع",
      "definition": "flowing too easily, not thick",
      "example": "The chocolate is too runny."
     },
@@ -3781,7 +3781,7 @@
     "point": "Sense Verb + Adjective",
     "rule": "look / feel / sound / taste / smell + adjective",
     "explanation": "After sense verbs we use an adjective, not an adverb: The building looks amazing. The water tastes salty. It sounds noisy.",
-    "explanationAr": "بعد أفعال الحواس بنستخدم صفة مش حال: ⁨It looks amazing⁩.",
+    "explanationAr": "بعد أفعال الحواس نستخدم صفة لا حالًا: ⁨It looks amazing⁩.",
     "examples": [
      "The building looks amazing.",
      "The water tastes salty.",
@@ -4058,7 +4058,7 @@
     "point": "Infinitive as Subject",
     "rule": "To + verb can be the subject: To sail is hard.",
     "explanation": "An infinitive can be the subject of a sentence: To sail across the sea is dangerous. It takes a singular verb.",
-    "explanationAr": "المصدر بـ ⁨to⁩ ممكن يبقى فاعل الجملة: ⁨To sail is dangerous⁩. والفعل بيبقى مفرد.",
+    "explanationAr": "المصدر بـ ⁨to⁩ قد يكون فاعل الجملة: ⁨To sail is dangerous⁩. والفعل بعده مفرد.",
     "examples": [
      "To sail across the sea is dangerous.",
      "To write a play takes time.",
@@ -4665,7 +4665,7 @@
     },
     {
      "word": "stiffen",
-     "arabic": "يتصلب / يتيبس",
+     "arabic": "يتصلب",
      "definition": "to become hard or tense",
      "example": "She stiffened when she heard the sound."
     },

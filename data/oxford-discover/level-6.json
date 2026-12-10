@@ -21,7 +21,7 @@
     "point": "Future Continuous",
     "rule": "will be + verb + ing",
     "explanation": "The future continuous says what will be happening at a certain time in the future: At noon I will be traveling. It does not say the action is finished.",
-    "explanationAr": "المستقبل المستمر: ⁨will be⁩ + الفعل + ⁨ing⁩، لحاجة هتكون بتحصل في وقت معين في المستقبل.",
+    "explanationAr": "المستقبل المستمر: ⁨will be⁩ + الفعل + ⁨ing⁩ لحدث سيكون جاريًا في وقت معين في المستقبل.",
     "examples": [
      "At noon I will be traveling.",
      "They will be waiting at the port.",
@@ -60,7 +60,7 @@
     },
     {
      "word": "hazardous",
-     "arabic": "خطر",
+     "arabic": "خطير",
      "definition": "dangerous",
      "example": "The journey was hazardous."
     },
@@ -917,7 +917,7 @@
     },
     {
      "word": "shower",
-     "arabic": "يتساقط / مطر خفيف",
+     "arabic": "هطول / رشة",
      "definition": "a fall of small things, like ash or rain",
      "example": "A shower of ash covered the town."
     },
@@ -3875,7 +3875,7 @@
     "point": "Past Unreal Conditional",
     "rule": "If + past simple, would + verb (imagining a different past)",
     "explanation": "The past unreal conditional imagines something that did not happen: If animals could talk, they would tell us about danger. It is not real; it is an imagined situation.",
-    "explanationAr": "الشرط غير الحقيقي في الماضي: ⁨If⁩ + ماضي بسيط، ⁨would⁩ + الفعل، لتخيل حاجة مش حقيقية.",
+    "explanationAr": "الشرط غير الحقيقي: ⁨If⁩ + ماضٍ بسيط، ⁨would⁩ + الفعل، لتخيل موقف غير حقيقي.",
     "examples": [
      "If animals could talk, they would tell us about danger.",
      "If I were a bird, I would fly south.",
@@ -4532,7 +4532,7 @@
     },
     {
      "word": "evilly",
-     "arabic": "بشر"
+     "arabic": "بشكل شرير"
     },
     {
      "word": "lingering",
@@ -4704,7 +4704,7 @@
     "point": "Review of Future Forms",
     "rule": "will · going to · present continuous · future continuous for future meaning",
     "explanation": "Will for a decision or prediction: I will write a story. Going to for a plan: I am going to publish it. Present continuous for an arranged plan: I am meeting my editor tomorrow. Future continuous for something in progress: At noon I will be writing.",
-    "explanationAr": "مراجعة صيغ المستقبل: ⁨will⁩ للقرار، ⁨going to⁩ للخطة، المضارع المستمر للموعد المتفق عليه، والمستقبل المستمر لحاجة بتحصل.",
+    "explanationAr": "مراجعة صيغ المستقبل: ⁨will⁩ للقرار، و ⁨going to⁩ للخطة، والمضارع المستمر للموعد المتفق عليه، والمستقبل المستمر لحدث جارٍ.",
     "examples": [
      "I will write a story.",
      "I am going to publish it.",

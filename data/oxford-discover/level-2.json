@@ -570,7 +570,7 @@
     },
     {
      "word": "ice pop",
-     "arabic": "آيس بوب / عصير مجمد"
+     "arabic": "مثلجات"
     },
     {
      "word": "icicle",
@@ -969,7 +969,7 @@
     "point": "Simple Past Regular Verbs",
     "rule": "verb + ed · didn't + verb",
     "explanation": "For the past we usually add ed to the verb: listen becomes listened, watch becomes watched. To say no we use didn't and the verb stays the same: They didn't watch TV.",
-    "explanationAr": "الماضي بنضيف ⁨ed⁩ على الفعل: ⁨listened⁩. والنفي بـ ⁨didn't⁩ والفعل يفضل زي ما هو.",
+    "explanationAr": "الماضي البسيط: نضيف ⁨ed⁩ إلى الفعل: ⁨listened⁩. والنفي بـ ⁨didn't⁩ ويبقى الفعل كما هو.",
     "examples": [
      "People listened to the news on the radio.",
      "They didn't watch the news on TV.",
@@ -984,7 +984,7 @@
    "words": [
     {
      "word": "airplane",
-     "arabic": "طيارة",
+     "arabic": "طائرة",
      "definition": "a big machine that flies people through the air",
      "example": "People travel by airplane today."
     },
@@ -1044,7 +1044,7 @@
     },
     {
      "word": "bus",
-     "arabic": "أتوبيس"
+     "arabic": "حافلة"
     },
     {
      "word": "cable car",
@@ -1056,7 +1056,7 @@
     },
     {
      "word": "motorcycle",
-     "arabic": "موتوسيكل"
+     "arabic": "دراجة نارية"
     },
     {
      "word": "truck",
@@ -1307,11 +1307,11 @@
     },
     {
      "word": "couch",
-     "arabic": "كنبة"
+     "arabic": "أريكة"
     },
     {
      "word": "lamp",
-     "arabic": "أباجورة"
+     "arabic": "مصباح"
     },
     {
      "word": "sink (n)",
@@ -1455,7 +1455,7 @@
     "point": "Simple Past Irregular Verbs",
     "rule": "Irregular verbs change: buy - bought, give - gave, go - went, have - had",
     "explanation": "Some verbs do not take ed in the past. They change: buy becomes bought, give becomes gave, go becomes went. To say no we still use didn't and the verb goes back to its simple form: She didn't buy four.",
-    "explanationAr": "أفعال شاذة مابتاخدش ⁨ed⁩: ⁨buy⁩ بتبقى ⁨bought⁩، و ⁨give⁩ بتبقى ⁨gave⁩. والنفي بـ ⁨didn't⁩ والفعل يرجع لأصله.",
+    "explanationAr": "أفعال شاذة لا تأخذ ⁨ed⁩: ⁨buy⁩ تصبح ⁨bought⁩، و ⁨give⁩ تصبح ⁨gave⁩. والنفي بـ ⁨didn't⁩ ويعود الفعل إلى أصله.",
     "examples": [
      "Alma bought five cookies.",
      "She didn't buy four.",
@@ -1534,11 +1534,11 @@
     },
     {
      "word": "full",
-     "arabic": "شبعان / ممتلئ"
+     "arabic": "ممتلئ"
     },
     {
      "word": "hungry",
-     "arabic": "جوعان"
+     "arabic": "جائع"
     },
     {
      "word": "thirsty",
@@ -1546,7 +1546,7 @@
     },
     {
      "word": "tired",
-     "arabic": "تعبان"
+     "arabic": "متعب"
     }
    ],
    "readingWords": [
@@ -1735,7 +1735,7 @@
     },
     {
      "word": "let go",
-     "arabic": "يترك / يسيب",
+     "arabic": "يترك",
      "definition": "to stop holding something",
      "example": "He didn't let go of the candy."
     },
@@ -1976,11 +1976,11 @@
    "moreWords": [
     {
      "word": "cafeteria",
-     "arabic": "كانتين المدرسة"
+     "arabic": "مقصف المدرسة"
     },
     {
      "word": "classroom",
-     "arabic": "فصل"
+     "arabic": "فصل دراسي"
     },
     {
      "word": "crosswalk",
@@ -2183,7 +2183,7 @@
     },
     {
      "word": "put away",
-     "arabic": "يرجع الحاجة مكانها",
+     "arabic": "يعيد الشيء إلى مكانه",
      "definition": "to put something back where it belongs",
      "example": "Put away your toys."
     },
@@ -2195,7 +2195,7 @@
     },
     {
      "word": "share",
-     "arabic": "يشارك",
+     "arabic": "يتشارك",
      "definition": "to let someone use something with you",
      "example": "We share our books."
     },
@@ -2219,11 +2219,11 @@
     },
     {
      "word": "cell phone",
-     "arabic": "موبايل"
+     "arabic": "هاتف محمول"
     },
     {
      "word": "computer",
-     "arabic": "كمبيوتر"
+     "arabic": "حاسوب"
     },
     {
      "word": "headphones",
@@ -2231,7 +2231,7 @@
     },
     {
      "word": "laptop",
-     "arabic": "لابتوب"
+     "arabic": "حاسوب محمول"
     },
     {
      "word": "tablet",
@@ -2452,7 +2452,7 @@
     },
     {
      "word": "trash",
-     "arabic": "زبالة",
+     "arabic": "قمامة",
      "definition": "things you throw away",
      "example": "Put the trash in the bin."
     },
@@ -2638,7 +2638,7 @@
     "point": "Prepositions of Place (Questions)",
     "rule": "Where is ...? It's across from ... · Is there ... behind ...? Yes, there is.",
     "explanation": "We use the same place words in questions: Where's the fountain? It's across from the statue. Is there a trash can behind the tree? Yes, there is.",
-    "explanationAr": "بنستخدم كلمات المكان في السؤال: ⁨Where's the fountain⁩? ⁨It's across from the statue⁩.",
+    "explanationAr": "نستخدم كلمات المكان في السؤال: ⁨Where's the fountain⁩? ⁨It's across from the statue⁩.",
     "examples": [
      "Where's the fountain? It's across from the statue.",
      "Is there a trash can behind the tree? Yes, there is.",
@@ -2701,7 +2701,7 @@
     },
     {
      "word": "stationery store",
-     "arabic": "مكتبة أدوات مكتبية",
+     "arabic": "متجر أدوات مكتبية",
      "definition": "a shop that sells pens, paper and notebooks",
      "example": "We buy paper at the stationery store."
     }
@@ -2902,7 +2902,7 @@
     },
     {
      "word": "low",
-     "arabic": "منخفض / واطي",
+     "arabic": "منخفض",
      "definition": "not high",
      "example": "The drum makes a low sound."
     },
@@ -2932,7 +2932,7 @@
     },
     {
      "word": "wrong",
-     "arabic": "غلط",
+     "arabic": "خطأ",
      "definition": "not correct",
      "example": "That note is wrong."
     }
@@ -3167,7 +3167,7 @@
     },
     {
      "word": "worried",
-     "arabic": "قلقان",
+     "arabic": "قلق",
      "definition": "thinking that something bad may happen",
      "example": "She is worried about the concert."
     }
@@ -3175,7 +3175,7 @@
    "moreWords": [
     {
      "word": "do an interview",
-     "arabic": "يعمل مقابلة"
+     "arabic": "يجري مقابلة"
     },
     {
      "word": "give a concert",
@@ -3183,19 +3183,19 @@
     },
     {
      "word": "have lunch",
-     "arabic": "يتغدى"
+     "arabic": "يتناول الغداء"
     },
     {
      "word": "make a mistake",
-     "arabic": "يغلط"
+     "arabic": "يخطئ"
     },
     {
      "word": "sign an autograph",
-     "arabic": "يكتب أوتوجراف"
+     "arabic": "يوقّع توقيعه"
     },
     {
      "word": "talk to fans",
-     "arabic": "يتكلم مع المعجبين"
+     "arabic": "يتحدث إلى المعجبين"
     }
    ],
    "readingWords": [
@@ -3347,7 +3347,7 @@
     "point": "Comparative Adjectives",
     "rule": "adjective + er + than · more + adjective + than (for long adjectives)",
     "explanation": "We use comparatives to compare two things. Short adjectives take er: light becomes lighter. Long adjectives take more: more difficult. We use than after the adjective: A ball is lighter than a desk.",
-    "explanationAr": "للمقارنة بين حاجتين: الصفة القصيرة بتاخد ⁨er⁩ (⁨lighter⁩)، والطويلة بتاخد ⁨more⁩. وبنستخدم ⁨than⁩ بعدها.",
+    "explanationAr": "للمقارنة بين شيئين: الصفة القصيرة تأخذ ⁨er⁩ (⁨lighter⁩)، والطويلة تأخذ ⁨more⁩، ونستخدم ⁨than⁩ بعدها.",
     "examples": [
      "A ball is lighter than a desk.",
      "Is a desk heavier than a ball? Yes, it is.",
@@ -3374,7 +3374,7 @@
     },
     {
      "word": "heavy",
-     "arabic": "تقيل",
+     "arabic": "ثقيل",
      "definition": "weighing a lot",
      "example": "A desk is heavy."
     },
@@ -3422,7 +3422,7 @@
     },
     {
      "word": "computer mouse",
-     "arabic": "ماوس الكمبيوتر"
+     "arabic": "فأرة الحاسوب"
     },
     {
      "word": "desk drawer",
@@ -3438,7 +3438,7 @@
     },
     {
      "word": "suitcase",
-     "arabic": "شنطة سفر"
+     "arabic": "حقيبة سفر"
     }
    ],
    "readingWords": [
@@ -3597,7 +3597,7 @@
    "words": [
     {
      "word": "angry",
-     "arabic": "غضبان",
+     "arabic": "غاضب",
      "definition": "feeling strong and cross about something",
      "example": "The goats are angry."
     },
@@ -3651,7 +3651,7 @@
     },
     {
      "word": "wet",
-     "arabic": "مبلول",
+     "arabic": "مبلل",
      "definition": "covered with water",
      "example": "The goat is wet from the river."
     }
@@ -3835,7 +3835,7 @@
     "point": "Quantifiers",
     "rule": "a lot of · some · any (in questions and negatives)",
     "explanation": "We use a lot of for many things: There are a lot of shapes. We use any in questions and with not: There aren't any triangles. We use some for a few things we have: There are some circles.",
-    "explanationAr": "⁨a lot of⁩ = كتير، ⁨some⁩ = شوية، ⁨any⁩ في السؤال والنفي: ⁨There aren't any triangles⁩.",
+    "explanationAr": "⁨a lot of⁩ كثير، و ⁨some⁩ بعض، و ⁨any⁩ في السؤال والنفي: ⁨There aren't any triangles⁩.",
     "examples": [
      "There are a lot of shapes.",
      "There aren't any triangles.",
@@ -3880,7 +3880,7 @@
     },
     {
      "word": "sculpture",
-     "arabic": "تمثال منحوت",
+     "arabic": "تمثال / نحت",
      "definition": "a work of art made from stone, wood or metal",
      "example": "The sculpture is in the museum."
     },
@@ -4074,7 +4074,7 @@
     "point": "Quantifiers (Questions)",
     "rule": "Did ... have any ...? · How many ...? · How much ...?",
     "explanation": "We ask about things we can count with How many: How many seals were there? We ask about things we cannot count with How much: How much paper was there? We use any in questions: Did Maki have any pencils?",
-    "explanationAr": "⁨How many⁩ للحاجات اللي بنعدها، و ⁨How much⁩ للحاجات اللي مابنعدهاش زي ⁨paper⁩. و ⁨any⁩ في السؤال.",
+    "explanationAr": "⁨How many⁩ لما نعده، و ⁨How much⁩ لما لا نعده مثل ⁨paper⁩، ونستخدم ⁨any⁩ في السؤال.",
     "examples": [
      "Did Maki have any pencils? No, she didn't.",
      "How many seals were there? There was one seal.",
@@ -4101,13 +4101,13 @@
     },
     {
      "word": "crumple",
-     "arabic": "يكرمش",
+     "arabic": "يجعد",
      "definition": "to press paper into a ball",
      "example": "Don't crumple the paper."
     },
     {
      "word": "edge",
-     "arabic": "حرف / طرف",
+     "arabic": "حافة",
      "definition": "the side of something",
      "example": "Fold the edge of the paper."
     },

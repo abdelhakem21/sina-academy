@@ -21,7 +21,7 @@
     "point": "Verb Be",
     "rule": "I am · You are · He / She / It is · We / They are",
     "explanation": "We use am, is and are to say who someone is or how they feel. I am. You are. He is. She is. It is. We are. They are. To say no, add not: I am not, he is not (isn't), they are not (aren't).",
-    "explanationAr": "بنستخدم ⁨am⁩ مع ⁨I⁩، و ⁨is⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩، و ⁨are⁩ مع ⁨you⁩ و ⁨we⁩ و ⁨they⁩.",
+    "explanationAr": "نستخدم ⁨am⁩ مع ⁨I⁩، و ⁨is⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩، و ⁨are⁩ مع ⁨you⁩ و ⁨we⁩ و ⁨they⁩.",
     "examples": [
      "I am Ali.",
      "He's eight years old.",
@@ -90,7 +90,7 @@
     },
     {
      "word": "cousin",
-     "arabic": "ابن أو بنت العم أو الخال"
+     "arabic": "ابن أو ابنة العم أو الخال"
     },
     {
      "word": "daughter",
@@ -305,7 +305,7 @@
     },
     {
      "word": "lonely",
-     "arabic": "وحيد / حزين لأنه لوحده",
+     "arabic": "وحيد / يشعر بالوحدة",
      "definition": "sad because you are alone",
      "example": "The tortoise is lonely."
     },
@@ -817,7 +817,7 @@
     },
     {
      "word": "pants",
-     "arabic": "بنطلون"
+     "arabic": "بنطال"
     },
     {
      "word": "shorts",
@@ -1050,7 +1050,7 @@
     },
     {
      "word": "pond",
-     "arabic": "بركة ماء"
+     "arabic": "بركة"
     },
     {
      "word": "squirrel",
@@ -1237,7 +1237,7 @@
     },
     {
      "word": "put out",
-     "arabic": "يُخرج / يضع في الخارج",
+     "arabic": "يضع طعامًا للطيور",
      "definition": "to take something outside and leave it there",
      "example": "They put out food for the animals."
     },
@@ -1255,7 +1255,7 @@
     },
     {
      "word": "take a nap",
-     "arabic": "يأخذ قيلولة",
+     "arabic": "يغفو قليلًا",
      "definition": "to sleep for a short time",
      "example": "The baby takes a nap in the afternoon."
     },
@@ -1439,7 +1439,7 @@
     "point": "Simple Present with It",
     "rule": "It + verb + s · It doesn't + verb",
     "explanation": "When we talk about the weather we start with It. With he, she and it the verb takes s: It gets hot. It snows. To say no we use doesn't and the verb has no s: It doesn't snow.",
-    "explanationAr": "للكلام عن الطقس نبدأ بـ ⁨It⁩ والفعل بياخد ⁨s⁩: ⁨It gets hot⁩. وللنفي بنستخدم ⁨doesn't⁩ والفعل من غير ⁨s⁩.",
+    "explanationAr": "للحديث عن الطقس نبدأ بـ ⁨It⁩ ويأخذ الفعل ⁨s⁩: ⁨It gets hot⁩. وللنفي نستخدم ⁨doesn't⁩ مع الفعل دون ⁨s⁩.",
     "examples": [
      "It gets hot in the summer.",
      "It snows in the winter.",
@@ -1460,7 +1460,7 @@
     },
     {
      "word": "cool",
-     "arabic": "منعش البرودة",
+     "arabic": "بارد قليلًا",
      "definition": "a little cold, but nice",
      "example": "The evening is cool."
     },
@@ -1982,11 +1982,11 @@
     },
     {
      "word": "eraser",
-     "arabic": "أستيكة"
+     "arabic": "ممحاة"
     },
     {
      "word": "notebook",
-     "arabic": "كشكول"
+     "arabic": "دفتر"
     },
     {
      "word": "pen",
@@ -2138,7 +2138,7 @@
     "point": "Simple Present Questions with Verb Have (I, You, We, They)",
     "rule": "What do you have? · Do you have ...? Yes, I do. / No, I don't.",
     "explanation": "To ask about things people have, we start with Do: Do you have carrots? For the answer we say Yes, I do. or No, I don't. To ask about a thing we use What do you have?",
-    "explanationAr": "للسؤال عن اللي معانا بنقول ⁨Do you have⁩ ...? والرد ⁨Yes⁩, ⁨I do⁩ / ⁨No⁩, ⁨I don't⁩. و ⁨What do you have⁩? معناها إيه اللي معاك؟",
+    "explanationAr": "للسؤال عما نملكه نقول ⁨Do you have⁩ ...? والجواب ⁨Yes⁩, ⁨I do⁩ أو ⁨No⁩, ⁨I don't⁩. ومعنى ⁨What do you have⁩? ما الذي تملكه؟",
     "examples": [
      "What do you have? I have potatoes.",
      "Do you have carrots? Yes, I do.",
@@ -2171,7 +2171,7 @@
     },
     {
      "word": "pot",
-     "arabic": "حَلّة / إناء طبخ",
+     "arabic": "قدر / إناء طبخ",
      "definition": "a deep round container for cooking",
      "example": "Put the water in the pot."
     },
@@ -2183,7 +2183,7 @@
     },
     {
      "word": "sausages",
-     "arabic": "سجق",
+     "arabic": "نقانق",
      "definition": "long thin meat that we cook",
      "example": "I like sausages in my soup."
     },
@@ -2375,7 +2375,7 @@
     "point": "Simple Present with Regular Verbs and Verb Have (He, She)",
     "rule": "He / She + verb + s · He / She has · He / She doesn't + verb",
     "explanation": "With he and she the verb takes s: needs, wants, works. With he and she we use has, not have. To say no we use doesn't and the verb has no s: She doesn't need a dress.",
-    "explanationAr": "مع ⁨he⁩ و ⁨she⁩ الفعل بياخد ⁨s⁩ وبنستخدم ⁨has⁩. والنفي بـ ⁨doesn't⁩ والفعل من غير ⁨s⁩.",
+    "explanationAr": "مع ⁨he⁩ و ⁨she⁩ يأخذ الفعل ⁨s⁩ ونستخدم ⁨has⁩. والنفي بـ ⁨doesn't⁩ مع الفعل دون ⁨s⁩.",
     "examples": [
      "She needs a cow.",
      "She doesn't need a dress.",
@@ -2663,7 +2663,7 @@
     },
     {
      "word": "money",
-     "arabic": "فلوس",
+     "arabic": "نقود",
      "definition": "coins and notes we use to buy things",
      "example": "We need money to buy food."
     },
@@ -2675,7 +2675,7 @@
     },
     {
      "word": "teacher",
-     "arabic": "مدرس",
+     "arabic": "معلم",
      "definition": "a person who teaches children at school",
      "example": "The teacher works in a school."
     },
@@ -2689,11 +2689,11 @@
    "moreWords": [
     {
      "word": "chips",
-     "arabic": "شيبسي"
+     "arabic": "رقائق البطاطس"
     },
     {
      "word": "cookie",
-     "arabic": "بسكوتة"
+     "arabic": "بسكويت"
     },
     {
      "word": "grapes",
@@ -2705,7 +2705,7 @@
     },
     {
      "word": "sandwich",
-     "arabic": "ساندوتش"
+     "arabic": "شطيرة"
     },
     {
      "word": "soda",
@@ -2853,7 +2853,7 @@
     "point": "Possessive 's",
     "rule": "Name + 's + thing = the thing belongs to that person",
     "explanation": "We add 's to a name to show that something belongs to that person: Jenna's house means the house of Jenna. For a question we can say Is Ali's house in the city?",
-    "explanationAr": "بنحط '⁨s⁩ على الاسم لما الحاجة تبقى بتاعته: ⁨Jenna's house⁩ يعني بيت جينا.",
+    "explanationAr": "نضيف '⁨s⁩ إلى الاسم لبيان الملكية: ⁨Jenna's house⁩ تعني بيت جينا.",
     "examples": [
      "Jenna's house is in the country.",
      "Is Ali's house in the city?",
@@ -2922,7 +2922,7 @@
     },
     {
      "word": "dangerous",
-     "arabic": "خطر"
+     "arabic": "خطير"
     },
     {
      "word": "interesting",
@@ -3323,7 +3323,7 @@
     "point": "Present Continuous",
     "rule": "am / is / are + verb + ing",
     "explanation": "We use the present continuous for something happening now. I'm playing the drum. She is shaking the tambourine. To say no we put not after am, is or are: She isn't shaking the tambourine.",
-    "explanationAr": "بنستخدم ⁨am⁩/⁨is⁩/⁨are⁩ + الفعل + ⁨ing⁩ للحاجة اللي بتحصل دلوقتي: ⁨I'm playing the drum⁩. والنفي بـ ⁨isn't⁩ / ⁨aren't⁩.",
+    "explanationAr": "نستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ + الفعل + ⁨ing⁩ للحدث الجاري الآن: ⁨I'm playing the drum⁩. والنفي بـ ⁨isn't⁩ و ⁨aren't⁩.",
     "examples": [
      "I'm playing the drum.",
      "She isn't shaking the tambourine.",
@@ -3396,7 +3396,7 @@
     },
     {
      "word": "loud",
-     "arabic": "عالي"
+     "arabic": "مرتفع الصوت"
     },
     {
      "word": "lovely",
@@ -3560,7 +3560,7 @@
     "point": "Present Continuous Questions",
     "rule": "Are you + verb + ing? Yes, I am. / No, I'm not. · Is she + verb + ing? Yes, she is. / No, she isn't.",
     "explanation": "To ask about now we put am, is or are first: Are you singing? Is she dancing? The short answers repeat the same verb: Yes, I am. No, she isn't.",
-    "explanationAr": "للسؤال عن حاجة بتحصل دلوقتي بنقدم ⁨am⁩/⁨is⁩/⁨are⁩: ⁨Are you singing⁩? والرد ⁨Yes⁩, ⁨I am⁩ / ⁨No⁩, ⁨she isn't⁩.",
+    "explanationAr": "للسؤال عن حدث جارٍ الآن نقدّم ⁨am⁩ / ⁨is⁩ / ⁨are⁩: ⁨Are you singing⁩? والجواب ⁨Yes⁩, ⁨I am⁩ أو ⁨No⁩, ⁨she isn't⁩.",
     "examples": [
      "Are you singing? Yes, I am.",
      "Is she dancing? No, she isn't.",
@@ -3599,7 +3599,7 @@
     },
     {
      "word": "give money",
-     "arabic": "يعطي فلوس",
+     "arabic": "يعطي نقود",
      "definition": "to hand money to someone",
      "example": "They give money to the musicians."
     },
@@ -3866,7 +3866,7 @@
     },
     {
      "word": "grass",
-     "arabic": "نجيل"
+     "arabic": "عشب"
     },
     {
      "word": "rose",
@@ -4095,7 +4095,7 @@
     },
     {
      "word": "play outside",
-     "arabic": "يلعب برة"
+     "arabic": "يلعب في الخارج"
     }
    ],
    "readingWords": [

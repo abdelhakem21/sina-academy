@@ -21,7 +21,7 @@
     "point": "Verb to be: affirmative and negative",
     "rule": "am / is / are, and the negatives am not, isn't, aren't",
     "explanation": "We use am, is and are to say who someone is or where they are from: I'm seven years old. She's from Colombia. To say no, add not: I'm not eight years old. She isn't from Canada. They aren't from Japan.",
-    "explanationAr": "بنستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ للتعريف: ⁨I'm seven⁩. والنفي بـ ⁨not⁩: ⁨I'm not eight⁩، ⁨She isn't⁩، ⁨They aren't⁩.",
+    "explanationAr": "نستخدم ⁨am⁩ و ⁨is⁩ و ⁨are⁩ للتعريف بالنفس: ⁨I'm seven⁩. وللنفي نضيف ⁨not⁩: ⁨I'm not eight⁩، ⁨She isn't⁩، ⁨They aren't⁩.",
     "examples": [
      "I'm seven years old.",
      "She's from Colombia. They're from Mongolia.",
@@ -146,7 +146,7 @@
     },
     {
      "word": "cousin",
-     "arabic": "ابن العم أو الخال",
+     "arabic": "ابن أو ابنة العم أو الخال",
      "definition": "the child of your aunt or uncle",
      "example": "My cousin is my friend."
     },
@@ -383,13 +383,13 @@
     },
     {
      "word": "nurse",
-     "arabic": "ممرضة",
+     "arabic": "ممرضة / ممرض",
      "definition": "a person who takes care of you when you feel sick",
      "example": "The nurse gave me a bandage."
     },
     {
      "word": "cafeteria",
-     "arabic": "كافيتيريا",
+     "arabic": "مقصف المدرسة",
      "definition": "a room where children eat",
      "example": "We have lunch in the cafeteria."
     },
@@ -840,7 +840,7 @@
     "point": "Present simple: affirmative and negative",
     "rule": "add -s with he, she, it; the negative is don't / doesn't + verb",
     "explanation": "We use the present simple for things we do often: I lend my pencils. He plays with me. With he, she and it the verb takes -s. To say no we use don't or doesn't: I don't ride my bike to school. He doesn't visit his friends.",
-    "explanationAr": "المضارع البسيط للعادات. مع ⁨he⁩/⁨she⁩/⁨it⁩ بنزود ⁨s⁩ على الفعل، والنفي بـ ⁨don't⁩ أو ⁨doesn't⁩.",
+    "explanationAr": "المضارع البسيط للعادات. مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩ نضيف ⁨s⁩ إلى الفعل، والنفي بـ ⁨don't⁩ أو ⁨doesn't⁩.",
     "examples": [
      "I lend my pencils. He plays with me.",
      "I don't ride my bike to school.",
@@ -1113,7 +1113,7 @@
     "point": "Present simple: like, likes, don't like, doesn't like",
     "rule": "like + verb-ing; he, she, it take likes / doesn't like",
     "explanation": "We say what we enjoy with like + verb-ing: Some children like playing with dolls. My mom likes collecting dolls. With he, she and it the verb is likes or doesn't like: My dad doesn't like collecting dolls.",
-    "explanationAr": "بنقول اللي بنحبه بـ ⁨like⁩ + الفعل + ⁨ing⁩. ومع ⁨he⁩/⁨she⁩/⁨it⁩ بنستخدم ⁨likes⁩ أو ⁨doesn't like⁩.",
+    "explanationAr": "نعبّر عما نحبه بـ ⁨like⁩ + الفعل + ⁨ing⁩. ومع ⁨he⁩ و ⁨she⁩ و ⁨it⁩ نستخدم ⁨likes⁩ أو ⁨doesn't like⁩.",
     "examples": [
      "Some children like playing with dolls.",
      "My mom likes collecting dolls.",
@@ -1136,7 +1136,7 @@
    "words": [
     {
      "word": "jump rope",
-     "arabic": "ينط الحبل",
+     "arabic": "يقفز بالحبل",
      "definition": "to jump over a rope again and again",
      "example": "The girls jump rope at break."
     },
@@ -1493,7 +1493,7 @@
     },
     {
      "word": "chat",
-     "arabic": "يتحدث / يدردش",
+     "arabic": "يتحدث",
      "definition": "to talk in a friendly way",
      "example": "We chat after school."
     },
@@ -1771,7 +1771,7 @@
     },
     {
      "word": "hive",
-     "arabic": "خلية النحل",
+     "arabic": "خلية نحل",
      "definition": "the home where bees live",
      "example": "The bees fly back to the hive."
     },
@@ -1931,7 +1931,7 @@
     "point": "Present simple: want / need, affirmative and negative",
     "rule": "want and need take -s with he, she, it; negatives are don't / doesn't want or need",
     "explanation": "We use want for things we would like and need for things we must have: She wants an alebrije. We need newspaper. With he, she and it the verb takes -s. The negative is doesn't want or don't need.",
-    "explanationAr": "⁨want⁩ للحاجة اللي بنتمناها و ⁨need⁩ للحاجة اللي لازم نعملها. مع ⁨he⁩/⁨she⁩/⁨it⁩ بنزود ⁨s⁩، والنفي ⁨doesn't want⁩ / ⁨don't need⁩.",
+    "explanationAr": "⁨want⁩ لما نرغب فيه، و ⁨need⁩ لما نحتاج إليه. ومع ⁨he⁩ و ⁨she⁩ و ⁨it⁩ نضيف ⁨s⁩، والنفي ⁨doesn't want⁩ و ⁨don't need⁩.",
     "examples": [
      "She wants an alebrije.",
      "We need newspaper.",
@@ -1972,7 +1972,7 @@
     },
     {
      "word": "clay",
-     "arabic": "صلصال / طين",
+     "arabic": "صلصال",
      "definition": "soft earth you can shape",
      "example": "We make a cup from clay."
     },
@@ -2204,7 +2204,7 @@
     "point": "Present progressive: affirmative and negative",
     "rule": "am / is / are + verb-ing for what is happening now; negative adds not",
     "explanation": "We use the present progressive for what is happening now: I'm wearing a sweater. For the negative we add not: I'm not wearing a scarf. He's wearing a raincoat. He isn't wearing a hat.",
-    "explanationAr": "المضارع المستمر ⁨am⁩/⁨is⁩/⁨are⁩ + ⁨ing⁩ للحاجة اللي بتحصل دلوقتي، والنفي بنضيف ⁨not⁩.",
+    "explanationAr": "المضارع المستمر ⁨am⁩ / ⁨is⁩ / ⁨are⁩ + الفعل + ⁨ing⁩ للحدث الجاري الآن، والنفي بإضافة ⁨not⁩.",
     "examples": [
      "I'm wearing a sweater.",
      "I'm not wearing a scarf.",

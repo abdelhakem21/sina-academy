@@ -42,7 +42,7 @@
     },
     {
      "word": "family reunion",
-     "arabic": "لمة العائلة",
+     "arabic": "تجمع عائلي",
      "definition": "a party when all the family meet together",
      "example": "Our family reunion is at my grandmother's house."
     },
@@ -84,7 +84,7 @@
     },
     {
      "word": "wedding",
-     "arabic": "فرح / زفاف",
+     "arabic": "حفل زفاف",
      "definition": "the day two people get married",
      "example": "The wedding was in the garden."
     },
@@ -262,7 +262,7 @@
     "point": "Gerunds",
     "rule": "verb + ing used as a noun: skipping, landing, playing",
     "explanation": "When a verb ends in -ing and names an activity, it works like a noun. It can be the subject: Skipping is fun. It can come after like and love: Maria likes landing on one foot.",
-    "explanationAr": "الفعل + ⁨ing⁩ لما بيبقى اسم لنشاط: ⁨Skipping is fun⁩. وبييجي بعد ⁨like⁩ و ⁨love⁩.",
+    "explanationAr": "الفعل + ⁨ing⁩ حين يكون اسمًا لنشاط: ⁨Skipping is fun⁩. ويأتي بعد ⁨like⁩ و ⁨love⁩.",
     "examples": [
      "Ashanti's friends like skipping.",
      "Maria likes landing on one foot.",
@@ -301,7 +301,7 @@
     },
     {
      "word": "kick",
-     "arabic": "يرفس",
+     "arabic": "يركل",
      "definition": "to hit something with your foot",
      "example": "Kick the ball to me."
     },
@@ -331,7 +331,7 @@
     },
     {
      "word": "tag",
-     "arabic": "لعبة الاستغماية بالجري",
+     "arabic": "لعبة المطاردة",
      "definition": "a game where one child runs after the others",
      "example": "The children play tag in the playground."
     }
@@ -503,7 +503,7 @@
     "point": "Can and Could",
     "rule": "can + verb = now · could + verb = in the past · can't / couldn't",
     "explanation": "Can says someone is able to do something now: Sati can ice skate. Could says they were able to do it in the past: Sati couldn't ice skate last year. After both we use the verb with no change.",
-    "explanationAr": "⁨can⁩ = يقدر دلوقتي، و ⁨could⁩ = كان يقدر في الماضي. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "⁨can⁩ تعني يستطيع الآن، و ⁨could⁩ تعني كان يستطيع في الماضي. والفعل بعدهما لا يتغير.",
     "examples": [
      "Sati can ice skate.",
      "Sati couldn't ice skate last year.",
@@ -548,7 +548,7 @@
     },
     {
      "word": "packing",
-     "arabic": "تجهيز الشنط",
+     "arabic": "تجهيز الحقائب",
      "definition": "putting your things in boxes or bags",
      "example": "She is packing her books."
     },
@@ -744,7 +744,7 @@
     "point": "Present Real Conditional",
     "rule": "If / When + present simple, ... present simple",
     "explanation": "We use if and when to talk about things that always happen. Both parts use the present simple: If I'm sleepy, I run to the park. When a city has good services, people want to move there.",
-    "explanationAr": "بنستخدم ⁨if⁩ و ⁨when⁩ للحاجات اللي بتحصل دايمًا، والجزئين في المضارع البسيط.",
+    "explanationAr": "نستخدم ⁨if⁩ و ⁨when⁩ للأحداث المتكررة دائمًا، والجزآن في المضارع البسيط.",
     "examples": [
      "If I'm sleepy, I run to the park.",
      "When another city has good services, people want to move there.",
@@ -789,7 +789,7 @@
     },
     {
      "word": "shopping mall",
-     "arabic": "مول تجاري",
+     "arabic": "مركز تجاري",
      "definition": "a big building with many shops inside",
      "example": "We meet at the shopping mall."
     },
@@ -985,7 +985,7 @@
     "point": "Past Continuous",
     "rule": "was / were + verb + ing",
     "explanation": "The past continuous says what was happening at a time in the past. Use was with I, he, she, it and were with you, we, they: They were sitting at a table. For questions put was or were first: What were they doing?",
-    "explanationAr": "⁨was⁩/⁨were⁩ + الفعل + ⁨ing⁩ للحاجة اللي كانت بتحصل في الماضي: ⁨They were sitting at a table⁩.",
+    "explanationAr": "⁨was⁩ / ⁨were⁩ + الفعل + ⁨ing⁩ للحدث الذي كان جاريًا في الماضي: ⁨They were sitting at a table⁩.",
     "examples": [
      "What were they doing yesterday?",
      "They were sitting at a table.",
@@ -1226,7 +1226,7 @@
     "point": "Past Continuous and Simple Past",
     "rule": "I was + verb + ing when I + past simple",
     "explanation": "We use the past continuous for the long action and the simple past for the short action that happened in the middle of it: I was walking to school when I saw an orange butterfly.",
-    "explanationAr": "الماضي المستمر للحاجة الطويلة، والماضي البسيط للحاجة القصيرة اللي حصلت في نصها: ⁨I was walking when I saw⁩ ...",
+    "explanationAr": "الماضي المستمر للحدث الطويل، والماضي البسيط للحدث القصير الذي وقع في أثنائه: ⁨I was walking when I saw⁩ ...",
     "examples": [
      "I was walking to school this morning when I saw an orange butterfly.",
      "She was writing when the bell rang.",
@@ -1271,7 +1271,7 @@
     },
     {
      "word": "robin",
-     "arabic": "طائر أبو الحسن",
+     "arabic": "طائر أبو الحناء",
      "definition": "a small bird with a red chest",
      "example": "A robin sits on the branch."
     },
@@ -1708,7 +1708,7 @@
     "point": "Future Plans with Going to",
     "rule": "am / is / are + going to + verb",
     "explanation": "We use going to for plans we have already made: I'm going to take care of you all day. For questions we put am, is or are first: Are you going to travel?",
-    "explanationAr": "بنستخدم ⁨going to⁩ للخطط: ⁨I'm going to take care of you⁩. والسؤال بـ ⁨Are you going to⁩ ...?",
+    "explanationAr": "نستخدم ⁨going to⁩ للخطط: ⁨I'm going to take care of you⁩. والسؤال ⁨Are you going to⁩ ...?",
     "examples": [
      "I'm going to take care of you all day.",
      "She is going to see the doctor.",
@@ -1747,7 +1747,7 @@
     },
     {
      "word": "fever",
-     "arabic": "حرارة / سخونية",
+     "arabic": "حُمّى",
      "definition": "a body that is too hot because you are ill",
      "example": "She has a fever."
     },
@@ -1797,7 +1797,7 @@
     },
     {
      "word": "washcloth",
-     "arabic": "فوطة صغيرة"
+     "arabic": "منشفة صغيرة"
     }
    ],
    "readingWords": [
@@ -2214,7 +2214,7 @@
     "point": "Quantifiers",
     "rule": "a lot of · some · a few · not enough",
     "explanation": "Quantifiers say how much or how many. A lot of means many. Some means more than a few. A few means a small number. Not enough means less than we need: There aren't enough buses, so people carpool.",
-    "explanationAr": "⁨a lot of⁩ = كتير، ⁨some⁩ = شوية، ⁨a few⁩ = عدد قليل، ⁨not enough⁩ = مش كفاية.",
+    "explanationAr": "⁨a lot of⁩ كثير، و ⁨some⁩ بعض، و ⁨a few⁩ عدد قليل، و ⁨not enough⁩ غير كافٍ.",
     "examples": [
      "There are a lot of cars in the traffic jam.",
      "A few people take the subway.",
@@ -2229,7 +2229,7 @@
    "words": [
     {
      "word": "ambulance",
-     "arabic": "عربية إسعاف",
+     "arabic": "سيارة إسعاف",
      "definition": "a van that takes sick people to hospital",
      "example": "The ambulance takes the boy to hospital."
     },
@@ -2241,7 +2241,7 @@
     },
     {
      "word": "elevator",
-     "arabic": "أسانسير",
+     "arabic": "مصعد",
      "definition": "a small room that carries people up and down a building",
      "example": "We take the elevator to the fifth floor."
     },
@@ -2253,13 +2253,13 @@
     },
     {
      "word": "fire engine",
-     "arabic": "عربية مطافي",
+     "arabic": "سيارة إطفاء",
      "definition": "a big red truck that carries firefighters and water",
      "example": "The fire engine has a long ladder."
     },
     {
      "word": "helicopter",
-     "arabic": "هليكوبتر",
+     "arabic": "طائرة مروحية",
      "definition": "a flying machine with turning blades on top",
      "example": "The helicopter lands on the roof."
     },
@@ -2277,13 +2277,13 @@
     },
     {
      "word": "traffic jam",
-     "arabic": "زحمة مرور",
+     "arabic": "ازدحام مروري",
      "definition": "many cars stopped and moving very slowly",
      "example": "We were late because of the traffic jam."
     },
     {
      "word": "train",
-     "arabic": "قطر",
+     "arabic": "قطار",
      "definition": "a long vehicle that runs on rails",
      "example": "The train goes to Alexandria."
     }
@@ -2295,7 +2295,7 @@
     },
     {
      "word": "button",
-     "arabic": "زرار"
+     "arabic": "زر"
     },
     {
      "word": "mask",
@@ -2455,7 +2455,7 @@
     "point": "Comparative and Superlative Adjectives",
     "rule": "adjective + er / the + adjective + est · more / the most for long adjectives",
     "explanation": "We compare two things with er and than: The cello is bigger than the violin. We compare one thing with all the others with the and est: The timpani are the biggest drums. Long adjectives use more and the most.",
-    "explanationAr": "للمقارنة بين اتنين بنستخدم ⁨er⁩ + ⁨than⁩، وللتفضيل بين واحد والكل ⁨the⁩ + ⁨est⁩.",
+    "explanationAr": "للمقارنة بين اثنين نستخدم ⁨er⁩ + ⁨than⁩، وللتفضيل على الجميع ⁨the⁩ + ⁨est⁩.",
     "examples": [
      "The cello is bigger than the violin.",
      "The timpani are the biggest drums in the orchestra.",
@@ -2735,7 +2735,7 @@
     },
     {
      "word": "flute",
-     "arabic": "فلوت",
+     "arabic": "ناي",
      "definition": "a long metal instrument you blow across",
      "example": "She plays the flute in the school band."
     },
@@ -2970,7 +2970,7 @@
     },
     {
      "word": "light bulb",
-     "arabic": "لمبة",
+     "arabic": "مصباح كهربائي",
      "definition": "the glass part that makes light",
      "example": "The light bulb is broken."
     },
@@ -3018,7 +3018,7 @@
     },
     {
      "word": "hammers",
-     "arabic": "شواكيش"
+     "arabic": "مطارق"
     },
     {
      "word": "jar lids",
@@ -3419,7 +3419,7 @@
     "point": "Measure Words",
     "rule": "a piece of · a slice of · a cup of · a drop of · a grain of",
     "explanation": "We cannot count some things one by one, so we use a measure word: a drop of water, a cup of soil, a piece of paper. The measure word carries the number: two drops of water.",
-    "explanationAr": "بنستخدم كلمة قياس للحاجات اللي مابنعدهاش: ⁨a drop of water⁩، ⁨a cup of soil⁩.",
+    "explanationAr": "نستخدم كلمة قياس لما لا نعده: ⁨a drop of water⁩، ⁨a cup of soil⁩.",
     "examples": [
      "Add a cup of soil to the pot.",
      "The bee takes a drop of nectar.",
@@ -3660,7 +3660,7 @@
     "point": "Adjectives with Prepositions",
     "rule": "good at · interested in · afraid of · proud of · full of",
     "explanation": "Some adjectives always go with the same preposition. We say good at, interested in, afraid of, proud of and full of. Learn the adjective and its preposition together.",
-    "explanationAr": "بعض الصفات بتيجي مع حرف جر ثابت: ⁨good at⁩، ⁨interested in⁩، ⁨afraid of⁩، ⁨proud of⁩.",
+    "explanationAr": "بعض الصفات تأتي مع حرف جر ثابت: ⁨good at⁩، ⁨interested in⁩، ⁨afraid of⁩، ⁨proud of⁩.",
     "examples": [
      "The children are interested in gardening.",
      "She is good at growing beans.",
@@ -3687,7 +3687,7 @@
     },
     {
      "word": "crowd",
-     "arabic": "حشد / زحمة ناس",
+     "arabic": "حشد",
      "definition": "a lot of people in one place",
      "example": "A crowd came to see the garden."
     },
@@ -3745,7 +3745,7 @@
     },
     {
      "word": "empty",
-     "arabic": "فاضي"
+     "arabic": "فارغ"
     },
     {
      "word": "water (v)",
@@ -4211,7 +4211,7 @@
     },
     {
      "word": "squid",
-     "arabic": "حبار / كاليماري",
+     "arabic": "حبار",
      "definition": "a sea animal with long arms and a soft body",
      "example": "The squid swims away quickly."
     }

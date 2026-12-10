@@ -21,7 +21,7 @@
     "point": "Predictions with Will",
     "rule": "will + verb = what we think will happen · won't + verb",
     "explanation": "We use will to say what we think will happen in the future: The spacecraft will land on Mars. We use won't for what will not happen. After will and won't the verb never changes.",
-    "explanationAr": "بنستخدم ⁨will⁩ للتنبؤ بالمستقبل، و ⁨won't⁩ للنفي. والفعل بعدهم مابيتغيرش.",
+    "explanationAr": "نستخدم ⁨will⁩ للتنبؤ بالمستقبل، و ⁨won't⁩ للنفي. والفعل بعدهما لا يتغير.",
     "examples": [
      "The spacecraft will land on the moon.",
      "We will see many stars tonight.",
@@ -90,7 +90,7 @@
     },
     {
      "word": "telescope",
-     "arabic": "تليسكوب",
+     "arabic": "منظار فلكي",
      "definition": "a tube with lenses that makes far things look near",
      "example": "We see the moon through a telescope."
     },
@@ -268,7 +268,7 @@
     "point": "Future Real Conditional",
     "rule": "If + present simple, ... will + verb",
     "explanation": "We use if with the present simple to talk about a possible future. The other part uses will: If we look through a telescope, we will see the moon. Do not use will after if.",
-    "explanationAr": "بعد ⁨if⁩ بنستخدم المضارع البسيط، والجزء التاني بـ ⁨will⁩: ⁨If we look⁩, ⁨we will see⁩.",
+    "explanationAr": "بعد ⁨if⁩ نستخدم المضارع البسيط، والجزء الثاني بـ ⁨will⁩: ⁨If we look⁩, ⁨we will see⁩.",
     "examples": [
      "If we look through a telescope, we will see the moon.",
      "If it is clear tonight, we will watch the stars.",
@@ -556,7 +556,7 @@
     },
     {
      "word": "clay",
-     "arabic": "طين / صلصال",
+     "arabic": "صلصال",
      "definition": "soft earth that gets hard when it is baked",
      "example": "The soldiers are made of clay."
     },
@@ -1017,7 +1017,7 @@
     "point": "Present Continuous for Future Plans",
     "rule": "am / is / are + verb + ing for plans we have already made",
     "explanation": "We can use the present continuous to talk about the future when the plan is already made: We are buying ingredients tomorrow. It is like going to.",
-    "explanationAr": "بنستخدم المضارع المستمر للخطط المستقبلية الجاهزة: ⁨We are buying ingredients tomorrow⁩.",
+    "explanationAr": "نستخدم المضارع المستمر للخطط المستقبلية المحددة: ⁨We are buying ingredients tomorrow⁩.",
     "examples": [
      "We are buying ingredients tomorrow.",
      "She is visiting the plantation next week.",
@@ -1997,7 +1997,7 @@
     "point": "Negative Indefinite Pronouns",
     "rule": "no one / nobody · nothing · nowhere",
     "explanation": "Negative indefinite pronouns already say no. Use them with a positive verb: No one was at the market. There is nothing in the box. We do not add not.",
-    "explanationAr": "⁨no one⁩ / ⁨nothing⁩ / ⁨nowhere⁩ كفيلة بالنفي، فمابنحطش ⁨not⁩ معاها.",
+    "explanationAr": "⁨no one⁩ و ⁨nothing⁩ و ⁨nowhere⁩ تكفي للنفي، فلا نضيف ⁨not⁩ معها.",
     "examples": [
      "No one was at the market.",
      "There is nothing in the box.",
@@ -2030,7 +2030,7 @@
     },
     {
      "word": "canal",
-     "arabic": "ترعة / قناة مائية",
+     "arabic": "قناة مائية",
      "definition": "a long channel of water made by people",
      "example": "Boats travel along the canal."
     },
@@ -2048,13 +2048,13 @@
     },
     {
      "word": "rickshaw",
-     "arabic": "توك توك / عربة بثلاث عجلات",
+     "arabic": "عربة بثلاث عجلات",
      "definition": "a small vehicle pulled or driven for passengers",
      "example": "We went round the city by rickshaw."
     },
     {
      "word": "shrimp",
-     "arabic": "جمبري",
+     "arabic": "روبيان",
      "definition": "a small sea animal with a shell that we eat",
      "example": "The market has fresh shrimp."
     },
@@ -2542,7 +2542,7 @@
     },
     {
      "word": "microscope",
-     "arabic": "ميكروسكوب",
+     "arabic": "مجهر",
      "definition": "a tool that makes tiny things look big",
      "example": "We see the virus with a microscope."
     },
@@ -2732,7 +2732,7 @@
     "point": "Used To",
     "rule": "used to + verb = something was true in the past but is not now",
     "explanation": "Used to talks about the past. It means something happened before but not now: People used to walk everywhere. The verb after used to never changes.",
-    "explanationAr": "⁨used to⁩ + الفعل معناها كان بيحصل زمان ومابقاش دلوقتي.",
+    "explanationAr": "⁨used to⁩ + الفعل تعني أن شيئًا كان يحدث قديمًا ولم يعد الآن.",
     "examples": [
      "People used to walk everywhere.",
      "She used to be a nurse.",
@@ -2979,7 +2979,7 @@
     "point": "Must, Mustn't, Have To, Don't Have To",
     "rule": "must / have to = necessary · mustn't = not allowed · don't have to = not necessary",
     "explanation": "Must and have to say something is necessary: You must check the news. Mustn't says it is not allowed: You mustn't share false news. Don't have to says it is not necessary: You don't have to buy a newspaper.",
-    "explanationAr": "⁨must⁩ / ⁨have to⁩ = لازم، ⁨mustn't⁩ = ممنوع، ⁨don't have to⁩ = مش لازم.",
+    "explanationAr": "⁨must⁩ و ⁨have to⁩ تعنيان يجب، و ⁨mustn't⁩ تعني ممنوع، و ⁨don't have to⁩ تعني ليس ضروريًا.",
     "examples": [
      "You must check the news.",
      "You mustn't share false news.",
@@ -3030,7 +3030,7 @@
     },
     {
      "word": "printing press",
-     "arabic": "ماكينة الطباعة",
+     "arabic": "مطبعة",
      "definition": "a machine that prints books and newspapers",
      "example": "The printing press was invented long ago."
     },
@@ -3042,7 +3042,7 @@
     },
     {
      "word": "smartphone",
-     "arabic": "موبايل ذكي",
+     "arabic": "هاتف ذكي",
      "definition": "a phone that also works like a small computer",
      "example": "He reads the news on his smartphone."
     },
@@ -3226,7 +3226,7 @@
     "point": "Present Perfect",
     "rule": "have / has + past participle (written, done, seen)",
     "explanation": "The present perfect connects the past with now. We use have or has and the past participle: She has written a story. They have found the answer. We use it when the time is not important.",
-    "explanationAr": "⁨have⁩/⁨has⁩ + التصريف الثالث للتعبير عن حاجة حصلت ومهمة دلوقتي.",
+    "explanationAr": "⁨have⁩ / ⁨has⁩ + التصريف الثالث للتعبير عن حدث وقع وهو مهم الآن.",
     "examples": [
      "She has written a story.",
      "They have found the answer.",
@@ -3720,7 +3720,7 @@
     "point": "Present Perfect with Already, Just and Yet",
     "rule": "already = before now · just = a moment ago · yet = in questions and negatives",
     "explanation": "Already says something happened earlier than expected: They have already bought batteries. Just says it happened a moment ago: The storm has just started. Yet goes at the end of questions and negatives: Have you packed yet?",
-    "explanationAr": "⁨already⁩ = خلاص حصل، ⁨just⁩ = حصل لسه دلوقتي، ⁨yet⁩ = في السؤال والنفي (لسه).",
+    "explanationAr": "⁨already⁩ تعني أنه وقع بالفعل، و ⁨just⁩ أنه وقع للتو، و ⁨yet⁩ تأتي في السؤال والنفي بمعنى بعد.",
     "examples": [
      "They have already bought batteries.",
      "The storm has just started.",
@@ -3753,7 +3753,7 @@
     },
     {
      "word": "cash",
-     "arabic": "نقود كاش",
+     "arabic": "نقود",
      "definition": "money in notes and coins",
      "example": "Take some cash in case the power is out."
     },
@@ -3765,7 +3765,7 @@
     },
     {
      "word": "first-aid kit",
-     "arabic": "شنطة إسعافات أولية",
+     "arabic": "حقيبة إسعافات أولية",
      "definition": "a box of things to help small injuries",
      "example": "The first-aid kit has plasters and bandages."
     },
@@ -4214,7 +4214,7 @@
     "point": "Present Perfect and Simple Past",
     "rule": "present perfect = no exact time · simple past = a finished time",
     "explanation": "Use the present perfect when the time is not important: She has visited the marine park. Use the simple past when you say when: She visited it last year.",
-    "explanationAr": "المضارع التام لما الوقت مش مهم، والماضي البسيط لما بنقول إمتى.",
+    "explanationAr": "المضارع التام حين لا يهم الوقت، والماضي البسيط حين نذكر الوقت.",
     "examples": [
      "She has visited the marine park.",
      "She visited it last year.",

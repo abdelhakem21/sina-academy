@@ -17,7 +17,7 @@
     "point": "Present continuous: what is happening now",
     "rule": "am / is / are + verb-ing, and short answers repeat the verb",
     "explanation": "We use the present continuous for something happening now: I am having breakfast. For a question, put am, is or are first: Are you reading a book? The short answer repeats the same verb: Yes, I am. No, she isn't.",
-    "explanationAr": "بنستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ + الفعل + ⁨ing⁩ لحاجة بتحصل دلوقتي: ⁨I am having breakfast⁩. والسؤال يبدأ بـ ⁨Are⁩ أو ⁨Is⁩.",
+    "explanationAr": "نستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ + الفعل + ⁨ing⁩ للحدث الجاري الآن: ⁨I am having breakfast⁩. والسؤال يبدأ بـ ⁨Are⁩ أو ⁨Is⁩.",
     "examples": [
      "Are you reading a book? - No, I'm not. I'm doing my homework.",
      "Is she playing tennis? - Yes, she is.",
@@ -64,7 +64,7 @@
     },
     {
      "word": "ground",
-     "arabic": "أرض",
+     "arabic": "الأرض",
      "definition": "the surface under your feet",
      "example": "The ground is wet today."
     },
@@ -259,7 +259,7 @@
     "point": "How often ...? and adverbs of frequency",
     "rule": "always / sometimes / never go before the verb; How often asks how many times",
     "explanation": "How often asks about the number of times: How often do you listen to the radio? Answer with always, sometimes or never, and put the word before the verb: I always have lunch at school. I never go skating.",
-    "explanationAr": "⁨How often⁩ بتسأل عن عدد المرات. والجواب ب⁨always⁩ أو ⁨sometimes⁩ أو ⁨never⁩ قبل الفعل: ⁨I always have lunch at school⁩.",
+    "explanationAr": "⁨How often⁩ تسأل عن عدد المرات، والجواب بـ ⁨always⁩ أو ⁨sometimes⁩ أو ⁨never⁩ قبل الفعل: ⁨I always have lunch at school⁩.",
     "examples": [
      "How often do you listen to the radio? - Sometimes.",
      "I always have lunch at school.",
@@ -342,7 +342,7 @@
     },
     {
      "word": "book club",
-     "arabic": "نادي كتاب",
+     "arabic": "نادي الكتاب",
      "definition": "a group of people who read and talk about books",
      "example": "The book club meets on Tuesday."
     }
@@ -493,7 +493,7 @@
     "point": "Present simple and present continuous together",
     "rule": "present simple for habits, present continuous for now; because answers why",
     "explanation": "Use the present simple for things someone does every day: She watches TV every day. Use the present continuous for something happening now: She is watching TV now. We answer Why with Because: Why are you asking questions? Because I love asking questions.",
-    "explanationAr": "المضارع البسيط للعادات: ⁨She watches TV every day⁩. والمستمر للحاجة دلوقتي: ⁨She is watching TV now⁩. و ⁨Why⁩ بنجاوب عليها بـ ⁨Because⁩.",
+    "explanationAr": "المضارع البسيط للعادات: ⁨She watches TV every day⁩. والمستمر للحدث الآن: ⁨She is watching TV now⁩. و ⁨Why⁩ نجيب عنها بـ ⁨Because⁩.",
     "examples": [
      "She watches TV every day. - She is watching TV now.",
      "Why are you asking lots of questions? - Because I love asking questions."
@@ -710,7 +710,7 @@
     "point": "Comparative adjectives",
     "rule": "-er + than for short adjectives; more + adjective + than for long ones",
     "explanation": "We compare two things with a comparative: My brother is taller than me. Short adjectives take -er and than. Long adjectives take more: This flat is more beautiful than that one.",
-    "explanationAr": "للمقارنة بين حاجتين: الصفة القصيرة بتاخد ⁨er⁩ + ⁨than⁩ (⁨taller than⁩)، والطويلة بتاخد ⁨more⁩ (⁨more beautiful than⁩).",
+    "explanationAr": "للمقارنة: الصفة القصيرة تأخذ ⁨er⁩ + ⁨than⁩ (⁨taller than⁩)، والطويلة تأخذ ⁨more⁩ (⁨more beautiful than⁩).",
     "examples": [
      "My brother is taller than me.",
      "Her hair is longer than her sister's hair.",
@@ -749,7 +749,7 @@
     },
     {
      "word": "cousin",
-     "arabic": "ابن العم أو الخال / ابنة العم أو الخال",
+     "arabic": "ابن أو ابنة العم أو الخال",
      "definition": "the child of your uncle or aunt",
      "example": "My cousin is my best friend."
     },
@@ -1242,7 +1242,7 @@
     },
     {
      "word": "sweater",
-     "arabic": "بلوفر"
+     "arabic": "كنزة صوفية"
     },
     {
      "word": "scarf",
@@ -1377,7 +1377,7 @@
     "point": "Past simple: regular verbs",
     "rule": "add -ed for most verbs: cook - cooked, wash - washed",
     "explanation": "The past simple tells what happened before now. Most verbs add -ed: We washed the tomatoes and cooked the soup. Some verbs do not take -ed: make - made, eat - ate, drink - drank.",
-    "explanationAr": "الماضي البسيط: معظم الأفعال بتاخد ⁨ed⁩ (⁨cooked⁩, ⁨washed⁩)، وبعض الأفعال شاذة (⁨made⁩, ⁨ate⁩, ⁨drank⁩).",
+    "explanationAr": "الماضي البسيط: معظم الأفعال تأخذ ⁨ed⁩ (⁨cooked⁩, ⁨washed⁩)، وبعضها شاذ (⁨made⁩, ⁨ate⁩, ⁨drank⁩).",
     "examples": [
      "We washed the tomatoes and cooked the soup.",
      "They helped their dad in the kitchen.",
@@ -1455,7 +1455,7 @@
     },
     {
      "word": "glass",
-     "arabic": "كوب",
+     "arabic": "كأس",
      "definition": "a cup made of glass for cold drinks",
      "example": "He drank a glass of water."
     },
@@ -1473,7 +1473,7 @@
     },
     {
      "word": "wash the glasses",
-     "arabic": "يغسل الكاسات"
+     "arabic": "يغسل الكؤوس"
     },
     {
      "word": "carry the plates",
@@ -1673,7 +1673,7 @@
     },
     {
      "word": "ride",
-     "arabic": "لعبة ركوب / جولة",
+     "arabic": "لعبة في مدينة الملاهي",
      "definition": "a machine you sit on at a funfair",
      "example": "The ride is very fast."
     }
@@ -1832,7 +1832,7 @@
     "point": "Comparative with more",
     "rule": "more + long adjective + than",
     "explanation": "Long adjectives do not take -er. They take more: Circus clothes are more beautiful than these. This film is more exciting than that one. The superlative is the most: the most exciting circus in the country.",
-    "explanationAr": "الصفة الطويلة بتاخد ⁨more⁩ في المقارنة (⁨more exciting than⁩) و ⁨the most⁩ في التفضيل.",
+    "explanationAr": "الصفة الطويلة تأخذ ⁨more⁩ في المقارنة (⁨more exciting than⁩) و ⁨the most⁩ في التفضيل.",
     "examples": [
      "Circus clothes are more beautiful than these.",
      "This film is more exciting than that one.",
