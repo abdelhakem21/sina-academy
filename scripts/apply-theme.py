@@ -27,7 +27,7 @@ for page, stage in PAGES.items():
         print("skip", page); continue
     s = open(full, encoding="utf-8").read()
     before = s
-    link = '<link rel="stylesheet" href="%sassets/site/theme.css?v=2">' % rel_root(page)
+    link = '<link rel="stylesheet" href="%sassets/site/theme.css?v=3">' % rel_root(page)
     if "assets/site/theme.css" not in s:
         s = re.sub(r'(<link rel="stylesheet" href="[^"]*assets/site\.css[^"]*">)', r'\1\n' + link, s, count=1)
     if 'data-stage=' not in s:
