@@ -110,6 +110,111 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
+    },
+    {
+     "unit": 2,
+     "title": "Elliot’s New Friend",
+     "page": "courses/oxford-discover/games/l1-unit-02.html",
+     "words": [
+      {
+       "word": "eat",
+       "ar": "يأكل",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/eat.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "elephant",
+       "ar": "فيل",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/elephant.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "lonely",
+       "ar": "وحيد",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/lonely.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "play",
+       "ar": "يلعب",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/play.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sad",
+       "ar": "حزين",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/sad.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "scared",
+       "ar": "خائف",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/scared.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sleep",
+       "ar": "ينام",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/sleep.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "tortoise",
+       "ar": "سلحفاة",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/tortoise.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "bird",
+       "ar": "طائر",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/bird.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "goldfish",
+       "ar": "سمكة ذهبية",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/goldfish.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hamster",
+       "ar": "هامستر",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/hamster.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "kitten",
+       "ar": "قطة صغيرة",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/kitten.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "lizard",
+       "ar": "سحلية",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/lizard.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rabbit",
+       "ar": "أرنب",
+       "file": "../assets/vocab/oxford-discover-1/unit-02/rabbit.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     }
    ]
   }

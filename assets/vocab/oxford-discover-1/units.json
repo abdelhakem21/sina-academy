@@ -91,6 +91,93 @@
         "wordwall": [],
         "baamboozle": ""
       }
+    },
+    {
+      "unit": 2,
+      "title": "Elliot’s New Friend",
+      "big_question": "How do we make friends?",
+      "unit_page": "l1-unit-02.html",
+      "page": "l1-unit-02.html",
+      "groups": [
+        {
+          "label": "Words",
+          "words": [
+            {
+              "w": "eat",
+              "ar": "يأكل",
+              "s": "I eat rice every day."
+            },
+            {
+              "w": "elephant",
+              "ar": "فيل",
+              "s": "The elephant is very big."
+            },
+            {
+              "w": "lonely",
+              "ar": "وحيد",
+              "s": "He is lonely without his friends."
+            },
+            {
+              "w": "play",
+              "ar": "يلعب",
+              "s": "They play in the garden."
+            },
+            {
+              "w": "sad",
+              "ar": "حزين",
+              "s": "She is sad today."
+            },
+            {
+              "w": "scared",
+              "ar": "خائف",
+              "s": "The little bird is scared."
+            },
+            {
+              "w": "sleep",
+              "ar": "ينام",
+              "s": "Cats sleep a lot."
+            },
+            {
+              "w": "tortoise",
+              "ar": "سلحفاة",
+              "s": "The tortoise walks slowly."
+            }
+          ]
+        },
+        {
+          "label": "More words in the unit",
+          "words": [
+            {
+              "w": "bird",
+              "ar": "طائر"
+            },
+            {
+              "w": "goldfish",
+              "ar": "سمكة ذهبية"
+            },
+            {
+              "w": "hamster",
+              "ar": "هامستر"
+            },
+            {
+              "w": "kitten",
+              "ar": "قطة صغيرة"
+            },
+            {
+              "w": "lizard",
+              "ar": "سحلية"
+            },
+            {
+              "w": "rabbit",
+              "ar": "أرنب"
+            }
+          ]
+        }
+      ],
+      "links": {
+        "wordwall": [],
+        "baamboozle": ""
+      }
     }
   ]
 }
