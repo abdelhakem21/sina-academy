@@ -1,0 +1,10 @@
+/* Sina Language Academy - artwork for the Ministry Hello units */
+.moe-words td{vertical-align:middle}
+.moe-words td:first-child{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.moe-word-art{display:block;flex:0 0 auto;width:72px;height:72px;margin:0;border-radius:14px}
+.moe-words td:first-child strong{flex:0 0 auto}
+.hello-hero-art{display:block;width:100%;height:auto;margin:0 0 14px;border-radius:18px;background:#fdf6e9}
+@media (max-width:640px){
+  .moe-words td:first-child{display:block}
+  .moe-word-art{width:64px;height:64px;border-radius:12px;margin:0 0 6px}
+}
