@@ -1,0 +1,335 @@
+#!/usr/bin/env python3
+"""Build the three-tab unit pages (Vocabulary, Grammar, Games) from a course data file.
+
+Shape follows the Oxford Discover prototype: courses/oxford-discover/l1/unit-01/.
+Pictures are OpenMoji colour SVGs (CC BY-SA 4.0), fetched once into assets/od/<book>/u<N>/.
+
+  python3 scripts/build-unit-tabs.py --data data/power-up/level-2.json --unit 1 \
+      --out primary-2/power-up/unit-1 --level-href ../index.html \
+      --course "Power Up" --stage "Primary 2" --img assets/od/pu2/u1 --title-ar "يوم في المزرعة"
+"""
+import argparse
+import json
+import os
+import re
+import unicodedata
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OPENMOJI_JSON = "/tmp/openmoji.json"
+OPENMOJI_SVG = "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/%s.svg"
+
+
+def slug(word):
+    s = unicodedata.normalize("NFKD", word).encode("ascii", "ignore").decode()
+    s = re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-")
+    return s.lower()
+
+
+def bidi(text):
+    """Keep Arabic lines from scrambling: the data already isolates English tokens
+    with U+2068/U+2069; anything without them gets Latin runs wrapped in <bdi>."""
+    if not text:
+        return ""
+    if "\u2068" in text or "\u2066" in text:
+        return text
+    parts = re.split(r"([A-Za-z0-9][A-Za-z0-9'’\-./ ]*)", text)
+    out = []
+    for p in parts:
+        if p and re.match(r"[A-Za-z0-9]", p):
+            out.append("<bdi>%s</bdi>" % p.strip())
+        else:
+            out.append(p)
+    return "".join(out)
+
+
+def esc(text):
+    return (text or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def load_emoji():
+    if not os.path.exists(OPENMOJI_JSON):
+        urllib.request.urlretrieve(
+            "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/data/openmoji.json",
+            OPENMOJI_JSON)
+    return json.load(open(OPENMOJI_JSON, encoding="utf-8"))
+
+
+MANUAL = {
+    "leaves": "1F343", "wake up": "23F0", "get up": "1F6CF", "have a shower": "1F6BF",
+    "get dressed": "1F455", "toothpaste": "1FAA5", "have breakfast": "1F373",
+    "parents": "1F46A", "backyard": "1F3E1", "apartment": "1F3E2", "grandparents": "1F474",
+    "chore": "1F9F9", "uncle": "1F468", "cousin": "1F9D1", "pajamas": "1F6CC",
+    "aunt": "1F469", "son": "1F466", "daughter": "1F467", "brother": "1F466", "sister": "1F467",
+}
+
+
+def pick_emoji(word, emoji):
+    w = word.lower().strip()
+    base = re.split(r"[ ,/]", w)[0]
+    best, score = None, 0
+    for e in emoji:
+        ann = e["annotation"].lower()
+        tags = (e.get("tags") or "").lower()
+        s = 0
+        if ann == w:
+            s = 6
+        elif ann == base:
+            s = 5
+        elif w in ann.split():
+            s = 4
+        elif base and base in ann.split():
+            s = 3
+        elif w and w in tags:
+            s = 2
+        elif base and base in tags:
+            s = 1
+        if s > score:
+            best, score = e, s
+    return best if score >= 2 else None
+
+
+def ensure_images(words, imgdir, emoji):
+    outdir = os.path.join(ROOT, imgdir)
+    os.makedirs(outdir, exist_ok=True)
+    made, missing = 0, []
+    for w in words:
+        target = os.path.join(outdir, slug(w) + ".svg")
+        if os.path.exists(target):
+            continue
+        e = pick_emoji(w, emoji)
+        code = MANUAL.get(w.lower()) or (e["hexcode"] if e else None)
+        if not code:
+            missing.append(w)
+            continue
+        url = OPENMOJI_SVG % code
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                data = r.read()
+            open(target, "wb").write(data)
+            made += 1
+        except Exception:
+            missing.append(w)
+    return made, missing
+
+
+def img_name(word):
+    """games.js builds the file name from the word: spaces become hyphens."""
+    return word.replace(" ", "-") + ".svg"
+
+
+def hero(course, stage, unit, title, title_ar, words_n, gram_pill):
+    return """<div class="od-top">
+  <img class="od-logo" src="%(root)sassets/brand/logo.jpg" alt="Sina Language Academy">
+  <div class="od-school">Sina Language Academy<span>%(course)s &middot; %(stage)s</span></div>
+</div>
+<header class="od-hero">
+  <p class="od-kicker">%(course)s &middot; Unit %(unit)d</p>
+  <h1 class="od-h1">%(title)s</h1>
+  <p class="od-sub-ar od-ar">%(title_ar)s</p>
+  <div class="od-metarow"><span class="od-pill">%(words_n)d words</span><span class="od-pill">%(gram)s</span><span class="od-pill">Unit %(unit)d</span></div>
+</header>
+""" % dict(root="../../../", course=esc(course), stage=esc(stage), unit=unit, title=esc(title),
+           title_ar=title_ar, words_n=words_n, gram=esc(gram_pill))
+
+
+def tabs(active, words_n, gram_short):
+    def t(key, href, label, num):
+        cls = "od-tab od-tab--%s%s" % (key, " is-on" if key == active else "")
+        return '<a class="%s" href="%s"><span class="od-dot"></span>%s<span class="od-tab__n">%s</span></a>' % (
+            cls, href, label, num)
+    return """<nav class="od-tabs" aria-label="Unit sections">
+  %s
+  %s
+  %s
+</nav>
+""" % (t("vocab", "vocabulary.html", "Vocabulary", "%d" % words_n),
+       t("gram", "grammar.html", "Grammar", gram_short),
+       t("games", "games.html", "Games", "pairs"))
+
+
+def card(w, imgdir, small=False):
+    s = slug(w["word"])
+    has = os.path.exists(os.path.join(ROOT, imgdir, s + ".svg"))
+    ar = bidi(w.get("arabic", ""))
+    pic = ('<div class="od-card__pic"><img src="../../../%s/%s.svg" alt="%s" loading="lazy"></div>'
+           % (imgdir, s, esc(w["word"]))) if has else ""
+    cls = "od-card od-card--sm" if small else "od-card"
+    definition = "" if small else '<p class="od-card__ex">%s</p>' % esc(w.get("definition", ""))
+    return """<article class="%s">
+  <button class="od-say" type="button" data-say="%s" aria-label="Hear %s">&#9834;</button>
+  %s
+  <p class="od-card__word">%s</p>
+  <p class="od-card__ar od-ar">%s</p>
+  %s
+</article>""" % (cls, esc(w["word"]), esc(w["word"]), pic, esc(w["word"]), ar, definition)
+
+
+def quiz_block(heading, lead, questions):
+    data = [{"q": esc(q["prompt"]), "c": [esc(o) for o in q["options"]], "a": q["answer"],
+             "why": esc(q.get("reason", ""))} for q in questions]
+    return """<section class="od-quiz" id="od-quiz">
+  <h2 class="od-h2">%s</h2>
+  <p class="od-lead">%s</p>
+  <div id="od-quizbody">
+    <div class="od-qbar"><span id="od-qcount">Question 1 of %d</span><span>%d questions</span></div>
+    <div class="od-prog"><div class="od-prog__fill" id="od-progfill"></div></div>
+    <p class="od-qtext" id="od-qtext"></p>
+    <div class="od-answers" id="od-answers"></div>
+    <div class="od-fb" id="od-fb"></div>
+  </div>
+  <div id="od-quizend" hidden><div class="od-score">
+      <div class="od-stars" id="od-stars">☆☆☆</div>
+      <p class="od-score__big" id="od-scorebig"></p>
+      <p class="od-score__msg" id="od-scoremsg"></p>
+      <button class="od-btn" id="od-again" type="button">Try again</button>
+  </div></div>
+  <script type="application/json" id="od-quiz-data">%s</script>
+</section>""" % (heading, lead, len(data), len(data),
+                 json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def page(title, desc, body, extra_js=""):
+    return """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%s</title>
+<meta name="description" content="%s">
+<link rel="stylesheet" href="../../../assets/od/od.css">
+<script src="../../../assets/od/od.js" defer></script>
+</head>
+<body class="od">
+<div class="od-wrap">
+%s</div>
+%s</body>
+</html>
+""" % (title, desc, body, extra_js)
+
+
+def build(a):
+    data = json.load(open(os.path.join(ROOT, a.data), encoding="utf-8"))
+    unit = next(u for u in data["units"] if u["unit"] == a.unit)
+    words = unit["words"]
+    more = unit.get("moreWords") or []
+    emoji = load_emoji()
+    made, missing = ensure_images([w["word"] for w in words] + [w["word"] for w in more], a.img, emoji)
+    gram = unit["grammar"]
+    outdir = os.path.join(ROOT, a.out)
+    os.makedirs(outdir, exist_ok=True)
+
+    head = hero(a.course, a.stage, a.unit, unit["title"], bidi(a.title_ar), len(words), gram["point"])
+    head = head.replace('src="../../../assets', 'src="../../../assets')
+
+    vocab_q = [q for q in unit["questions"] if q.get("skill") == "vocabulary"]
+    gram_q = [q for q in unit["questions"] if q.get("skill") == "grammar"]
+    while len(vocab_q) < 5 and len(unit["questions"]) > len(vocab_q):
+        break
+
+    # --- vocabulary
+    b = [head, tabs("vocab", len(words), esc(gram["point"].split(":")[0]))]
+    b.append('<div class="od-sec"><span class="od-sec__label">Vocabulary</span><h2 class="od-sec__title">The words</h2>'
+             '<span class="od-sec__count">%d words &middot; tap &#9834; to hear one</span></div>' % len(words))
+    b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img) for w in words))
+    if more:
+        b.append('<div class="od-sec" style="margin-top:40px"><span class="od-sec__label">Vocabulary</span>'
+                 '<h2 class="od-sec__title">More words in the unit</h2>'
+                 '<span class="od-sec__count">%d words</span></div>' % len(more))
+        b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, True) for w in more))
+    b.append('<div style="margin-top:36px">%s</div>' % quiz_block(
+        "Check the words", "Five questions on this unit's words. You see the answer straight away.", vocab_q[:5]))
+    b.append('<a class="od-next" href="grammar.html">Next: Grammar &rarr;</a>')
+    b.append('<p class="od-foot">Pictures: <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> '
+             '(CC BY-SA 4.0). Words, sentences and questions from the academy&rsquo;s %s course data.<br>'
+             '<a href="%s">&larr; %s &middot; all units</a></p>' % (esc(a.course), a.level_href, esc(a.course)))
+    open(os.path.join(outdir, "vocabulary.html"), "w", encoding="utf-8").write(page(
+        "Vocabulary &middot; Unit %d &middot; %s" % (a.unit, esc(a.course)),
+        "%s Unit %d vocabulary with pictures, Arabic meanings and simple definitions." % (esc(a.course), a.unit),
+        "".join(b)))
+
+    # --- grammar
+    ex = gram.get("examples") or []
+    if isinstance(ex, str):
+        ex = [ex]
+    scenes = []
+    pics = [w for w in words[:3]]
+    for i, sentence in enumerate(ex[:3]):
+        art = ""
+        if i < len(pics):
+            art = '<div class="od-scene__art"><img src="../../../%s/%s.svg" alt=""></div>' % (a.img, slug(pics[i]["word"]))
+        scenes.append('<div class="od-scene">%s<div class="od-bubble">%s</div></div>' % (art, esc(sentence)))
+    mistake = gram.get("commonMistake") or {}
+    g = [head, tabs("gram", len(words), esc(gram["point"].split(":")[0]))]
+    g.append('<div class="od-sec od-sec--gram"><span class="od-sec__label">Grammar</span>'
+             '<h2 class="od-sec__title">%s</h2><span class="od-sec__count">%s</span></div>'
+             % (esc(gram["point"]), esc(gram.get("rule", ""))))
+    g.append('<section class="od-panel"><p class="od-lead">%s</p>'
+             '<p class="od-arline od-ar">%s</p></section>' % (esc(gram.get("explanation", "")),
+                                                              bidi(gram.get("explanationAr", ""))))
+    if scenes:
+        g.append('<div class="od-sec od-sec--gram" style="margin-top:32px"><span class="od-sec__label">Grammar</span>'
+                 '<h2 class="od-sec__title">Look and say</h2><span class="od-sec__count">read the sentence with the picture</span></div>')
+        g.append('<section class="od-scenes">%s</section>' % "".join(scenes))
+    if mistake:
+        g.append('<section class="od-panel od-mistake"><h2 class="od-h2">Watch out</h2>'
+                 '<p class="od-lead">The mistake children make most in this unit.</p>'
+                 '<p class="od-wrong"><span>&#10007;</span> %s</p>'
+                 '<p class="od-right"><span>&#10003;</span> %s</p>'
+                 '<p class="od-lead" style="margin:0">%s</p></section>'
+                 % (esc(mistake.get("wrong", "")), esc(mistake.get("right", "")), esc(mistake.get("why", ""))))
+    sec = gram.get("secondary")
+    if sec:
+        g.append('<section class="od-panel" style="margin-top:24px"><h2 class="od-h2">%s</h2>'
+                 '<p class="od-lead">%s</p></section>' % (esc(sec.get("point", "")), esc(sec.get("rule", ""))))
+    g.append('<div style="margin-top:32px">%s</div>' % quiz_block(
+        "Practice", "Four grammar questions on this unit. You see the answer straight away.", gram_q[:4]))
+    g.append('<a class="od-next" href="vocabulary.html">&larr; Back to the words</a>')
+    g.append('<p class="od-foot">Pictures: <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> '
+             '(CC BY-SA 4.0). Words, sentences and questions from the academy&rsquo;s %s course data.<br>'
+             '<a href="%s">&larr; %s &middot; all units</a></p>' % (esc(a.course), a.level_href, esc(a.course)))
+    open(os.path.join(outdir, "grammar.html"), "w", encoding="utf-8").write(page(
+        "Grammar &middot; Unit %d &middot; %s" % (a.unit, esc(a.course)),
+        "%s Unit %d grammar: %s, explained in English and Arabic with practice." % (esc(a.course), a.unit, esc(gram["point"])),
+        "".join(g)))
+
+    # --- games
+    pairs = words[:8]
+    pairs_data = [{"w": w["word"], "ar": w.get("arabic", "")} for w in pairs]
+    gm = [head, tabs("games", len(words), esc(gram["point"].split(":")[0]))]
+    gm.append('<div class="od-sec od-sec--games"><span class="od-sec__label">Games</span>'
+              '<h2 class="od-sec__title">Picture pairs</h2>'
+              '<span class="od-sec__count">%d cards &middot; match the picture to the word</span></div>' % (len(pairs) * 2))
+    gm.append('<section class="od-game"><p class="od-lead">Turn two cards over. If the picture and the word match, '
+              'they stay open. Find all %d pairs.</p>'
+              '<div class="od-gamebar"><span>Moves <b id="od-moves">0</b></span>'
+              '<span>Pairs <b id="od-found">0 / %d</b></span></div>'
+              '<div class="od-pairs" id="od-pairs" data-img="../../../%s/"></div>'
+              '<div class="od-win" id="od-win" hidden><p id="od-winmsg"></p>'
+              '<button class="od-btn" id="od-pairs-again" type="button">Play again</button></div>'
+              '<script type="application/json" id="od-pairs-data">%s</script></section>'
+              % (len(pairs), len(pairs), a.img, json.dumps(pairs_data, ensure_ascii=False).replace("</", "<\\/")))
+    gm.append('<a class="od-next" href="vocabulary.html">&larr; Back to the words</a>')
+    gm.append('<p class="od-foot">Pictures: <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> '
+              '(CC BY-SA 4.0). Words from the academy&rsquo;s %s course data.<br>'
+              '<a href="%s">&larr; %s &middot; all units</a></p>' % (esc(a.course), a.level_href, esc(a.course)))
+    open(os.path.join(outdir, "games.html"), "w", encoding="utf-8").write(page(
+        "Games &middot; Unit %d &middot; %s" % (a.unit, esc(a.course)),
+        "%s Unit %d games: a picture and word pairs game." % (esc(a.course), a.unit),
+        "".join(gm), '<script src="../../../assets/od/games.js" defer></script>\n'))
+
+    print("%s unit %d: %d words, %d more, %d images new, missing %s"
+          % (a.out, a.unit, len(words), len(more), made, missing))
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--data", required=True)
+    p.add_argument("--unit", type=int, required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument("--level-href", required=True)
+    p.add_argument("--course", required=True)
+    p.add_argument("--stage", required=True)
+    p.add_argument("--img", required=True)
+    p.add_argument("--title-ar", default="")
+    build(p.parse_args())
