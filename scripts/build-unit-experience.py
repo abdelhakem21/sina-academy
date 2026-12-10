@@ -41,6 +41,71 @@ ICONS = {
     "cup": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg>',
 }
 
+SUBJECT_ICONS = {
+    "life": '<path d="M5 19c0-8 6-13 14-13 0 8-5 14-13 14"/><path d="M5 19c2-4.5 5.5-8 10-10"/>',
+    "earth": '<circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+    "history": '<path d="M4 20h16"/><path d="M6 20V9M10 20V9M14 20V9M18 20V9"/><path d="M4 9l8-5 8 5z"/>',
+    "people": '<circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15 13.6c2.8-.4 5.5 1.7 5.5 5.4"/>',
+    "flask": '<path d="M9 3h6"/><path d="M10 3v5.5L5.5 17A2.6 2.6 0 0 0 7.8 21h8.4a2.6 2.6 0 0 0 2.3-4L14 8.5V3"/><path d="M7.5 14h9"/>',
+    "palette": '<path d="M12 3a9 9 0 0 0 0 18c1.7 0 2.2-1.1 1.6-2.3-.7-1.4.3-2.7 1.8-2.7H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="8" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="16" cy="10" r="1.2"/>',
+    "pin": '<path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>',
+    "gear": '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/>',
+    "shapes": '<circle cx="8" cy="8" r="4"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="M8 13l4.5 8h-9z"/>',
+    "note": '<circle cx="7" cy="17.5" r="2.8"/><circle cx="17.5" cy="15.5" r="2.8"/><path d="M9.8 17.5V7l10.5-2.5v11"/>',
+    "coins": '<ellipse cx="12" cy="7" rx="7" ry="3.2"/><path d="M5 7v5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2V7"/><path d="M5 12v5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2v-5"/>',
+    "planet": '<circle cx="12" cy="12" r="6.5"/><ellipse cx="12" cy="12" rx="10.5" ry="4" transform="rotate(-22 12 12)"/>',
+    "book": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/>',
+}
+
+# subject prefix -> (icon, gradient start, gradient end)
+SUBJECT_STYLES = [
+    ("life science", ("life", "#8ed36f", "#2f9e5f")),
+    ("earth science", ("earth", "#78cdf5", "#1d7fb8")),
+    ("astronomy", ("planet", "#9aa9ff", "#2f3fa8")),
+    ("physical science", ("flask", "#a99bff", "#5b46c9")),
+    ("social studies: history", ("history", "#ffc46b", "#df8a1c")),
+    ("social studies: geography", ("pin", "#ffc46b", "#d9821a")),
+    ("social studies: economics", ("coins", "#ffd27a", "#c98515")),
+    ("social studies: technology", ("gear", "#ffc46b", "#b97812")),
+    ("social studies", ("people", "#ffc46b", "#e08a1e")),
+    ("art", ("palette", "#ffa9c9", "#d64a86")),
+    ("music", ("note", "#ff9f8c", "#d94f3d")),
+    ("math", ("shapes", "#c8a6ff", "#7b46c9")),
+    ("science", ("flask", "#88e3d6", "#199a8e")),
+]
+
+
+def subject_style(subject):
+    key = (subject or "").strip().lower()
+    for prefix, style in SUBJECT_STYLES:
+        if key.startswith(prefix):
+            return style
+    return ("book", "#a9bccf", "#3a5a7a")
+
+
+def cover_html(subject, unit_no, title):
+    """A generated cover card for units that have no word pictures."""
+    icon, c1, c2 = subject_style(subject)
+    gid = f"ucg{unit_no}"
+    label = esc(subject or "")
+    return (
+        f'<div class="ucover" role="img" aria-label="{esc(title)}">'
+        f'<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">'
+        f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="1">'
+        f'<stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>'
+        f'<rect width="400" height="300" rx="30" fill="url(#{gid})"/>'
+        f'<circle cx="336" cy="54" r="96" fill="#fff" opacity=".13"/>'
+        f'<circle cx="46" cy="282" r="78" fill="#fff" opacity=".10"/>'
+        f'<g transform="translate(30,26) scale(3)" fill="none" stroke="#fff" stroke-width="1.7" '
+        f'stroke-linecap="round" stroke-linejoin="round" opacity=".96">{SUBJECT_ICONS[icon]}</g>'
+        f'<text x="374" y="290" text-anchor="end" font-family="Baloo 2, Nunito, sans-serif" '
+        f'font-size="132" font-weight="800" fill="#fff" opacity=".30">{unit_no}</text>'
+        f'<text x="30" y="262" font-family="Nunito,sans-serif" font-size="19" font-weight="800" '
+        f'fill="#fff" opacity=".92">{label}</text>'
+        f'</svg></div>'
+    )
+
+
 SPEAKER_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 
 
@@ -177,12 +242,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
             for w in hero_pics
         )
     else:
-        art = "".join(
-            f'<div class="polaroid" style="display:grid;place-items:center;min-height:150px;background:{c}">'
-            f'<b style="font-family:\'Baloo 2\',sans-serif;font-size:3rem;color:#fff">{esc(w["word"][0].upper())}</b>'
-            f'<span style="color:#012351">{esc(w["word"])}</span></div>'
-            for w, c in zip(words[:2], ["#ff6b6b", "#2ec4b6"])
-        )
+        art = cover_html(bq.get("subject", ""), unit["unit"], title)
 
     nxt = unit["unit"] + 1
     prev = unit["unit"] - 1
