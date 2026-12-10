@@ -6,7 +6,7 @@
 <title>The Sound of Money and the &middot; Unit 13 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="The Sound of Money and the - Oxford Discover 5 Unit 13. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Adjectives and Adverbs</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 13</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-12/index.html">&larr; Unit 12</a><a href="../unit-14/index.html">Next unit 14 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 13, "title": "The Sound of Money and the", "bigQuestion": {"number": 7, "text": "Why do we use money?", "subject": "Social Studies: History"}, "grammar": {"point": "Adjectives and Adverbs", "rule": "adjective describes a noun · adverb describes how the verb is done (-ly)", "explanation": "An adjective describes a noun: a fierce dog. An adverb describes how something happens: The dog barked fiercely. Most adverbs are made by adding -ly to the adjective.", "explanationAr": "الصفة توصف الاسم، والحال (⁨adverb⁩) بيوصف طريقة الفعل وبيتكون بإضافة ⁨ly⁩.", "examples": ["The dog is fierce.", "The dog barked fiercely.", "She is polite. She asked politely."], "commonMistake": {"wrong": "She asked polite.", "right": "She asked politely.", "why": "How she asked needs the adverb politely."}}, "words": [{"word": "aggressively", "ar": "بعدوانية", "def": "in an angry, forceful way", "ex": "The dog barked aggressively.", "img": null}, {"word": "bravely", "ar": "بشجاعة", "def": "in a brave way", "ex": "She bravely entered the cave.", "img": null}, {"word": "calmly", "ar": "بهدوء", "def": "in a quiet, relaxed way", "ex": "He calmly closed the door.", "img": null}, {"word": "delicate", "ar": "رقيق / حساس", "def": "easily damaged, fine", "ex": "The petals are delicate.", "img": null}, {"word": "fierce", "ar": "شرس", "def": "angry and dangerous", "ex": "A fierce dog guards the gate.", "img": null}, {"word": "greedy", "ar": "طمّاع", "def": "wanting more than you need", "ex": "The greedy cat took all the fish.", "img": null}, {"word": "nervously", "ar": "بتوتر", "def": "in a worried way", "ex": "She waited nervously.", "img": null}, {"word": "politely", "ar": "بأدب", "def": "in a polite way", "ex": "He politely asked for water.", "img": null}, {"word": "rudely", "ar": "بوقاحة", "def": "in a rude way", "ex": "She rudely pushed past.", "img": null}, {"word": "shyly", "ar": "بخجل", "def": "in a shy way", "ex": "The child smiled shyly.", "img": null}, {"word": "terrifying", "ar": "مروع", "def": "very frightening", "ex": "The sound was terrifying.", "img": null}, {"word": "wise", "ar": "حكيم", "def": "knowing the right thing to do", "ex": "The old owl is wise.", "img": null}], "moreWords": [{"word": "growling", "ar": "يهدر / يزمجر"}, {"word": "mouth-watering", "ar": "فاتح للشهية"}, {"word": "muscles", "ar": "عضلات"}, {"word": "staring", "ar": "يحدّق"}, {"word": "stirring", "ar": "يحرّك"}, {"word": "tempting", "ar": "مغري"}], "readingWords": [{"word": "break down", "ar": "يتعطل"}, {"word": "break into", "ar": "يقتحم"}, {"word": "break off", "ar": "ينقطع"}, {"word": "hand in", "ar": "يسلم"}, {"word": "put on", "ar": "يلبس"}, {"word": "stand up", "ar": "يقف"}, {"word": "take off", "ar": "يقلع / يخلع"}, {"word": "take out", "ar": "يخرج"}], "questions": [{"id": "L5U13Q1", "skill": "vocabulary", "prompt": "In an angry, forceful way is ___.", "options": ["aggressively", "calmly", "shyly"], "answer": 0, "reason": "Aggressively means with force."}, {"id": "L5U13Q2", "skill": "vocabulary", "prompt": "Easily damaged and fine is ___.", "options": ["delicate", "fierce", "wise"], "answer": 0, "reason": "Delicate things are fine and break easily."}, {"id": "L5U13Q3", "skill": "vocabulary", "prompt": "Knowing the right thing to do is ___.", "options": ["wise", "greedy", "shy"], "answer": 0, "reason": "Wise means full of good judgment."}, {"id": "L5U13Q4", "skill": "vocabulary", "prompt": "Very frightening is ___.", "options": ["terrifying", "delicate", "polite"], "answer": 0, "reason": "Terrifying means very scary."}, {"id": "L5U13Q5", "skill": "vocabulary", "prompt": "Wanting more than you need is ___.", "options": ["greedy", "shy", "calm"], "answer": 0, "reason": "Greedy means wanting too much."}, {"id": "L5U13Q6", "skill": "grammar", "prompt": "The dog barked ___.", "options": ["fiercely", "fierce", "fierceness"], "answer": 0, "reason": "How it barked needs the adverb."}, {"id": "L5U13Q7", "skill": "grammar", "prompt": "She asked ___.", "options": ["politely", "polite", "politeness"], "answer": 0, "reason": "How she asked needs the adverb."}, {"id": "L5U13Q8", "skill": "grammar", "prompt": "The child smiled ___.", "options": ["shyly", "shy", "shyness"], "answer": 0, "reason": "How the child smiled needs the adverb."}, {"id": "L5U13Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He waited nervously for the bus.", "He waited nervous for the bus.", "He nervously waited for the bus nervous."], "answer": 0, "reason": "The adverb describes how he waited."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

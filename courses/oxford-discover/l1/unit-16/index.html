@@ -6,7 +6,7 @@
 <title>Let’s Make Music! &middot; Unit 16 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Let’s Make Music! - Oxford Discover 1 Unit 16. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Present Continuous Questions</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 16</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-15/index.html">&larr; Unit 15</a><a href="../unit-17/index.html">Next unit 17 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 16, "title": "Let’s Make Music!", "bigQuestion": {"number": 8, "text": "How can we make music?", "subject": "Music"}, "grammar": {"point": "Present Continuous Questions", "rule": "Are you + verb + ing? Yes, I am. / No, I'm not. · Is she + verb + ing? Yes, she is. / No, she isn't.", "explanation": "To ask about now we put am, is or are first: Are you singing? Is she dancing? The short answers repeat the same verb: Yes, I am. No, she isn't.", "explanationAr": "للسؤال عن حدث جارٍ الآن نقدّم ⁨am⁩ / ⁨is⁩ / ⁨are⁩: ⁨Are you singing⁩? والجواب ⁨Yes⁩, ⁨I am⁩ أو ⁨No⁩, ⁨she isn't⁩.", "examples": ["Are you singing? Yes, I am.", "Is she dancing? No, she isn't.", "Are they clapping? Yes, they are."], "commonMistake": {"wrong": "Are you singing? Yes, I do.", "right": "Are you singing? Yes, I am.", "why": "The answer repeats am, is or are, not do."}}, "words": [{"word": "buy tickets", "ar": "يشتري تذاكر", "def": "to pay for a place at a show", "ex": "We buy tickets for the concert.", "img": null}, {"word": "clap", "ar": "يصفق", "def": "to hit your hands together to show you like something", "ex": "The children clap after the song.", "img": null}, {"word": "dance", "ar": "يرقص", "def": "to move your body to music", "ex": "She is dancing to the music.", "img": null}, {"word": "get an idea", "ar": "تخطر له فكرة", "def": "to think of a new plan", "ex": "I get an idea for a song.", "img": null}, {"word": "give money", "ar": "يعطي نقود", "def": "to hand money to someone", "ex": "They give money to the musicians.", "img": null}, {"word": "practice an instrument", "ar": "يتدرب على آلة موسيقية", "def": "to play an instrument many times to get better", "ex": "He practices the drum every day.", "img": null}, {"word": "sing", "ar": "يغني", "def": "to make music with your voice", "ex": "Are you singing?", "img": null}, {"word": "take pictures", "ar": "يصور", "def": "to make photos with a camera", "ex": "My mother takes pictures at the concert.", "img": null}], "moreWords": [{"word": "ballet", "ar": "باليه"}, {"word": "circus", "ar": "سيرك"}, {"word": "concert", "ar": "حفلة موسيقية"}, {"word": "parade", "ar": "استعراض / موكب"}, {"word": "play", "ar": "مسرحية"}, {"word": "puppet show", "ar": "مسرح عرائس"}], "readingWords": [{"word": "performance", "ar": "أداء"}, {"word": "problem", "ar": "مشكلة"}, {"word": "solution", "ar": "حل"}, {"word": "think", "ar": "يفكر"}], "questions": [{"id": "L1U16Q1", "skill": "vocabulary", "prompt": "To make music with your voice is to ___.", "options": ["sing", "dance", "clap"], "answer": 0, "reason": "Singing uses your voice."}, {"id": "L1U16Q2", "skill": "vocabulary", "prompt": "To move your body to music is to ___.", "options": ["dance", "sing", "strike"], "answer": 0, "reason": "Dancing is moving your body to music."}, {"id": "L1U16Q3", "skill": "vocabulary", "prompt": "You ___ your hands together when you like a song.", "options": ["clap", "shake", "buy"], "answer": 0, "reason": "Clapping is hitting your hands together."}, {"id": "L1U16Q4", "skill": "vocabulary", "prompt": "You ___ for a concert so you can go in.", "options": ["buy tickets", "take pictures", "give money"], "answer": 0, "reason": "Tickets let you into a show."}, {"id": "L1U16Q5", "skill": "vocabulary", "prompt": "To get better on the drum, you must ___ every day.", "options": ["practice an instrument", "get an idea", "take pictures"], "answer": 0, "reason": "Practice makes you better."}, {"id": "L1U16Q6", "skill": "grammar", "prompt": "___ you singing?", "options": ["Are", "Is", "Do"], "answer": 0, "reason": "Questions with you start with Are in the present continuous."}, {"id": "L1U16Q7", "skill": "grammar", "prompt": "Are you singing? Yes, I ___.", "options": ["am", "do", "is"], "answer": 0, "reason": "The short answer repeats am."}, {"id": "L1U16Q8", "skill": "grammar", "prompt": "Is she dancing? No, she ___.", "options": ["isn't", "aren't", "doesn't"], "answer": 0, "reason": "The short answer repeats isn't."}, {"id": "L1U16Q9", "skill": "grammar", "prompt": "Which question is correct?", "options": ["Are they clapping?", "They are clapping?", "Do they clapping?"], "answer": 0, "reason": "The question puts Are first."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

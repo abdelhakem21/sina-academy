@@ -6,7 +6,7 @@
 <title>Talking About Language &middot; Unit 9 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="Talking About Language - Oxford Discover 6 Unit 9. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Non-defining Relative Clauses</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 9</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-08/index.html">&larr; Unit 8</a><a href="../unit-10/index.html">Next unit 10 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 9, "title": "Talking About Language", "bigQuestion": {"number": 5, "text": "How do we use language?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Non-defining Relative Clauses", "rule": "comma + who / which + extra information + comma", "explanation": "A non-defining clause adds extra information about something already clear. We put commas around it: My teacher, who speaks three languages, teaches us English. Without the clause the sentence still makes sense.", "explanationAr": "الجملة الوصفية غير المحددة بتضيف معلومة إضافية بين فاصلتين: ⁨My teacher⁩, ⁨who speaks three languages⁩, ...", "examples": ["My teacher, who speaks three languages, teaches us English.", "The whistle, which is very old, still works.", "Whistling, which is a form of language, travels far."], "commonMistake": {"wrong": "My teacher who speaks three languages, teaches us English.", "right": "My teacher, who speaks three languages, teaches us English.", "why": "Extra information needs a comma before and after it."}}, "words": [{"word": "beckon", "ar": "يشير بيده ليأتي", "def": "to make a sign for someone to come", "ex": "She beckoned me to sit down.", "img": null}, {"word": "conceal", "ar": "يخفي", "def": "to hide something", "ex": "He concealed the letter in his pocket.", "img": null}, {"word": "consist", "ar": "يتكون من", "def": "to be made up of", "ex": "The message consists of sounds.", "img": null}, {"word": "disapproval", "ar": "عدم موافقة / استنكار", "def": "a feeling that something is wrong", "ex": "She looked at him with disapproval.", "img": null}, {"word": "distress", "ar": "ضيق / ألم نفسي", "def": "great worry or pain", "ex": "His voice showed distress.", "img": null}, {"word": "enable", "ar": "يمكّن", "def": "to make something possible", "ex": "Language enables us to share ideas.", "img": null}, {"word": "gesture", "ar": "إيماءة", "def": "a movement of the hand or head that means something", "ex": "A gesture can say hello.", "img": null}, {"word": "group", "ar": "جماعة", "def": "a number of people or things together", "ex": "Each group has its own words.", "img": null}, {"word": "invaluable", "ar": "لا يُقدَّر بثمن", "def": "extremely useful", "ex": "Her help was invaluable.", "img": null}, {"word": "lack", "ar": "نقص / ينقصه", "def": "not having enough of something", "ex": "A lack of words makes it hard to explain.", "img": null}, {"word": "raised", "ar": "مرفوع / رفع", "def": "lifted up", "ex": "He raised his hand to speak.", "img": null}, {"word": "refusal", "ar": "رفض", "def": "saying no to something", "ex": "His refusal surprised us.", "img": null}, {"word": "transmit", "ar": "ينقل / يبث", "def": "to send information from one place to another", "ex": "Whistles transmit messages.", "img": null}], "moreWords": [{"word": "allies", "ar": "حلفاء"}, {"word": "ancestor", "ar": "سلف / جد"}, {"word": "brand-new", "ar": "جديد تمامًا"}, {"word": "estimate", "ar": "يقدّر"}, {"word": "ingenious", "ar": "بارع / مبتكر"}, {"word": "widely", "ar": "على نطاق واسع"}], "readingWords": [{"word": "asterisk", "ar": "نجمة صغيرة (*)"}, {"word": "astrobiology", "ar": "علم الأحياء الفلكي"}, {"word": "astrophysics", "ar": "الفيزياء الفلكية"}, {"word": "astronaut", "ar": "رائد فضاء"}, {"word": "astronomer", "ar": "عالم فلك"}, {"word": "concept", "ar": "فكرة / مفهوم"}, {"word": "conclude", "ar": "يستنتج"}, {"word": "concur", "ar": "يوافق في الرأي"}, {"word": "confident", "ar": "واثق"}, {"word": "connect", "ar": "يربط"}], "questions": [{"id": "L6U9Q1", "skill": "vocabulary", "prompt": "To make a sign for someone to come is to ___ them.", "options": ["beckon", "conceal", "transmit"], "answer": 0, "reason": "Beckoning is a come-here sign."}, {"id": "L6U9Q2", "skill": "vocabulary", "prompt": "To hide something is to ___ it.", "options": ["conceal", "beckon", "enable"], "answer": 0, "reason": "Conceal means hide."}, {"id": "L6U9Q3", "skill": "vocabulary", "prompt": "A movement of the hand that means something is a ___.", "options": ["gesture", "refusal", "distress"], "answer": 0, "reason": "Gestures are meaningful movements."}, {"id": "L6U9Q4", "skill": "vocabulary", "prompt": "Not having enough of something is a ___.", "options": ["lack", "group", "gesture"], "answer": 0, "reason": "Lack means not enough."}, {"id": "L6U9Q5", "skill": "vocabulary", "prompt": "To send information from one place to another is to ___.", "options": ["transmit", "conceal", "consist"], "answer": 0, "reason": "Transmit means send."}, {"id": "L6U9Q6", "skill": "grammar", "prompt": "My teacher, ___ speaks three languages, teaches us English.", "options": ["who", "which", "whose"], "answer": 0, "reason": "Who is for people."}, {"id": "L6U9Q7", "skill": "grammar", "prompt": "The whistle, ___ is very old, still works.", "options": ["which", "who", "whose"], "answer": 0, "reason": "Which is for things."}, {"id": "L6U9Q8", "skill": "grammar", "prompt": "Whistling, ___ is a form of language, travels far.", "options": ["which", "who", "whose"], "answer": 0, "reason": "Which refers to whistling."}, {"id": "L6U9Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["My uncle, who lives in Cairo, speaks Arabic.", "My uncle who lives in Cairo, speaks Arabic.", "My uncle, who he lives in Cairo, speaks Arabic."], "answer": 0, "reason": "Commas on both sides and no extra pronoun."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

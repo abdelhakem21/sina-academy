@@ -6,7 +6,7 @@
 <title>Mystery in the Gym &middot; Unit 11 &middot; Oxford Discover 3 &middot; Sina Language Academy</title>
 <meta name="description" content="Mystery in the Gym - Oxford Discover 3 Unit 11. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>10 words</li>
         <li>Comparative and Superlative Adjectives</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 11</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-10/index.html">&larr; Unit 10</a><a href="../unit-12/index.html">Next unit 12 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 3, "unit": 11, "title": "Mystery in the Gym", "bigQuestion": {"number": 6, "text": "How do people make music?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Comparative and Superlative Adjectives", "rule": "adjective + er / the + adjective + est · more / the most for long adjectives", "explanation": "We compare two things with er and than: The cello is bigger than the violin. We compare one thing with all the others with the and est: The timpani are the biggest drums. Long adjectives use more and the most.", "explanationAr": "للمقارنة بين اثنين نستخدم ⁨er⁩ + ⁨than⁩، وللتفضيل على الجميع ⁨the⁩ + ⁨est⁩.", "examples": ["The cello is bigger than the violin.", "The timpani are the biggest drums in the orchestra.", "The trombone is the loudest instrument here."], "commonMistake": {"wrong": "The cello is more big than the violin.", "right": "The cello is bigger than the violin.", "why": "Short adjectives take er, not more."}}, "words": [{"word": "astronaut", "ar": "رائد فضاء", "def": "a person who travels into space", "ex": "The astronaut walks in space.", "img": null}, {"word": "bassoon", "ar": "باسون", "def": "a long wooden instrument with a low sound", "ex": "The bassoon is a woodwind instrument.", "img": null}, {"word": "baton", "ar": "عصا القيادة", "def": "the small stick a conductor uses", "ex": "The conductor holds a baton.", "img": null}, {"word": "cello", "ar": "تشيلو", "def": "a big string instrument you play sitting down", "ex": "She plays the cello in the orchestra.", "img": null}, {"word": "circus trainer", "ar": "مدرب سيرك", "def": "a person who teaches animals to do tricks", "ex": "The circus trainer works with lions.", "img": null}, {"word": "conductor", "ar": "قائد الأوركسترا", "def": "the person who leads an orchestra", "ex": "The conductor stands in front of the orchestra.", "img": null}, {"word": "orchestra", "ar": "أوركسترا", "def": "a big group of musicians playing together", "ex": "The orchestra has many instruments.", "img": null}, {"word": "scientist", "ar": "عالم", "def": "a person who studies science", "ex": "The scientist does experiments.", "img": null}, {"word": "timpani", "ar": "طبول الأوركسترا", "def": "big drums that you hit with soft sticks", "ex": "The timpani make a deep sound.", "img": null}, {"word": "trombone", "ar": "ترومبون", "def": "a long metal instrument with a slide", "ex": "He plays the trombone in the band.", "img": null}], "moreWords": [{"word": "beekeeper", "ar": "مربي نحل"}, {"word": "deafening", "ar": "يصم الآذان"}, {"word": "gym", "ar": "صالة رياضية"}, {"word": "mystery", "ar": "لغز"}], "readingWords": [{"word": "amaze", "ar": "يذهل"}, {"word": "amazing", "ar": "مذهل"}, {"word": "challenge", "ar": "تحدٍّ"}, {"word": "challenging", "ar": "مليء بالتحدي"}, {"word": "relax", "ar": "يسترخي"}, {"word": "relaxing", "ar": "مريح"}], "questions": [{"id": "L3U11Q1", "skill": "vocabulary", "prompt": "A person who travels into space is an ___.", "options": ["astronaut", "scientist", "conductor"], "answer": 0, "reason": "Astronauts travel into space."}, {"id": "L3U11Q2", "skill": "vocabulary", "prompt": "A ___ leads an orchestra.", "options": ["conductor", "scientist", "circus trainer"], "answer": 0, "reason": "The conductor leads the orchestra."}, {"id": "L3U11Q3", "skill": "vocabulary", "prompt": "The ___ is a big string instrument you play sitting down.", "options": ["cello", "trombone", "timpani"], "answer": 0, "reason": "Cellos are big string instruments."}, {"id": "L3U11Q4", "skill": "vocabulary", "prompt": "Big drums you hit with soft sticks are ___.", "options": ["timpani", "cymbals", "panpipes"], "answer": 0, "reason": "Timpani are the orchestra drums."}, {"id": "L3U11Q5", "skill": "vocabulary", "prompt": "A ___ studies science and does experiments.", "options": ["scientist", "conductor", "astronaut"], "answer": 0, "reason": "Scientists study science."}, {"id": "L3U11Q6", "skill": "grammar", "prompt": "The cello is ___ than the violin.", "options": ["bigger", "more big", "biggest"], "answer": 0, "reason": "Short adjectives take er."}, {"id": "L3U11Q7", "skill": "grammar", "prompt": "The timpani are the ___ drums in the orchestra.", "options": ["biggest", "bigger", "most big"], "answer": 0, "reason": "The superlative of big is biggest."}, {"id": "L3U11Q8", "skill": "grammar", "prompt": "The trombone is the ___ instrument here. (loud)", "options": ["loudest", "louder", "more loud"], "answer": 0, "reason": "The superlative of loud is loudest."}, {"id": "L3U11Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The bassoon is longer than the flute.", "The bassoon is more long than the flute.", "The bassoon is longest than the flute."], "answer": 0, "reason": "Long takes er with than."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

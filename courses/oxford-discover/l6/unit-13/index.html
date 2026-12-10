@@ -6,7 +6,7 @@
 <title>The Poetry of Birds &middot; Unit 13 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="The Poetry of Birds - Oxford Discover 6 Unit 13. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Passive (Future)</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 13</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-12/index.html">&larr; Unit 12</a><a href="../unit-14/index.html">Next unit 14 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 13, "title": "The Poetry of Birds", "bigQuestion": {"number": 7, "text": "What makes birds special?", "subject": "Life Science"}, "grammar": {"point": "Passive (Future)", "rule": "will be + past participle", "explanation": "The future passive says something will be done to a thing or person: The show will be performed tomorrow.", "explanationAr": "المبني للمجهول في المستقبل: ⁨will be⁩ + التصريف الثالث.", "examples": ["The show will be performed tomorrow.", "The tickets will be sold online.", "The stage won't be ready in time."], "commonMistake": {"wrong": "The show will performed tomorrow.", "right": "The show will be performed tomorrow.", "why": "The future passive needs will be + past participle."}}, "words": [{"word": "amuse", "ar": "يسلي / يضحك", "def": "to make someone smile or laugh", "ex": "The clown amused the children.", "img": null}, {"word": "argue", "ar": "يتجادل", "def": "to disagree with words", "ex": "The brothers argued about the game.", "img": null}, {"word": "awkward", "ar": "محرج / غير مريح", "def": "making you feel uncomfortable", "ex": "There was an awkward silence.", "img": null}, {"word": "bear", "ar": "يتحمل", "def": "to accept something hard", "ex": "I cannot bear the noise.", "img": null}, {"word": "clumsy", "ar": "أخرق", "def": "moving in a way that is not smooth", "ex": "His clumsy feet knocked the chair.", "img": null}, {"word": "jeers", "ar": "سخرية / هتاف ساخر", "def": "unkind shouts", "ex": "The crowd jeered at him.", "img": null}, {"word": "key", "ar": "أساسي / مفتاح الحل", "def": "most important", "ex": "Practice is the key to success.", "img": null}, {"word": "lazily", "ar": "بكسل", "def": "in a slow, relaxed way", "ex": "He lay lazily on the grass.", "img": null}, {"word": "limp", "ar": "يعرج", "def": "to walk with difficulty", "ex": "He limped after the fall.", "img": null}, {"word": "minor", "ar": "بسيط / غير مهم", "def": "small and not important", "ex": "It was a minor mistake.", "img": null}, {"word": "mock", "ar": "يسخر من", "def": "to laugh at someone unkindly", "ex": "They mocked his new shoes.", "img": null}, {"word": "pitifully", "ar": "بشكل مثير للشفقة", "def": "in a way that makes you feel sorry", "ex": "The dog whined pitifully.", "img": null}, {"word": "resemble", "ar": "يشبه", "def": "to look like someone or something", "ex": "She resembles her mother.", "img": null}], "moreWords": [{"word": "beak", "ar": "منقار"}, {"word": "comical", "ar": "مضحك"}, {"word": "dew", "ar": "ندى"}, {"word": "oars", "ar": "مجاديف"}, {"word": "partly", "ar": "جزئيًا"}, {"word": "silences", "ar": "فترات صمت"}], "readingWords": [{"word": "albatross", "ar": "طائر القطرس"}, {"word": "always", "ar": "دائمًا"}, {"word": "bower", "ar": "عش الطائر"}, {"word": "built", "ar": "مبني"}, {"word": "caterpillar", "ar": "يرقة الفراشة"}, {"word": "crow", "ar": "غراب"}, {"word": "have", "ar": "يملك"}, {"word": "heard", "ar": "سمع"}], "questions": [{"id": "L6U13Q1", "skill": "vocabulary", "prompt": "To make someone smile or laugh is to ___ them.", "options": ["amuse", "mock", "argue"], "answer": 0, "reason": "Amuse means make happy."}, {"id": "L6U13Q2", "skill": "vocabulary", "prompt": "Making you feel uncomfortable is ___.", "options": ["awkward", "minor", "key"], "answer": 0, "reason": "Awkward feels uncomfortable."}, {"id": "L6U13Q3", "skill": "vocabulary", "prompt": "Moving in a way that is not smooth is ___.", "options": ["clumsy", "limp", "lazy"], "answer": 0, "reason": "Clumsy means not smooth."}, {"id": "L6U13Q4", "skill": "vocabulary", "prompt": "Small and not important is ___.", "options": ["minor", "key", "awkward"], "answer": 0, "reason": "Minor means not important."}, {"id": "L6U13Q5", "skill": "vocabulary", "prompt": "To look like someone is to ___ them.", "options": ["resemble", "mock", "amuse"], "answer": 0, "reason": "Resemble means look like."}, {"id": "L6U13Q6", "skill": "grammar", "prompt": "The show will ___ performed tomorrow.", "options": ["be", "been", "being"], "answer": 0, "reason": "Future passive: will be + participle."}, {"id": "L6U13Q7", "skill": "grammar", "prompt": "The tickets will be ___ online.", "options": ["sold", "sell", "selling"], "answer": 0, "reason": "Past participle after will be."}, {"id": "L6U13Q8", "skill": "grammar", "prompt": "The stage ___ be ready in time. (saying no)", "options": ["won't", "isn't", "doesn't"], "answer": 0, "reason": "The negative of will is won't."}, {"id": "L6U13Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The play will be watched by the whole school.", "The play will watched by the whole school.", "The play will be watch by the whole school."], "answer": 0, "reason": "Will be + watched."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

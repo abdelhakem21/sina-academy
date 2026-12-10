@@ -6,7 +6,7 @@
 <title>From the Blog of Elsa B. Garcia, &middot; Unit 14 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="From the Blog of Elsa B. Garcia, - Oxford Discover 4 Unit 14. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Present Perfect</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 14</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-13/index.html">&larr; Unit 13</a><a href="../unit-15/index.html">Next unit 15 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 14, "title": "From the Blog of Elsa B. Garcia,", "bigQuestion": {"number": 7, "text": "What is the mass media?", "subject": "Social Studies: Technology"}, "grammar": {"point": "Present Perfect", "rule": "have / has + past participle (written, done, seen)", "explanation": "The present perfect connects the past with now. We use have or has and the past participle: She has written a story. They have found the answer. We use it when the time is not important.", "explanationAr": "⁨have⁩ / ⁨has⁩ + التصريف الثالث للتعبير عن حدث وقع وهو مهم الآن.", "examples": ["She has written a story.", "They have found the answer.", "The editor hasn't read it yet."], "commonMistake": {"wrong": "She has wrote a story.", "right": "She has written a story.", "why": "After has we use the past participle written."}}, "words": [{"word": "decide", "ar": "يقرر", "def": "to choose what to do", "ex": "The editor decided to print the story.", "img": null}, {"word": "discuss", "ar": "يناقش", "def": "to talk about something with others", "ex": "The reporters discuss the news.", "img": null}, {"word": "editor", "ar": "محرر", "def": "the person who checks and chooses what goes in a paper", "ex": "The editor reads every story.", "img": null}, {"word": "headline", "ar": "عنوان رئيسي", "def": "the big title above a news story", "ex": "The headline was in big letters.", "img": null}, {"word": "hero", "ar": "بطل", "def": "a person people admire for doing something brave", "ex": "The firefighter is a hero.", "img": null}, {"word": "interview", "ar": "مقابلة / يحاور", "def": "a meeting where someone answers questions", "ex": "The reporter has an interview with the mayor.", "img": null}, {"word": "investigate", "ar": "يحقق / يتقصى", "def": "to find out the facts about something", "ex": "The reporter investigates the story.", "img": null}, {"word": "mistake", "ar": "خطأ", "def": "something done wrong", "ex": "The newspaper made a mistake.", "img": null}, {"word": "reporter", "ar": "مراسل / صحفي", "def": "a person who finds and writes news", "ex": "The reporter asked many questions.", "img": null}, {"word": "search", "ar": "يبحث", "def": "to look for something carefully", "ex": "She searches for facts on the Web.", "img": null}, {"word": "website", "ar": "موقع إلكتروني", "def": "a place on the Internet with pages about something", "ex": "The newspaper has a website.", "img": null}], "moreWords": [{"word": "donated", "ar": "تبرع"}, {"word": "fair", "ar": "عادل"}, {"word": "mansion", "ar": "قصر"}, {"word": "terrible", "ar": "فظيع"}], "readingWords": [{"word": "entire", "ar": "كامل"}, {"word": "huge", "ar": "ضخم"}, {"word": "immense", "ar": "هائل"}, {"word": "special", "ar": "خاص"}, {"word": "unusual", "ar": "غير عادي"}, {"word": "whole", "ar": "كامل"}], "questions": [{"id": "L4U14Q1", "skill": "vocabulary", "prompt": "A ___ finds and writes news.", "options": ["reporter", "publisher", "editor"], "answer": 0, "reason": "Reporters find and write news."}, {"id": "L4U14Q2", "skill": "vocabulary", "prompt": "The big title above a story is the ___.", "options": ["headline", "magazine", "blog"], "answer": 0, "reason": "Headlines are big titles."}, {"id": "L4U14Q3", "skill": "vocabulary", "prompt": "A person people admire for being brave is a ___.", "options": ["hero", "victim", "volunteer"], "answer": 0, "reason": "Heroes do brave things."}, {"id": "L4U14Q4", "skill": "vocabulary", "prompt": "To find out the facts about something is to ___.", "options": ["investigate", "discuss", "decide"], "answer": 0, "reason": "Investigating finds facts."}, {"id": "L4U14Q5", "skill": "vocabulary", "prompt": "A meeting where someone answers questions is an ___.", "options": ["interview", "exhibition", "emergency"], "answer": 0, "reason": "Interviews are question and answer meetings."}, {"id": "L4U14Q6", "skill": "grammar", "prompt": "She ___ written a story.", "options": ["has", "have", "is"], "answer": 0, "reason": "With she we use has."}, {"id": "L4U14Q7", "skill": "grammar", "prompt": "They ___ found the answer.", "options": ["have", "has", "are"], "answer": 0, "reason": "With they we use have."}, {"id": "L4U14Q8", "skill": "grammar", "prompt": "The editor hasn't ___ it yet. (read)", "options": ["read", "reads", "reading"], "answer": 0, "reason": "After hasn't we use the past participle read."}, {"id": "L4U14Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He has written a headline.", "He has wrote a headline.", "He have written a headline."], "answer": 0, "reason": "With he we use has + written."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

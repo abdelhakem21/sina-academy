@@ -6,7 +6,7 @@
 <title>Journey Back in Time &middot; Unit 9 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="Journey Back in Time - Oxford Discover 5 Unit 9. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Asking Questions</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 9</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-08/index.html">&larr; Unit 8</a><a href="../unit-10/index.html">Next unit 10 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 9, "title": "Journey Back in Time", "bigQuestion": {"number": 5, "text": "What do different cultures give to the world?", "subject": "Social Studies: History"}, "grammar": {"point": "Asking Questions", "rule": "question word + auxiliary + subject + verb", "explanation": "Questions put the auxiliary (do, does, did, is, are, was, have) before the subject: When did people begin to write? What was the first device? After the auxiliary the verb stays simple.", "explanationAr": "السؤال: أداة الاستفهام + الفعل المساعد + الفاعل + الفعل. والفعل بعد المساعد يفضل بسيط.", "examples": ["When did people begin to write?", "What was the first writing device?", "Why do people keep traditions?"], "commonMistake": {"wrong": "When did people began to write?", "right": "When did people begin to write?", "why": "After did the verb stays in its simple form."}}, "words": [{"word": "achievement", "ar": "إنجاز", "def": "something important you succeed in doing", "ex": "Writing was a great achievement.", "img": null}, {"word": "benefit", "ar": "فائدة", "def": "a good result or help", "ex": "Writing brought many benefits.", "img": null}, {"word": "ceremony", "ar": "احتفال / مراسم", "def": "a formal event to mark something important", "ex": "They held a ceremony in the temple.", "img": null}, {"word": "civilization", "ar": "حضارة", "def": "a society with cities, laws and writing", "ex": "Ancient Egypt was a great civilization.", "img": null}, {"word": "contribution", "ar": "إسهام", "def": "something you give to help a group or idea", "ex": "Her contribution changed the city.", "img": null}, {"word": "culture", "ar": "ثقافة", "def": "the way of life, art and beliefs of a group", "ex": "Food is part of every culture.", "img": null}, {"word": "custom", "ar": "عادات / تقاليد", "def": "something people always do in a group", "ex": "It is a custom to give gifts.", "img": null}, {"word": "development", "ar": "تطور / تنمية", "def": "the process of growing or getting better", "ex": "Writing helped the development of cities.", "img": null}, {"word": "device", "ar": "جهاز", "def": "a machine made for a special job", "ex": "A tablet is a useful device.", "img": null}, {"word": "process", "ar": "عملية", "def": "a series of steps to do something", "ex": "Learning to write is a slow process.", "img": null}, {"word": "product", "ar": "منتج", "def": "something made to be sold or used", "ex": "Paper is a product of wood.", "img": null}, {"word": "tradition", "ar": "تراث / تقليد", "def": "beliefs and customs passed down over years", "ex": "Storytelling is an old tradition.", "img": null}], "moreWords": [{"word": "advanced", "ar": "متقدم"}, {"word": "ancient", "ar": "قديم جدا"}, {"word": "tablets", "ar": "ألواح طينية"}, {"word": "tools", "ar": "أدوات"}, {"word": "trade", "ar": "تجارة"}, {"word": "voyage", "ar": "رحلة بحرية"}], "readingWords": [{"word": "antibiotic", "ar": "مضاد حيوي"}, {"word": "biologist", "ar": "عالم أحياء"}, {"word": "centigrade", "ar": "مئوية"}, {"word": "centimeter", "ar": "سنتيمتر"}, {"word": "centipede", "ar": "أم أربعة وأربعين"}, {"word": "circumstance", "ar": "ظرف / حالة"}, {"word": "telecommunication", "ar": "اتصالات"}, {"word": "telephone", "ar": "هاتف"}], "questions": [{"id": "L5U9Q1", "skill": "vocabulary", "prompt": "Something important you succeed in doing is an ___.", "options": ["achievement", "benefit", "custom"], "answer": 0, "reason": "Achievements are successes."}, {"id": "L5U9Q2", "skill": "vocabulary", "prompt": "The way of life, art and beliefs of a group is its ___.", "options": ["culture", "civilization", "process"], "answer": 0, "reason": "Culture is the way of life."}, {"id": "L5U9Q3", "skill": "vocabulary", "prompt": "Something people always do in a group is a ___.", "options": ["custom", "device", "product"], "answer": 0, "reason": "Customs are usual practices."}, {"id": "L5U9Q4", "skill": "vocabulary", "prompt": "A society with cities, laws and writing is a ___.", "options": ["civilization", "tradition", "development"], "answer": 0, "reason": "Civilizations are complex societies."}, {"id": "L5U9Q5", "skill": "vocabulary", "prompt": "A machine made for a special job is a ___.", "options": ["device", "product", "process"], "answer": 0, "reason": "Devices are machines for a job."}, {"id": "L5U9Q6", "skill": "grammar", "prompt": "When ___ people begin to write?", "options": ["did", "do", "does"], "answer": 0, "reason": "The past question uses did."}, {"id": "L5U9Q7", "skill": "grammar", "prompt": "When did people ___ to write?", "options": ["begin", "began", "beginning"], "answer": 0, "reason": "After did the verb stays simple."}, {"id": "L5U9Q8", "skill": "grammar", "prompt": "What ___ the first writing device?", "options": ["was", "were", "did"], "answer": 0, "reason": "One device takes was."}, {"id": "L5U9Q9", "skill": "grammar", "prompt": "Which question is correct?", "options": ["Why do people keep traditions?", "Why people keep traditions?", "Why does people keep traditions?"], "answer": 0, "reason": "People takes do and the auxiliary comes before the subject."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
 <title>The White Giraffe &middot; Unit 17 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="The White Giraffe - Oxford Discover 6 Unit 17. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Review of Present and Past Tenses</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 17</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-16/index.html">&larr; Unit 16</a><a href="../unit-18/index.html">Next unit 18 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 17, "title": "The White Giraffe", "bigQuestion": {"number": 9, "text": "Why are stories important?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Review of Present and Past Tenses", "rule": "simple, continuous, perfect: choose the tense that matches the time", "explanation": "Present simple is for facts and habits: Snakes live in warm places. Present continuous is for now: The snake is sleeping. Past simple is for finished actions: It bit the stick. Past perfect is for something before another past action: It had hidden before we came.", "explanationAr": "مراجعة أزمنة المضارع والماضي: المضارع البسيط للعادات، المستمر للآن، الماضي البسيط لحاجة انتهت، والماضي التام لحاجة قبل حاجة.", "examples": ["Snakes live in warm places.", "The snake is sleeping now.", "It had hidden before we came."], "commonMistake": {"wrong": "Snakes are live in warm places.", "right": "Snakes live in warm places.", "why": "Facts take the present simple, without are."}}, "words": [{"word": "coiled", "ar": "ملتف / ملفوف", "def": "twisted into a ring", "ex": "The snake lay coiled on the rock.", "img": null}, {"word": "crumple", "ar": "يجعد / يتكرمش", "def": "to crush into folds", "ex": "He crumpled the paper.", "img": null}, {"word": "hideous", "ar": "بشع", "def": "extremely ugly", "ex": "The mask was hideous.", "img": null}, {"word": "illicitly", "ar": "بشكل غير قانوني", "def": "in a way that is not allowed", "ex": "He illicitly took the key.", "img": null}, {"word": "instinct", "ar": "غريزة", "def": "a natural feeling that tells you what to do", "ex": "The snake acted on instinct.", "img": null}, {"word": "lethal", "ar": "قاتل / مميت", "def": "able to kill", "ex": "The bite is lethal.", "img": null}, {"word": "miraculous", "ar": "معجزي", "def": "surprising and wonderful", "ex": "Her escape was miraculous.", "img": null}, {"word": "poisonous", "ar": "سام", "def": "able to harm you if you eat or touch it", "ex": "The frog is poisonous.", "img": null}, {"word": "sidle", "ar": "يتسلل جانبيًا", "def": "to move sideways quietly", "ex": "He sidled along the wall.", "img": null}, {"word": "soothingly", "ar": "بهدوء / بشكل مهدئ", "def": "in a calming way", "ex": "She spoke soothingly.", "img": null}, {"word": "tinged", "ar": "مشوب / به مسحة", "def": "having a small amount of a colour or feeling", "ex": "The sky was tinged with red.", "img": null}, {"word": "unmistakable", "ar": "لا يمكن الخطأ فيه", "def": "so clear you cannot doubt it", "ex": "There was an unmistakable smell.", "img": null}, {"word": "warily", "ar": "بحذر", "def": "in a careful, watchful way", "ex": "He walked warily into the room.", "img": null}], "moreWords": [{"word": "capable", "ar": "قادر"}, {"word": "confided", "ar": "أسرّ / باح"}, {"word": "evilly", "ar": "بشكل شرير"}, {"word": "lingering", "ar": "باقٍ / متأخر"}, {"word": "quivered", "ar": "ارتجف"}, {"word": "tingle", "ar": "وخز / رعشة"}], "readingWords": [{"word": "airless", "ar": "بلا هواء"}, {"word": "helpless", "ar": "عاجز"}, {"word": "hopeless", "ar": "ميؤوس منه"}, {"word": "meaningless", "ar": "بلا معنى"}, {"word": "restless", "ar": "لا يهدأ"}, {"word": "thoughtless", "ar": "متهور"}, {"word": "toothless", "ar": "بلا أسنان"}, {"word": "weightless", "ar": "بلا وزن"}], "questions": [{"id": "L6U17Q1", "skill": "vocabulary", "prompt": "Twisted into a ring is ___.", "options": ["coiled", "crumpled", "tinged"], "answer": 0, "reason": "Coiled means twisted round."}, {"id": "L6U17Q2", "skill": "vocabulary", "prompt": "Able to kill is ___.", "options": ["lethal", "poisonous", "hideous"], "answer": 0, "reason": "Lethal means deadly."}, {"id": "L6U17Q3", "skill": "vocabulary", "prompt": "A natural feeling that tells you what to do is ___.", "options": ["instinct", "reflex", "threat"], "answer": 0, "reason": "Instinct is a natural feeling."}, {"id": "L6U17Q4", "skill": "vocabulary", "prompt": "In a careful, watchful way is ___.", "options": ["warily", "soothingly", "illicitly"], "answer": 0, "reason": "Warily means cautiously."}, {"id": "L6U17Q5", "skill": "vocabulary", "prompt": "So clear you cannot doubt it is ___.", "options": ["unmistakable", "miraculous", "hideous"], "answer": 0, "reason": "Unmistakable means certain."}, {"id": "L6U17Q6", "skill": "grammar", "prompt": "Snakes ___ in warm places.", "options": ["live", "are live", "living"], "answer": 0, "reason": "Facts take the present simple."}, {"id": "L6U17Q7", "skill": "grammar", "prompt": "The snake ___ now.", "options": ["is sleeping", "sleeps", "slept"], "answer": 0, "reason": "Now takes the present continuous."}, {"id": "L6U17Q8", "skill": "grammar", "prompt": "It had ___ before we came.", "options": ["hidden", "hide", "hiding"], "answer": 0, "reason": "Past perfect takes the past participle."}, {"id": "L6U17Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The frog jumped away when I touched it.", "The frog has jumped away when I touched it.", "The frog was jump away when I touched it."], "answer": 0, "reason": "A finished past action takes the past simple."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

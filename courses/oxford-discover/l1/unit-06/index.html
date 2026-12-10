@@ -6,7 +6,7 @@
 <title>My Friend Anak &middot; Unit 6 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="My Friend Anak - Oxford Discover 1 Unit 6. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>What and Who Questions with Verb Be</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 6</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-05/index.html">&larr; Unit 5</a><a href="../unit-07/index.html">Next unit 7 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 6, "title": "My Friend Anak", "bigQuestion": {"number": 3, "text": "Where do animals live?", "subject": "Life Science"}, "grammar": {"point": "What and Who Questions with Verb Be", "rule": "What is ...? asks about a thing · Who is ...? asks about a person", "explanation": "We use What to ask about a thing or an animal and Who to ask about a person. The answer with one thing or person is It's ... or He's / She's ...", "explanationAr": "⁨What⁩ للسؤال عن شيء أو حيوان، و ⁨Who⁩ للسؤال عن شخص.", "examples": ["What's that?", "Who's this?", "Who's she? She's my teacher."], "commonMistake": {"wrong": "Who is that? It's a baby orangutan.", "right": "What is that? It's a baby orangutan.", "why": "An animal is a thing here, so the question uses What."}}, "words": [{"word": "miss", "ar": "يشتاق إلى", "def": "to feel sad because someone is not with you", "ex": "I miss my friend when she is away.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/miss.webp"}, {"word": "orangutan", "ar": "إنسان الغاب", "def": "a big brown ape from the rainforest", "ex": "The orangutan lives in the rainforest.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/orangutan.webp"}, {"word": "put out", "ar": "يضع طعامًا للطيور", "def": "to take something outside and leave it there", "ex": "They put out food for the animals.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/put-out.webp"}, {"word": "rainforest", "ar": "الغابة المطيرة", "def": "a hot forest with lots of rain and trees", "ex": "Many animals live in the rainforest.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/rainforest.webp"}, {"word": "reserve", "ar": "محمية طبيعية", "def": "a safe place where animals are protected", "ex": "The orangutans live in a reserve.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/reserve.webp"}, {"word": "take a nap", "ar": "يغفو قليلًا", "def": "to sleep for a short time", "ex": "The baby takes a nap in the afternoon.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/take-a-nap.webp"}, {"word": "take care of", "ar": "يعتني بـ", "def": "to look after someone and keep them safe", "ex": "She takes care of the baby orangutan.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/take-care-of.webp"}, {"word": "teach", "ar": "يُعلِّم", "def": "to help someone learn something", "ex": "They teach the young orangutans.", "img": "../../../../assets/vocab/oxford-discover-1/unit-06/teach.webp"}], "moreWords": [{"word": "afternoon", "ar": "بعد الظهر"}, {"word": "day", "ar": "نهار"}, {"word": "evening", "ar": "مساء"}, {"word": "midday", "ar": "منتصف النهار"}, {"word": "morning", "ar": "صباح"}, {"word": "night", "ar": "ليل"}], "readingWords": [{"word": "baby", "ar": "طفل"}, {"word": "flowers", "ar": "زهور"}, {"word": "fruit", "ar": "فاكهة"}, {"word": "happy", "ar": "سعيد"}], "questions": [{"id": "L1U6Q1", "skill": "vocabulary", "prompt": "You ___ someone when you are sad they are not with you.", "options": ["miss", "teach", "put out"], "answer": 0, "reason": "To miss someone is to feel sad they are away."}, {"id": "L1U6Q2", "skill": "vocabulary", "prompt": "A ___ is a hot forest with lots of rain.", "options": ["rainforest", "reserve", "nest"], "answer": 0, "reason": "A rainforest is hot and very wet."}, {"id": "L1U6Q3", "skill": "vocabulary", "prompt": "A ___ is a safe place for animals.", "options": ["reserve", "rainforest", "hive"], "answer": 0, "reason": "A reserve protects the animals that live there."}, {"id": "L1U6Q4", "skill": "vocabulary", "prompt": "The baby is tired, so she will ___.", "options": ["take a nap", "take care of", "teach"], "answer": 0, "reason": "A nap is a short sleep."}, {"id": "L1U6Q5", "skill": "vocabulary", "prompt": "The mother ___ the baby and keeps her safe.", "options": ["takes care of", "misses", "puts out"], "answer": 0, "reason": "To take care of someone is to look after them."}, {"id": "L1U6Q6", "skill": "grammar", "prompt": "___ that? It's a big tree.", "options": ["What's", "Who's", "Where's"], "answer": 0, "reason": "A tree is a thing, so we ask What's."}, {"id": "L1U6Q7", "skill": "grammar", "prompt": "___ this? It's my teacher.", "options": ["Who's", "What's", "Where's"], "answer": 0, "reason": "A teacher is a person, so we ask Who's."}, {"id": "L1U6Q8", "skill": "grammar", "prompt": "___ she? She's my sister.", "options": ["Who's", "What's", "Where's"], "answer": 0, "reason": "A sister is a person, so we ask Who's."}, {"id": "L1U6Q9", "skill": "grammar", "prompt": "Which question is correct?", "options": ["What is that animal?", "Who is that animal?", "What are that animal?"], "answer": 0, "reason": "For an animal we use What, and one animal takes is."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

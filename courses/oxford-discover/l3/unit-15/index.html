@@ -6,7 +6,7 @@
 <title>The Life of a Sunflower &middot; Unit 15 &middot; Oxford Discover 3 &middot; Sina Language Academy</title>
 <meta name="description" content="The Life of a Sunflower - Oxford Discover 3 Unit 15. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>10 words</li>
         <li>Measure Words</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 15</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-14/index.html">&larr; Unit 14</a><a href="../unit-16/index.html">Next unit 16 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 3, "unit": 15, "title": "The Life of a Sunflower", "bigQuestion": {"number": 8, "text": "Why do we need plants?", "subject": "Life Science"}, "grammar": {"point": "Measure Words", "rule": "a piece of · a slice of · a cup of · a drop of · a grain of", "explanation": "We cannot count some things one by one, so we use a measure word: a drop of water, a cup of soil, a piece of paper. The measure word carries the number: two drops of water.", "explanationAr": "نستخدم كلمة قياس لما لا نعده: ⁨a drop of water⁩، ⁨a cup of soil⁩.", "examples": ["Add a cup of soil to the pot.", "The bee takes a drop of nectar.", "I need a piece of paper."], "commonMistake": {"wrong": "two drop of water", "right": "two drops of water", "why": "The measure word becomes plural: drops."}}, "words": [{"word": "humans", "ar": "البشر", "def": "people", "ex": "Humans need oxygen to live.", "img": null}, {"word": "leaves", "ar": "أوراق الشجر", "def": "the flat green parts of a plant", "ex": "The leaves make food for the plant.", "img": null}, {"word": "nectar", "ar": "رحيق", "def": "the sweet liquid in flowers that bees take", "ex": "Bees take nectar from flowers.", "img": null}, {"word": "oxygen", "ar": "أكسجين", "def": "the gas in the air that we need to breathe", "ex": "Plants give us oxygen.", "img": null}, {"word": "petals", "ar": "بتلات الزهرة", "def": "the coloured parts of a flower", "ex": "The sunflower has yellow petals.", "img": null}, {"word": "pollen", "ar": "حبوب اللقاح", "def": "the yellow dust in flowers", "ex": "Bees carry pollen from flower to flower.", "img": null}, {"word": "roots", "ar": "جذور", "def": "the parts of a plant under the ground", "ex": "The roots take water from the soil.", "img": null}, {"word": "seeds", "ar": "بذور", "def": "the small parts a new plant grows from", "ex": "The seeds are in the soil.", "img": null}, {"word": "soil", "ar": "تربة", "def": "the earth that plants grow in", "ex": "The plant grows in good soil.", "img": null}, {"word": "stem", "ar": "ساق النبات", "def": "the long part of a plant that holds the leaves", "ex": "The stem is tall and green.", "img": null}], "moreWords": [{"word": "flat", "ar": "مسطح"}, {"word": "important", "ar": "مهم"}, {"word": "round", "ar": "مستدير"}, {"word": "sprout", "ar": "برعم / ينبت"}], "readingWords": [{"word": "length", "ar": "طول"}, {"word": "long", "ar": "طويل"}, {"word": "strength", "ar": "قوة"}, {"word": "strong", "ar": "قوي"}, {"word": "wide", "ar": "واسع"}, {"word": "width", "ar": "عرض"}], "questions": [{"id": "L3U15Q1", "skill": "vocabulary", "prompt": "The gas in the air that we need to breathe is ___.", "options": ["oxygen", "nectar", "pollen"], "answer": 0, "reason": "Oxygen is what we breathe."}, {"id": "L3U15Q2", "skill": "vocabulary", "prompt": "The sweet liquid in flowers is ___.", "options": ["nectar", "soil", "oxygen"], "answer": 0, "reason": "Nectar is sweet and in flowers."}, {"id": "L3U15Q3", "skill": "vocabulary", "prompt": "The parts of a plant under the ground are the ___.", "options": ["roots", "petals", "leaves"], "answer": 0, "reason": "Roots grow under the ground."}, {"id": "L3U15Q4", "skill": "vocabulary", "prompt": "The coloured parts of a flower are the ___.", "options": ["petals", "seeds", "roots"], "answer": 0, "reason": "Petals are the coloured parts."}, {"id": "L3U15Q5", "skill": "vocabulary", "prompt": "The yellow dust in flowers is ___.", "options": ["pollen", "soil", "nectar"], "answer": 0, "reason": "Pollen is the yellow dust."}, {"id": "L3U15Q6", "skill": "grammar", "prompt": "Add a ___ of soil to the pot.", "options": ["cup", "drop", "grain"], "answer": 0, "reason": "Soil is measured in cups."}, {"id": "L3U15Q7", "skill": "grammar", "prompt": "The bee takes a ___ of nectar.", "options": ["drop", "piece", "slice"], "answer": 0, "reason": "Nectar is a liquid, so we say a drop."}, {"id": "L3U15Q8", "skill": "grammar", "prompt": "I need two ___ of paper.", "options": ["pieces", "piece", "cup"], "answer": 0, "reason": "The measure word becomes plural: pieces."}, {"id": "L3U15Q9", "skill": "grammar", "prompt": "Which phrase is correct?", "options": ["a grain of pollen", "a grain of paper", "a slice of water"], "answer": 0, "reason": "Pollen grains is the usual measure word."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

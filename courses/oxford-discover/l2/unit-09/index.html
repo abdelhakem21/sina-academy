@@ -6,7 +6,7 @@
 <title>Following Rules &middot; Unit 9 &middot; Oxford Discover 2 &middot; Sina Language Academy</title>
 <meta name="description" content="Following Rules - Oxford Discover 2 Unit 9. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>9 words</li>
         <li>Possessive Pronouns</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 9</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-08/index.html">&larr; Unit 8</a><a href="../unit-10/index.html">Next unit 10 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 2, "unit": 9, "title": "Following Rules", "bigQuestion": {"number": 5, "text": "How do people get along with each other?", "subject": "Social Studies: Community"}, "grammar": {"point": "Possessive Pronouns", "rule": "mine · yours · his · hers · ours · theirs", "explanation": "A possessive pronoun shows who owns something without repeating the noun. Those are your things means those things are yours. Whose book is this? It's hers means it is her book.", "explanationAr": "ضمائر الملكية بتغني عن الاسم: ⁨yours⁩ = بتاعتك، ⁨hers⁩ = بتاعتها، ⁨theirs⁩ = بتاعهم.", "examples": ["Those are your things. Those things are yours.", "Whose book is this? It's hers.", "This is my seat. It's mine."], "commonMistake": {"wrong": "Whose book is this? It's her.", "right": "Whose book is this? It's hers.", "why": "A possessive pronoun standing alone is hers, not her."}}, "words": [{"word": "clean up", "ar": "ينظف / يرتب", "def": "to put things away and make a place tidy", "ex": "We clean up the classroom.", "img": null}, {"word": "crossing guard", "ar": "منظّم مرور", "def": "a person who helps children cross the road safely", "ex": "The crossing guard stops the cars.", "img": null}, {"word": "librarian", "ar": "أمين المكتبة", "def": "a person who works in a library", "ex": "The librarian helps us find books.", "img": null}, {"word": "lifeguard", "ar": "منقذ", "def": "a person who keeps people safe in the water", "ex": "The lifeguard watches the swimmers.", "img": null}, {"word": "litter", "ar": "قمامة / يرمي قمامة", "def": "rubbish left in the wrong place", "ex": "Please don't litter in the park.", "img": null}, {"word": "polite", "ar": "مؤدب", "def": "saying please and thank you and being kind", "ex": "It is polite to say thank you.", "img": null}, {"word": "principal", "ar": "مدير المدرسة", "def": "the person in charge of a school", "ex": "The principal talks to the students.", "img": null}, {"word": "take turns", "ar": "يتبادلوا الدور", "def": "to do something one after the other", "ex": "We take turns on the swing.", "img": null}, {"word": "traffic light", "ar": "إشارة مرور", "def": "the red, yellow and green lights on the road", "ex": "Stop at the red traffic light.", "img": null}], "moreWords": [{"word": "cafeteria", "ar": "مقصف المدرسة"}, {"word": "classroom", "ar": "فصل دراسي"}, {"word": "crosswalk", "ar": "معبر مشاة"}, {"word": "kitchen", "ar": "مطبخ"}, {"word": "living room", "ar": "غرفة معيشة"}, {"word": "swimming pool", "ar": "حمام سباحة"}], "readingWords": [{"word": "attention", "ar": "انتباه"}, {"word": "bedtime", "ar": "وقت النوم"}, {"word": "follow", "ar": "يتبع"}, {"word": "unhealthy", "ar": "غير صحي"}, {"word": "wash", "ar": "يغسل"}], "questions": [{"id": "L2U9Q1", "skill": "vocabulary", "prompt": "A ___ helps children cross the road.", "options": ["crossing guard", "librarian", "baker"], "answer": 0, "reason": "Crossing guards help children cross safely."}, {"id": "L2U9Q2", "skill": "vocabulary", "prompt": "A ___ keeps swimmers safe.", "options": ["lifeguard", "librarian", "principal"], "answer": 0, "reason": "Lifeguards watch people in the water."}, {"id": "L2U9Q3", "skill": "vocabulary", "prompt": "The ___ is in charge of the school.", "options": ["principal", "librarian", "clerk"], "answer": 0, "reason": "The principal runs the school."}, {"id": "L2U9Q4", "skill": "vocabulary", "prompt": "Rubbish in the wrong place is ___.", "options": ["litter", "a rule", "a turn"], "answer": 0, "reason": "Litter is rubbish left in the wrong place."}, {"id": "L2U9Q5", "skill": "vocabulary", "prompt": "We ___ on the swing: first you, then me.", "options": ["take turns", "clean up", "litter"], "answer": 0, "reason": "Taking turns is doing it one after the other."}, {"id": "L2U9Q6", "skill": "grammar", "prompt": "This is my book. It is ___.", "options": ["mine", "my", "me"], "answer": 0, "reason": "Mine stands alone for my book."}, {"id": "L2U9Q7", "skill": "grammar", "prompt": "Those things are ___. (they belong to you)", "options": ["yours", "your", "you"], "answer": 0, "reason": "Yours stands alone for your things."}, {"id": "L2U9Q8", "skill": "grammar", "prompt": "Whose book is this? It is ___. (it belongs to Sara)", "options": ["hers", "her", "she"], "answer": 0, "reason": "Hers stands alone for her book."}, {"id": "L2U9Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["Those seats are ours.", "Those seats are our.", "Those seats are us."], "answer": 0, "reason": "Ours stands alone for our seats."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

@@ -37,6 +37,7 @@ ICONS = {
     "ear": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1f8f86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 12 0c0 2.6-1.6 3.6-2.7 4.7-1 1-1.3 1.5-1.3 3.3a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 1 1 4 0c0 1.2-1 1.6-1 3"/></svg>',
     "bulb": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2f6fa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V17h6v-1.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/><path d="M9.5 20h5"/></svg>',
     "dice": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#4a8b2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="#4a8b2a" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="#4a8b2a" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="#4a8b2a" stroke="none"/></svg>',
+    "pencil": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg>',
     "cup": '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg>',
 }
 
@@ -230,7 +231,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 <title>{esc(title)} &middot; Unit {unit['unit']} &middot; {COURSE_LABEL} {level} &middot; Sina Language Academy</title>
 <meta name="description" content="{esc(title)} - {COURSE_LABEL} {level} Unit {unit['unit']}. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="{rel_root}assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="{rel_root}assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -265,7 +266,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <ul class="chips">
         <li>{len(words)} words</li>
         <li>{esc(g.get('point',''))}</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -286,7 +287,9 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -377,11 +380,35 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico">{ICONS["pencil"]}</div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word">{SPEAKER_SVG}</button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico">{ICONS["cup"]}</div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">{len(unit.get('questions', []))} questions on this unit. You see the answer straight away.</p>
       </div>
@@ -406,9 +433,9 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
   <div class="finish">
     <div>
       <h2>You finished Unit {unit['unit']}</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit">{nav_prev}{nav_next}</nav>
@@ -418,7 +445,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 </main>
 
 <script type="application/json" id="unit-data">{json.dumps(data, ensure_ascii=False)}</script>
-<script src="{rel_root}assets/unit/unit.js?v=1" defer></script>
+<script src="{rel_root}assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>
 """

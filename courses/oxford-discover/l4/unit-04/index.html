@@ -6,7 +6,7 @@
 <title>Stumbling upon the Past &middot; Unit 4 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="Stumbling upon the Past - Oxford Discover 4 Unit 4. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Verbs Followed by Gerunds</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 4</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-03/index.html">&larr; Unit 3</a><a href="../unit-05/index.html">Next unit 5 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 4, "title": "Stumbling upon the Past", "bigQuestion": {"number": 2, "text": "How do we know what happened long ago?", "subject": "Social Studies: History"}, "grammar": {"point": "Verbs Followed by Gerunds", "rule": "enjoy / finish / like / stop / keep + verb + ing", "explanation": "Some verbs are followed by the -ing form: She enjoys digging for fossils. He finished cleaning the bones. Do not use to after these verbs.", "explanationAr": "بعض الأفعال بييجي بعدها الفعل + ⁨ing⁩: ⁨enjoys digging⁩، ⁨finished cleaning⁩.", "examples": ["She enjoys digging for fossils.", "He finished cleaning the bones.", "They keep looking for dinosaurs."], "commonMistake": {"wrong": "She enjoys to dig for fossils.", "right": "She enjoys digging for fossils.", "why": "Enjoy is followed by the -ing form."}}, "words": [{"word": "ash", "ar": "رماد", "def": "the grey dust left after something burns", "ex": "There was ash from the volcano.", "img": null}, {"word": "dinosaur", "ar": "ديناصور", "def": "a very big animal that lived long ago", "ex": "The dinosaur lived millions of years ago.", "img": null}, {"word": "discover", "ar": "يكتشف", "def": "to find something for the first time", "ex": "She discovered a new fossil.", "img": null}, {"word": "examine", "ar": "يفحص", "def": "to look at something carefully", "ex": "The scientist examines the skull.", "img": null}, {"word": "excavate", "ar": "ينقّب / يحفر", "def": "to dig carefully to find old things", "ex": "They excavate the site slowly.", "img": null}, {"word": "layers", "ar": "طبقات", "def": "flat levels one on top of another", "ex": "The rock has many layers.", "img": null}, {"word": "paleontologist", "ar": "عالم حفريات", "def": "a scientist who studies fossils and dinosaurs", "ex": "The paleontologist found a dinosaur bone.", "img": null}, {"word": "pastime", "ar": "تسلية / هواية", "def": "something you do for fun", "ex": "Looking for fossils is his pastime.", "img": null}, {"word": "ravine", "ar": "وادي ضيق عميق", "def": "a deep narrow valley", "ex": "The bones were in a ravine.", "img": null}, {"word": "sedimentary rock", "ar": "صخر رسوبي", "def": "rock made of layers of sand and mud", "ex": "Fossils are often found in sedimentary rock.", "img": null}, {"word": "skull", "ar": "جمجمة", "def": "the bones of the head", "ex": "They found the skull of a dinosaur.", "img": null}], "moreWords": [{"word": "determine", "ar": "يحدد"}, {"word": "dream", "ar": "يحلم / حلم"}, {"word": "favorite", "ar": "مفضل"}, {"word": "tripped", "ar": "تعثر"}], "readingWords": [{"word": "brief", "ar": "قصير / موجز"}, {"word": "grief", "ar": "حزن"}, {"word": "niece", "ar": "ابنة الأخ أو الأخت"}, {"word": "piece", "ar": "قطعة"}, {"word": "relief", "ar": "ارتياح"}, {"word": "thief", "ar": "لص"}], "questions": [{"id": "L4U4Q1", "skill": "vocabulary", "prompt": "A ___ is a very big animal that lived long ago.", "options": ["dinosaur", "meteorite", "leopard"], "answer": 0, "reason": "Dinosaurs lived millions of years ago."}, {"id": "L4U4Q2", "skill": "vocabulary", "prompt": "A scientist who studies fossils is a ___.", "options": ["paleontologist", "archaeologist", "astronomer"], "answer": 0, "reason": "Paleontologists study fossils."}, {"id": "L4U4Q3", "skill": "vocabulary", "prompt": "The bones of the head make the ___.", "options": ["skull", "armor", "core"], "answer": 0, "reason": "The skull is the head bones."}, {"id": "L4U4Q4", "skill": "vocabulary", "prompt": "Flat levels one on top of another are ___.", "options": ["layers", "craters", "ravines"], "answer": 0, "reason": "Rock forms in layers."}, {"id": "L4U4Q5", "skill": "vocabulary", "prompt": "To dig carefully to find old things is to ___.", "options": ["excavate", "examine", "discover"], "answer": 0, "reason": "Excavating is careful digging."}, {"id": "L4U4Q6", "skill": "grammar", "prompt": "She enjoys ___ for fossils.", "options": ["digging", "to dig", "dig"], "answer": 0, "reason": "Enjoy is followed by the -ing form."}, {"id": "L4U4Q7", "skill": "grammar", "prompt": "He finished ___ the bones.", "options": ["cleaning", "to clean", "clean"], "answer": 0, "reason": "Finish is followed by the -ing form."}, {"id": "L4U4Q8", "skill": "grammar", "prompt": "They keep ___ for dinosaurs.", "options": ["looking", "to look", "look"], "answer": 0, "reason": "Keep is followed by the -ing form."}, {"id": "L4U4Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He likes examining rocks.", "He likes to examining rocks.", "He likes examine rocks."], "answer": 0, "reason": "Like is followed by the -ing form."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

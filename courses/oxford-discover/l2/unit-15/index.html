@@ -6,7 +6,7 @@
 <title>Forces and Movement &middot; Unit 15 &middot; Oxford Discover 2 &middot; Sina Language Academy</title>
 <meta name="description" content="Forces and Movement - Oxford Discover 2 Unit 15. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>9 words</li>
         <li>Comparative Adjectives</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 15</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-14/index.html">&larr; Unit 14</a><a href="../unit-16/index.html">Next unit 16 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 2, "unit": 15, "title": "Forces and Movement", "bigQuestion": {"number": 8, "text": "What makes things move?", "subject": "Physical Science"}, "grammar": {"point": "Comparative Adjectives", "rule": "adjective + er + than · more + adjective + than (for long adjectives)", "explanation": "We use comparatives to compare two things. Short adjectives take er: light becomes lighter. Long adjectives take more: more difficult. We use than after the adjective: A ball is lighter than a desk.", "explanationAr": "للمقارنة بين شيئين: الصفة القصيرة تأخذ ⁨er⁩ (⁨lighter⁩)، والطويلة تأخذ ⁨more⁩، ونستخدم ⁨than⁩ بعدها.", "examples": ["A ball is lighter than a desk.", "Is a desk heavier than a ball? Yes, it is.", "A train is slower than an airplane."], "commonMistake": {"wrong": "A ball is more light than a desk.", "right": "A ball is lighter than a desk.", "why": "Short adjectives take er, not more."}}, "words": [{"word": "easy", "ar": "سهل", "def": "not difficult", "ex": "This push is easy.", "img": null}, {"word": "ground", "ar": "الأرض", "def": "the surface under your feet", "ex": "The ball is on the ground.", "img": null}, {"word": "heavy", "ar": "ثقيل", "def": "weighing a lot", "ex": "A desk is heavy.", "img": null}, {"word": "light", "ar": "خفيف", "def": "not heavy", "ex": "A ball is light.", "img": null}, {"word": "movement", "ar": "حركة", "def": "going from one place to another", "ex": "Push and pull make movement.", "img": null}, {"word": "pull", "ar": "يسحب", "def": "to move something towards you", "ex": "Pull the door to open it.", "img": null}, {"word": "push", "ar": "يدفع", "def": "to move something away from you", "ex": "Push the box.", "img": null}, {"word": "speed", "ar": "سرعة", "def": "how fast something moves", "ex": "A plane has a high speed.", "img": null}, {"word": "throw", "ar": "يرمي", "def": "to make something fly through the air with your hand", "ex": "Throw the ball to me.", "img": null}], "moreWords": [{"word": "broom", "ar": "مقشة"}, {"word": "computer mouse", "ar": "فأرة الحاسوب"}, {"word": "desk drawer", "ar": "درج المكتب"}, {"word": "door", "ar": "باب"}, {"word": "stapler", "ar": "دباسة"}, {"word": "suitcase", "ar": "حقيبة سفر"}], "readingWords": [{"word": "force", "ar": "قوة"}, {"word": "narrow", "ar": "ضيق"}, {"word": "patch", "ar": "رقعة"}, {"word": "toward", "ar": "نحو"}], "questions": [{"id": "L2U15Q1", "skill": "vocabulary", "prompt": "A desk is ___ than a ball.", "options": ["heavier", "lighter", "easier"], "answer": 0, "reason": "A desk weighs more, so it is heavier."}, {"id": "L2U15Q2", "skill": "vocabulary", "prompt": "To move something towards you is to ___.", "options": ["pull", "push", "throw"], "answer": 0, "reason": "Pulling brings it towards you."}, {"id": "L2U15Q3", "skill": "vocabulary", "prompt": "To move something away from you is to ___.", "options": ["push", "pull", "catch"], "answer": 0, "reason": "Pushing moves it away."}, {"id": "L2U15Q4", "skill": "vocabulary", "prompt": "___ is how fast something moves.", "options": ["Speed", "Movement", "Ground"], "answer": 0, "reason": "Speed tells how fast."}, {"id": "L2U15Q5", "skill": "vocabulary", "prompt": "___ the ball to me with your hand.", "options": ["Throw", "Pull", "Push"], "answer": 0, "reason": "Throw makes it fly through the air."}, {"id": "L2U15Q6", "skill": "grammar", "prompt": "A ball is ___ than a desk.", "options": ["lighter", "more light", "lightest"], "answer": 0, "reason": "Short adjectives take er."}, {"id": "L2U15Q7", "skill": "grammar", "prompt": "A train is ___ than an airplane.", "options": ["slower", "more slow", "slowest"], "answer": 0, "reason": "Short adjectives take er."}, {"id": "L2U15Q8", "skill": "grammar", "prompt": "Is a desk ___ than a ball? Yes, it is.", "options": ["heavier", "heavyer", "more heavy"], "answer": 0, "reason": "Heavy becomes heavier."}, {"id": "L2U15Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["A car is faster than a bicycle.", "A car is more fast than a bicycle.", "A car is faster that a bicycle."], "answer": 0, "reason": "Fast becomes faster and we compare with than."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

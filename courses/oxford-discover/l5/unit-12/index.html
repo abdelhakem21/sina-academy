@@ -6,7 +6,7 @@
 <title>The Lost Explorer &middot; Unit 12 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="The Lost Explorer - Oxford Discover 5 Unit 12. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Past Passive</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 12</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-11/index.html">&larr; Unit 11</a><a href="../unit-13/index.html">Next unit 13 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 12, "title": "The Lost Explorer", "bigQuestion": {"number": 6, "text": "Why are mountains important?", "subject": "Earth Science"}, "grammar": {"point": "Past Passive", "rule": "was / were + past participle", "explanation": "The past passive says something was done to the subject in the past: The bridge was built long ago. The stones were carried up the mountain.", "explanationAr": "المبني للمجهول في الماضي: ⁨was⁩/⁨were⁩ + التصريف الثالث.", "examples": ["The bridge was built long ago.", "The stones were carried up the mountain.", "The path wasn't finished."], "commonMistake": {"wrong": "The bridge was build long ago.", "right": "The bridge was built long ago.", "why": "The passive needs the past participle built."}}, "words": [{"word": "arch", "ar": "قوس", "def": "a curved shape over a door or bridge", "ex": "The bridge has a stone arch.", "img": null}, {"word": "awestruck", "ar": "مبهور بالرهبة", "def": "so amazed that you cannot speak", "ex": "We were awestruck by the mountains.", "img": null}, {"word": "endless", "ar": "بلا نهاية", "def": "going on and on with no end", "ex": "The valley looked endless.", "img": null}, {"word": "jagged", "ar": "مسنن / غير منتظم الحواف", "def": "with sharp uneven points", "ex": "The jagged rocks are dangerous.", "img": null}, {"word": "miniature", "ar": "مصغر", "def": "a very small copy of something", "ex": "He built a miniature bridge.", "img": null}, {"word": "mutter", "ar": "يتمتم", "def": "to speak quietly so others hardly hear", "ex": "He muttered an answer.", "img": null}, {"word": "pointy", "ar": "مدبب", "def": "ending in a sharp point", "ex": "The rock is pointy.", "img": null}, {"word": "scowl", "ar": "عبوس / يكشّر", "def": "an angry look on the face", "ex": "The explorer gave a scowl.", "img": null}, {"word": "squirm", "ar": "يتلوى", "def": "to move your body from side to side", "ex": "The boy squirmed in his seat.", "img": null}, {"word": "stammer", "ar": "يتأتئ", "def": "to speak with stops and repeats", "ex": "He stammered when he was nervous.", "img": null}, {"word": "stern", "ar": "صارم", "def": "serious and strict", "ex": "The guide looked stern.", "img": null}, {"word": "stretch", "ar": "يمتد", "def": "to go on for a long distance", "ex": "The path stretches for miles.", "img": null}], "moreWords": [{"word": "distant", "ar": "بعيد"}, {"word": "embarrassed", "ar": "محرج"}, {"word": "folded", "ar": "مطوي"}, {"word": "shielded", "ar": "يحمي / يحجب"}, {"word": "silhouette", "ar": "ظل / خيال"}, {"word": "teasing", "ar": "يضايق"}], "readingWords": [{"word": "cautious", "ar": "حذر / متحرز"}, {"word": "clever", "ar": "ذكي"}, {"word": "frightened", "ar": "خائف"}, {"word": "gigantic", "ar": "هائل"}, {"word": "ill", "ar": "مريض"}, {"word": "shine", "ar": "يلمع"}, {"word": "swift", "ar": "سريع"}, {"word": "weird", "ar": "غريب"}], "questions": [{"id": "L5U12Q1", "skill": "vocabulary", "prompt": "A curved shape over a door or bridge is an ___.", "options": ["arch", "moat", "tower"], "answer": 0, "reason": "Arches are curved."}, {"id": "L5U12Q2", "skill": "vocabulary", "prompt": "With sharp uneven points is ___.", "options": ["jagged", "smooth", "endless"], "answer": 0, "reason": "Jagged edges are sharp."}, {"id": "L5U12Q3", "skill": "vocabulary", "prompt": "A very small copy of something is a ___ version.", "options": ["miniature", "stern", "distant"], "answer": 0, "reason": "Miniature means very small."}, {"id": "L5U12Q4", "skill": "vocabulary", "prompt": "To speak quietly so others hardly hear is to ___.", "options": ["mutter", "stammer", "scowl"], "answer": 0, "reason": "Muttering is quiet speech."}, {"id": "L5U12Q5", "skill": "vocabulary", "prompt": "Serious and strict is ___.", "options": ["stern", "awestruck", "pointy"], "answer": 0, "reason": "Stern means strict."}, {"id": "L5U12Q6", "skill": "grammar", "prompt": "The bridge ___ built long ago.", "options": ["was", "were", "did"], "answer": 0, "reason": "One bridge takes was."}, {"id": "L5U12Q7", "skill": "grammar", "prompt": "The stones ___ carried up the mountain.", "options": ["were", "was", "are"], "answer": 0, "reason": "Stones is plural, so we use were."}, {"id": "L5U12Q8", "skill": "grammar", "prompt": "The path was ___ finished. (saying no)", "options": ["not", "no", "none"], "answer": 0, "reason": "The negative passive is was not + participle."}, {"id": "L5U12Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The stones were carried by people.", "The stones were carry by people.", "The stones was carried by people."], "answer": 0, "reason": "Were + carried for a plural subject."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
 <title>One Man’s Self-Expression &middot; Unit 15 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="One Man’s Self-Expression - Oxford Discover 5 Unit 15. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Sense Verb + Adjective</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 15</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-14/index.html">&larr; Unit 14</a><a href="../unit-16/index.html">Next unit 16 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 15, "title": "One Man’s Self-Expression", "bigQuestion": {"number": 8, "text": "How do we express ourselves?", "subject": "The Arts"}, "grammar": {"point": "Sense Verb + Adjective", "rule": "look / feel / sound / taste / smell + adjective", "explanation": "After sense verbs we use an adjective, not an adverb: The building looks amazing. The water tastes salty. It sounds noisy.", "explanationAr": "بعد أفعال الحواس نستخدم صفة لا حالًا: ⁨It looks amazing⁩.", "examples": ["The building looks amazing.", "The water tastes salty.", "The plan sounds risky."], "commonMistake": {"wrong": "The building looks amazingly.", "right": "The building looks amazing.", "why": "After look we use an adjective."}}, "words": [{"word": "ambitious", "ar": "طموح", "def": "wanting to do something big and difficult", "ex": "Her design is ambitious.", "img": null}, {"word": "artificial", "ar": "صناعي", "def": "made by people, not natural", "ex": "The island is artificial.", "img": null}, {"word": "beneficial", "ar": "مفيد", "def": "helpful and good for something", "ex": "Clean energy is beneficial for the city.", "img": null}, {"word": "design", "ar": "تصميم / يصمم", "def": "a plan or drawing of how something will look", "ex": "He made a design for the building.", "img": null}, {"word": "emerge", "ar": "يبرز / يظهر", "def": "to come out and become visible", "ex": "The island emerged from the sea.", "img": null}, {"word": "enclose", "ar": "يحيط / يغلق", "def": "to put a wall or fence around something", "ex": "They enclosed the garden with a wall.", "img": null}, {"word": "innovative", "ar": "مبتكر", "def": "new and different in a good way", "ex": "The bridge is an innovative design.", "img": null}, {"word": "permanent", "ar": "دائم", "def": "lasting for a long time, not temporary", "ex": "The building is permanent.", "img": null}, {"word": "promote", "ar": "يروج / يشجع", "def": "to help something grow or become popular", "ex": "The design promotes clean energy.", "img": null}, {"word": "remarkable", "ar": "مذهل / جدير بالملاحظة", "def": "unusual and worth noticing", "ex": "The island is a remarkable place.", "img": null}, {"word": "settle", "ar": "يستقر", "def": "to make a home in a new place", "ex": "People settled on the new island.", "img": null}, {"word": "suitable", "ar": "مناسب", "def": "right for a purpose", "ex": "The land is suitable for building.", "img": null}], "moreWords": [{"word": "algae", "ar": "طحالب"}, {"word": "applies", "ar": "يطبق"}, {"word": "cease", "ar": "يتوقف"}, {"word": "crustaceans", "ar": "قشريات"}, {"word": "magnified", "ar": "مكبّر"}, {"word": "provides", "ar": "يوفر"}], "readingWords": [{"word": "hear", "ar": "يسمع"}, {"word": "here", "ar": "هنا"}, {"word": "it’s", "ar": "إنه (⁨it is⁩)"}, {"word": "its", "ar": "ملكه (للجماد)"}, {"word": "their", "ar": "ملكهم"}, {"word": "there", "ar": "هناك"}, {"word": "who’s", "ar": "من هو (⁨who is⁩)"}, {"word": "whose", "ar": "لمن"}, {"word": "you’re", "ar": "أنت (⁨you are⁩)"}, {"word": "your", "ar": "ملكك"}], "questions": [{"id": "L5U15Q1", "skill": "vocabulary", "prompt": "Made by people, not natural, is ___.", "options": ["artificial", "permanent", "ambitious"], "answer": 0, "reason": "Artificial means man-made."}, {"id": "L5U15Q2", "skill": "vocabulary", "prompt": "New and different in a good way is ___.", "options": ["innovative", "permanent", "suitable"], "answer": 0, "reason": "Innovative means new and clever."}, {"id": "L5U15Q3", "skill": "vocabulary", "prompt": "Lasting a long time is ___.", "options": ["permanent", "temporary", "delicate"], "answer": 0, "reason": "Permanent lasts."}, {"id": "L5U15Q4", "skill": "vocabulary", "prompt": "Right for a purpose is ___.", "options": ["suitable", "remarkable", "artificial"], "answer": 0, "reason": "Suitable means right for the job."}, {"id": "L5U15Q5", "skill": "vocabulary", "prompt": "To make a home in a new place is to ___.", "options": ["settle", "emerge", "enclose"], "answer": 0, "reason": "Settling is making a home."}, {"id": "L5U15Q6", "skill": "grammar", "prompt": "The building looks ___.", "options": ["amazing", "amazingly", "amaze"], "answer": 0, "reason": "After look we use an adjective."}, {"id": "L5U15Q7", "skill": "grammar", "prompt": "The water tastes ___.", "options": ["salty", "saltily", "salt"], "answer": 0, "reason": "After taste we use an adjective."}, {"id": "L5U15Q8", "skill": "grammar", "prompt": "The plan sounds ___.", "options": ["risky", "riskily", "risk"], "answer": 0, "reason": "After sound we use an adjective."}, {"id": "L5U15Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The island feels peaceful.", "The island feels peacefully.", "The island feels peace."], "answer": 0, "reason": "Sense verbs take adjectives."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

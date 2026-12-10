@@ -87,22 +87,22 @@
   }
 
   /* ---------- progress ---------- */
-  var STOPS = ['words', 'listen', 'grammar', 'pairs', 'quiz'];
+  var STOPS = ['words', 'listen', 'grammar', 'pairs', 'spell', 'quiz'];
   function paint() {
     var n = STOPS.filter(function (s) { return state.stars[s]; }).length;
     $$('.stop').forEach(function (el) {
       var s = el.getAttribute('data-stop');
       el.classList.toggle('is-done', !!state.stars[s]);
     });
-    var mini = $('#starCount'); if (mini) mini.textContent = n + '/5';
+    var mini = $('#starCount'); if (mini) mini.textContent = n + '/6';
     var fin = $('#finishStars');
     if (fin) {
-      fin.textContent = ['★', '★', '★', '★', '★'].map(function (s, i) { return i < n ? s : '☆'; }).join('');
+      fin.textContent = ['★', '★', '★', '★', '★', '★'].map(function (s, i) { return i < n ? s : '☆'; }).join('');
     }
     var ft = $('#finishMsg');
     if (ft) {
-      ft.textContent = n === 5 ? 'You finished the whole unit. Show your teacher!' :
-        n >= 3 ? 'Great work. ' + (5 - n) + ' more to go.' : 'You are on your way. Keep going!';
+      ft.textContent = n === 6 ? 'You finished the whole unit. Show your teacher!' :
+        n >= 4 ? 'Great work. ' + (6 - n) + ' more to go.' : 'You are on your way. Keep going!';
     }
   }
 
@@ -382,6 +382,98 @@
       endEl.className = 'qend'; render();
     });
     render();
+  })();
+
+  /* ---------- build the word ---------- */
+  (function () {
+    var host = $('#sptiles');
+    if (!host) return;
+    var clean = words.filter(function (w) { return w.word && /^[A-Za-z]{3,10}$/.test(w.word); });
+    if (!clean.length) clean = words.filter(function (w) { return w.word && /^[A-Za-z]+$/.test(w.word); });
+    if (!clean.length) { host.parentNode.parentNode.remove(); return; }
+    var picked = [], usedLen = {};
+    shuffle(clean).forEach(function (w) {
+      if (picked.length < 4 && !usedLen[w.word.length]) { usedLen[w.word.length] = 1; picked.push(w); }
+    });
+    shuffle(clean).forEach(function (w) { if (picked.length < 4 && picked.indexOf(w) < 0) picked.push(w); });
+    var chosen = picked.sort(function (a, b) { return a.word.length - b.word.length; });
+    var ROUNDS = chosen.length;
+    var qEl = $('#spq'), slotsEl = $('#spslots'), fbEl = $('#spfb'), progEl = $('#spprog'), countEl = $('#spcount');
+    var round = 0, right = 0, target = null, typed = [];
+
+    function paintSlots() {
+      slotsEl.innerHTML = '';
+      target.word.split('').forEach(function (ch, i) {
+        var s = document.createElement('span');
+        s.className = 'spell__slot' + (typed[i] ? ' is-fill' : '');
+        s.textContent = typed[i] || '';
+        slotsEl.appendChild(s);
+      });
+    }
+    function buildTiles() {
+      var letters = target.word.split('');
+      var bag = letters.slice();
+      var add = Math.min(3, Math.max(2, Math.round(letters.length / 3)));
+      var abc = 'abcdefghijklmnopqrstuvwxyz';
+      for (var i = 0; i < add; i++) bag.push(abc.charAt(Math.floor(Math.random() * 26)));
+      host.innerHTML = '';
+      shuffle(bag).forEach(function (ch) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'spell__tile'; b.textContent = ch;
+        b.addEventListener('click', function () {
+          if (!target || typed.length >= target.word.length || b.disabled) return;
+          var want = target.word.charAt(typed.length);
+          if (ch === want) {
+            typed.push(ch); sndOk(); paintSlots();
+            b.classList.add('is-used'); b.disabled = true; say(ch);
+            fbEl.className = 'fb'; fbEl.textContent = '';
+            if (typed.length === target.word.length) {
+              right++; sndWin();
+              fbEl.className = 'fb ok';
+              fbEl.textContent = 'Yes! ' + target.word + ' \u2014 ' + (target.ar || '');
+              setTimeout(function () { say(target.word); }, 380);
+              setTimeout(next, 1600);
+            }
+          } else {
+            sndNo();
+            b.classList.add('is-no');
+            setTimeout(function () { b.classList.remove('is-no'); }, 500);
+            fbEl.className = 'fb no'; fbEl.textContent = 'Not that one. Listen again and try.';
+          }
+        });
+        host.appendChild(b);
+      });
+    }
+    function next() {
+      if (round >= ROUNDS) { finish(); return; }
+      target = chosen[round]; typed = []; round++;
+      countEl.textContent = round + ' of ' + ROUNDS;
+      progEl.style.width = ((round - 1) / ROUNDS * 100) + '%';
+      fbEl.className = 'fb'; fbEl.textContent = '';
+      qEl.innerHTML = 'Tap the letters you hear<small>' + target.word.length + ' letters</small>';
+      paintSlots(); buildTiles();
+      setTimeout(function () { say(target.word); }, 260);
+    }
+    function finish() {
+      progEl.style.width = '100%';
+      qEl.innerHTML = 'Well done!<small>You built ' + right + ' of ' + ROUNDS + ' words</small>';
+      slotsEl.innerHTML = ''; host.innerHTML = '';
+      fbEl.className = 'fb ok';
+      fbEl.textContent = right >= ROUNDS - 1 ? 'Great spelling!' : 'Good try. Play again for more stars.';
+      if (right >= ROUNDS - 1) { star('spell'); confetti(50); sndWin(); }
+      var again = document.createElement('button');
+      again.type = 'button'; again.className = 'u-btn u-btn--gold u-btn--sm'; again.textContent = 'Play again';
+      again.style.margin = '16px auto 0';
+      again.addEventListener('click', function () {
+        again.remove(); round = 0; right = 0;
+        chosen = shuffle(chosen);
+        next();
+      });
+      host.parentNode.appendChild(again);
+    }
+    var playBtn = $('#spplay');
+    if (playBtn) playBtn.addEventListener('click', function () { if (target) say(target.word); });
+    next();
   })();
 
   paint();

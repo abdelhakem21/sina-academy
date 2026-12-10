@@ -6,7 +6,7 @@
 <title>Snowflake Lia &middot; Unit 8 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="Snowflake Lia - Oxford Discover 6 Unit 8. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Defining Relative Clauses with Whose</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 8</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-07/index.html">&larr; Unit 7</a><a href="../unit-09/index.html">Next unit 9 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 8, "title": "Snowflake Lia", "bigQuestion": {"number": 4, "text": "Why do we like symmetry?", "subject": "Science"}, "grammar": {"point": "Defining Relative Clauses with Whose", "rule": "whose shows something belongs to the person or thing", "explanation": "Whose replaces his, her or its in a relative clause: the girl whose drawing won the prize. It shows the drawing belongs to the girl.", "explanationAr": "⁨whose⁩ بتربط الملكية: ⁨the girl whose drawing won the prize⁩.", "examples": ["The girl whose drawing won the prize is Lia.", "The scientist whose laboratory is cold studies snow.", "I met a boy whose sister loves snow."], "commonMistake": {"wrong": "The girl who her drawing won the prize is Lia.", "right": "The girl whose drawing won the prize is Lia.", "why": "Whose replaces her in the relative clause."}}, "words": [{"word": "astonishment", "ar": "ذهول", "def": "great surprise", "ex": "She looked at the snowflake in astonishment.", "img": null}, {"word": "copious", "ar": "غزير", "def": "in large amounts", "ex": "Copious snow fell all night.", "img": null}, {"word": "dazzling", "ar": "باهر / لامع", "def": "so bright it is hard to look at", "ex": "The snow was dazzling in the sun.", "img": null}, {"word": "examination", "ar": "فحص", "def": "a careful look at something", "ex": "Her examination of the snowflake took hours.", "img": null}, {"word": "eyepiece", "ar": "عدسة النظر", "def": "the part of a microscope you look through", "ex": "She looked into the eyepiece.", "img": null}, {"word": "fragment", "ar": "شظية / جزء صغير", "def": "a small broken piece", "ex": "A fragment of ice fell.", "img": null}, {"word": "image", "ar": "صورة", "def": "a picture of something", "ex": "She drew an image of the snowflake.", "img": null}, {"word": "laboratory", "ar": "معمل", "def": "a room for scientific work", "ex": "The laboratory is cold and quiet.", "img": null}, {"word": "minute", "ar": "دقيق جدا / صغير", "def": "extremely small", "ex": "The details are minute.", "img": null}, {"word": "panic", "ar": "ذعر", "def": "a sudden strong fear", "ex": "She felt panic when the snow came.", "img": null}, {"word": "stare", "ar": "يحدّق", "def": "to look at something for a long time", "ex": "He stared at the snowflake.", "img": null}, {"word": "surpass", "ar": "يتجاوز / يفوق", "def": "to be better or more than something", "ex": "Her work surpassed everyone's.", "img": null}, {"word": "triumphantly", "ar": "بانتصار", "def": "in a way that shows you won", "ex": "She held it up triumphantly.", "img": null}], "moreWords": [{"word": "bothered", "ar": "ضايقه"}, {"word": "flickered", "ar": "ارتعش / ومض"}, {"word": "forecast", "ar": "توقع الطقس"}, {"word": "gust", "ar": "هبة رياح"}, {"word": "piles", "ar": "أكوام"}, {"word": "scrambled", "ar": "تزاحم / تسلق"}], "readingWords": [{"word": "chilled", "ar": "مبرّد"}, {"word": "chilling", "ar": "مرعب"}, {"word": "intrigued", "ar": "مفتون / فضولي"}, {"word": "intriguing", "ar": "مثير للفضول"}, {"word": "pierced", "ar": "مثقوب"}, {"word": "piercing", "ar": "ثاقب / حاد"}, {"word": "troubled", "ar": "منزعج"}, {"word": "troubling", "ar": "مقلق"}], "questions": [{"id": "L6U8Q1", "skill": "vocabulary", "prompt": "Great surprise is ___.", "options": ["astonishment", "panic", "examination"], "answer": 0, "reason": "Astonishment is great surprise."}, {"id": "L6U8Q2", "skill": "vocabulary", "prompt": "So bright it is hard to look at is ___.", "options": ["dazzling", "minute", "copious"], "answer": 0, "reason": "Dazzling means very bright."}, {"id": "L6U8Q3", "skill": "vocabulary", "prompt": "In large amounts is ___.", "options": ["copious", "minute", "identical"], "answer": 0, "reason": "Copious means plenty."}, {"id": "L6U8Q4", "skill": "vocabulary", "prompt": "A small broken piece is a ___.", "options": ["fragment", "eyepiece", "image"], "answer": 0, "reason": "Fragments are small pieces."}, {"id": "L6U8Q5", "skill": "vocabulary", "prompt": "To look at something for a long time is to ___.", "options": ["stare", "surpass", "panic"], "answer": 0, "reason": "Staring is a long look."}, {"id": "L6U8Q6", "skill": "grammar", "prompt": "The girl ___ drawing won the prize is Lia.", "options": ["whose", "who", "which"], "answer": 0, "reason": "Whose shows the drawing belongs to her."}, {"id": "L6U8Q7", "skill": "grammar", "prompt": "The scientist ___ laboratory is cold studies snow.", "options": ["whose", "who", "which"], "answer": 0, "reason": "Whose shows the laboratory belongs to the scientist."}, {"id": "L6U8Q8", "skill": "grammar", "prompt": "I met a boy ___ sister loves snow.", "options": ["whose", "who", "which"], "answer": 0, "reason": "Whose shows the sister belongs to the boy."}, {"id": "L6U8Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The woman whose image appeared in the book is a scientist.", "The woman who her image appeared in the book is a scientist.", "The woman which image appeared in the book is a scientist."], "answer": 0, "reason": "Whose replaces her."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

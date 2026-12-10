@@ -6,7 +6,7 @@
 <title>The Human Body: Systems &middot; Unit 12 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="The Human Body: Systems - Oxford Discover 4 Unit 12. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Used To</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 12</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-11/index.html">&larr; Unit 11</a><a href="../unit-13/index.html">Next unit 13 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 12, "title": "The Human Body: Systems", "bigQuestion": {"number": 6, "text": "How do our bodies work?", "subject": "Life Science"}, "grammar": {"point": "Used To", "rule": "used to + verb = something was true in the past but is not now", "explanation": "Used to talks about the past. It means something happened before but not now: People used to walk everywhere. The verb after used to never changes.", "explanationAr": "⁨used to⁩ + الفعل تعني أن شيئًا كان يحدث قديمًا ولم يعد الآن.", "examples": ["People used to walk everywhere.", "She used to be a nurse.", "They didn't use to have computers."], "commonMistake": {"wrong": "People used to walked everywhere.", "right": "People used to walk everywhere.", "why": "After used to we use the simple verb."}}, "words": [{"word": "arteries", "ar": "شرايين", "def": "the tubes that carry blood away from the heart", "ex": "Arteries carry blood from the heart.", "img": null}, {"word": "blood", "ar": "دم", "def": "the red liquid that moves around your body", "ex": "Blood carries oxygen around the body.", "img": null}, {"word": "capillary", "ar": "شعيرة دموية", "def": "a very thin tube that joins arteries and veins", "ex": "A capillary is very thin.", "img": null}, {"word": "carbon dioxide", "ar": "ثاني أكسيد الكربون", "def": "the gas we breathe out", "ex": "We breathe out carbon dioxide.", "img": null}, {"word": "diaphragm", "ar": "الحجاب الحاجز", "def": "the muscle under the lungs that helps you breathe", "ex": "The diaphragm moves when you breathe.", "img": null}, {"word": "heart", "ar": "قلب", "def": "the organ that pumps blood", "ex": "The heart pumps blood.", "img": null}, {"word": "lungs", "ar": "رئتان", "def": "the two organs you breathe with", "ex": "The lungs fill with air.", "img": null}, {"word": "pulse (n)", "ar": "نبض", "def": "the beat you feel in your wrist", "ex": "The nurse checks your pulse.", "img": null}, {"word": "system", "ar": "جهاز / نظام", "def": "a group of parts that work together", "ex": "The heart is part of the body system.", "img": null}, {"word": "trachea", "ar": "القصبة الهوائية", "def": "the tube that carries air to your lungs", "ex": "Air goes down the trachea.", "img": null}, {"word": "veins", "ar": "أوردة", "def": "the tubes that carry blood back to the heart", "ex": "Veins carry blood to the heart.", "img": null}], "moreWords": [{"word": "major", "ar": "رئيسي"}, {"word": "pumps (v)", "ar": "يضخ"}, {"word": "squeezes", "ar": "يعصر / يضغط"}, {"word": "tubes", "ar": "أنابيب"}], "readingWords": [{"word": "concentrate", "ar": "يركز"}, {"word": "duplicate", "ar": "نسخة مكررة"}, {"word": "estimate", "ar": "يقدّر"}, {"word": "exaggerate", "ar": "يبالغ"}, {"word": "graduate", "ar": "يتخرج"}, {"word": "navigate", "ar": "يتنقل / يبحر"}], "questions": [{"id": "L4U12Q1", "skill": "vocabulary", "prompt": "The organ that pumps blood is the ___.", "options": ["heart", "lung", "diaphragm"], "answer": 0, "reason": "The heart pumps blood."}, {"id": "L4U12Q2", "skill": "vocabulary", "prompt": "The tubes that carry blood away from the heart are ___.", "options": ["arteries", "veins", "capillaries"], "answer": 0, "reason": "Arteries carry blood away."}, {"id": "L4U12Q3", "skill": "vocabulary", "prompt": "The two organs you breathe with are the ___.", "options": ["lungs", "veins", "cells"], "answer": 0, "reason": "Lungs fill with air."}, {"id": "L4U12Q4", "skill": "vocabulary", "prompt": "The gas we breathe out is ___.", "options": ["carbon dioxide", "oxygen", "steam"], "answer": 0, "reason": "We breathe out carbon dioxide."}, {"id": "L4U12Q5", "skill": "vocabulary", "prompt": "The beat you feel in your wrist is your ___.", "options": ["pulse", "pumps", "trachea"], "answer": 0, "reason": "The pulse is the beat you feel."}, {"id": "L4U12Q6", "skill": "grammar", "prompt": "People ___ walk everywhere long ago.", "options": ["used to", "use to", "used"], "answer": 0, "reason": "Used to talks about the past."}, {"id": "L4U12Q7", "skill": "grammar", "prompt": "She ___ be a nurse.", "options": ["used to", "used", "uses to"], "answer": 0, "reason": "Used to + verb for the past."}, {"id": "L4U12Q8", "skill": "grammar", "prompt": "They didn't ___ have computers.", "options": ["use to", "used to", "used"], "answer": 0, "reason": "After didn't we write use to."}, {"id": "L4U12Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He used to run every morning.", "He used to ran every morning.", "He used to running every morning."], "answer": 0, "reason": "After used to we use the simple verb."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

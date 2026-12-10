@@ -6,7 +6,7 @@
 <title>Where’s Your Home? &middot; Unit 13 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Where’s Your Home? - Oxford Discover 1 Unit 13. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Possessive &#x27;s</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 13</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-12/index.html">&larr; Unit 12</a><a href="../unit-14/index.html">Next unit 14 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 13, "title": "Where’s Your Home?", "bigQuestion": {"number": 7, "text": "Where do we live?", "subject": "Social Studies: Community"}, "grammar": {"point": "Possessive 's", "rule": "Name + 's + thing = the thing belongs to that person", "explanation": "We add 's to a name to show that something belongs to that person: Jenna's house means the house of Jenna. For a question we can say Is Ali's house in the city?", "explanationAr": "نضيف '⁨s⁩ إلى الاسم لبيان الملكية: ⁨Jenna's house⁩ تعني بيت جينا.", "examples": ["Jenna's house is in the country.", "Is Ali's house in the city?", "My friend's apartment is big."], "commonMistake": {"wrong": "Jenna house is in the country.", "right": "Jenna's house is in the country.", "why": "The house belongs to Jenna, so we need 's."}}, "words": [{"word": "apartment", "ar": "شقة", "def": "a home inside a big building", "ex": "We live in an apartment.", "img": null}, {"word": "building", "ar": "مبنى / عمارة", "def": "a place with walls and a roof, like a house or a school", "ex": "That building is very tall.", "img": null}, {"word": "city", "ar": "مدينة كبيرة", "def": "a very big town with many people and buildings", "ex": "Cairo is a big city.", "img": null}, {"word": "neighborhood", "ar": "الحي / المنطقة", "def": "the area around your home", "ex": "My neighborhood has a park.", "img": null}, {"word": "street", "ar": "شارع", "def": "a road in a town with houses on it", "ex": "I live on a quiet street.", "img": null}, {"word": "the country", "ar": "الريف", "def": "land outside towns and cities, with farms", "ex": "Jenna's house is in the country.", "img": null}, {"word": "town", "ar": "بلدة", "def": "a place with houses and shops, smaller than a city", "ex": "Our town is near the sea.", "img": null}, {"word": "world", "ar": "العالم", "def": "all the countries and places on Earth", "ex": "Children live all over the world.", "img": null}], "moreWords": [{"word": "boring", "ar": "ممل"}, {"word": "dangerous", "ar": "خطير"}, {"word": "interesting", "ar": "ممتع / مثير للاهتمام"}, {"word": "noisy", "ar": "صاخب"}, {"word": "quiet", "ar": "هادئ"}, {"word": "safe", "ar": "آمن"}], "readingWords": [{"word": "address", "ar": "عنوان"}, {"word": "close together", "ar": "متقاربان"}, {"word": "far apart", "ar": "متباعدان"}, {"word": "farms", "ar": "مزارع"}, {"word": "house", "ar": "منزل"}, {"word": "parks", "ar": "حدائق"}, {"word": "community", "ar": "مجتمع"}], "questions": [{"id": "L1U13Q1", "skill": "vocabulary", "prompt": "A ___ is a road with houses in a town.", "options": ["street", "world", "building"], "answer": 0, "reason": "A street is a road in a town."}, {"id": "L1U13Q2", "skill": "vocabulary", "prompt": "The area around your home is your ___.", "options": ["neighborhood", "city", "country"], "answer": 0, "reason": "Your neighborhood is the area near your home."}, {"id": "L1U13Q3", "skill": "vocabulary", "prompt": "A ___ is smaller than a city.", "options": ["town", "country", "world"], "answer": 0, "reason": "A town is smaller than a city."}, {"id": "L1U13Q4", "skill": "vocabulary", "prompt": "Farms and fields are in ___.", "options": ["the country", "the city", "an apartment"], "answer": 0, "reason": "The country is the land outside towns and cities."}, {"id": "L1U13Q5", "skill": "vocabulary", "prompt": "We live in an ___ on the third floor.", "options": ["apartment", "street", "orchard"], "answer": 0, "reason": "An apartment is a home inside a building."}, {"id": "L1U13Q6", "skill": "grammar", "prompt": "___ house is in the country. (the house of Jenna)", "options": ["Jenna's", "Jenna", "Jennas"], "answer": 0, "reason": "We add 's to the name of the owner."}, {"id": "L1U13Q7", "skill": "grammar", "prompt": "Is ___ house in the city? (the house of Ali)", "options": ["Ali's", "Ali", "Alis"], "answer": 0, "reason": "Ali's shows the house belongs to Ali."}, {"id": "L1U13Q8", "skill": "grammar", "prompt": "My ___ apartment is very big. (the apartment of my friend)", "options": ["friend's", "friends", "friend"], "answer": 0, "reason": "Add 's to show who owns the apartment."}, {"id": "L1U13Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["Sara's street is quiet.", "Sara street is quiet.", "Saras street is quiet."], "answer": 0, "reason": "We write 's after the name."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

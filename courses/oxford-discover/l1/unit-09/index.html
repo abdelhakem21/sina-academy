@@ -6,7 +6,7 @@
 <title>Working with Numbers &middot; Unit 9 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Working with Numbers - Oxford Discover 1 Unit 9. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Simple Present with Verb Have (I, You, We, They)</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 9</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-08/index.html">&larr; Unit 8</a><a href="../unit-10/index.html">Next unit 10 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 9, "title": "Working with Numbers", "bigQuestion": {"number": 5, "text": "How do numbers help us?", "subject": "Math"}, "grammar": {"point": "Simple Present with Verb Have (I, You, We, They)", "rule": "I / You / We / They + have · I don't have ...", "explanation": "We use have with I, you, we and they: I have six shells. With he, she and it we use has. To say no we use don't have: They don't have a pet.", "explanationAr": "⁨have⁩ مع ⁨I⁩ و ⁨you⁩ و ⁨we⁩ و ⁨they⁩، و ⁨has⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩. والنفي بـ ⁨don't have⁩.", "examples": ["I have six shells.", "You have four shells.", "They don't have a pet."], "commonMistake": {"wrong": "I has six shells.", "right": "I have six shells.", "why": "Has is only for he, she and it. With I we use have."}}, "words": [{"word": "addition", "ar": "الجمع", "def": "putting numbers together to find a total", "ex": "In addition we put numbers together.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/addition.webp"}, {"word": "answer", "ar": "الإجابة", "def": "what you get after you work something out", "ex": "The answer is ten.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/answer.webp"}, {"word": "equals sign", "ar": "علامة يساوي =", "def": "the sign = that shows the answer", "ex": "The equals sign shows the answer.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/equals-sign.webp"}, {"word": "even numbers", "ar": "أرقام زوجية", "def": "numbers like 2, 4 and 6 that come in pairs", "ex": "Two, four and six are even numbers.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/even-numbers.webp"}, {"word": "numbers", "ar": "أرقام", "def": "the words and signs we count with, like 1, 2, 3", "ex": "We count with numbers.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/numbers.webp"}, {"word": "odd numbers", "ar": "أرقام فردية", "def": "numbers like 1, 3 and 5 that do not come in pairs", "ex": "One, three and five are odd numbers.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/odd-numbers.webp"}, {"word": "plus sign", "ar": "علامة الجمع +", "def": "the sign + that means add", "ex": "The plus sign means add.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/plus-sign.webp"}, {"word": "problem", "ar": "مسألة / مشكلة", "def": "a question in maths that you must answer", "ex": "This maths problem is easy.", "img": "../../../../assets/vocab/oxford-discover-1/unit-09/problem.webp"}], "moreWords": [{"word": "backpack", "ar": "حقيبة ظهر"}, {"word": "eraser", "ar": "ممحاة"}, {"word": "notebook", "ar": "دفتر"}, {"word": "pen", "ar": "قلم جاف"}, {"word": "pencil", "ar": "قلم رصاص"}, {"word": "ruler", "ar": "مسطرة"}], "readingWords": [{"word": "count", "ar": "يعد"}, {"word": "group", "ar": "مجموعة"}, {"word": "join", "ar": "ينضم"}], "questions": [{"id": "L1U9Q1", "skill": "vocabulary", "prompt": "The sign + is the ___.", "options": ["plus sign", "equals sign", "answer"], "answer": 0, "reason": "The plus sign means add."}, {"id": "L1U9Q2", "skill": "vocabulary", "prompt": "The sign = is the ___.", "options": ["equals sign", "plus sign", "odd numbers"], "answer": 0, "reason": "The equals sign shows the answer."}, {"id": "L1U9Q3", "skill": "vocabulary", "prompt": "In ___, we put numbers together.", "options": ["addition", "numbers", "problem"], "answer": 0, "reason": "Addition means putting numbers together."}, {"id": "L1U9Q4", "skill": "vocabulary", "prompt": "2, 4 and 6 are ___.", "options": ["even numbers", "odd numbers", "answers"], "answer": 0, "reason": "Even numbers come in pairs."}, {"id": "L1U9Q5", "skill": "vocabulary", "prompt": "1, 3 and 5 are ___.", "options": ["odd numbers", "even numbers", "problems"], "answer": 0, "reason": "Odd numbers do not come in pairs."}, {"id": "L1U9Q6", "skill": "grammar", "prompt": "I ___ six shells.", "options": ["have", "has", "haves"], "answer": 0, "reason": "With I we use have."}, {"id": "L1U9Q7", "skill": "grammar", "prompt": "They ___ a pet.", "options": ["don't have", "doesn't have", "hasn't"], "answer": 0, "reason": "With they we say don't have."}, {"id": "L1U9Q8", "skill": "grammar", "prompt": "We ___ ten shells together.", "options": ["have", "has", "is"], "answer": 0, "reason": "With we we use have."}, {"id": "L1U9Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["You have four shells.", "You has four shells.", "You haves four shells."], "answer": 0, "reason": "With you we use have."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

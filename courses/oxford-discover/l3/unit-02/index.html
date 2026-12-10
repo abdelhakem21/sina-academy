@@ -6,7 +6,7 @@
 <title>The Red Rubber Ball &middot; Unit 2 &middot; Oxford Discover 3 &middot; Sina Language Academy</title>
 <meta name="description" content="The Red Rubber Ball - Oxford Discover 3 Unit 2. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>10 words</li>
         <li>Gerunds</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 2</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-01/index.html">&larr; Unit 1</a><a href="../unit-03/index.html">Next unit 3 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 3, "unit": 2, "title": "The Red Rubber Ball", "bigQuestion": {"number": 1, "text": "How do people have fun?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Gerunds", "rule": "verb + ing used as a noun: skipping, landing, playing", "explanation": "When a verb ends in -ing and names an activity, it works like a noun. It can be the subject: Skipping is fun. It can come after like and love: Maria likes landing on one foot.", "explanationAr": "الفعل + ⁨ing⁩ حين يكون اسمًا لنشاط: ⁨Skipping is fun⁩. ويأتي بعد ⁨like⁩ و ⁨love⁩.", "examples": ["Ashanti's friends like skipping.", "Maria likes landing on one foot.", "Bouncing the ball is fun."], "commonMistake": {"wrong": "Maria likes land on one foot.", "right": "Maria likes landing on one foot.", "why": "After like, the activity takes the -ing form."}}, "words": [{"word": "bounce", "ar": "ينطط / يرتد", "def": "to go up and down after hitting something", "ex": "The ball bounces on the ground.", "img": null}, {"word": "canyon", "ar": "وادي ضيق عميق", "def": "a deep valley with high sides", "ex": "The river runs through the canyon.", "img": null}, {"word": "cliff", "ar": "جرف صخري", "def": "a high rock with a very steep side", "ex": "They stand on the cliff.", "img": null}, {"word": "drop", "ar": "يسقط / يوقع", "def": "to let something fall", "ex": "Don't drop the ball.", "img": null}, {"word": "kick", "ar": "يركل", "def": "to hit something with your foot", "ex": "Kick the ball to me.", "img": null}, {"word": "lake", "ar": "بحيرة", "def": "a big area of water with land around it", "ex": "We swim in the lake.", "img": null}, {"word": "plain", "ar": "سهل واسع", "def": "a large flat area of land", "ex": "The plain is flat and wide.", "img": null}, {"word": "skip", "ar": "ينطط بالحبل", "def": "to jump again and again, often with a rope", "ex": "Ashanti's friends like skipping.", "img": null}, {"word": "stream", "ar": "جدول ماء", "def": "a small narrow river", "ex": "The stream is near the house.", "img": null}, {"word": "tag", "ar": "لعبة المطاردة", "def": "a game where one child runs after the others", "ex": "The children play tag in the playground.", "img": null}], "moreWords": [{"word": "balance", "ar": "توازن"}, {"word": "boa constrictor", "ar": "أصلة عاصرة"}, {"word": "landing", "ar": "هبوط"}, {"word": "toss", "ar": "يرمي بلطف"}], "readingWords": [{"word": "get along", "ar": "يتفاهم"}, {"word": "get around", "ar": "يتنقل"}, {"word": "get away", "ar": "يهرب"}, {"word": "get by", "ar": "يتدبر أمره"}, {"word": "get down", "ar": "ينزل"}, {"word": "get over", "ar": "يتجاوز"}], "questions": [{"id": "L3U2Q1", "skill": "vocabulary", "prompt": "To hit a ball with your foot is to ___ it.", "options": ["kick", "bounce", "drop"], "answer": 0, "reason": "Kicking uses your foot."}, {"id": "L3U2Q2", "skill": "vocabulary", "prompt": "A ___ is a small narrow river.", "options": ["stream", "lake", "canyon"], "answer": 0, "reason": "Streams are small and narrow."}, {"id": "L3U2Q3", "skill": "vocabulary", "prompt": "A ___ is a deep valley with high sides.", "options": ["canyon", "plain", "cliff"], "answer": 0, "reason": "Canyons are deep valleys."}, {"id": "L3U2Q4", "skill": "vocabulary", "prompt": "A ___ is a large flat area of land.", "options": ["plain", "cliff", "stream"], "answer": 0, "reason": "Plains are flat and wide."}, {"id": "L3U2Q5", "skill": "vocabulary", "prompt": "In the game of ___, one child runs after the others.", "options": ["tag", "skip", "bounce"], "answer": 0, "reason": "Tag is a running game."}, {"id": "L3U2Q6", "skill": "grammar", "prompt": "Ashanti's friends like ___.", "options": ["skipping", "skip", "skips"], "answer": 0, "reason": "After like we use the -ing form."}, {"id": "L3U2Q7", "skill": "grammar", "prompt": "Maria likes ___ on one foot.", "options": ["landing", "land", "lands"], "answer": 0, "reason": "After like the activity takes -ing."}, {"id": "L3U2Q8", "skill": "grammar", "prompt": "___ the ball is fun.", "options": ["Bouncing", "Bounce", "Bounces"], "answer": 0, "reason": "The -ing form can be the subject."}, {"id": "L3U2Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["They love swimming in the lake.", "They love swim in the lake.", "They love swims in the lake."], "answer": 0, "reason": "After love we use the -ing form."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

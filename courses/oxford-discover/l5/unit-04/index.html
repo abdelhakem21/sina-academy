@@ -6,7 +6,7 @@
 <title>Teeth: Not Just for Eating &middot; Unit 4 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="Teeth: Not Just for Eating - Oxford Discover 5 Unit 4. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Modals of Certainty</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 4</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-03/index.html">&larr; Unit 3</a><a href="../unit-05/index.html">Next unit 5 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 4, "title": "Teeth: Not Just for Eating", "bigQuestion": {"number": 2, "text": "What are teeth for?", "subject": "Life Science"}, "grammar": {"point": "Modals of Certainty", "rule": "must be = we are sure · might be / could be = possible · can't be = impossible", "explanation": "We use must be when we are sure: It must be a beaver, because it built a dam. Might be and could be mean possible: It might be a rat. Can't be means impossible: It can't be a fish, because it has fur.", "explanationAr": "⁨must be⁩ = أكيد، ⁨might be⁩ / ⁨could be⁩ = ممكن، ⁨can't be⁩ = مستحيل.", "examples": ["It must be a beaver, because it built a dam.", "It might be a rat.", "It can't be a fish, because it has fur."], "commonMistake": {"wrong": "It must to be a beaver.", "right": "It must be a beaver.", "why": "After must we use be with no to."}}, "words": [{"word": "create", "ar": "يبتكر / ينشئ", "def": "to make something new", "ex": "Beavers create dams in rivers.", "img": null}, {"word": "dam", "ar": "سد", "def": "a wall built across a river to hold water", "ex": "The beaver builds a dam.", "img": null}, {"word": "fang", "ar": "ناب سام", "def": "a long sharp tooth that can inject poison", "ex": "The snake's fang is sharp.", "img": null}, {"word": "fend off", "ar": "يدفع / يصد", "def": "to keep something away from you", "ex": "The animal fends off its enemies.", "img": null}, {"word": "gnaw", "ar": "يقرض / ينخر", "def": "to keep biting something hard", "ex": "Rats gnaw on wood.", "img": null}, {"word": "lap up", "ar": "يلعق / يشرب باللسان", "def": "to drink by taking liquid with the tongue", "ex": "The cat laps up the milk.", "img": null}, {"word": "pierce", "ar": "يثقب / يخترق", "def": "to make a hole in something with something sharp", "ex": "The fang pierces the skin.", "img": null}, {"word": "prey", "ar": "فريسة", "def": "an animal that another animal hunts", "ex": "The mouse is the owl's prey.", "img": null}, {"word": "shelter", "ar": "مأوى / ملجأ", "def": "a place that protects you", "ex": "The cave gives the bear shelter.", "img": null}, {"word": "tusk", "ar": "ناب الفيل", "def": "a very long tooth that grows outside the mouth", "ex": "The elephant uses its tusk.", "img": null}, {"word": "venom", "ar": "سم", "def": "poison made by an animal", "ex": "The snake's venom is dangerous.", "img": null}, {"word": "wear down", "ar": "يبري / يستهلك بالاحتكاك", "def": "to make something smaller by rubbing it", "ex": "Teeth wear down over time.", "img": null}], "moreWords": [{"word": "intruders", "ar": "دخلاء"}, {"word": "lodge", "ar": "يعشش / يستقر"}, {"word": "powerful", "ar": "قوي"}, {"word": "seal", "ar": "فقمة"}, {"word": "supply", "ar": "إمداد"}, {"word": "toppling", "ar": "يُسقط"}], "readingWords": [{"word": "agreement", "ar": "اتفاق"}, {"word": "assessment", "ar": "تقييم"}, {"word": "encouragement", "ar": "تشجيع"}, {"word": "government", "ar": "حكومة"}, {"word": "improvement", "ar": "تحسين"}, {"word": "measurement", "ar": "قياس"}, {"word": "punishment", "ar": "عقاب"}, {"word": "treatment", "ar": "علاج"}], "questions": [{"id": "L5U4Q1", "skill": "vocabulary", "prompt": "A wall built across a river to hold water is a ___.", "options": ["dam", "tusk", "fang"], "answer": 0, "reason": "Dams hold back water."}, {"id": "L5U4Q2", "skill": "vocabulary", "prompt": "An animal that another animal hunts is its ___.", "options": ["prey", "shelter", "venom"], "answer": 0, "reason": "Prey is hunted."}, {"id": "L5U4Q3", "skill": "vocabulary", "prompt": "Poison made by an animal is ___.", "options": ["venom", "prey", "shelter"], "answer": 0, "reason": "Venom is animal poison."}, {"id": "L5U4Q4", "skill": "vocabulary", "prompt": "A very long tooth that grows outside the mouth is a ___.", "options": ["tusk", "molar", "incisor"], "answer": 0, "reason": "Tusks grow outside the mouth."}, {"id": "L5U4Q5", "skill": "vocabulary", "prompt": "To keep something away from you is to ___ it.", "options": ["fend off", "lap up", "gnaw"], "answer": 0, "reason": "Fend off means keep away."}, {"id": "L5U4Q6", "skill": "grammar", "prompt": "It ___ be a beaver, because it built a dam. (we are sure)", "options": ["must", "might", "can't"], "answer": 0, "reason": "Must be shows we are sure."}, {"id": "L5U4Q7", "skill": "grammar", "prompt": "It ___ be a rat, but I am not sure.", "options": ["might", "must", "can't"], "answer": 0, "reason": "Might be shows possibility."}, {"id": "L5U4Q8", "skill": "grammar", "prompt": "It ___ be a fish, because it has fur.", "options": ["can't", "must", "might"], "answer": 0, "reason": "Can't be shows it is impossible."}, {"id": "L5U4Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["It must be a seal.", "It must to be a seal.", "It musts be a seal."], "answer": 0, "reason": "After must we use be with no to."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

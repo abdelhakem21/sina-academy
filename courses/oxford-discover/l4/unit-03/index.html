@@ -6,7 +6,7 @@
 <title>Hidden Army: Clay Soldiers of Ancient China &middot; Unit 3 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="Hidden Army: Clay Soldiers of Ancient China - Oxford Discover 4 Unit 3. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Verbs Followed by Infinitives</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 3</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-02/index.html">&larr; Unit 2</a><a href="../unit-04/index.html">Next unit 4 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 3, "title": "Hidden Army: Clay Soldiers of Ancient China", "bigQuestion": {"number": 2, "text": "How do we know what happened long ago?", "subject": "Social Studies: History"}, "grammar": {"point": "Verbs Followed by Infinitives", "rule": "want / need / decide / hope / try + to + verb", "explanation": "Some verbs are followed by to and the simple verb: The archaeologist wanted to find the tomb. She decided to dig there. The verb after to never takes s or ed.", "explanationAr": "بعض الأفعال بييجي بعدها ⁨to⁩ + الفعل: ⁨wanted to find⁩، ⁨decided to dig⁩.", "examples": ["The archaeologist wanted to find the tomb.", "She decided to dig in the field.", "They hoped to see the treasure."], "commonMistake": {"wrong": "She decided to digging in the field.", "right": "She decided to dig in the field.", "why": "After to we use the simple verb, not the -ing form."}}, "words": [{"word": "archaeologist", "ar": "عالم آثار", "def": "a person who studies old things from the past", "ex": "The archaeologist found old coins.", "img": null}, {"word": "armor", "ar": "دروع", "def": "metal clothes soldiers wore to protect their bodies", "ex": "The soldiers wore armor.", "img": null}, {"word": "army", "ar": "جيش", "def": "a large group of soldiers", "ex": "The emperor had a big army.", "img": null}, {"word": "clay", "ar": "صلصال", "def": "soft earth that gets hard when it is baked", "ex": "The soldiers are made of clay.", "img": null}, {"word": "emperor", "ar": "إمبراطور", "def": "the ruler of an empire", "ex": "The emperor built a big tomb.", "img": null}, {"word": "jade", "ar": "يشب (حجر أخضر)", "def": "a hard green stone used for jewellery", "ex": "The treasure has jade in it.", "img": null}, {"word": "peasant", "ar": "فلاح", "def": "a poor person who works on the land", "ex": "The peasant worked in the fields.", "img": null}, {"word": "soldiers", "ar": "جنود", "def": "people in an army", "ex": "The clay soldiers stand in rows.", "img": null}, {"word": "tomb", "ar": "مقبرة / ضريح", "def": "a place where a dead person is buried", "ex": "The tomb was under the ground.", "img": null}, {"word": "treasure", "ar": "كنز", "def": "valuable things like gold and jewels", "ex": "They found treasure in the tomb.", "img": null}, {"word": "uniform", "ar": "زي رسمي", "def": "special clothes worn by a group", "ex": "Every soldier wears a uniform.", "img": null}], "moreWords": [{"word": "battle", "ar": "معركة"}, {"word": "coffin", "ar": "تابوت"}, {"word": "generals", "ar": "قادة الجيش"}, {"word": "varnish (n)", "ar": "طلاء لامع"}], "readingWords": [{"word": "cartoonist", "ar": "رسام كاريكاتير"}, {"word": "cyclist", "ar": "راكب دراجة"}, {"word": "dentist", "ar": "طبيب أسنان"}, {"word": "florist", "ar": "بائع زهور"}, {"word": "pianist", "ar": "عازف بيانو"}, {"word": "tourist", "ar": "سائح"}], "questions": [{"id": "L4U3Q1", "skill": "vocabulary", "prompt": "A person who studies old things from the past is an ___.", "options": ["archaeologist", "astronomer", "emperor"], "answer": 0, "reason": "Archaeologists study the past."}, {"id": "L4U3Q2", "skill": "vocabulary", "prompt": "Soft earth that gets hard when baked is ___.", "options": ["clay", "jade", "armor"], "answer": 0, "reason": "Clay is used for pots and figures."}, {"id": "L4U3Q3", "skill": "vocabulary", "prompt": "A ___ is a place where a dead person is buried.", "options": ["tomb", "temple", "tower"], "answer": 0, "reason": "Tombs are burial places."}, {"id": "L4U3Q4", "skill": "vocabulary", "prompt": "Metal clothes soldiers wore for protection are ___.", "options": ["armor", "uniform", "treasure"], "answer": 0, "reason": "Armor protects the body."}, {"id": "L4U3Q5", "skill": "vocabulary", "prompt": "Valuable things like gold and jewels are ___.", "options": ["treasure", "clay", "jade"], "answer": 0, "reason": "Treasure is valuable."}, {"id": "L4U3Q6", "skill": "grammar", "prompt": "The archaeologist wanted ___ the tomb.", "options": ["to find", "finding", "find"], "answer": 0, "reason": "Want is followed by to + verb."}, {"id": "L4U3Q7", "skill": "grammar", "prompt": "She decided ___ in the field.", "options": ["to dig", "digging", "dig"], "answer": 0, "reason": "Decide is followed by to + verb."}, {"id": "L4U3Q8", "skill": "grammar", "prompt": "They hoped ___ the treasure.", "options": ["to see", "seeing", "saw"], "answer": 0, "reason": "Hope is followed by to + verb."}, {"id": "L4U3Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["They tried to open the tomb.", "They tried to opening the tomb.", "They tried opening to the tomb."], "answer": 0, "reason": "After to we use the simple verb."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

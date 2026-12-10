@@ -6,7 +6,7 @@
 <title>Bird Brains &middot; Unit 14 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="Bird Brains - Oxford Discover 6 Unit 14. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Passive Review</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 14</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-13/index.html">&larr; Unit 13</a><a href="../unit-15/index.html">Next unit 15 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 14, "title": "Bird Brains", "bigQuestion": {"number": 7, "text": "What makes birds special?", "subject": "Life Science"}, "grammar": {"point": "Passive Review", "rule": "be + past participle in any tense: is / was / has been / had been / will be + participle", "explanation": "Every passive is a form of be plus the past participle. Choose the tense of be to say when: The nest is inspected. The nest was inspected. The nest has been inspected. The nest will be inspected.", "explanationAr": "كل المبني للمجهول ⁨be⁩ + التصريف الثالث، وزمن ⁨be⁩ بيحدد الوقت.", "examples": ["The nest is inspected every day.", "The nest was inspected yesterday.", "The nest has been inspected twice."], "commonMistake": {"wrong": "The nest inspected every day.", "right": "The nest is inspected every day.", "why": "The passive always needs a form of be."}}, "words": [{"word": "annual", "ar": "سنوي", "def": "happening once a year", "ex": "The annual bird count is in spring.", "img": null}, {"word": "artistically", "ar": "فنيًا", "def": "in a way that shows art", "ex": "The feathers are artistically arranged.", "img": null}, {"word": "behavior", "ar": "سلوك", "def": "the way someone acts", "ex": "The bird's behavior changed.", "img": null}, {"word": "decorate", "ar": "يزين", "def": "to make something look nicer", "ex": "The bird decorates its nest.", "img": null}, {"word": "encounter", "ar": "يواجه / يلتقي", "def": "to meet or find something", "ex": "We encountered a rare bird.", "img": null}, {"word": "imply", "ar": "يشير ضمنًا / يعني ضمنا", "def": "to say something without saying it directly", "ex": "The colours imply the bird is male.", "img": null}, {"word": "impress", "ar": "يُبهر", "def": "to make someone admire you", "ex": "The dance impressed the visitors.", "img": null}, {"word": "inspect", "ar": "يفحص", "def": "to look at something carefully", "ex": "She inspected the nest.", "img": null}, {"word": "mimic", "ar": "يقلد", "def": "to copy someone or something", "ex": "Some birds mimic other sounds.", "img": null}, {"word": "ornithologist", "ar": "عالم طيور", "def": "a scientist who studies birds", "ex": "The ornithologist watched from a hide.", "img": null}, {"word": "phenomenal", "ar": "استثنائي / مذهل", "def": "extremely good or surprising", "ex": "The bird's memory is phenomenal.", "img": null}, {"word": "spine", "ar": "عمود فقري", "def": "the row of bones in the back", "ex": "The spine keeps the body straight.", "img": null}, {"word": "technique", "ar": "أسلوب / تقنية", "def": "a special way of doing something", "ex": "The bird uses a special technique.", "img": null}], "moreWords": [{"word": "ability", "ar": "قدرة"}, {"word": "brainy", "ar": "ذكي"}, {"word": "harsh", "ar": "قاسٍ"}, {"word": "man‐made", "ar": "من صنع الإنسان"}, {"word": "revealed", "ar": "كشف"}, {"word": "spear", "ar": "رمح"}], "readingWords": [{"word": "antibacterial", "ar": "مضاد للبكتيريا"}, {"word": "anticipate", "ar": "يتوقع"}, {"word": "antidote", "ar": "ترياق"}, {"word": "antipathy", "ar": "نفور"}, {"word": "cacophony", "ar": "أصوات مزعجة"}, {"word": "microphone", "ar": "ميكروفون"}, {"word": "phonics", "ar": "أصوات الحروف"}, {"word": "symphony", "ar": "سيمفونية"}], "questions": [{"id": "L6U14Q1", "skill": "vocabulary", "prompt": "Happening once a year is ___.", "options": ["annual", "phenomenal", "minor"], "answer": 0, "reason": "Annual means yearly."}, {"id": "L6U14Q2", "skill": "vocabulary", "prompt": "A scientist who studies birds is an ___.", "options": ["ornithologist", "geologist", "novelist"], "answer": 0, "reason": "Ornithologists study birds."}, {"id": "L6U14Q3", "skill": "vocabulary", "prompt": "To copy someone or something is to ___ it.", "options": ["mimic", "inspect", "impress"], "answer": 0, "reason": "Mimic means copy."}, {"id": "L6U14Q4", "skill": "vocabulary", "prompt": "To look at something carefully is to ___ it.", "options": ["inspect", "decorate", "encounter"], "answer": 0, "reason": "Inspect means look closely."}, {"id": "L6U14Q5", "skill": "vocabulary", "prompt": "A special way of doing something is a ___.", "options": ["technique", "spine", "behavior"], "answer": 0, "reason": "A technique is a method."}, {"id": "L6U14Q6", "skill": "grammar", "prompt": "The nest ___ inspected every day.", "options": ["is", "are", "was been"], "answer": 0, "reason": "Present passive: is + participle."}, {"id": "L6U14Q7", "skill": "grammar", "prompt": "The nest was ___ yesterday.", "options": ["inspected", "inspect", "inspecting"], "answer": 0, "reason": "Past participle after was."}, {"id": "L6U14Q8", "skill": "grammar", "prompt": "The nest has ___ inspected twice.", "options": ["been", "be", "being"], "answer": 0, "reason": "Present perfect passive: has been."}, {"id": "L6U14Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The feathers were arranged artistically.", "The feathers arranged artistically.", "The feathers were arrange artistically."], "answer": 0, "reason": "Were + past participle."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

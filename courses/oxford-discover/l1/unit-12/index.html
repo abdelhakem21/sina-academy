@@ -6,7 +6,7 @@
 <title>Wants and Needs &middot; Unit 12 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Wants and Needs - Oxford Discover 1 Unit 12. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Simple Present Questions with Regular Verbs and Verb Have (He, She)</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 12</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-11/index.html">&larr; Unit 11</a><a href="../unit-13/index.html">Next unit 13 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 12, "title": "Wants and Needs", "bigQuestion": {"number": 6, "text": "What do we need?", "subject": "Social Studies: Economics"}, "grammar": {"point": "Simple Present Questions with Regular Verbs and Verb Have (He, She)", "rule": "Does he / she + verb? · What does he / she have? · Yes, he does. / No, she doesn't.", "explanation": "To ask about he and she we start with Does, and the verb has no s: Does she work in a school? To ask about things we use What does he have? The short answers are Yes, she does. and No, he doesn't.", "explanationAr": "للسؤال عن ⁨he⁩ و ⁨she⁩ بنبدأ بـ ⁨Does⁩ والفعل من غير ⁨s⁩. والرد ⁨Yes⁩, ⁨she does⁩ / ⁨No⁩, ⁨he doesn't⁩.", "examples": ["Does she work in a school? Yes, she does.", "What does Sana have? She has a doll.", "Does he have a job? No, he doesn't."], "commonMistake": {"wrong": "Does she works in a school?", "right": "Does she work in a school?", "why": "After does the verb has no s."}}, "words": [{"word": "clothes", "ar": "ملابس", "def": "the things we wear, like shirts and trousers", "ex": "She needs warm clothes in winter.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/clothes.webp"}, {"word": "doctor", "ar": "طبيب", "def": "a person who helps sick people", "ex": "The doctor helps sick people.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/doctor.webp"}, {"word": "help", "ar": "يساعد", "def": "to do something good for someone", "ex": "We help our mother at home.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/help.webp"}, {"word": "job", "ar": "وظيفة", "def": "the work a person does every day", "ex": "My father has a job in a school.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/job.webp"}, {"word": "money", "ar": "نقود", "def": "coins and notes we use to buy things", "ex": "We need money to buy food.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/money.webp"}, {"word": "police officer", "ar": "ضابط شرطة", "def": "a person who keeps people safe and stops crime", "ex": "The police officer helps people.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/police-officer.webp"}, {"word": "teacher", "ar": "معلم", "def": "a person who teaches children at school", "ex": "The teacher works in a school.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/teacher.webp"}, {"word": "water", "ar": "ماء", "def": "the clear drink we need every day", "ex": "We need water every day.", "img": "../../../../assets/vocab/oxford-discover-1/unit-12/water.webp"}], "moreWords": [{"word": "chips", "ar": "رقائق البطاطس"}, {"word": "cookie", "ar": "بسكويت"}, {"word": "grapes", "ar": "عنب"}, {"word": "juice", "ar": "عصير"}, {"word": "sandwich", "ar": "شطيرة"}, {"word": "soda", "ar": "مياه غازية"}], "readingWords": [{"word": "drink", "ar": "يشرب"}, {"word": "healthy", "ar": "صحي"}, {"word": "store", "ar": "يخزن / متجر"}, {"word": "truck driver", "ar": "سائق شاحنة"}], "questions": [{"id": "L1U12Q1", "skill": "vocabulary", "prompt": "A ___ helps sick people.", "options": ["doctor", "farmer", "clerk"], "answer": 0, "reason": "Doctors help sick people."}, {"id": "L1U12Q2", "skill": "vocabulary", "prompt": "A ___ works in a school and teaches children.", "options": ["teacher", "doctor", "police officer"], "answer": 0, "reason": "A teacher teaches at school."}, {"id": "L1U12Q3", "skill": "vocabulary", "prompt": "A ___ keeps people safe in the street.", "options": ["police officer", "farmer", "teacher"], "answer": 0, "reason": "A police officer keeps people safe."}, {"id": "L1U12Q4", "skill": "vocabulary", "prompt": "We need ___ to buy food.", "options": ["money", "water", "clothes"], "answer": 0, "reason": "We pay for food with money."}, {"id": "L1U12Q5", "skill": "vocabulary", "prompt": "In winter she needs warm ___.", "options": ["clothes", "water", "money"], "answer": 0, "reason": "Clothes keep you warm."}, {"id": "L1U12Q6", "skill": "grammar", "prompt": "___ she work in a school?", "options": ["Does", "Do", "Is"], "answer": 0, "reason": "Questions about she start with Does."}, {"id": "L1U12Q7", "skill": "grammar", "prompt": "Does she work in a school? Yes, she ___.", "options": ["does", "do", "is"], "answer": 0, "reason": "The short answer is Yes, she does."}, {"id": "L1U12Q8", "skill": "grammar", "prompt": "What ___ he have?", "options": ["does", "do", "has"], "answer": 0, "reason": "What does he have? uses does."}, {"id": "L1U12Q9", "skill": "grammar", "prompt": "Which question is correct?", "options": ["Does the doctor help people?", "Does the doctor helps people?", "Do the doctor help people?"], "answer": 0, "reason": "After does the verb has no s."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
 <title>The Gingerbread Man &middot; Unit 18 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="The Gingerbread Man - Oxford Discover 1 Unit 18. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Should and Shouldn&#x27;t</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 18</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-17/index.html">&larr; Unit 17</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 18, "title": "The Gingerbread Man", "bigQuestion": {"number": 9, "text": "What are living things?", "subject": "Life Science"}, "grammar": {"point": "Should and Shouldn't", "rule": "should + verb = it is a good idea · shouldn't + verb = it is a bad idea", "explanation": "We use should to give good advice: You should run away! We use shouldn't to say something is a bad idea: You shouldn't stay here. After should and shouldn't the verb never changes.", "explanationAr": "⁨should⁩ معناها الأفضل تعمل، و ⁨shouldn't⁩ معناها الأفضل ماتعملش. والفعل بعدهم مابيتغيرش.", "examples": ["You should run away!", "You shouldn't stay here.", "You should eat healthy food."], "commonMistake": {"wrong": "You should runs away.", "right": "You should run away.", "why": "After should the verb has no s."}}, "words": [{"word": "bake", "ar": "يخبز", "def": "to cook food like bread in an oven", "ex": "We bake bread in the oven.", "img": null}, {"word": "catch", "ar": "يمسك", "def": "to take hold of something moving", "ex": "Can you catch the ball?", "img": null}, {"word": "chase", "ar": "يطارد", "def": "to run after someone to catch them", "ex": "The fox chases the gingerbread man.", "img": null}, {"word": "cross", "ar": "يعبر", "def": "to go from one side to the other", "ex": "They cross the river.", "img": null}, {"word": "open", "ar": "يفتح", "def": "to make something not closed", "ex": "Open the door, please.", "img": null}, {"word": "run away", "ar": "يهرب / يجري بعيد", "def": "to run from a place to be safe", "ex": "You should run away!", "img": null}, {"word": "smell", "ar": "يشم", "def": "to notice something with your nose", "ex": "I can smell the cake.", "img": null}, {"word": "stop", "ar": "يتوقف", "def": "to not move any more", "ex": "The gingerbread man doesn't stop.", "img": null}], "moreWords": [{"word": "early", "ar": "مبكر"}, {"word": "go to bed", "ar": "يذهب لينام"}, {"word": "healthy food", "ar": "أكل صحي"}, {"word": "junk food", "ar": "أكل غير صحي"}, {"word": "late", "ar": "متأخر"}, {"word": "play outside", "ar": "يلعب في الخارج"}], "readingWords": [{"word": "chicken", "ar": "دجاجة"}, {"word": "climb", "ar": "يتسلق"}, {"word": "hear", "ar": "يسمع"}, {"word": "horse", "ar": "حصان"}, {"word": "jump", "ar": "يقفز"}, {"word": "nose", "ar": "أنف"}, {"word": "river", "ar": "نهر"}, {"word": "same", "ar": "نفسه"}], "questions": [{"id": "L1U18Q1", "skill": "vocabulary", "prompt": "To run after someone is to ___ them.", "options": ["chase", "catch", "cross"], "answer": 0, "reason": "To chase is to run after someone."}, {"id": "L1U18Q2", "skill": "vocabulary", "prompt": "To take hold of something is to ___ it.", "options": ["catch", "chase", "stop"], "answer": 0, "reason": "Catch means to take hold of it."}, {"id": "L1U18Q3", "skill": "vocabulary", "prompt": "We ___ bread and cakes in the oven.", "options": ["bake", "cross", "smell"], "answer": 0, "reason": "Baking cooks food in an oven."}, {"id": "L1U18Q4", "skill": "vocabulary", "prompt": "I can ___ the cake with my nose.", "options": ["smell", "open", "stop"], "answer": 0, "reason": "We smell with our nose."}, {"id": "L1U18Q5", "skill": "vocabulary", "prompt": "To go from one side of the river to the other is to ___ it.", "options": ["cross", "catch", "chase"], "answer": 0, "reason": "Cross means go from one side to the other."}, {"id": "L1U18Q6", "skill": "grammar", "prompt": "You ___ run away! (good advice)", "options": ["should", "shouldn't", "should to"], "answer": 0, "reason": "Should gives good advice."}, {"id": "L1U18Q7", "skill": "grammar", "prompt": "You ___ stay here. It is dangerous.", "options": ["shouldn't", "should", "don't should"], "answer": 0, "reason": "Shouldn't says it is a bad idea."}, {"id": "L1U18Q8", "skill": "grammar", "prompt": "You should ___ healthy food.", "options": ["eat", "eats", "eating"], "answer": 0, "reason": "After should the verb has no s."}, {"id": "L1U18Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["You should open the door.", "You should opens the door.", "You should to open the door."], "answer": 0, "reason": "After should we use the verb with no change."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

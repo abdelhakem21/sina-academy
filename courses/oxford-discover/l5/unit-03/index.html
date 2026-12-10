@@ -6,7 +6,7 @@
 <title>“The Cavity” and “Have You Any Idea?” &middot; Unit 3 &middot; Oxford Discover 5 &middot; Sina Language Academy</title>
 <meta name="description" content="“The Cavity” and “Have You Any Idea?” - Oxford Discover 5 Unit 3. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>12 words</li>
         <li>Modals of Ability</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 3</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-02/index.html">&larr; Unit 2</a><a href="../unit-04/index.html">Next unit 4 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 5, "unit": 3, "title": "“The Cavity” and “Have You Any Idea?”", "bigQuestion": {"number": 2, "text": "What are teeth for?", "subject": "Life Science"}, "grammar": {"point": "Modals of Ability", "rule": "can / can't · could / couldn't · be able to", "explanation": "Can and can't talk about ability now: A dog can crush bones. Could and couldn't talk about ability in the past: It couldn't open the jar. Be able to works in every tense: It will be able to eat hard food.", "explanationAr": "⁨can⁩ للقدرة الآن، و ⁨could⁩ للقدرة في الماضي، و ⁨be able to⁩ في أي زمن.", "examples": ["A dog can crush bones.", "It couldn't open the jar.", "It will be able to eat hard food."], "commonMistake": {"wrong": "A dog can crushes bones.", "right": "A dog can crush bones.", "why": "After can the verb has no s."}}, "words": [{"word": "canine", "ar": "ناب / سن مدبب", "def": "a pointed tooth for tearing food", "ex": "The dog shows its canine teeth.", "img": null}, {"word": "carnivore", "ar": "آكل لحوم", "def": "an animal that eats meat", "ex": "A lion is a carnivore.", "img": null}, {"word": "cavity", "ar": "تجويف / تسوس", "def": "a hole in a tooth", "ex": "The dentist filled the cavity.", "img": null}, {"word": "crush", "ar": "يسحق", "def": "to press something until it breaks", "ex": "Molars crush the food.", "img": null}, {"word": "grip", "ar": "يقبض / يمسك بقوة", "def": "to hold something tightly", "ex": "The dog grips the bone.", "img": null}, {"word": "gums", "ar": "لثة", "def": "the soft flesh around your teeth", "ex": "My gums hurt a little.", "img": null}, {"word": "herbivore", "ar": "آكل أعشاب", "def": "an animal that eats plants", "ex": "A rabbit is a herbivore.", "img": null}, {"word": "incisor", "ar": "قاطعة (سن أمامي)", "def": "a front tooth for cutting food", "ex": "Incisors cut the apple.", "img": null}, {"word": "jaw", "ar": "فك", "def": "the bone that holds your teeth", "ex": "The crocodile has a strong jaw.", "img": null}, {"word": "molar", "ar": "ضرس", "def": "a big back tooth for grinding food", "ex": "Molars grind hard food.", "img": null}, {"word": "omnivore", "ar": "آكل كل شيء", "def": "an animal that eats plants and meat", "ex": "People are omnivores.", "img": null}, {"word": "slice", "ar": "يقطع شرائح", "def": "to cut something into thin flat pieces", "ex": "Slice the meat thinly.", "img": null}], "moreWords": [{"word": "dental", "ar": "خاص بالأسنان"}, {"word": "detective", "ar": "محقق"}, {"word": "filling", "ar": "حشو"}, {"word": "gravity", "ar": "الجاذبية"}, {"word": "munch", "ar": "يقضم"}, {"word": "treat", "ar": "مكافأة"}], "readingWords": [{"word": "accurate", "ar": "دقيق"}, {"word": "complete", "ar": "يكمل / كامل"}, {"word": "credible", "ar": "موثوق"}, {"word": "inaccurate", "ar": "غير دقيق"}, {"word": "incomplete", "ar": "غير مكتمل"}, {"word": "incredible", "ar": "لا يصدق"}, {"word": "invisible", "ar": "غير مرئي"}, {"word": "visible", "ar": "مرئي"}], "questions": [{"id": "L5U3Q1", "skill": "vocabulary", "prompt": "An animal that eats meat is a ___.", "options": ["carnivore", "herbivore", "omnivore"], "answer": 0, "reason": "Carnivores eat meat."}, {"id": "L5U3Q2", "skill": "vocabulary", "prompt": "An animal that eats plants is a ___.", "options": ["herbivore", "carnivore", "omnivore"], "answer": 0, "reason": "Herbivores eat plants."}, {"id": "L5U3Q3", "skill": "vocabulary", "prompt": "A hole in a tooth is a ___.", "options": ["cavity", "molar", "gum"], "answer": 0, "reason": "Cavities are holes in teeth."}, {"id": "L5U3Q4", "skill": "vocabulary", "prompt": "Big back teeth that grind food are ___.", "options": ["molars", "incisors", "canines"], "answer": 0, "reason": "Molars grind food."}, {"id": "L5U3Q5", "skill": "vocabulary", "prompt": "The bone that holds your teeth is the ___.", "options": ["jaw", "gum", "canine"], "answer": 0, "reason": "The jaw holds the teeth."}, {"id": "L5U3Q6", "skill": "grammar", "prompt": "A dog ___ crush bones. (ability now)", "options": ["can", "cans", "could"], "answer": 0, "reason": "Can shows ability now."}, {"id": "L5U3Q7", "skill": "grammar", "prompt": "It ___ open the jar yesterday. (not able)", "options": ["couldn't", "can't", "didn't can"], "answer": 0, "reason": "Past ability with not is couldn't."}, {"id": "L5U3Q8", "skill": "grammar", "prompt": "It will be able ___ eat hard food.", "options": ["to", "for", "of"], "answer": 0, "reason": "Be able to needs to before the verb."}, {"id": "L5U3Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["A cat can see in the dark.", "A cat can sees in the dark.", "A cat cans see in the dark."], "answer": 0, "reason": "After can the verb has no s."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

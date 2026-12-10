@@ -6,7 +6,7 @@
 <title>Fear on the Brain &middot; Unit 15 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="Fear on the Brain - Oxford Discover 6 Unit 15. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Past Unreal Conditional</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 15</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-14/index.html">&larr; Unit 14</a><a href="../unit-16/index.html">Next unit 16 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 15, "title": "Fear on the Brain", "bigQuestion": {"number": 8, "text": "What are we afraid of?", "subject": "Life Science"}, "grammar": {"point": "Past Unreal Conditional", "rule": "If + past simple, would + verb (imagining a different past)", "explanation": "The past unreal conditional imagines something that did not happen: If animals could talk, they would tell us about danger. It is not real; it is an imagined situation.", "explanationAr": "الشرط غير الحقيقي: ⁨If⁩ + ماضٍ بسيط، ⁨would⁩ + الفعل، لتخيل موقف غير حقيقي.", "examples": ["If animals could talk, they would tell us about danger.", "If I were a bird, I would fly south.", "If she saw a snake, she would run."], "commonMistake": {"wrong": "If animals can talk, they would tell us.", "right": "If animals could talk, they would tell us.", "why": "The unreal conditional uses the past form could, not can."}}, "words": [{"word": "alert", "ar": "منتبه / يقظ", "def": "watchful and ready", "ex": "Stay alert in the wild.", "img": null}, {"word": "distracted", "ar": "شارد الذهن", "def": "not able to pay attention", "ex": "The noise distracted the animal.", "img": null}, {"word": "frozen", "ar": "متجمد / متسمر", "def": "not moving at all", "ex": "The deer stood frozen.", "img": null}, {"word": "interpret", "ar": "يفسر", "def": "to explain what something means", "ex": "Animals interpret sounds.", "img": null}, {"word": "numb", "ar": "مخدر / فاقد الإحساس", "def": "not able to feel", "ex": "His fingers were numb with cold.", "img": null}, {"word": "rapid", "ar": "سريع", "def": "very fast", "ex": "The reaction was rapid.", "img": null}, {"word": "reflex", "ar": "رد فعل تلقائي", "def": "a fast movement you do without thinking", "ex": "Blinking is a reflex.", "img": null}, {"word": "rehearse", "ar": "يتدرب على", "def": "to practise for a performance", "ex": "They rehearsed the rescue.", "img": null}, {"word": "respond", "ar": "يستجيب", "def": "to react to something", "ex": "The body responds to danger.", "img": null}, {"word": "store", "ar": "يخزن", "def": "to keep something for later", "ex": "Animals store food for winter.", "img": null}, {"word": "tame", "ar": "يروّض / أليف", "def": "to make a wild animal used to people", "ex": "They tamed the horse.", "img": null}, {"word": "threat", "ar": "تهديد / خطر", "def": "something that may hurt you", "ex": "A loud noise is a threat to some animals.", "img": null}, {"word": "trigger", "ar": "يحرّض / يثير", "def": "to make something start happening", "ex": "A sudden sound can trigger a reflex.", "img": null}], "moreWords": [{"word": "adrenaline", "ar": "أدرينالين"}, {"word": "decisions", "ar": "قرارات"}, {"word": "defensive", "ar": "دفاعي"}, {"word": "deliberate", "ar": "متعمد"}, {"word": "instantly", "ar": "فورًا"}, {"word": "obvious", "ar": "واضح"}], "readingWords": [{"word": "acidic", "ar": "حمضي"}, {"word": "allergic", "ar": "لديه حساسية"}, {"word": "cosmic", "ar": "كوني"}, {"word": "energetic", "ar": "نشيط"}, {"word": "heroic", "ar": "بطولي"}, {"word": "limbic", "ar": "متعلق بالجهاز الحوفي"}, {"word": "metallic", "ar": "معدني"}, {"word": "tragic", "ar": "مأساوي"}], "questions": [{"id": "L6U15Q1", "skill": "vocabulary", "prompt": "Watchful and ready is ___.", "options": ["alert", "numb", "tame"], "answer": 0, "reason": "Alert means watchful."}, {"id": "L6U15Q2", "skill": "vocabulary", "prompt": "Not able to pay attention is ___.", "options": ["distracted", "alert", "rapid"], "answer": 0, "reason": "Distracted means not focusing."}, {"id": "L6U15Q3", "skill": "vocabulary", "prompt": "A fast movement you do without thinking is a ___.", "options": ["reflex", "threat", "store"], "answer": 0, "reason": "Reflexes are automatic."}, {"id": "L6U15Q4", "skill": "vocabulary", "prompt": "To react to something is to ___ to it.", "options": ["respond", "rehearse", "interpret"], "answer": 0, "reason": "Respond means react."}, {"id": "L6U15Q5", "skill": "vocabulary", "prompt": "Something that may hurt you is a ___.", "options": ["threat", "reflex", "store"], "answer": 0, "reason": "A threat can harm you."}, {"id": "L6U15Q6", "skill": "grammar", "prompt": "If animals ___ talk, they would tell us.", "options": ["could", "can", "will"], "answer": 0, "reason": "The unreal conditional uses could."}, {"id": "L6U15Q7", "skill": "grammar", "prompt": "If I were a bird, I ___ fly south.", "options": ["would", "will", "am"], "answer": 0, "reason": "The result clause uses would."}, {"id": "L6U15Q8", "skill": "grammar", "prompt": "If she ___ a snake, she would run.", "options": ["saw", "sees", "will see"], "answer": 0, "reason": "The if clause takes the past form."}, {"id": "L6U15Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["If I had a tail, I would wag it.", "If I have a tail, I would wag it.", "If I had a tail, I will wag it."], "answer": 0, "reason": "Past in the if clause, would in the result."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
 <title>Percussion Instruments &middot; Unit 15 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Percussion Instruments - Oxford Discover 1 Unit 15. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Present Continuous</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 15</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-14/index.html">&larr; Unit 14</a><a href="../unit-16/index.html">Next unit 16 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 15, "title": "Percussion Instruments", "bigQuestion": {"number": 8, "text": "How can we make music?", "subject": "Music"}, "grammar": {"point": "Present Continuous", "rule": "am / is / are + verb + ing", "explanation": "We use the present continuous for something happening now. I'm playing the drum. She is shaking the tambourine. To say no we put not after am, is or are: She isn't shaking the tambourine.", "explanationAr": "نستخدم ⁨am⁩ / ⁨is⁩ / ⁨are⁩ + الفعل + ⁨ing⁩ للحدث الجاري الآن: ⁨I'm playing the drum⁩. والنفي بـ ⁨isn't⁩ و ⁨aren't⁩.", "examples": ["I'm playing the drum.", "She isn't shaking the tambourine.", "They are singing now."], "commonMistake": {"wrong": "She playing the drum.", "right": "She is playing the drum.", "why": "The present continuous needs is, am or are before the -ing verb."}}, "words": [{"word": "cymbals", "ar": "صنوج", "def": "two round metal plates you hit together", "ex": "He hits the cymbals.", "img": null}, {"word": "drum", "ar": "طبل", "def": "a round instrument you hit with sticks or hands", "ex": "I'm playing the drum.", "img": null}, {"word": "instruments", "ar": "آلات موسيقية", "def": "things you use to make music, like drums", "ex": "We play instruments in music class.", "img": null}, {"word": "shake", "ar": "يرج / يهز", "def": "to move something quickly from side to side", "ex": "Shake the tambourine.", "img": null}, {"word": "strike", "ar": "يضرب", "def": "to hit something", "ex": "Strike the drum with the stick.", "img": null}, {"word": "tambourine", "ar": "دف", "def": "a small drum with metal rings you shake", "ex": "She shakes the tambourine.", "img": null}, {"word": "triangle", "ar": "مثلث موسيقي", "def": "a metal triangle you hit with a small stick", "ex": "The triangle makes a soft sound.", "img": null}, {"word": "xylophone", "ar": "زيلوفون", "def": "a set of bars you hit to make different notes", "ex": "The xylophone makes a high sound.", "img": null}], "moreWords": [{"word": "awful", "ar": "سيئ جدا"}, {"word": "fast", "ar": "سريع"}, {"word": "loud", "ar": "مرتفع الصوت"}, {"word": "lovely", "ar": "جميل"}, {"word": "slow", "ar": "بطيء"}, {"word": "soft", "ar": "هادئ"}], "readingWords": [{"word": "beat", "ar": "يضرب / يهزم"}, {"word": "clap", "ar": "يصفق"}, {"word": "feet", "ar": "قدمان"}, {"word": "hands", "ar": "أيدٍ"}, {"word": "percussion", "ar": "آلات إيقاعية"}, {"word": "sounds", "ar": "أصوات"}], "questions": [{"id": "L1U15Q1", "skill": "vocabulary", "prompt": "You hit two metal plates together. They are ___.", "options": ["cymbals", "drums", "triangles"], "answer": 0, "reason": "Cymbals are two metal plates."}, {"id": "L1U15Q2", "skill": "vocabulary", "prompt": "You shake a ___ and the little metal rings make a sound.", "options": ["tambourine", "xylophone", "drum"], "answer": 0, "reason": "A tambourine is shaken."}, {"id": "L1U15Q3", "skill": "vocabulary", "prompt": "The ___ has bars and you hit them to make notes.", "options": ["xylophone", "triangle", "cymbals"], "answer": 0, "reason": "A xylophone has bars for different notes."}, {"id": "L1U15Q4", "skill": "vocabulary", "prompt": "You ___ the tambourine from side to side.", "options": ["shake", "strike", "sing"], "answer": 0, "reason": "To shake is to move it side to side."}, {"id": "L1U15Q5", "skill": "vocabulary", "prompt": "You ___ a drum with a stick.", "options": ["strike", "shake", "dance"], "answer": 0, "reason": "To strike is to hit."}, {"id": "L1U15Q6", "skill": "grammar", "prompt": "I ___ playing the drum.", "options": ["am", "is", "are"], "answer": 0, "reason": "With I we use am."}, {"id": "L1U15Q7", "skill": "grammar", "prompt": "She ___ shaking the tambourine. (saying no)", "options": ["isn't", "aren't", "don't"], "answer": 0, "reason": "The negative of she is is isn't."}, {"id": "L1U15Q8", "skill": "grammar", "prompt": "They ___ singing now.", "options": ["are", "is", "am"], "answer": 0, "reason": "With they we use are."}, {"id": "L1U15Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He is striking the triangle.", "He striking the triangle.", "He is strike the triangle."], "answer": 0, "reason": "We need is and the -ing form."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

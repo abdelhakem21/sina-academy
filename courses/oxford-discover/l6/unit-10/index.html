@@ -6,7 +6,7 @@
 <title>The Whistlers &middot; Unit 10 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="The Whistlers - Oxford Discover 6 Unit 10. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Passive Statements (Present Perfect)</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 10</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-09/index.html">&larr; Unit 9</a><a href="../unit-11/index.html">Next unit 11 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 10, "title": "The Whistlers", "bigQuestion": {"number": 5, "text": "How do we use language?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Passive Statements (Present Perfect)", "rule": "has / have been + past participle", "explanation": "The present perfect passive says something has been done to a thing or person: The lights have been seen by many people. We use it when the action matters more than who did it.", "explanationAr": "المبني للمجهول في المضارع التام: ⁨has⁩/⁨have been⁩ + التصريف الثالث.", "examples": ["The lights have been seen by many people.", "The trail has been marked with stones.", "The photos haven't been printed yet."], "commonMistake": {"wrong": "The lights have seen by many people.", "right": "The lights have been seen by many people.", "why": "The passive needs been + past participle."}}, "words": [{"word": "circular", "ar": "دائري", "def": "shaped like a circle", "ex": "The light made a circular glow.", "img": null}, {"word": "customary", "ar": "معتاد / متبع", "def": "usual for a person or place", "ex": "It is customary to greet the guide.", "img": null}, {"word": "desperately", "ar": "بيأس / بشدة", "def": "in a way that shows you need something very much", "ex": "He desperately wanted to see the lights.", "img": null}, {"word": "devise", "ar": "يبتكر / يدبّر", "def": "to think of a plan", "ex": "They devised a way to find the trail.", "img": null}, {"word": "frustrated", "ar": "محبط", "def": "annoyed because you cannot do something", "ex": "She felt frustrated in the mist.", "img": null}, {"word": "intently", "ar": "باهتمام شديد", "def": "with great attention", "ex": "He looked intently at the sky.", "img": null}, {"word": "irritated", "ar": "منزعج", "def": "a little angry", "ex": "The guide was irritated by the delay.", "img": null}, {"word": "misty", "ar": "ضبابي", "def": "covered with thin fog", "ex": "The valley was misty.", "img": null}, {"word": "pesky", "ar": "مزعج", "def": "annoying in a small way", "ex": "Pesky clouds hid the lights.", "img": null}, {"word": "piercingly", "ar": "بشدة / بحدة", "def": "in a very strong, sharp way", "ex": "The wind blew piercingly cold.", "img": null}, {"word": "radiant", "ar": "مشع / مضيء", "def": "sending out light", "ex": "The sky was radiant with colour.", "img": null}, {"word": "rugged", "ar": "وعر", "def": "rough and uneven", "ex": "The rugged path was hard to walk.", "img": null}, {"word": "shimmer", "ar": "يلمع / يتلألأ", "def": "to shine with a soft moving light", "ex": "The lights shimmer in the dark.", "img": null}], "moreWords": [{"word": "ferns", "ar": "سرخس"}, {"word": "impenetrable", "ar": "لا يمكن اختراقه"}, {"word": "insignificant", "ar": "غير مهم"}, {"word": "only", "ar": "فقط"}, {"word": "palms", "ar": "نخيل"}, {"word": "respective", "ar": "كلٌ حسب ترتيبه"}], "readingWords": [{"word": "childish", "ar": "صبياني"}, {"word": "economical", "ar": "موفر"}, {"word": "enthusiastic", "ar": "متحمس"}, {"word": "fanatical", "ar": "متعصب"}, {"word": "miserly", "ar": "بخيل"}, {"word": "skinny", "ar": "نحيف جدا"}, {"word": "slender", "ar": "نحيل / رشيق"}, {"word": "youthful", "ar": "شبابي"}], "questions": [{"id": "L6U10Q1", "skill": "vocabulary", "prompt": "Shaped like a circle is ___.", "options": ["circular", "rugged", "misty"], "answer": 0, "reason": "Circular means circle-shaped."}, {"id": "L6U10Q2", "skill": "vocabulary", "prompt": "Usual for a person or place is ___.", "options": ["customary", "pesky", "radiant"], "answer": 0, "reason": "Customary means usual."}, {"id": "L6U10Q3", "skill": "vocabulary", "prompt": "With great attention is ___.", "options": ["intently", "desperately", "piercingly"], "answer": 0, "reason": "Intently means with attention."}, {"id": "L6U10Q4", "skill": "vocabulary", "prompt": "Rough and uneven is ___.", "options": ["rugged", "circular", "customary"], "answer": 0, "reason": "Rugged land is rough."}, {"id": "L6U10Q5", "skill": "vocabulary", "prompt": "To shine with a soft moving light is to ___.", "options": ["shimmer", "devise", "scatter"], "answer": 0, "reason": "Shimmer means soft moving shine."}, {"id": "L6U10Q6", "skill": "grammar", "prompt": "The lights have ___ seen by many people.", "options": ["been", "be", "being"], "answer": 0, "reason": "The passive needs been + past participle."}, {"id": "L6U10Q7", "skill": "grammar", "prompt": "The trail has been ___ with stones.", "options": ["marked", "mark", "marking"], "answer": 0, "reason": "Past participle after been."}, {"id": "L6U10Q8", "skill": "grammar", "prompt": "The photos ___ been printed yet. (saying no)", "options": ["haven't", "hasn't", "don't"], "answer": 0, "reason": "Plural photos take haven't."}, {"id": "L6U10Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The sky has been photographed all night.", "The sky has photographed all night.", "The sky has be photographed all night."], "answer": 0, "reason": "Has been + past participle."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

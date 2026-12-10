@@ -6,7 +6,7 @@
 <title>Moving from Here . . . to There! &middot; Unit 4 &middot; Oxford Discover 3 &middot; Sina Language Academy</title>
 <meta name="description" content="Moving from Here . . . to There! - Oxford Discover 3 Unit 4. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>10 words</li>
         <li>Present Real Conditional</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 4</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-03/index.html">&larr; Unit 3</a><a href="../unit-05/index.html">Next unit 5 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 3, "unit": 4, "title": "Moving from Here . . . to There!", "bigQuestion": {"number": 2, "text": "Why do people move to new places?", "subject": "Social Studies: Geography"}, "grammar": {"point": "Present Real Conditional", "rule": "If / When + present simple, ... present simple", "explanation": "We use if and when to talk about things that always happen. Both parts use the present simple: If I'm sleepy, I run to the park. When a city has good services, people want to move there.", "explanationAr": "نستخدم ⁨if⁩ و ⁨when⁩ للأحداث المتكررة دائمًا، والجزآن في المضارع البسيط.", "examples": ["If I'm sleepy, I run to the park.", "When another city has good services, people want to move there.", "If it rains, we stay at home."], "commonMistake": {"wrong": "If it will rain, we stay at home.", "right": "If it rains, we stay at home.", "why": "After if we use the present simple, not will."}}, "words": [{"word": "clinic", "ar": "عيادة", "def": "a small place where you see a doctor", "ex": "There is a clinic near our house.", "img": null}, {"word": "country (nation)", "ar": "بلد / دولة", "def": "a place with its own government, like Egypt", "ex": "Which country do you come from?", "img": null}, {"word": "factory", "ar": "مصنع", "def": "a building where things are made", "ex": "The factory makes cars.", "img": null}, {"word": "hospital", "ar": "مستشفى", "def": "a big place where sick people are treated", "ex": "The hospital is very big.", "img": null}, {"word": "rural area", "ar": "منطقة ريفية", "def": "the countryside, with farms and few buildings", "ex": "My grandparents live in a rural area.", "img": null}, {"word": "shopping mall", "ar": "مركز تجاري", "def": "a big building with many shops inside", "ex": "We meet at the shopping mall.", "img": null}, {"word": "suburb", "ar": "ضاحية", "def": "an area of houses outside a city", "ex": "They live in a quiet suburb.", "img": null}, {"word": "university", "ar": "جامعة", "def": "a place where students study after school", "ex": "My sister studies at the university.", "img": null}, {"word": "urban area", "ar": "منطقة حضرية", "def": "a city area with many buildings", "ex": "Traffic is heavy in urban areas.", "img": null}, {"word": "zoo", "ar": "حديقة حيوان", "def": "a place where you can see wild animals", "ex": "We saw lions at the zoo.", "img": null}], "moreWords": [{"word": "belongings", "ar": "أغراض الشخص"}, {"word": "experiences", "ar": "خبرات / تجارب"}, {"word": "immigrant", "ar": "مهاجر"}, {"word": "move abroad", "ar": "ينتقل للخارج"}], "readingWords": [{"word": "Australian", "ar": "أسترالي"}, {"word": "Brazilian", "ar": "برازيلي"}, {"word": "Chinese", "ar": "صيني"}, {"word": "Irish", "ar": "إيرلندي"}, {"word": "Japanese", "ar": "ياباني"}, {"word": "Swedish", "ar": "سويدي"}], "questions": [{"id": "L3U4Q1", "skill": "vocabulary", "prompt": "A ___ is a big place where sick people are treated.", "options": ["hospital", "clinic", "factory"], "answer": 0, "reason": "Hospitals treat sick people."}, {"id": "L3U4Q2", "skill": "vocabulary", "prompt": "A ___ is a building where things are made.", "options": ["factory", "zoo", "suburb"], "answer": 0, "reason": "Factories make things."}, {"id": "L3U4Q3", "skill": "vocabulary", "prompt": "A ___ is an area of houses outside a city.", "options": ["suburb", "rural area", "urban area"], "answer": 0, "reason": "Suburbs sit outside a city."}, {"id": "L3U4Q4", "skill": "vocabulary", "prompt": "An ___ has many buildings and busy streets.", "options": ["urban area", "rural area", "zoo"], "answer": 0, "reason": "Urban areas are city areas."}, {"id": "L3U4Q5", "skill": "vocabulary", "prompt": "A ___ is a big building with many shops inside.", "options": ["shopping mall", "clinic", "university"], "answer": 0, "reason": "Malls hold many shops."}, {"id": "L3U4Q6", "skill": "grammar", "prompt": "___ I'm sleepy, I run to the park.", "options": ["If", "Because", "So"], "answer": 0, "reason": "If introduces the condition."}, {"id": "L3U4Q7", "skill": "grammar", "prompt": "When a city ___ good services, people want to move there.", "options": ["has", "have", "will have"], "answer": 0, "reason": "After when we use the present simple."}, {"id": "L3U4Q8", "skill": "grammar", "prompt": "If it ___, we stay at home.", "options": ["rains", "will rain", "rained"], "answer": 0, "reason": "After if we use the present simple."}, {"id": "L3U4Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["If I am hungry, I eat fruit.", "If I will be hungry, I eat fruit.", "If I hungry, I eat fruit."], "answer": 0, "reason": "After if the verb is in the present simple."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

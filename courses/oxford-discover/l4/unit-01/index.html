@@ -6,7 +6,7 @@
 <title>Bella’s Home &middot; Unit 1 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="Bella’s Home - Oxford Discover 4 Unit 1. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Predictions with Will</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 1</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-02/index.html">Next unit 2 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 1, "title": "Bella’s Home", "bigQuestion": {"number": 1, "text": "Where are we in the universe?", "subject": "Science: Astronomy"}, "grammar": {"point": "Predictions with Will", "rule": "will + verb = what we think will happen · won't + verb", "explanation": "We use will to say what we think will happen in the future: The spacecraft will land on Mars. We use won't for what will not happen. After will and won't the verb never changes.", "explanationAr": "نستخدم ⁨will⁩ للتنبؤ بالمستقبل، و ⁨won't⁩ للنفي. والفعل بعدهما لا يتغير.", "examples": ["The spacecraft will land on the moon.", "We will see many stars tonight.", "It won't rain tomorrow."], "commonMistake": {"wrong": "The comet will appears next year.", "right": "The comet will appear next year.", "why": "After will the verb has no s."}}, "words": [{"word": "asteroid", "ar": "كويكب", "def": "a big rock that moves around the sun", "ex": "An asteroid is smaller than a planet.", "img": null}, {"word": "comet", "ar": "مذنّب", "def": "a space rock with a long bright tail", "ex": "The comet has a long tail of light.", "img": null}, {"word": "galaxy", "ar": "مجرة", "def": "a huge group of stars", "ex": "Our galaxy has billions of stars.", "img": null}, {"word": "meteorite", "ar": "نيزك (وصل للأرض)", "def": "a piece of space rock that lands on Earth", "ex": "The meteorite made a hole in the ground.", "img": null}, {"word": "moon", "ar": "قمر", "def": "the round object that goes around the Earth", "ex": "The moon is bright tonight.", "img": null}, {"word": "observatory", "ar": "مرصد فلكي", "def": "a building with a big telescope for watching the sky", "ex": "We look at stars from the observatory.", "img": null}, {"word": "solar system", "ar": "المجموعة الشمسية", "def": "the sun and all the planets around it", "ex": "Earth is part of our solar system.", "img": null}, {"word": "spacecraft", "ar": "مركبة فضائية", "def": "a vehicle that travels in space", "ex": "The spacecraft flew past the moon.", "img": null}, {"word": "stars", "ar": "نجوم", "def": "bright lights in the night sky", "ex": "There are many stars in the sky.", "img": null}, {"word": "telescope", "ar": "منظار فلكي", "def": "a tube with lenses that makes far things look near", "ex": "We see the moon through a telescope.", "img": null}, {"word": "universe", "ar": "الكون", "def": "everything in space, all the stars and planets", "ex": "The universe is enormous.", "img": null}], "moreWords": [{"word": "disk", "ar": "قرص"}, {"word": "dwelled", "ar": "عاش / سكن"}, {"word": "speck", "ar": "ذرة / بقعة صغيرة"}, {"word": "vast", "ar": "هائل الاتساع"}], "readingWords": [{"word": "eighty", "ar": "ثمانون"}, {"word": "freight", "ar": "شحن"}, {"word": "reins", "ar": "لجام"}, {"word": "sleigh", "ar": "زحافة"}, {"word": "veil", "ar": "حجاب / غطاء"}, {"word": "weigh", "ar": "يزن"}], "questions": [{"id": "L4U1Q1", "skill": "vocabulary", "prompt": "A ___ is a huge group of stars.", "options": ["galaxy", "comet", "meteorite"], "answer": 0, "reason": "Galaxies are huge groups of stars."}, {"id": "L4U1Q2", "skill": "vocabulary", "prompt": "A ___ is a space rock with a long bright tail.", "options": ["comet", "meteorite", "moon"], "answer": 0, "reason": "Comets have long tails of light."}, {"id": "L4U1Q3", "skill": "vocabulary", "prompt": "A building with a big telescope is an ___.", "options": ["observatory", "spacecraft", "galaxy"], "answer": 0, "reason": "Observatories are built for watching the sky."}, {"id": "L4U1Q4", "skill": "vocabulary", "prompt": "The sun and all the planets around it are the ___.", "options": ["solar system", "universe", "galaxy"], "answer": 0, "reason": "The solar system is the sun and its planets."}, {"id": "L4U1Q5", "skill": "vocabulary", "prompt": "A ___ is a vehicle that travels in space.", "options": ["spacecraft", "telescope", "observatory"], "answer": 0, "reason": "Spacecraft travel in space."}, {"id": "L4U1Q6", "skill": "grammar", "prompt": "The spacecraft ___ land on the moon.", "options": ["will", "wills", "is"], "answer": 0, "reason": "Will never takes s."}, {"id": "L4U1Q7", "skill": "grammar", "prompt": "It ___ rain tomorrow. (saying no)", "options": ["won't", "willn't", "doesn't"], "answer": 0, "reason": "The negative of will is won't."}, {"id": "L4U1Q8", "skill": "grammar", "prompt": "We will ___ many stars tonight.", "options": ["see", "sees", "saw"], "answer": 0, "reason": "After will the verb has no s."}, {"id": "L4U1Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["The comet will appear next year.", "The comet will appears next year.", "The comet wills appear next year."], "answer": 0, "reason": "After will the verb has no s."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

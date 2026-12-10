@@ -6,7 +6,7 @@
 <title>Living and Nonliving Things &middot; Unit 17 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Living and Nonliving Things - Oxford Discover 1 Unit 17. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Can and Can&#x27;t</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 17</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-16/index.html">&larr; Unit 16</a><a href="../unit-18/index.html">Next unit 18 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 17, "title": "Living and Nonliving Things", "bigQuestion": {"number": 9, "text": "What are living things?", "subject": "Life Science"}, "grammar": {"point": "Can and Can't", "rule": "can + verb = it is possible · can't + verb = it is not possible", "explanation": "We use can to say something is possible: An animal can grow. We use can't (cannot) to say it is not possible: Sneakers can't breathe. After can and can't the verb never changes.", "explanationAr": "⁨can⁩ معناها يقدر، و ⁨can't⁩ معناها مايقدرش. والفعل بعدهم مابيتغيرش.", "examples": ["An animal can grow.", "Sneakers can't breathe.", "People can move from place to place."], "commonMistake": {"wrong": "An animal cans grow.", "right": "An animal can grow.", "why": "Can never takes s. It stays can with he, she and it."}}, "words": [{"word": "air", "ar": "هواء", "def": "the gas around us that we breathe", "ex": "We need air to breathe.", "img": null}, {"word": "breathe", "ar": "يتنفس", "def": "to take air in and out of your body", "ex": "Animals breathe air.", "img": null}, {"word": "change", "ar": "يتغير", "def": "to become different", "ex": "Animals change as they grow.", "img": null}, {"word": "living", "ar": "حي / كائن حي", "def": "alive, like people, animals and plants", "ex": "Animals and plants are living things.", "img": null}, {"word": "move", "ar": "يتحرك", "def": "to go from one place to another", "ex": "Living things can move.", "img": null}, {"word": "nonliving", "ar": "غير حي", "def": "not alive, like a rock or a chair", "ex": "A rock is a nonliving thing.", "img": null}, {"word": "people", "ar": "ناس", "def": "men, women and children", "ex": "People are living things.", "img": null}, {"word": "plant", "ar": "نبات / يزرع", "def": "a living thing that grows in the ground", "ex": "A plant needs water and sun.", "img": null}], "moreWords": [{"word": "bench", "ar": "مقعد"}, {"word": "bush", "ar": "شجيرة"}, {"word": "fountain", "ar": "نافورة"}, {"word": "grass", "ar": "عشب"}, {"word": "rose", "ar": "وردة"}, {"word": "statue", "ar": "تمثال"}], "readingWords": [{"word": "different", "ar": "مختلف"}, {"word": "toy", "ar": "لعبة"}], "questions": [{"id": "L1U17Q1", "skill": "vocabulary", "prompt": "Things that are alive are ___ things.", "options": ["living", "nonliving", "old"], "answer": 0, "reason": "Living things are alive."}, {"id": "L1U17Q2", "skill": "vocabulary", "prompt": "A chair is a ___ thing.", "options": ["nonliving", "living", "new"], "answer": 0, "reason": "A chair is not alive."}, {"id": "L1U17Q3", "skill": "vocabulary", "prompt": "We ___ air to stay alive.", "options": ["breathe", "move", "change"], "answer": 0, "reason": "Breathe means to take air in and out."}, {"id": "L1U17Q4", "skill": "vocabulary", "prompt": "The gas around us is ___.", "options": ["air", "water", "sand"], "answer": 0, "reason": "Air is the gas we breathe."}, {"id": "L1U17Q5", "skill": "vocabulary", "prompt": "A ___ grows in the ground and needs water.", "options": ["plant", "statue", "bench"], "answer": 0, "reason": "Plants grow in the ground."}, {"id": "L1U17Q6", "skill": "grammar", "prompt": "An animal ___ grow.", "options": ["can", "cans", "can to"], "answer": 0, "reason": "Can never takes s."}, {"id": "L1U17Q7", "skill": "grammar", "prompt": "Sneakers ___ breathe.", "options": ["can't", "don't can", "can't to"], "answer": 0, "reason": "Can't shows it is not possible."}, {"id": "L1U17Q8", "skill": "grammar", "prompt": "People ___ move from place to place.", "options": ["can", "cans", "are can"], "answer": 0, "reason": "Can stays the same with every subject."}, {"id": "L1U17Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["A plant can grow.", "A plant cans grow.", "A plant can grows."], "answer": 0, "reason": "After can the verb has no s."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

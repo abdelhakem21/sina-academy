@@ -6,7 +6,7 @@
 <title>Why Stories Matter &middot; Unit 18 &middot; Oxford Discover 6 &middot; Sina Language Academy</title>
 <meta name="description" content="Why Stories Matter - Oxford Discover 6 Unit 18. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>13 words</li>
         <li>Review of Future Forms</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 18</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-17/index.html">&larr; Unit 17</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 6, "unit": 18, "title": "Why Stories Matter", "bigQuestion": {"number": 9, "text": "Why are stories important?", "subject": "Social Studies: Culture"}, "grammar": {"point": "Review of Future Forms", "rule": "will · going to · present continuous · future continuous for future meaning", "explanation": "Will for a decision or prediction: I will write a story. Going to for a plan: I am going to publish it. Present continuous for an arranged plan: I am meeting my editor tomorrow. Future continuous for something in progress: At noon I will be writing.", "explanationAr": "مراجعة صيغ المستقبل: ⁨will⁩ للقرار، و ⁨going to⁩ للخطة، والمضارع المستمر للموعد المتفق عليه، والمستقبل المستمر لحدث جارٍ.", "examples": ["I will write a story.", "I am going to publish it.", "I am meeting my editor tomorrow."], "commonMistake": {"wrong": "I will meeting my editor tomorrow.", "right": "I am meeting my editor tomorrow.", "why": "An arranged plan takes the present continuous, not will."}}, "words": [{"word": "breakthrough", "ar": "اختراق / إنجاز كبير", "def": "an important discovery or step forward", "ex": "The new machine was a breakthrough.", "img": null}, {"word": "dedicated", "ar": "مخلص / متفانٍ", "def": "working hard for something you believe in", "ex": "She is a dedicated writer.", "img": null}, {"word": "futuristic", "ar": "مستقبلي", "def": "looking like the future", "ex": "The building looks futuristic.", "img": null}, {"word": "imagination", "ar": "خيال", "def": "the ability to make pictures in your mind", "ex": "Stories feed the imagination.", "img": null}, {"word": "impulse", "ar": "اندفاع / رغبة مفاجئة", "def": "a sudden wish to do something", "ex": "He had an impulse to write.", "img": null}, {"word": "intricate", "ar": "معقد / متشابك", "def": "with many small parts", "ex": "The plot is intricate.", "img": null}, {"word": "novelist", "ar": "روائي", "def": "a person who writes novels", "ex": "The novelist wrote ten books.", "img": null}, {"word": "publish", "ar": "ينشر", "def": "to print a book for people to read", "ex": "They will publish her story.", "img": null}, {"word": "purely", "ar": "محض / بشكل خالص", "def": "only, and nothing else", "ex": "She wrote purely for fun.", "img": null}, {"word": "recount", "ar": "يروي / يسرد", "def": "to tell a story about what happened", "ex": "He recounted his journey.", "img": null}, {"word": "relate", "ar": "يرتبط / يتصل", "def": "to have a connection with something", "ex": "The story relates to her own life.", "img": null}, {"word": "reminisce", "ar": "يتذكر الماضي", "def": "to talk about happy past times", "ex": "They reminisced about school.", "img": null}, {"word": "storytelling", "ar": "فن الحكي", "def": "the art of telling stories", "ex": "Storytelling is older than books.", "img": null}], "moreWords": [{"word": "attitudes", "ar": "مواقف / اتجاهات"}, {"word": "autobiography", "ar": "سيرة ذاتية"}, {"word": "available", "ar": "متاح"}, {"word": "biography", "ar": "سيرة"}, {"word": "incidents", "ar": "حوادث"}, {"word": "plot", "ar": "حبكة"}], "readingWords": [{"word": "content (n)", "ar": "محتوى"}, {"word": "content (adj)", "ar": "راضٍ"}, {"word": "dove (adj)", "ar": "رمادي مائل للأزرق"}, {"word": "dove (n)", "ar": "حمامة"}, {"word": "object (n)", "ar": "شيء"}, {"word": "object (v)", "ar": "يعترض"}, {"word": "refuse (v)", "ar": "يرفض"}, {"word": "refuse (n)", "ar": "نفاية"}], "questions": [{"id": "L6U18Q1", "skill": "vocabulary", "prompt": "An important discovery is a ___.", "options": ["breakthrough", "impulse", "instinct"], "answer": 0, "reason": "A breakthrough is a big step forward."}, {"id": "L6U18Q2", "skill": "vocabulary", "prompt": "A person who writes novels is a ___.", "options": ["novelist", "ornithologist", "performer"], "answer": 0, "reason": "Novelists write novels."}, {"id": "L6U18Q3", "skill": "vocabulary", "prompt": "With many small parts is ___.", "options": ["intricate", "futuristic", "purely"], "answer": 0, "reason": "Intricate means detailed and complex."}, {"id": "L6U18Q4", "skill": "vocabulary", "prompt": "To tell a story about what happened is to ___ it.", "options": ["recount", "publish", "relate"], "answer": 0, "reason": "Recount means tell about it."}, {"id": "L6U18Q5", "skill": "vocabulary", "prompt": "The ability to make pictures in your mind is ___.", "options": ["imagination", "impulse", "technique"], "answer": 0, "reason": "Imagination makes pictures in the mind."}, {"id": "L6U18Q6", "skill": "grammar", "prompt": "I ___ write a story. (a decision now)", "options": ["will", "am going", "am"], "answer": 0, "reason": "Will for a decision."}, {"id": "L6U18Q7", "skill": "grammar", "prompt": "I am going ___ publish it.", "options": ["to", "for", "at"], "answer": 0, "reason": "Going to + verb for plans."}, {"id": "L6U18Q8", "skill": "grammar", "prompt": "I am ___ my editor tomorrow.", "options": ["meeting", "meet", "will meet"], "answer": 0, "reason": "Arranged plans take the present continuous."}, {"id": "L6U18Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["At noon I will be writing the last page.", "At noon I will writing the last page.", "At noon I will be write the last page."], "answer": 0, "reason": "Future continuous: will be + -ing."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

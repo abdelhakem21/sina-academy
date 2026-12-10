@@ -6,7 +6,7 @@
 <title>Families and Friends &middot; Unit 1 &middot; Oxford Discover 1 &middot; Sina Language Academy</title>
 <meta name="description" content="Families and Friends - Oxford Discover 1 Unit 1. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>8 words</li>
         <li>Verb Be</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 1</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-02/index.html">Next unit 2 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 1, "unit": 1, "title": "Families and Friends", "bigQuestion": {"number": 1, "text": "Who are your family and friends?", "subject": "Social Studies: Community"}, "grammar": {"point": "Verb Be", "rule": "I am · You are · He / She / It is · We / They are", "explanation": "We use am, is and are to say who someone is or how they feel. I am. You are. He is. She is. It is. We are. They are. To say no, add not: I am not, he is not (isn't), they are not (aren't).", "explanationAr": "نستخدم ⁨am⁩ مع ⁨I⁩، و ⁨is⁩ مع ⁨he⁩ و ⁨she⁩ و ⁨it⁩، و ⁨are⁩ مع ⁨you⁩ و ⁨we⁩ و ⁨they⁩.", "examples": ["I am Ali.", "He's eight years old.", "They are my parents."], "commonMistake": {"wrong": "He are my brother.", "right": "He is my brother.", "why": "With he, she and it we use is, not are."}}, "words": [{"word": "brother", "ar": "أخ", "def": "a boy who has the same parents as you", "ex": "My brother is ten years old.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/brother.webp"}, {"word": "family", "ar": "عائلة", "def": "a group of people like parents, children and grandparents", "ex": "My family is big.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/family.webp"}, {"word": "father", "ar": "أب", "def": "the man who is your parent", "ex": "My father is a teacher.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/father.webp"}, {"word": "friend", "ar": "صديق", "def": "a person you like and play with", "ex": "Amira is my best friend.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/friend.webp"}, {"word": "grandfather", "ar": "جَدّ", "def": "the father of your mother or father", "ex": "My grandfather is old.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/grandfather.webp"}, {"word": "grandmother", "ar": "جَدّة", "def": "the mother of your mother or father", "ex": "My grandmother makes tasty food.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/grandmother.webp"}, {"word": "mother", "ar": "أم", "def": "the woman who is your parent", "ex": "My mother is kind.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/mother.webp"}, {"word": "sister", "ar": "أخت", "def": "a girl who has the same parents as you", "ex": "I have one sister.", "img": "../../../../assets/vocab/oxford-discover-1/unit-01/sister.webp"}], "moreWords": [{"word": "aunt", "ar": "عمة / خالة"}, {"word": "cousin", "ar": "ابن أو ابنة العم أو الخال"}, {"word": "daughter", "ar": "ابنة"}, {"word": "parents", "ar": "الوالدان"}, {"word": "son", "ar": "ابن"}, {"word": "uncle", "ar": "عم / خال"}], "readingWords": [{"word": "big", "ar": "كبير"}, {"word": "live with", "ar": "يعيش مع"}, {"word": "old", "ar": "قديم"}, {"word": "play", "ar": "يلعب"}, {"word": "share", "ar": "يتشارك"}, {"word": "small", "ar": "صغير"}, {"word": "together", "ar": "معًا"}, {"word": "young", "ar": "صغير السن"}, {"word": "cold", "ar": "بارد"}, {"word": "hot", "ar": "حار"}, {"word": "help", "ar": "يساعد"}], "questions": [{"id": "L1U1Q1", "skill": "vocabulary", "prompt": "My father's mother is my ___.", "options": ["grandmother", "sister", "friend"], "answer": 0, "reason": "Your father's mother is your grandmother."}, {"id": "L1U1Q2", "skill": "vocabulary", "prompt": "A ___ is a person you like and play with.", "options": ["friend", "family", "father"], "answer": 0, "reason": "A friend is someone you like and play with."}, {"id": "L1U1Q3", "skill": "vocabulary", "prompt": "My mother, father and sister are my ___.", "options": ["family", "friend", "brother"], "answer": 0, "reason": "Parents and children together are a family."}, {"id": "L1U1Q4", "skill": "vocabulary", "prompt": "Which word means \"a boy who has the same parents as you\"?", "options": ["brother", "sister", "grandfather"], "answer": 0, "reason": "A brother is a boy in your family with the same parents."}, {"id": "L1U1Q5", "skill": "vocabulary", "prompt": "She is my parents' daughter. She is my ___.", "options": ["sister", "mother", "aunt"], "answer": 0, "reason": "A daughter of your parents is your sister."}, {"id": "L1U1Q6", "skill": "grammar", "prompt": "He ___ eight years old.", "options": ["is", "are", "am"], "answer": 0, "reason": "With he we use is."}, {"id": "L1U1Q7", "skill": "grammar", "prompt": "They ___ my parents.", "options": ["are", "is", "am"], "answer": 0, "reason": "With they we use are."}, {"id": "L1U1Q8", "skill": "grammar", "prompt": "I ___ Ali.", "options": ["am", "is", "are"], "answer": 0, "reason": "With I we always use am."}, {"id": "L1U1Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["She is my sister.", "She are my sister.", "She am my sister."], "answer": 0, "reason": "She takes is."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

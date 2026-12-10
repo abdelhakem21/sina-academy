@@ -6,7 +6,7 @@
 <title>Subtraction &middot; Unit 7 &middot; Oxford Discover 2 &middot; Sina Language Academy</title>
 <meta name="description" content="Subtraction - Oxford Discover 2 Unit 7. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>9 words</li>
         <li>Simple Past Irregular Verbs</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 7</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-06/index.html">&larr; Unit 6</a><a href="../unit-08/index.html">Next unit 8 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 2, "unit": 7, "title": "Subtraction", "bigQuestion": {"number": 4, "text": "When do we use subtraction?", "subject": "Math"}, "grammar": {"point": "Simple Past Irregular Verbs", "rule": "Irregular verbs change: buy - bought, give - gave, go - went, have - had", "explanation": "Some verbs do not take ed in the past. They change: buy becomes bought, give becomes gave, go becomes went. To say no we still use didn't and the verb goes back to its simple form: She didn't buy four.", "explanationAr": "أفعال شاذة لا تأخذ ⁨ed⁩: ⁨buy⁩ تصبح ⁨bought⁩، و ⁨give⁩ تصبح ⁨gave⁩. والنفي بـ ⁨didn't⁩ ويعود الفعل إلى أصله.", "examples": ["Alma bought five cookies.", "She didn't buy four.", "Olivia gave her sister twenty stickers."], "commonMistake": {"wrong": "She didn't bought four cookies.", "right": "She didn't buy four cookies.", "why": "After didn't the verb goes back to buy, not bought."}}, "words": [{"word": "column", "ar": "عمود", "def": "numbers written one under the other", "ex": "Put the numbers in a column.", "img": null}, {"word": "double-digit number", "ar": "عدد من رقمين", "def": "a number with two digits, like 24", "ex": "Twenty-four is a double-digit number.", "img": null}, {"word": "left", "ar": "باقي / متبقي", "def": "still there after some are taken away", "ex": "How many cows are left?", "img": null}, {"word": "minus sign", "ar": "علامة الطرح -", "def": "the sign - that means take away", "ex": "The minus sign means take away.", "img": null}, {"word": "row", "ar": "صف", "def": "numbers written next to each other", "ex": "Write the answers in a row.", "img": null}, {"word": "single-digit number", "ar": "عدد من رقم واحد", "def": "a number with one digit, like 7", "ex": "Seven is a single-digit number.", "img": null}, {"word": "subtraction", "ar": "طرح", "def": "taking one number away from another", "ex": "In subtraction we take away.", "img": null}, {"word": "take away", "ar": "يطرح / يأخذ", "def": "to remove some from a group", "ex": "Take away four from nine.", "img": null}, {"word": "test score", "ar": "درجة الاختبار", "def": "the number of points you get in a test", "ex": "Her test score was ninety.", "img": null}], "moreWords": [{"word": "clean", "ar": "نظيف"}, {"word": "dirty", "ar": "متسخ"}, {"word": "full", "ar": "ممتلئ"}, {"word": "hungry", "ar": "جائع"}, {"word": "thirsty", "ar": "عطشان"}, {"word": "tired", "ar": "متعب"}], "readingWords": [{"word": "backward", "ar": "إلى الخلف"}], "questions": [{"id": "L2U7Q1", "skill": "vocabulary", "prompt": "The sign - is the ___.", "options": ["minus sign", "plus sign", "equals sign"], "answer": 0, "reason": "The minus sign means take away."}, {"id": "L2U7Q2", "skill": "vocabulary", "prompt": "In ___, we take one number away from another.", "options": ["subtraction", "addition", "a test score"], "answer": 0, "reason": "Subtraction means taking away."}, {"id": "L2U7Q3", "skill": "vocabulary", "prompt": "24 is a ___ number.", "options": ["double-digit", "single-digit", "minus"], "answer": 0, "reason": "It has two digits."}, {"id": "L2U7Q4", "skill": "vocabulary", "prompt": "Seven is a ___ number.", "options": ["single-digit", "double-digit", "row"], "answer": 0, "reason": "It has one digit."}, {"id": "L2U7Q5", "skill": "vocabulary", "prompt": "Numbers written one under the other are in a ___.", "options": ["column", "row", "score"], "answer": 0, "reason": "A column goes down the page."}, {"id": "L2U7Q6", "skill": "grammar", "prompt": "Alma ___ five cookies. (buy)", "options": ["bought", "buyed", "buys"], "answer": 0, "reason": "The past of buy is bought."}, {"id": "L2U7Q7", "skill": "grammar", "prompt": "She ___ buy four cookies. (saying no)", "options": ["didn't", "don't", "wasn't"], "answer": 0, "reason": "To say no in the past we use didn't + buy."}, {"id": "L2U7Q8", "skill": "grammar", "prompt": "Olivia ___ her sister twenty stickers. (give)", "options": ["gave", "gived", "gives"], "answer": 0, "reason": "The past of give is gave."}, {"id": "L2U7Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["He didn't go to the store.", "He didn't went to the store.", "He didn't goes to the store."], "answer": 0, "reason": "After didn't the verb is go."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>

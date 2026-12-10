@@ -6,7 +6,7 @@
 <title>Staying Calm Before the Storm &middot; Unit 16 &middot; Oxford Discover 4 &middot; Sina Language Academy</title>
 <meta name="description" content="Staying Calm Before the Storm - Oxford Discover 4 Unit 16. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=1">
+<link rel="stylesheet" href="../../../../assets/unit/unit.css?v=2">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -41,7 +41,7 @@
       <ul class="chips">
         <li>11 words</li>
         <li>Present Perfect with Already, Just and Yet</li>
-        <li>5 stops &middot; about 20 min</li>
+        <li>6 stops &middot; about 25 min</li>
       </ul>
       <div class="hero__cta">
         <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
@@ -62,7 +62,9 @@
     <span class="path__line"></span>
     <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">5</span><span class="stop__t">Quiz</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <span class="path__line"></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
     <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
   </div>
 </nav>
@@ -153,11 +155,35 @@
     </div>
   </section>
 
+  <section class="sec sec--spell" id="spell">
+    <div class="sec__head">
+      <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#c2410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 9.5-9.5a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14.5 6.5l3 3"/><path d="M4 20h6"/></svg></div>
+      <div>
+        <p class="sec__label">Stop 5</p>
+        <h2 class="sec__title">Build the word</h2>
+        <p class="sec__sub">Listen to the word, then tap its letters in the right order.</p>
+      </div>
+    </div>
+    <div class="game">
+      <div class="game__bar">
+        <span class="pill" id="spcount">1 of 4</span>
+        <div class="prog"><i id="spprog"></i></div>
+      </div>
+      <div class="listen__prompt">
+        <button class="listen__play" id="spplay" type="button" aria-label="Play the word"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z"/><path d="M16 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <p class="listen__q" id="spq">Tap the letters you hear</p>
+      </div>
+      <div class="spell__slots" id="spslots" aria-live="polite"></div>
+      <div class="spell__tiles" id="sptiles"></div>
+      <p class="fb" id="spfb" aria-live="polite"></p>
+    </div>
+  </section>
+
   <section class="sec sec--quiz" id="quiz">
     <div class="sec__head">
       <div class="sec__ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#6b4fb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v4"/><path d="M9 20h6"/></svg></div>
       <div>
-        <p class="sec__label">Stop 5</p>
+        <p class="sec__label">Stop 6</p>
         <h2 class="sec__title">Show what you know</h2>
         <p class="sec__sub">9 questions on this unit. You see the answer straight away.</p>
       </div>
@@ -182,9 +208,9 @@
   <div class="finish">
     <div>
       <h2>You finished Unit 16</h2>
-      <p id="finishMsg">Tap through the five stops to fill your stars.</p>
+      <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
   </div>
 
   <nav class="nextunit"><a href="../unit-15/index.html">&larr; Unit 15</a><a href="../unit-17/index.html">Next unit 17 &rarr;</a></nav>
@@ -194,6 +220,6 @@
 </main>
 
 <script type="application/json" id="unit-data">{"course": "oxford-discover", "level": 4, "unit": 16, "title": "Staying Calm Before the Storm", "bigQuestion": {"number": 8, "text": "What can we learn from nature’s power?", "subject": "Earth Science"}, "grammar": {"point": "Present Perfect with Already, Just and Yet", "rule": "already = before now · just = a moment ago · yet = in questions and negatives", "explanation": "Already says something happened earlier than expected: They have already bought batteries. Just says it happened a moment ago: The storm has just started. Yet goes at the end of questions and negatives: Have you packed yet?", "explanationAr": "⁨already⁩ تعني أنه وقع بالفعل، و ⁨just⁩ أنه وقع للتو، و ⁨yet⁩ تأتي في السؤال والنفي بمعنى بعد.", "examples": ["They have already bought batteries.", "The storm has just started.", "Have you packed yet?"], "commonMistake": {"wrong": "They already have bought batteries.", "right": "They have already bought batteries.", "why": "Already goes between have and the past participle."}}, "words": [{"word": "batteries", "ar": "بطاريات", "def": "small objects that store power for lights and radios", "ex": "We keep batteries for the flashlight.", "img": null}, {"word": "bottled water", "ar": "مياه معبأة", "def": "water sold in plastic bottles", "ex": "The family has bottled water for the storm.", "img": null}, {"word": "canned food", "ar": "طعام معلب", "def": "food kept in metal tins for a long time", "ex": "We keep canned food in the cupboard.", "img": null}, {"word": "cash", "ar": "نقود", "def": "money in notes and coins", "ex": "Take some cash in case the power is out.", "img": null}, {"word": "emergency", "ar": "حالة طارئة", "def": "a sudden dangerous situation", "ex": "Call this number in an emergency.", "img": null}, {"word": "first-aid kit", "ar": "حقيبة إسعافات أولية", "def": "a box of things to help small injuries", "ex": "The first-aid kit has plasters and bandages.", "img": null}, {"word": "flashlight", "ar": "كشاف", "def": "a small lamp you carry in your hand", "ex": "We use a flashlight when the power is out.", "img": null}, {"word": "sleeping bag", "ar": "كيس نوم", "def": "a warm bag you sleep in", "ex": "He sleeps in a sleeping bag.", "img": null}, {"word": "storm shelter", "ar": "ملجأ من العاصفة", "def": "a safe place to stay during a storm", "ex": "The family went to the storm shelter.", "img": null}, {"word": "storm shutters", "ar": "ألواح حماية من العاصفة", "def": "strong covers for windows during a storm", "ex": "They closed the storm shutters.", "img": null}, {"word": "supplies", "ar": "إمدادات / مؤن", "def": "the things you need for a situation", "ex": "We have enough supplies for three days.", "img": null}], "moreWords": [{"word": "destroyed", "ar": "دمّر"}, {"word": "inland", "ar": "ناحية الداخل"}, {"word": "landfall", "ar": "وصول العاصفة لليابسة"}, {"word": "trunk", "ar": "صندوق السيارة"}], "readingWords": [{"word": "turn back", "ar": "يعود"}, {"word": "turn down", "ar": "يخفض / يرفض"}, {"word": "turn in", "ar": "يسلم"}, {"word": "turn on", "ar": "يشغل"}, {"word": "turn over", "ar": "يقلب"}, {"word": "turn up", "ar": "يرفع الصوت / يحضر"}], "questions": [{"id": "L4U16Q1", "skill": "vocabulary", "prompt": "A ___ is a box of things to help small injuries.", "options": ["first-aid kit", "sleeping bag", "flashlight"], "answer": 0, "reason": "First-aid kits treat injuries."}, {"id": "L4U16Q2", "skill": "vocabulary", "prompt": "A small lamp you carry is a ___.", "options": ["flashlight", "battery", "shutter"], "answer": 0, "reason": "Flashlights are hand lamps."}, {"id": "L4U16Q3", "skill": "vocabulary", "prompt": "Food kept in metal tins is ___.", "options": ["canned food", "bottled water", "cash"], "answer": 0, "reason": "Canned food is in tins."}, {"id": "L4U16Q4", "skill": "vocabulary", "prompt": "The things you need for a situation are your ___.", "options": ["supplies", "victims", "shelters"], "answer": 0, "reason": "Supplies are what you need."}, {"id": "L4U16Q5", "skill": "vocabulary", "prompt": "A safe place to stay during a storm is a ___.", "options": ["storm shelter", "playground", "port"], "answer": 0, "reason": "Shelters keep you safe."}, {"id": "L4U16Q6", "skill": "grammar", "prompt": "They have ___ bought batteries. (before now)", "options": ["already", "yet", "just"], "answer": 0, "reason": "Already means before now."}, {"id": "L4U16Q7", "skill": "grammar", "prompt": "The storm has ___ started. (a moment ago)", "options": ["just", "yet", "already"], "answer": 0, "reason": "Just means a moment ago."}, {"id": "L4U16Q8", "skill": "grammar", "prompt": "Have you packed ___?", "options": ["yet", "already", "just"], "answer": 0, "reason": "Questions end with yet."}, {"id": "L4U16Q9", "skill": "grammar", "prompt": "Which sentence is correct?", "options": ["She has already closed the shutters.", "She already has closed the shutters.", "She has closed already the shutters."], "answer": 0, "reason": "Already goes between has and the past participle."}]}</script>
-<script src="../../../../assets/unit/unit.js?v=1" defer></script>
+<script src="../../../../assets/unit/unit.js?v=2" defer></script>
 </body>
 </html>
