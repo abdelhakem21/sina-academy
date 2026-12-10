@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "note": "Original illustrations made for Sina Language Academy; no book artwork is used. assets/vocab/words/ holds one picture per word, reused across units and books.",
  "books": [
   {
@@ -1287,7 +1287,98 @@
       {
        "word": "apartment",
        "ar": "شقة",
-       "file": "assets/vocab/words/apartment.webp",
+       "file": "assets/vocab/oxford-discover-1/unit-13/apartment.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "building",
+       "ar": "مبنى / عمارة",
+       "file": "assets/vocab/oxford-discover-1/unit-13/building.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "city",
+       "ar": "مدينة كبيرة",
+       "file": "assets/vocab/oxford-discover-1/unit-13/city.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "neighborhood",
+       "ar": "الحي / المنطقة",
+       "file": "assets/vocab/oxford-discover-1/unit-13/neighborhood.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "street",
+       "ar": "شارع",
+       "file": "assets/vocab/oxford-discover-1/unit-13/street.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "the country",
+       "ar": "الريف",
+       "file": "assets/vocab/oxford-discover-1/unit-13/the-country.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "town",
+       "ar": "بلدة",
+       "file": "assets/vocab/oxford-discover-1/unit-13/town.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "world",
+       "ar": "العالم",
+       "file": "assets/vocab/oxford-discover-1/unit-13/world.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "boring",
+       "ar": "ممل",
+       "file": "assets/vocab/oxford-discover-1/unit-13/boring.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "dangerous",
+       "ar": "خطير",
+       "file": "assets/vocab/oxford-discover-1/unit-13/dangerous.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "interesting",
+       "ar": "ممتع / مثير للاهتمام",
+       "file": "assets/vocab/oxford-discover-1/unit-13/interesting.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "noisy",
+       "ar": "صاخب",
+       "file": "assets/vocab/oxford-discover-1/unit-13/noisy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "quiet",
+       "ar": "هادئ",
+       "file": "assets/vocab/oxford-discover-1/unit-13/quiet.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "safe",
+       "ar": "آمن",
+       "file": "assets/vocab/oxford-discover-1/unit-13/safe.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -1298,7 +1389,106 @@
      "title": "City Mouse and Country Mouse",
      "page": "courses/oxford-discover/games/l1-unit-14.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "cornfield",
+       "ar": "حقل ذرة",
+       "file": "assets/vocab/oxford-discover-1/unit-14/cornfield.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "department store",
+       "ar": "متجر كبير متعدد الأقسام",
+       "file": "assets/vocab/oxford-discover-1/unit-14/department-store.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hotel",
+       "ar": "فندق",
+       "file": "assets/vocab/oxford-discover-1/unit-14/hotel.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "movie theater",
+       "ar": "سينما",
+       "file": "assets/vocab/oxford-discover-1/unit-14/movie-theater.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "new",
+       "ar": "جديد",
+       "file": "assets/vocab/oxford-discover-1/unit-14/new.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "old",
+       "ar": "قديم",
+       "file": "assets/vocab/oxford-discover-1/unit-14/old.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "orchard",
+       "ar": "بستان فواكه",
+       "file": "assets/vocab/oxford-discover-1/unit-14/orchard.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "restaurant",
+       "ar": "مطعم",
+       "file": "assets/vocab/oxford-discover-1/unit-14/restaurant.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "bakery",
+       "ar": "مخبز",
+       "file": "assets/vocab/oxford-discover-1/unit-14/bakery.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "drugstore",
+       "ar": "صيدلية",
+       "file": "assets/vocab/oxford-discover-1/unit-14/drugstore.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "library",
+       "ar": "مكتبة",
+       "file": "assets/vocab/oxford-discover-1/unit-14/library.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "museum",
+       "ar": "متحف",
+       "file": "assets/vocab/oxford-discover-1/unit-14/museum.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "park",
+       "ar": "حديقة عامة",
+       "file": "assets/vocab/oxford-discover-1/unit-14/park.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "supermarket",
+       "ar": "سوبر ماركت",
+       "file": "assets/vocab/oxford-discover-1/unit-14/supermarket.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 15,
@@ -2399,7 +2589,15 @@
      "title": "Around town",
      "page": "primary-2/power-up/games/unit-8.html",
      "wordCount": 16,
-     "words": []
+     "words": [
+      {
+       "word": "library",
+       "ar": "مكتبة",
+       "file": "assets/vocab/words/library.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 9,
@@ -2407,6 +2605,20 @@
      "page": "primary-2/power-up/games/unit-9.html",
      "wordCount": 17,
      "words": [
+      {
+       "word": "dangerous",
+       "ar": "خطير",
+       "file": "assets/vocab/words/dangerous.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "boring",
+       "ar": "ممل",
+       "file": "assets/vocab/words/boring.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "apartment",
        "ar": "شقة",
@@ -2589,6 +2801,27 @@
        "file": "assets/vocab/words/teacher.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "new",
+       "ar": "جديد",
+       "file": "assets/vocab/words/new.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "old",
+       "ar": "قديم",
+       "file": "assets/vocab/words/old.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "library",
+       "ar": "مكتبة",
+       "file": "assets/vocab/words/library.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
       }
      ]
     },
@@ -2638,6 +2871,13 @@
        "word": "friend",
        "ar": "صديق",
        "file": "assets/vocab/words/friend.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "park",
+       "ar": "حديقة عامة",
+       "file": "assets/vocab/words/park.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
