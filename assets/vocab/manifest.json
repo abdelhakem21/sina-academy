@@ -647,14 +647,212 @@
      "title": "The Four Seasons",
      "page": "courses/oxford-discover/games/l1-unit-07.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "cold",
+       "ar": "بارد",
+       "file": "assets/vocab/oxford-discover-1/unit-07/cold.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cool",
+       "ar": "منعش البرودة",
+       "file": "assets/vocab/oxford-discover-1/unit-07/cool.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hot",
+       "ar": "حار",
+       "file": "assets/vocab/oxford-discover-1/unit-07/hot.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "long",
+       "ar": "طويل",
+       "file": "assets/vocab/oxford-discover-1/unit-07/long.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rain",
+       "ar": "مطر",
+       "file": "assets/vocab/oxford-discover-1/unit-07/rain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "short",
+       "ar": "قصير",
+       "file": "assets/vocab/oxford-discover-1/unit-07/short.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "snow",
+       "ar": "ثلج",
+       "file": "assets/vocab/oxford-discover-1/unit-07/snow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "warm",
+       "ar": "دافئ",
+       "file": "assets/vocab/oxford-discover-1/unit-07/warm.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cloudy",
+       "ar": "غائم",
+       "file": "assets/vocab/oxford-discover-1/unit-07/cloudy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rainy",
+       "ar": "ممطر",
+       "file": "assets/vocab/oxford-discover-1/unit-07/rainy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "snowy",
+       "ar": "مثلج",
+       "file": "assets/vocab/oxford-discover-1/unit-07/snowy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sunny",
+       "ar": "مشمس",
+       "file": "assets/vocab/oxford-discover-1/unit-07/sunny.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "weather",
+       "ar": "الطقس",
+       "file": "assets/vocab/oxford-discover-1/unit-07/weather.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "windy",
+       "ar": "عاصف",
+       "file": "assets/vocab/oxford-discover-1/unit-07/windy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 8,
      "title": "The Seasons of Arnold’s Apple Tree",
      "page": "courses/oxford-discover/games/l1-unit-08.html",
      "wordCount": 14,
-     "words": []
+     "words": [
+      {
+       "word": "bring",
+       "ar": "يجلب",
+       "file": "assets/vocab/oxford-discover-1/unit-08/bring.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "build a snowman",
+       "ar": "يبني رجل ثلج",
+       "file": "assets/vocab/oxford-discover-1/unit-08/build-a-snowman.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "build a tree house",
+       "ar": "يبني بيت على الشجرة",
+       "file": "assets/vocab/oxford-discover-1/unit-08/build-a-tree-house.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fall",
+       "ar": "يتساقط / يسقط",
+       "file": "assets/vocab/oxford-discover-1/unit-08/fall.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grow",
+       "ar": "ينمو / يزرع",
+       "file": "assets/vocab/oxford-discover-1/unit-08/grow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "make a swing",
+       "ar": "يصنع أرجوحة",
+       "file": "assets/vocab/oxford-discover-1/unit-08/make-a-swing.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "make apple pie",
+       "ar": "يصنع فطيرة تفاح",
+       "file": "assets/vocab/oxford-discover-1/unit-08/make-apple-pie.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "watch",
+       "ar": "يراقب / يشاهد",
+       "file": "assets/vocab/oxford-discover-1/unit-08/watch.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "drink hot chocolate",
+       "ar": "يشرب شوكولاتة ساخنة",
+       "file": "assets/vocab/oxford-discover-1/unit-08/drink-hot-chocolate.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "eat ice cream",
+       "ar": "يأكل آيس كريم",
+       "file": "assets/vocab/oxford-discover-1/unit-08/eat-ice-cream.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "fly a kite",
+       "ar": "يطيّر طائرة ورقية",
+       "file": "assets/vocab/oxford-discover-1/unit-08/fly-a-kite.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "go to the beach",
+       "ar": "يذهب إلى الشاطئ",
+       "file": "assets/vocab/oxford-discover-1/unit-08/go-to-the-beach.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "plant flowers",
+       "ar": "يزرع زهور",
+       "file": "assets/vocab/oxford-discover-1/unit-08/plant-flowers.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "ride a bicycle",
+       "ar": "يركب الدراجة",
+       "file": "assets/vocab/oxford-discover-1/unit-08/ride-a-bicycle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 9,
@@ -1057,6 +1255,13 @@
        "word": "river",
        "ar": "نهر",
        "file": "assets/vocab/words/river.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "windy",
+       "ar": "عاصف / فيه رياح",
+       "file": "assets/vocab/words/windy.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -1597,7 +1802,15 @@
      "title": "Celebration time!",
      "page": "primary-2/power-up/games/unit-3.html",
      "wordCount": 17,
-     "words": []
+     "words": [
+      {
+       "word": "short",
+       "ar": "قصير",
+       "file": "assets/vocab/words/short.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 4,
@@ -1677,6 +1890,41 @@
      "page": "primary-2/power-up/games/unit-6.html",
      "wordCount": 14,
      "words": [
+      {
+       "word": "rain",
+       "ar": "مطر",
+       "file": "assets/vocab/words/rain.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "hot",
+       "ar": "حار",
+       "file": "assets/vocab/words/hot.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cold",
+       "ar": "بارد",
+       "file": "assets/vocab/words/cold.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sunny",
+       "ar": "مشمس",
+       "file": "assets/vocab/words/sunny.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "snow",
+       "ar": "ثلج",
+       "file": "assets/vocab/words/snow.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "T-shirt",
        "ar": "تي شيرت",
@@ -1960,7 +2208,15 @@
      "title": "How can we help?",
      "page": "primary-1/cambridge-primary-path/games/unit-6.html",
      "wordCount": 21,
-     "words": []
+     "words": [
+      {
+       "word": "bring",
+       "ar": "يجلب",
+       "file": "assets/vocab/words/bring.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 7,
@@ -1989,7 +2245,15 @@
      "title": "What is imagination?",
      "page": "primary-1/cambridge-primary-path/games/unit-8.html",
      "wordCount": 21,
-     "words": []
+     "words": [
+      {
+       "word": "hot",
+       "ar": "حار",
+       "file": "assets/vocab/words/hot.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
     },
     {
      "unit": 9,
@@ -1997,6 +2261,48 @@
      "page": "primary-1/cambridge-primary-path/games/unit-9.html",
      "wordCount": 21,
      "words": [
+      {
+       "word": "sunny",
+       "ar": "مشمس",
+       "file": "assets/vocab/words/sunny.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cold",
+       "ar": "بارد",
+       "file": "assets/vocab/words/cold.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "windy",
+       "ar": "عاصف",
+       "file": "assets/vocab/words/windy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "rainy",
+       "ar": "ممطر",
+       "file": "assets/vocab/words/rainy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "snowy",
+       "ar": "مثلج",
+       "file": "assets/vocab/words/snowy.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "warm",
+       "ar": "دافئ",
+       "file": "assets/vocab/words/warm.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
       {
        "word": "pants",
        "ar": "بنطال",
