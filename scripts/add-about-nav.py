@@ -33,6 +33,19 @@ def rel_root_from_href(href):
     return None
 
 
+def ensure_nav_js(html):
+    """Every page with the pill nav loads assets/nav.js (one line high, scrolls on a phone)."""
+    if "assets/nav.js" in html:
+        return html, True
+    m = re.search(r'<nav class="ph-nav"[^>]*>', html)
+    first = re.search(r'<a href="([^"]*)"', html[m.end():]) if m else None
+    prefix = rel_root_from_href(first.group(1)) if first else None
+    if prefix is None or "</body>" not in html:
+        return html, False
+    tag = '<script src="%sassets/nav.js" defer></script>\n' % prefix
+    return html.replace("</body>", tag + "</body>", 1), True
+
+
 def patch_ph(html):
     m = re.search(r'<nav class="ph-nav"[^>]*>.*?</nav>', html, re.S)
     if not m:
@@ -71,7 +84,7 @@ def patch_special(html):
 
 
 def main():
-    counts = {"ph": 0, "od": 0, "special": 0, "already": 0, "skipped": 0}
+    counts = {"ph": 0, "od": 0, "special": 0, "already": 0, "skipped": 0, "navjs": 0}
     problems = []
     for base, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d not in (".git", "node_modules")]
@@ -81,6 +94,11 @@ def main():
             path = os.path.join(base, name)
             rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
             html = open(path, encoding="utf-8").read()
+            if 'class="ph-nav"' in html:
+                html, ok = ensure_nav_js(html)
+                if ok:
+                    counts["navjs"] += 1
+                open(path, "w", encoding="utf-8").write(html)
             if '>%s</a>' % LINK in html:
                 counts["already"] += 1
                 continue

@@ -272,6 +272,19 @@ body { background: #fff; color: var(--ph-ink); font-family: var(--ph-text); }
 .ph-route[hidden] { display: none; }
 .ph-nav a[hidden] { display: none; }
 
+/* Phone: the pill row stays one line high and scrolls sideways instead of stacking.
+   assets/nav.js brings the current page's pill into view on load. */
+@media (max-width: 767px) {
+    .ph-nav {
+        flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
+        scrollbar-width: none; -ms-overflow-style: none;
+        -webkit-overflow-scrolling: touch;
+        margin-right: -20px; padding: 4px 20px 6px 0;
+    }
+    .ph-nav::-webkit-scrollbar { display: none; }
+    .ph-nav a { flex: 0 0 auto; }
+}
+
 @media (min-width: 768px) {
     .ph-wrap { padding: 36px 36px 56px; }
 }
