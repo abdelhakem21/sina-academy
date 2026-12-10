@@ -135,3 +135,13 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
   .od-sec__title{font-size:1.3rem}
   .od-qtext{font-size:1.25rem}
 }
+
+@media (max-width:760px){
+  .od-hero{grid-template-columns:1fr;gap:6px;padding:26px 22px}
+  .od-hero .od-sub-ar{grid-column:1;grid-row:auto;text-align:left;margin-top:8px}
+  .od-hero .od-metarow{margin-top:18px}
+  .od-hero .od-pill{font-size:.8rem;padding:6px 12px}
+  .od-sec{flex-wrap:wrap;gap:8px}
+  .od-sec__count{margin-left:0;width:100%;font-size:.84rem}
+  .od-tab{padding:11px 16px;font-size:.95rem}
+}
