@@ -12,6 +12,7 @@
   }
   var KEY = "sina-exam:" + (E.title || "") + ":" + qs.length;
   var state = { name: "", age: "", email: "", phone: "", i: 0, answers: [], done: false, warnFinish: false, startedAt: 0 };
+  var submitWarn = false;
 
   function $(id) { return document.getElementById(id); }
   function fmt(n) { return (Math.round(Number(n) * 2) / 2).toString(); }
@@ -183,6 +184,8 @@
   }
 
   function renderQuestion() {
+    submitWarn = false;
+    $("submitNowBtn").textContent = "Finish now and see my level";
     var q = qs[state.i];
     $("progressText").textContent = "Question " + (state.i + 1) + " of " + qs.length;
     $("progressFill").style.width = Math.round(((state.i) / qs.length) * 100) + "%";
@@ -452,8 +455,11 @@
   });
   $("submitNowBtn").addEventListener("click", function () {
     var blank = qs.length - answeredCount();
-    if (blank > 0 && !window.confirm(blank + " question" + (blank === 1 ? " is" : "s are") +
-      " still empty. Finish now and get a level from the answers you gave?")) return;
+    if (blank > 0 && !submitWarn) {
+      submitWarn = true;
+      $("submitNowBtn").textContent = blank + " still empty. Tap again to finish anyway.";
+      return;
+    }
     finish();
   });
   $("againBtn").addEventListener("click", function () {
