@@ -106,6 +106,19 @@ work on without asking anything.
    until the next successful build. After a push, wait 40-90 seconds and check
    the page returns 200 with `curl -s -o /dev/null -w '%{http_code}'`.
 
+## Page shell
+
+Games pages must sit inside the same shell as the unit page they belong to. The
+unit pages load `assets/site.css`, `assets/courses.css` and `assets/oxford.css`
+(there is no `od.css`); the games pages load the same three plus
+`assets/vocab.css`, which only styles the game and word-card classes and has no
+global element rules. Keep the header identical: same brand block, same pill
+nav, breadcrumb ending in "/ Games", kicker reading "<Book> · Big Question <N>"
+(the number comes from the data file, so paired units show the same one), same
+`h1`, same `ph-ox-sub`, and a `ph-ox-unitnav` with "← Unit N-1", "The unit page"
+and "Unit N+1 →". Do not restyle the shell; only the inside of the cards is
+ours.
+
 ## The hard limit
 
 `tools image create` allows **210 pictures per day**, then fails with "daily
