@@ -1,0 +1,4421 @@
+{
+ "schemaVersion": 1,
+ "course": "oxford-discover",
+ "book": "Oxford Discover",
+ "edition": "2nd edition",
+ "level": 5,
+ "stage": "Primary 5",
+ "targetLanguage": "en",
+ "supportLanguage": "ar",
+ "unitCount": 18,
+ "units": [
+  {
+   "unit": 1,
+   "title": "Dreaming of Dodos",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Why do we protect animals?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Present Perfect and Present Perfect Continuous",
+    "rule": "have / has + past participle · have / has been + verb + ing",
+    "explanation": "The present perfect says something is finished: Scientists have found the bones. The present perfect continuous says something has been going on and may still be going on: Animals have been disappearing for years.",
+    "explanationAr": "المضارع التام لحاجة خلصت، و التام المستمر لحاجة مستمرة: have been disappearing.",
+    "examples": [
+     "Scientists have found the bones.",
+     "Animals have been disappearing for years.",
+     "The dodo has been extinct for a long time."
+    ],
+    "commonMistake": {
+     "wrong": "Animals have been disappear for years.",
+     "right": "Animals have been disappearing for years.",
+     "why": "After have been we need the -ing form."
+    }
+   },
+   "words": [
+    {
+     "word": "dodo",
+     "arabic": "طائر الدودو المنقرض",
+     "definition": "a big bird that could not fly and is now extinct",
+     "example": "The dodo lived on an island long ago."
+    },
+    {
+     "word": "elephant bird",
+     "arabic": "طائر الفيل",
+     "definition": "a huge bird from Madagascar that is extinct",
+     "example": "The elephant bird was taller than a person."
+    },
+    {
+     "word": "endangered",
+     "arabic": "مهدد بالانقراض",
+     "definition": "in danger of disappearing for ever",
+     "example": "Tigers are endangered animals."
+    },
+    {
+     "word": "exploit",
+     "arabic": "يستغل",
+     "definition": "to use something in a way that harms it",
+     "example": "People exploited the birds for their feathers."
+    },
+    {
+     "word": "extinct",
+     "arabic": "منقرض",
+     "definition": "not existing any more",
+     "example": "The dodo became extinct."
+    },
+    {
+     "word": "habitat",
+     "arabic": "الموطن الطبيعي",
+     "definition": "the natural home of an animal or plant",
+     "example": "The forest is the tiger's habitat."
+    },
+    {
+     "word": "quagga",
+     "arabic": "كواجا (حمار وحشي منقرض)",
+     "definition": "an animal like a zebra that is extinct",
+     "example": "The quagga lived in Africa."
+    },
+    {
+     "word": "sanctuary",
+     "arabic": "محمية / ملاذ آمن",
+     "definition": "a safe place where animals are protected",
+     "example": "The sanctuary protects rare birds."
+    },
+    {
+     "word": "sea wolf",
+     "arabic": "ذئب البحر (نوع من الفقمة)",
+     "definition": "a large sea animal also called the sea lion",
+     "example": "The sea wolf swims near the rocks."
+    },
+    {
+     "word": "species",
+     "arabic": "نوع / فصيلة",
+     "definition": "a group of animals that are alike and can have young",
+     "example": "This species lives only here."
+    },
+    {
+     "word": "survive",
+     "arabic": "ينجو / يعيش",
+     "definition": "to stay alive",
+     "example": "Few animals can survive without water."
+    },
+    {
+     "word": "wooly mammoth",
+     "arabic": "الماموث الصوفي",
+     "definition": "a huge hairy elephant from the Ice Age",
+     "example": "The wooly mammoth is extinct."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "atmosphere",
+     "arabic": "الغلاف الجوي"
+    },
+    {
+     "word": "eventually",
+     "arabic": "في النهاية"
+    },
+    {
+     "word": "existed",
+     "arabic": "كان موجودًا"
+    },
+    {
+     "word": "mammals",
+     "arabic": "ثدييات"
+    },
+    {
+     "word": "rare",
+     "arabic": "نادر"
+    },
+    {
+     "word": "suffered",
+     "arabic": "عانى"
+    }
+   ],
+   "readingWords": [
+    "adjustable",
+    "adorable",
+    "avoidable",
+    "comfortable",
+    "dependable",
+    "excitable",
+    "preventable",
+    "solvable"
+   ],
+   "questions": [
+    {
+     "id": "L5U1Q1",
+     "skill": "vocabulary",
+     "prompt": "An animal that does not exist any more is ___.",
+     "options": [
+      "extinct",
+      "endangered",
+      "rare"
+     ],
+     "answer": 0,
+     "reason": "Extinct means gone for ever."
+    },
+    {
+     "id": "L5U1Q2",
+     "skill": "vocabulary",
+     "prompt": "The natural home of an animal is its ___.",
+     "options": [
+      "habitat",
+      "sanctuary",
+      "species"
+     ],
+     "answer": 0,
+     "reason": "Habitats are natural homes."
+    },
+    {
+     "id": "L5U1Q3",
+     "skill": "vocabulary",
+     "prompt": "A ___ is a safe place where animals are protected.",
+     "options": [
+      "sanctuary",
+      "habitat",
+      "museum"
+     ],
+     "answer": 0,
+     "reason": "Sanctuaries protect animals."
+    },
+    {
+     "id": "L5U1Q4",
+     "skill": "vocabulary",
+     "prompt": "A group of animals that are alike is a ___.",
+     "options": [
+      "species",
+      "sanctuary",
+      "habitat"
+     ],
+     "answer": 0,
+     "reason": "Species is the group name."
+    },
+    {
+     "id": "L5U1Q5",
+     "skill": "vocabulary",
+     "prompt": "To stay alive is to ___.",
+     "options": [
+      "survive",
+      "exploit",
+      "vanish"
+     ],
+     "answer": 0,
+     "reason": "Survive means stay alive."
+    },
+    {
+     "id": "L5U1Q6",
+     "skill": "grammar",
+     "prompt": "Scientists ___ found the bones.",
+     "options": [
+      "have",
+      "has",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With scientists (they) we use have."
+    },
+    {
+     "id": "L5U1Q7",
+     "skill": "grammar",
+     "prompt": "Animals have been ___ for years.",
+     "options": [
+      "disappearing",
+      "disappear",
+      "disappeared"
+     ],
+     "answer": 0,
+     "reason": "After have been we use the -ing form."
+    },
+    {
+     "id": "L5U1Q8",
+     "skill": "grammar",
+     "prompt": "The dodo ___ been extinct for a long time.",
+     "options": [
+      "has",
+      "have",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "With the dodo (it) we use has."
+    },
+    {
+     "id": "L5U1Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "People have been hunting these birds for years.",
+      "People have been hunt these birds for years.",
+      "People has been hunting these birds for years."
+     ],
+     "answer": 0,
+     "reason": "Have been + -ing with people."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "Save Our Tigers!",
+   "bigQuestion": {
+    "number": 1,
+    "text": "Why do we protect animals?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Review of Tenses",
+    "rule": "present simple for facts · present continuous for now · past simple for finished past · present perfect for past and now",
+    "explanation": "Choose the tense by meaning. Facts take the present simple: Tigers live in Asia. Something happening now takes the present continuous: The tracker is following a tiger. A finished past action takes the past simple: They found a cub yesterday. A past action that matters now takes the present perfect: The population has grown.",
+    "explanationAr": "اختار الزمن حسب المعنى: حقائق (مضارع بسيط)، دلوقتي (مستمر)، ماضي خلص (بسيط)، ماضي مهم دلوقتي (تام).",
+    "examples": [
+     "Tigers live in Asia.",
+     "The tracker is following a tiger.",
+     "The population has grown since 2010."
+    ],
+    "commonMistake": {
+     "wrong": "Tigers are living in Asia.",
+     "right": "Tigers live in Asia.",
+     "why": "A general fact takes the present simple."
+    }
+   },
+   "words": [
+    {
+     "word": "conservation",
+     "arabic": "الحفاظ على البيئة",
+     "definition": "protecting nature so it is not destroyed",
+     "example": "Conservation saves wild animals."
+    },
+    {
+     "word": "damaged",
+     "arabic": "متضرر",
+     "definition": "broken or harmed",
+     "example": "The forest was damaged by fire."
+    },
+    {
+     "word": "diverse",
+     "arabic": "متنوع",
+     "definition": "with many different kinds",
+     "example": "The jungle is diverse and full of life."
+    },
+    {
+     "word": "identify",
+     "arabic": "يتعرف على / يحدد",
+     "definition": "to say what something is",
+     "example": "The tracker can identify each tiger."
+    },
+    {
+     "word": "inspire",
+     "arabic": "يُلهم",
+     "definition": "to make someone want to do something",
+     "example": "Her work inspires young scientists."
+    },
+    {
+     "word": "naturalist",
+     "arabic": "عالم طبيعة",
+     "definition": "a person who studies plants and animals",
+     "example": "The naturalist wrote about tigers."
+    },
+    {
+     "word": "poaching",
+     "arabic": "الصيد الجائر",
+     "definition": "hunting animals when it is against the law",
+     "example": "Poaching is a danger to tigers."
+    },
+    {
+     "word": "population",
+     "arabic": "عدد السكان / الجماعة",
+     "definition": "the number of animals or people in a place",
+     "example": "The tiger population is growing."
+    },
+    {
+     "word": "preservation",
+     "arabic": "الحفاظ / الصيانة",
+     "definition": "keeping something in good condition",
+     "example": "The preservation of forests matters."
+    },
+    {
+     "word": "protect",
+     "arabic": "يحمي",
+     "definition": "to keep someone or something safe",
+     "example": "Rangers protect the tigers."
+    },
+    {
+     "word": "reserve",
+     "arabic": "محمية",
+     "definition": "an area where animals are kept safe",
+     "example": "The reserve is home to many tigers."
+    },
+    {
+     "word": "tracker",
+     "arabic": "متتبع / قائف الأثر",
+     "definition": "a person who follows animal footprints",
+     "example": "The tracker follows the tiger's prints."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "hunter",
+     "arabic": "صياد"
+    },
+    {
+     "word": "injuries",
+     "arabic": "إصابات"
+    },
+    {
+     "word": "jungles",
+     "arabic": "غابات استوائية"
+    },
+    {
+     "word": "mission",
+     "arabic": "مهمة"
+    },
+    {
+     "word": "national park",
+     "arabic": "حديقة وطنية"
+    },
+    {
+     "word": "wildlife",
+     "arabic": "الحياة البرية"
+    }
+   ],
+   "readingWords": [
+    "bright",
+    "error",
+    "injure",
+    "preserve",
+    "provide",
+    "starving",
+    "tale",
+    "timid"
+   ],
+   "questions": [
+    {
+     "id": "L5U2Q1",
+     "skill": "vocabulary",
+     "prompt": "Protecting nature so it is not destroyed is ___.",
+     "options": [
+      "conservation",
+      "poaching",
+      "population"
+     ],
+     "answer": 0,
+     "reason": "Conservation protects nature."
+    },
+    {
+     "id": "L5U2Q2",
+     "skill": "vocabulary",
+     "prompt": "Hunting animals against the law is ___.",
+     "options": [
+      "poaching",
+      "conservation",
+      "preservation"
+     ],
+     "answer": 0,
+     "reason": "Poaching is illegal hunting."
+    },
+    {
+     "id": "L5U2Q3",
+     "skill": "vocabulary",
+     "prompt": "A person who studies plants and animals is a ___.",
+     "options": [
+      "naturalist",
+      "tracker",
+      "hunter"
+     ],
+     "answer": 0,
+     "reason": "Naturalists study nature."
+    },
+    {
+     "id": "L5U2Q4",
+     "skill": "vocabulary",
+     "prompt": "An area where animals are kept safe is a ___.",
+     "options": [
+      "reserve",
+      "plantation",
+      "harbour"
+     ],
+     "answer": 0,
+     "reason": "Reserves protect animals."
+    },
+    {
+     "id": "L5U2Q5",
+     "skill": "vocabulary",
+     "prompt": "The number of animals in a place is its ___.",
+     "options": [
+      "population",
+      "species",
+      "habitat"
+     ],
+     "answer": 0,
+     "reason": "Population is the number."
+    },
+    {
+     "id": "L5U2Q6",
+     "skill": "grammar",
+     "prompt": "Tigers ___ in Asia. (a fact)",
+     "options": [
+      "live",
+      "are living",
+      "lived"
+     ],
+     "answer": 0,
+     "reason": "A general fact takes the present simple."
+    },
+    {
+     "id": "L5U2Q7",
+     "skill": "grammar",
+     "prompt": "The tracker ___ a tiger right now.",
+     "options": [
+      "is following",
+      "follows",
+      "followed"
+     ],
+     "answer": 0,
+     "reason": "Happening now takes the present continuous."
+    },
+    {
+     "id": "L5U2Q8",
+     "skill": "grammar",
+     "prompt": "They ___ a cub yesterday.",
+     "options": [
+      "found",
+      "have found",
+      "find"
+     ],
+     "answer": 0,
+     "reason": "Yesterday needs the past simple."
+    },
+    {
+     "id": "L5U2Q9",
+     "skill": "grammar",
+     "prompt": "The population ___ since 2010.",
+     "options": [
+      "has grown",
+      "grew",
+      "grows"
+     ],
+     "answer": 0,
+     "reason": "Since 2010 connects past and now, so we use the present perfect."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "“The Cavity” and “Have You Any Idea?”",
+   "bigQuestion": {
+    "number": 2,
+    "text": "What are teeth for?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Modals of Ability",
+    "rule": "can / can't · could / couldn't · be able to",
+    "explanation": "Can and can't talk about ability now: A dog can crush bones. Could and couldn't talk about ability in the past: It couldn't open the jar. Be able to works in every tense: It will be able to eat hard food.",
+    "explanationAr": "can للقدرة دلوقتي، could للقدرة في الماضي، و be able to في أي زمن.",
+    "examples": [
+     "A dog can crush bones.",
+     "It couldn't open the jar.",
+     "It will be able to eat hard food."
+    ],
+    "commonMistake": {
+     "wrong": "A dog can crushes bones.",
+     "right": "A dog can crush bones.",
+     "why": "After can the verb has no s."
+    }
+   },
+   "words": [
+    {
+     "word": "canine",
+     "arabic": "ناب / سن مدبب",
+     "definition": "a pointed tooth for tearing food",
+     "example": "The dog shows its canine teeth."
+    },
+    {
+     "word": "carnivore",
+     "arabic": "آكل لحوم",
+     "definition": "an animal that eats meat",
+     "example": "A lion is a carnivore."
+    },
+    {
+     "word": "cavity",
+     "arabic": "تجويف / تسوس",
+     "definition": "a hole in a tooth",
+     "example": "The dentist filled the cavity."
+    },
+    {
+     "word": "crush",
+     "arabic": "يسحق",
+     "definition": "to press something until it breaks",
+     "example": "Molars crush the food."
+    },
+    {
+     "word": "grip",
+     "arabic": "يقبض / يمسك بقوة",
+     "definition": "to hold something tightly",
+     "example": "The dog grips the bone."
+    },
+    {
+     "word": "gums",
+     "arabic": "لثة",
+     "definition": "the soft flesh around your teeth",
+     "example": "My gums hurt a little."
+    },
+    {
+     "word": "herbivore",
+     "arabic": "آكل أعشاب",
+     "definition": "an animal that eats plants",
+     "example": "A rabbit is a herbivore."
+    },
+    {
+     "word": "incisor",
+     "arabic": "قاطعة (سن أمامي)",
+     "definition": "a front tooth for cutting food",
+     "example": "Incisors cut the apple."
+    },
+    {
+     "word": "jaw",
+     "arabic": "فك",
+     "definition": "the bone that holds your teeth",
+     "example": "The crocodile has a strong jaw."
+    },
+    {
+     "word": "molar",
+     "arabic": "ضرس",
+     "definition": "a big back tooth for grinding food",
+     "example": "Molars grind hard food."
+    },
+    {
+     "word": "omnivore",
+     "arabic": "آكل كل شيء",
+     "definition": "an animal that eats plants and meat",
+     "example": "People are omnivores."
+    },
+    {
+     "word": "slice",
+     "arabic": "يقطع شرائح",
+     "definition": "to cut something into thin flat pieces",
+     "example": "Slice the meat thinly."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "dental",
+     "arabic": "خاص بالأسنان"
+    },
+    {
+     "word": "detective",
+     "arabic": "محقق"
+    },
+    {
+     "word": "filling",
+     "arabic": "حشو"
+    },
+    {
+     "word": "gravity",
+     "arabic": "الجاذبية"
+    },
+    {
+     "word": "munch",
+     "arabic": "يقضم"
+    },
+    {
+     "word": "treat",
+     "arabic": "مكافأة"
+    }
+   ],
+   "readingWords": [
+    "accurate",
+    "complete",
+    "credible",
+    "inaccurate",
+    "incomplete",
+    "incredible",
+    "invisible",
+    "visible"
+   ],
+   "questions": [
+    {
+     "id": "L5U3Q1",
+     "skill": "vocabulary",
+     "prompt": "An animal that eats meat is a ___.",
+     "options": [
+      "carnivore",
+      "herbivore",
+      "omnivore"
+     ],
+     "answer": 0,
+     "reason": "Carnivores eat meat."
+    },
+    {
+     "id": "L5U3Q2",
+     "skill": "vocabulary",
+     "prompt": "An animal that eats plants is a ___.",
+     "options": [
+      "herbivore",
+      "carnivore",
+      "omnivore"
+     ],
+     "answer": 0,
+     "reason": "Herbivores eat plants."
+    },
+    {
+     "id": "L5U3Q3",
+     "skill": "vocabulary",
+     "prompt": "A hole in a tooth is a ___.",
+     "options": [
+      "cavity",
+      "molar",
+      "gum"
+     ],
+     "answer": 0,
+     "reason": "Cavities are holes in teeth."
+    },
+    {
+     "id": "L5U3Q4",
+     "skill": "vocabulary",
+     "prompt": "Big back teeth that grind food are ___.",
+     "options": [
+      "molars",
+      "incisors",
+      "canines"
+     ],
+     "answer": 0,
+     "reason": "Molars grind food."
+    },
+    {
+     "id": "L5U3Q5",
+     "skill": "vocabulary",
+     "prompt": "The bone that holds your teeth is the ___.",
+     "options": [
+      "jaw",
+      "gum",
+      "canine"
+     ],
+     "answer": 0,
+     "reason": "The jaw holds the teeth."
+    },
+    {
+     "id": "L5U3Q6",
+     "skill": "grammar",
+     "prompt": "A dog ___ crush bones. (ability now)",
+     "options": [
+      "can",
+      "cans",
+      "could"
+     ],
+     "answer": 0,
+     "reason": "Can shows ability now."
+    },
+    {
+     "id": "L5U3Q7",
+     "skill": "grammar",
+     "prompt": "It ___ open the jar yesterday. (not able)",
+     "options": [
+      "couldn't",
+      "can't",
+      "didn't can"
+     ],
+     "answer": 0,
+     "reason": "Past ability with not is couldn't."
+    },
+    {
+     "id": "L5U3Q8",
+     "skill": "grammar",
+     "prompt": "It will be able ___ eat hard food.",
+     "options": [
+      "to",
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "reason": "Be able to needs to before the verb."
+    },
+    {
+     "id": "L5U3Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "A cat can see in the dark.",
+      "A cat can sees in the dark.",
+      "A cat cans see in the dark."
+     ],
+     "answer": 0,
+     "reason": "After can the verb has no s."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Teeth: Not Just for Eating",
+   "bigQuestion": {
+    "number": 2,
+    "text": "What are teeth for?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Modals of Certainty",
+    "rule": "must be = we are sure · might be / could be = possible · can't be = impossible",
+    "explanation": "We use must be when we are sure: It must be a beaver, because it built a dam. Might be and could be mean possible: It might be a rat. Can't be means impossible: It can't be a fish, because it has fur.",
+    "explanationAr": "must be = أكيد، might be / could be = ممكن، can't be = مستحيل.",
+    "examples": [
+     "It must be a beaver, because it built a dam.",
+     "It might be a rat.",
+     "It can't be a fish, because it has fur."
+    ],
+    "commonMistake": {
+     "wrong": "It must to be a beaver.",
+     "right": "It must be a beaver.",
+     "why": "After must we use be with no to."
+    }
+   },
+   "words": [
+    {
+     "word": "create",
+     "arabic": "يبتكر / ينشئ",
+     "definition": "to make something new",
+     "example": "Beavers create dams in rivers."
+    },
+    {
+     "word": "dam",
+     "arabic": "سد",
+     "definition": "a wall built across a river to hold water",
+     "example": "The beaver builds a dam."
+    },
+    {
+     "word": "fang",
+     "arabic": "ناب سام",
+     "definition": "a long sharp tooth that can inject poison",
+     "example": "The snake's fang is sharp."
+    },
+    {
+     "word": "fend off",
+     "arabic": "يدفع / يصد",
+     "definition": "to keep something away from you",
+     "example": "The animal fends off its enemies."
+    },
+    {
+     "word": "gnaw",
+     "arabic": "يقرض / ينخر",
+     "definition": "to keep biting something hard",
+     "example": "Rats gnaw on wood."
+    },
+    {
+     "word": "lap up",
+     "arabic": "يلعق / يشرب باللسان",
+     "definition": "to drink by taking liquid with the tongue",
+     "example": "The cat laps up the milk."
+    },
+    {
+     "word": "pierce",
+     "arabic": "يثقب / يخترق",
+     "definition": "to make a hole in something with something sharp",
+     "example": "The fang pierces the skin."
+    },
+    {
+     "word": "prey",
+     "arabic": "فريسة",
+     "definition": "an animal that another animal hunts",
+     "example": "The mouse is the owl's prey."
+    },
+    {
+     "word": "shelter",
+     "arabic": "مأوى / ملجأ",
+     "definition": "a place that protects you",
+     "example": "The cave gives the bear shelter."
+    },
+    {
+     "word": "tusk",
+     "arabic": "ناب الفيل",
+     "definition": "a very long tooth that grows outside the mouth",
+     "example": "The elephant uses its tusk."
+    },
+    {
+     "word": "venom",
+     "arabic": "سم",
+     "definition": "poison made by an animal",
+     "example": "The snake's venom is dangerous."
+    },
+    {
+     "word": "wear down",
+     "arabic": "يبري / يستهلك بالاحتكاك",
+     "definition": "to make something smaller by rubbing it",
+     "example": "Teeth wear down over time."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "intruders",
+     "arabic": "دخلاء"
+    },
+    {
+     "word": "lodge",
+     "arabic": "يعشش / يستقر"
+    },
+    {
+     "word": "powerful",
+     "arabic": "قوي"
+    },
+    {
+     "word": "seal",
+     "arabic": "فقمة"
+    },
+    {
+     "word": "supply",
+     "arabic": "إمداد"
+    },
+    {
+     "word": "toppling",
+     "arabic": "يُسقط"
+    }
+   ],
+   "readingWords": [
+    "agreement",
+    "assessment",
+    "encouragement",
+    "government",
+    "improvement",
+    "measurement",
+    "punishment",
+    "treatment"
+   ],
+   "questions": [
+    {
+     "id": "L5U4Q1",
+     "skill": "vocabulary",
+     "prompt": "A wall built across a river to hold water is a ___.",
+     "options": [
+      "dam",
+      "tusk",
+      "fang"
+     ],
+     "answer": 0,
+     "reason": "Dams hold back water."
+    },
+    {
+     "id": "L5U4Q2",
+     "skill": "vocabulary",
+     "prompt": "An animal that another animal hunts is its ___.",
+     "options": [
+      "prey",
+      "shelter",
+      "venom"
+     ],
+     "answer": 0,
+     "reason": "Prey is hunted."
+    },
+    {
+     "id": "L5U4Q3",
+     "skill": "vocabulary",
+     "prompt": "Poison made by an animal is ___.",
+     "options": [
+      "venom",
+      "prey",
+      "shelter"
+     ],
+     "answer": 0,
+     "reason": "Venom is animal poison."
+    },
+    {
+     "id": "L5U4Q4",
+     "skill": "vocabulary",
+     "prompt": "A very long tooth that grows outside the mouth is a ___.",
+     "options": [
+      "tusk",
+      "molar",
+      "incisor"
+     ],
+     "answer": 0,
+     "reason": "Tusks grow outside the mouth."
+    },
+    {
+     "id": "L5U4Q5",
+     "skill": "vocabulary",
+     "prompt": "To keep something away from you is to ___ it.",
+     "options": [
+      "fend off",
+      "lap up",
+      "gnaw"
+     ],
+     "answer": 0,
+     "reason": "Fend off means keep away."
+    },
+    {
+     "id": "L5U4Q6",
+     "skill": "grammar",
+     "prompt": "It ___ be a beaver, because it built a dam. (we are sure)",
+     "options": [
+      "must",
+      "might",
+      "can't"
+     ],
+     "answer": 0,
+     "reason": "Must be shows we are sure."
+    },
+    {
+     "id": "L5U4Q7",
+     "skill": "grammar",
+     "prompt": "It ___ be a rat, but I am not sure.",
+     "options": [
+      "might",
+      "must",
+      "can't"
+     ],
+     "answer": 0,
+     "reason": "Might be shows possibility."
+    },
+    {
+     "id": "L5U4Q8",
+     "skill": "grammar",
+     "prompt": "It ___ be a fish, because it has fur.",
+     "options": [
+      "can't",
+      "must",
+      "might"
+     ],
+     "answer": 0,
+     "reason": "Can't be shows it is impossible."
+    },
+    {
+     "id": "L5U4Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "It must be a seal.",
+      "It must to be a seal.",
+      "It musts be a seal."
+     ],
+     "answer": 0,
+     "reason": "After must we use be with no to."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "A Revolution in History",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Why are wheels important?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Future with Will and Going To",
+    "rule": "will = a prediction or decision now · going to = a plan already made",
+    "explanation": "Will says what we think will happen or decide now: I think cars will fly. Going to says a plan already made: We are going to build a cart.",
+    "explanationAr": "will للتنبؤ أو قرار لحظي، و going to لخطة جاهزة.",
+    "examples": [
+     "I think cars will fly one day.",
+     "We are going to build a cart.",
+     "The wheel will change transportation."
+    ],
+    "commonMistake": {
+     "wrong": "We are going build a cart.",
+     "right": "We are going to build a cart.",
+     "why": "Going to needs to before the verb."
+    }
+   },
+   "words": [
+    {
+     "word": "axle",
+     "arabic": "محور",
+     "definition": "the bar that goes through the middle of a wheel",
+     "example": "The wheel turns on the axle."
+    },
+    {
+     "word": "gear",
+     "arabic": "ترس",
+     "definition": "a wheel with teeth that turns another wheel",
+     "example": "The gear turns the machine."
+    },
+    {
+     "word": "grind",
+     "arabic": "يطحن",
+     "definition": "to crush something into powder",
+     "example": "The mill grinds the wheat."
+    },
+    {
+     "word": "haul",
+     "arabic": "يجر / ينقل ثقيلًا",
+     "definition": "to pull something heavy",
+     "example": "The cart hauls the grain."
+    },
+    {
+     "word": "rim",
+     "arabic": "إطار العجلة / حافة",
+     "definition": "the outside edge of a wheel",
+     "example": "The rim is made of iron."
+    },
+    {
+     "word": "rod",
+     "arabic": "قضيب",
+     "definition": "a long thin bar of metal or wood",
+     "example": "The rod connects the wheels."
+    },
+    {
+     "word": "rotate",
+     "arabic": "يدور",
+     "definition": "to turn around a middle point",
+     "example": "The wheel rotates quickly."
+    },
+    {
+     "word": "spoke",
+     "arabic": "سلك العجلة / شعاع",
+     "definition": "a bar that joins the middle of a wheel to the rim",
+     "example": "Each spoke is made of wood."
+    },
+    {
+     "word": "technology",
+     "arabic": "تكنولوجيا",
+     "definition": "machines and tools made from science",
+     "example": "Technology changed farming."
+    },
+    {
+     "word": "traction",
+     "arabic": "الاحتكاك / التماسك بالأرض",
+     "definition": "grip between a wheel and the ground",
+     "example": "The rough road gives good traction."
+    },
+    {
+     "word": "transfer",
+     "arabic": "ينقل",
+     "definition": "to move something from one place to another",
+     "example": "The gears transfer power."
+    },
+    {
+     "word": "transportation",
+     "arabic": "المواصلات",
+     "definition": "moving people and goods from place to place",
+     "example": "The wheel changed transportation."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "durable",
+     "arabic": "متين"
+    },
+    {
+     "word": "inspiring",
+     "arabic": "ملهم"
+    },
+    {
+     "word": "mechanical",
+     "arabic": "ميكانيكي"
+    },
+    {
+     "word": "mill",
+     "arabic": "طاحونة"
+    },
+    {
+     "word": "platform",
+     "arabic": "منصة"
+    },
+    {
+     "word": "vehicle",
+     "arabic": "مركبة"
+    }
+   ],
+   "readingWords": [
+    "daytime",
+    "doorbell",
+    "earring",
+    "footprint",
+    "handwriting",
+    "spaceship",
+    "suitcase",
+    "wheelchair"
+   ],
+   "questions": [
+    {
+     "id": "L5U5Q1",
+     "skill": "vocabulary",
+     "prompt": "The bar through the middle of a wheel is the ___.",
+     "options": [
+      "axle",
+      "rim",
+      "spoke"
+     ],
+     "answer": 0,
+     "reason": "The axle goes through the wheel."
+    },
+    {
+     "id": "L5U5Q2",
+     "skill": "vocabulary",
+     "prompt": "A wheel with teeth that turns another wheel is a ___.",
+     "options": [
+      "gear",
+      "rim",
+      "rod"
+     ],
+     "answer": 0,
+     "reason": "Gears have teeth."
+    },
+    {
+     "id": "L5U5Q3",
+     "skill": "vocabulary",
+     "prompt": "To crush something into powder is to ___.",
+     "options": [
+      "grind",
+      "haul",
+      "rotate"
+     ],
+     "answer": 0,
+     "reason": "Grinding makes powder."
+    },
+    {
+     "id": "L5U5Q4",
+     "skill": "vocabulary",
+     "prompt": "Grip between a wheel and the ground is ___.",
+     "options": [
+      "traction",
+      "technology",
+      "transportation"
+     ],
+     "answer": 0,
+     "reason": "Traction is grip."
+    },
+    {
+     "id": "L5U5Q5",
+     "skill": "vocabulary",
+     "prompt": "To turn around a middle point is to ___.",
+     "options": [
+      "rotate",
+      "haul",
+      "transfer"
+     ],
+     "answer": 0,
+     "reason": "Rotate means turn."
+    },
+    {
+     "id": "L5U5Q6",
+     "skill": "grammar",
+     "prompt": "I think cars ___ fly one day.",
+     "options": [
+      "will",
+      "are going",
+      "going to"
+     ],
+     "answer": 0,
+     "reason": "A prediction takes will."
+    },
+    {
+     "id": "L5U5Q7",
+     "skill": "grammar",
+     "prompt": "We are going ___ build a cart.",
+     "options": [
+      "to",
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "reason": "Going to needs to before the verb."
+    },
+    {
+     "id": "L5U5Q8",
+     "skill": "grammar",
+     "prompt": "The gears ___ transfer power to the wheels. (a fact about the machine)",
+     "options": [
+      "will",
+      "are going to",
+      "will be"
+     ],
+     "answer": 0,
+     "reason": "Will fits a general prediction or statement about the future."
+    },
+    {
+     "id": "L5U5Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "We are going to test the wheel.",
+      "We are going test the wheel.",
+      "We going to test the wheel."
+     ],
+     "answer": 0,
+     "reason": "Going to needs are and to."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "Planet SinRota",
+   "bigQuestion": {
+    "number": 3,
+    "text": "Why are wheels important?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Future with Present Continuous",
+    "rule": "am / is / are + verb + ing for fixed future arrangements",
+    "explanation": "We use the present continuous for things arranged for the future: We are leaving for Planet SinRota tomorrow. The time is already set.",
+    "explanationAr": "المضارع المستمر للترتيبات المستقبلية المحددة: We are leaving tomorrow.",
+    "examples": [
+     "We are leaving for Planet SinRota tomorrow.",
+     "They are meeting at noon.",
+     "She is arriving on Friday."
+    ],
+    "commonMistake": {
+     "wrong": "We leave for Planet SinRota tomorrow at noon, we have the tickets.",
+     "right": "We are leaving for Planet SinRota tomorrow at noon, we have the tickets.",
+     "why": "A fixed arrangement takes the present continuous."
+    }
+   },
+   "words": [
+    {
+     "word": "courageous",
+     "arabic": "شجاع",
+     "definition": "brave when facing danger",
+     "example": "The courageous pilot flew into the storm."
+    },
+    {
+     "word": "daring",
+     "arabic": "جسور / جريء",
+     "definition": "willing to take risks",
+     "example": "It was a daring plan."
+    },
+    {
+     "word": "determined",
+     "arabic": "مصمم / عازم",
+     "definition": "deciding firmly to do something",
+     "example": "She was determined to finish."
+    },
+    {
+     "word": "exciting",
+     "arabic": "مثير",
+     "definition": "making you feel happy and full of energy",
+     "example": "The journey was exciting."
+    },
+    {
+     "word": "fascinated",
+     "arabic": "مفتون / منبهر",
+     "definition": "very interested in something",
+     "example": "He was fascinated by the planet."
+    },
+    {
+     "word": "foolish",
+     "arabic": "أحمق",
+     "definition": "not sensible",
+     "example": "It was foolish to go without water."
+    },
+    {
+     "word": "fortunate",
+     "arabic": "محظوظ",
+     "definition": "lucky",
+     "example": "We were fortunate to land safely."
+    },
+    {
+     "word": "fragile",
+     "arabic": "هش / قابل للكسر",
+     "definition": "easily broken",
+     "example": "The ship is fragile."
+    },
+    {
+     "word": "obedient",
+     "arabic": "مطيع",
+     "definition": "doing what you are told",
+     "example": "The obedient robot followed orders."
+    },
+    {
+     "word": "risky",
+     "arabic": "محفوف بالمخاطر",
+     "definition": "dangerous, with a chance of failing",
+     "example": "The landing was risky."
+    },
+    {
+     "word": "tedious",
+     "arabic": "ممل / مضجر",
+     "definition": "long and boring",
+     "example": "The waiting was tedious."
+    },
+    {
+     "word": "thrilling",
+     "arabic": "مشوق / مثير جدا",
+     "definition": "very exciting",
+     "example": "The flight was thrilling."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "adjusted",
+     "arabic": "عُدّل"
+    },
+    {
+     "word": "blurry",
+     "arabic": "غير واضح"
+    },
+    {
+     "word": "figures",
+     "arabic": "أرقام / أشكال"
+    },
+    {
+     "word": "longed for",
+     "arabic": "اشتاق إلى"
+    },
+    {
+     "word": "propelling",
+     "arabic": "يدفع للأمام"
+    },
+    {
+     "word": "settlement",
+     "arabic": "مستوطنة"
+    }
+   ],
+   "readingWords": [
+    "miscalculate",
+    "miscommunication",
+    "misdirect",
+    "misjudge",
+    "misread",
+    "misremember",
+    "mistreat",
+    "mistrust"
+   ],
+   "questions": [
+    {
+     "id": "L5U6Q1",
+     "skill": "vocabulary",
+     "prompt": "Brave when facing danger is ___.",
+     "options": [
+      "courageous",
+      "foolish",
+      "tedious"
+     ],
+     "answer": 0,
+     "reason": "Courageous means brave."
+    },
+    {
+     "id": "L5U6Q2",
+     "skill": "vocabulary",
+     "prompt": "Willing to take risks is ___.",
+     "options": [
+      "daring",
+      "obedient",
+      "fortunate"
+     ],
+     "answer": 0,
+     "reason": "Daring means taking risks."
+    },
+    {
+     "id": "L5U6Q3",
+     "skill": "vocabulary",
+     "prompt": "Easily broken is ___.",
+     "options": [
+      "fragile",
+      "determined",
+      "thrilling"
+     ],
+     "answer": 0,
+     "reason": "Fragile things break easily."
+    },
+    {
+     "id": "L5U6Q4",
+     "skill": "vocabulary",
+     "prompt": "Long and boring is ___.",
+     "options": [
+      "tedious",
+      "thrilling",
+      "exciting"
+     ],
+     "answer": 0,
+     "reason": "Tedious means boring."
+    },
+    {
+     "id": "L5U6Q5",
+     "skill": "vocabulary",
+     "prompt": "Very interested in something is ___.",
+     "options": [
+      "fascinated",
+      "foolish",
+      "fragile"
+     ],
+     "answer": 0,
+     "reason": "Fascinated means very interested."
+    },
+    {
+     "id": "L5U6Q6",
+     "skill": "grammar",
+     "prompt": "We ___ leaving for Planet SinRota tomorrow.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With we we use are."
+    },
+    {
+     "id": "L5U6Q7",
+     "skill": "grammar",
+     "prompt": "They are ___ at noon.",
+     "options": [
+      "meeting",
+      "meet",
+      "met"
+     ],
+     "answer": 0,
+     "reason": "The present continuous uses the -ing form."
+    },
+    {
+     "id": "L5U6Q8",
+     "skill": "grammar",
+     "prompt": "She ___ arriving on Friday.",
+     "options": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With she we use is."
+    },
+    {
+     "id": "L5U6Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "We are landing at nine.",
+      "We landing at nine.",
+      "We are land at nine."
+     ],
+     "answer": 0,
+     "reason": "The present continuous needs are and -ing."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Magdi and the Dolphin",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How do animals communicate?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Reported Speech with Said That",
+    "rule": "He said that + the words move one tense back",
+    "explanation": "When we repeat what someone said, the tense moves back: \"I am tired\" becomes He said that he was tired. \"I can swim\" becomes She said that she could swim.",
+    "explanationAr": "الكلام المنقول: الزمن يرجع خطوة للخلف: \"I am tired\" ← He said that he was tired.",
+    "examples": [
+     "He said that he was tired.",
+     "She said that she could swim.",
+     "Magdi said that the dolphin was friendly."
+    ],
+    "commonMistake": {
+     "wrong": "He said that he is tired.",
+     "right": "He said that he was tired.",
+     "why": "Reported speech moves the tense one step back."
+    }
+   },
+   "words": [
+    {
+     "word": "dive",
+     "arabic": "يغوص",
+     "definition": "to go under water head first",
+     "example": "The dolphin dives under the boat."
+    },
+    {
+     "word": "drift",
+     "arabic": "ينجرف / ينساب",
+     "definition": "to move slowly with the water or wind",
+     "example": "The boat drifts with the current."
+    },
+    {
+     "word": "float",
+     "arabic": "يطفو",
+     "definition": "to stay on top of the water",
+     "example": "The leaf floats on the pond."
+    },
+    {
+     "word": "glide",
+     "arabic": "ينزلق بسلاسة",
+     "definition": "to move smoothly and quietly",
+     "example": "The dolphin glides through the water."
+    },
+    {
+     "word": "jog",
+     "arabic": "يهرول",
+     "definition": "to run slowly",
+     "example": "He jogs along the beach."
+    },
+    {
+     "word": "paddle",
+     "arabic": "يجدّف",
+     "definition": "to move a boat with a paddle",
+     "example": "We paddle the canoe."
+    },
+    {
+     "word": "plod",
+     "arabic": "يمشي ببطء وتعب",
+     "definition": "to walk slowly and heavily",
+     "example": "The tired horse plods along."
+    },
+    {
+     "word": "propel",
+     "arabic": "يدفع للأمام",
+     "definition": "to push something forward",
+     "example": "Its tail propels it through the water."
+    },
+    {
+     "word": "race",
+     "arabic": "يتسابق",
+     "definition": "to run fast to win",
+     "example": "The children race to the sea."
+    },
+    {
+     "word": "splash",
+     "arabic": "يرش الماء",
+     "definition": "to make water fly into the air",
+     "example": "The dolphin splashes the water."
+    },
+    {
+     "word": "sprint",
+     "arabic": "يجري بأقصى سرعة",
+     "definition": "to run very fast for a short time",
+     "example": "She sprints to the finish."
+    },
+    {
+     "word": "wade",
+     "arabic": "يخوض في الماء",
+     "definition": "to walk through water",
+     "example": "We wade into the sea."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "beamed",
+     "arabic": "ابتسم بسعادة"
+    },
+    {
+     "word": "chuckled",
+     "arabic": "ضحك بخفة"
+    },
+    {
+     "word": "fishing rod",
+     "arabic": "صنارة صيد"
+    },
+    {
+     "word": "grinning",
+     "arabic": "يبتسم"
+    },
+    {
+     "word": "hook",
+     "arabic": "صنارة"
+    },
+    {
+     "word": "paddles (n)",
+     "arabic": "مجاديف"
+    }
+   ],
+   "readingWords": [
+    "cough",
+    "enough",
+    "fought",
+    "high",
+    "rough",
+    "though",
+    "through",
+    "tough"
+   ],
+   "questions": [
+    {
+     "id": "L5U7Q1",
+     "skill": "vocabulary",
+     "prompt": "To go under water head first is to ___.",
+     "options": [
+      "dive",
+      "float",
+      "drift"
+     ],
+     "answer": 0,
+     "reason": "Diving goes under water."
+    },
+    {
+     "id": "L5U7Q2",
+     "skill": "vocabulary",
+     "prompt": "To stay on top of the water is to ___.",
+     "options": [
+      "float",
+      "dive",
+      "sink"
+     ],
+     "answer": 0,
+     "reason": "Floating stays on top."
+    },
+    {
+     "id": "L5U7Q3",
+     "skill": "vocabulary",
+     "prompt": "To move smoothly and quietly is to ___.",
+     "options": [
+      "glide",
+      "plod",
+      "splash"
+     ],
+     "answer": 0,
+     "reason": "Gliding is smooth movement."
+    },
+    {
+     "id": "L5U7Q4",
+     "skill": "vocabulary",
+     "prompt": "To run very fast for a short time is to ___.",
+     "options": [
+      "sprint",
+      "jog",
+      "wade"
+     ],
+     "answer": 0,
+     "reason": "Sprinting is fast running."
+    },
+    {
+     "id": "L5U7Q5",
+     "skill": "vocabulary",
+     "prompt": "To walk through water is to ___.",
+     "options": [
+      "wade",
+      "dive",
+      "paddle"
+     ],
+     "answer": 0,
+     "reason": "Wading is walking in water."
+    },
+    {
+     "id": "L5U7Q6",
+     "skill": "grammar",
+     "prompt": "\"I am tired,\" he said. He said that he ___ tired.",
+     "options": [
+      "was",
+      "is",
+      "were"
+     ],
+     "answer": 0,
+     "reason": "Am moves back to was."
+    },
+    {
+     "id": "L5U7Q7",
+     "skill": "grammar",
+     "prompt": "\"I can swim,\" she said. She said that she ___ swim.",
+     "options": [
+      "could",
+      "can",
+      "can't"
+     ],
+     "answer": 0,
+     "reason": "Can moves back to could."
+    },
+    {
+     "id": "L5U7Q8",
+     "skill": "grammar",
+     "prompt": "Magdi said ___ the dolphin was friendly.",
+     "options": [
+      "that",
+      "what",
+      "if"
+     ],
+     "answer": 0,
+     "reason": "Said that introduces the reported words."
+    },
+    {
+     "id": "L5U7Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She said that she liked the dolphin.",
+      "She said that she likes the dolphin.",
+      "She said that she is liking the dolphin."
+     ],
+     "answer": 0,
+     "reason": "Liked is one step back from likes."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "Chatterboxes",
+   "bigQuestion": {
+    "number": 4,
+    "text": "How do animals communicate?",
+    "subject": "Life Science"
+   },
+   "grammar": {
+    "point": "Reported Speech with Told or Asked",
+    "rule": "told someone (that) ... · asked someone if / whether ...",
+    "explanation": "Use told when there is a person we speak to: She told me that whales sing. Use asked for questions: He asked me if I could hear the whales. For questions we use if or whether, not a question word order.",
+    "explanationAr": "told + الشخص للكلام العادي، و asked + if/whether للسؤال المنقول.",
+    "examples": [
+     "She told me that whales sing.",
+     "He asked me if I could hear the whales.",
+     "The scientist told us that bats use sound."
+    ],
+    "commonMistake": {
+     "wrong": "He asked me could I hear the whales.",
+     "right": "He asked me if I could hear the whales.",
+     "why": "Reported questions use if and normal word order."
+    }
+   },
+   "words": [
+    {
+     "word": "approach",
+     "arabic": "يقترب",
+     "definition": "to come nearer to something",
+     "example": "The whale approaches the boat."
+    },
+    {
+     "word": "attract",
+     "arabic": "يجذب",
+     "definition": "to make something come to you",
+     "example": "The sound attracts other whales."
+    },
+    {
+     "word": "behave",
+     "arabic": "يتصرف",
+     "definition": "to act in a certain way",
+     "example": "The dolphins behave playfully."
+    },
+    {
+     "word": "collaborate",
+     "arabic": "يتعاون",
+     "definition": "to work together",
+     "example": "The animals collaborate to hunt."
+    },
+    {
+     "word": "communicative",
+     "arabic": "كثير التواصل",
+     "definition": "good at giving information to others",
+     "example": "Dolphins are very communicative."
+    },
+    {
+     "word": "defend",
+     "arabic": "يدافع عن",
+     "definition": "to keep someone or something safe from attack",
+     "example": "They defend their young."
+    },
+    {
+     "word": "express",
+     "arabic": "يعبّر عن",
+     "definition": "to show what you feel or think",
+     "example": "Animals express feelings with sounds."
+    },
+    {
+     "word": "imitate",
+     "arabic": "يقلّد",
+     "definition": "to copy what someone does",
+     "example": "Some birds imitate human speech."
+    },
+    {
+     "word": "indicate",
+     "arabic": "يشير إلى / يدل على",
+     "definition": "to show something",
+     "example": "A loud call may indicate danger."
+    },
+    {
+     "word": "locate",
+     "arabic": "يحدد مكان",
+     "definition": "to find where something is",
+     "example": "Bats locate insects by sound."
+    },
+    {
+     "word": "produce",
+     "arabic": "ينتج / يصدر",
+     "definition": "to make something",
+     "example": "The whale produces a low sound."
+    },
+    {
+     "word": "threaten",
+     "arabic": "يهدد",
+     "definition": "to say or show you will harm someone",
+     "example": "The dog threatens the intruder."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "alarm",
+     "arabic": "إنذار"
+    },
+    {
+     "word": "decibels",
+     "arabic": "ديسيبل (وحدة صوت)"
+    },
+    {
+     "word": "difficulty",
+     "arabic": "صعوبة"
+    },
+    {
+     "word": "signals",
+     "arabic": "إشارات"
+    },
+    {
+     "word": "territory",
+     "arabic": "منطقة النفوذ"
+    },
+    {
+     "word": "underwater",
+     "arabic": "تحت الماء"
+    }
+   ],
+   "readingWords": [
+    "collaboration",
+    "connection",
+    "decoration",
+    "education",
+    "location",
+    "migration",
+    "prevention",
+    "protection"
+   ],
+   "questions": [
+    {
+     "id": "L5U8Q1",
+     "skill": "vocabulary",
+     "prompt": "To come nearer to something is to ___ it.",
+     "options": [
+      "approach",
+      "attract",
+      "locate"
+     ],
+     "answer": 0,
+     "reason": "Approach means come nearer."
+    },
+    {
+     "id": "L5U8Q2",
+     "skill": "vocabulary",
+     "prompt": "To work together is to ___.",
+     "options": [
+      "collaborate",
+      "imitate",
+      "threaten"
+     ],
+     "answer": 0,
+     "reason": "Collaborate means work together."
+    },
+    {
+     "id": "L5U8Q3",
+     "skill": "vocabulary",
+     "prompt": "To copy what someone does is to ___.",
+     "options": [
+      "imitate",
+      "express",
+      "defend"
+     ],
+     "answer": 0,
+     "reason": "Imitate means copy."
+    },
+    {
+     "id": "L5U8Q4",
+     "skill": "vocabulary",
+     "prompt": "To show what you feel is to ___ it.",
+     "options": [
+      "express",
+      "locate",
+      "produce"
+     ],
+     "answer": 0,
+     "reason": "Expressing shows feelings."
+    },
+    {
+     "id": "L5U8Q5",
+     "skill": "vocabulary",
+     "prompt": "To find where something is is to ___ it.",
+     "options": [
+      "locate",
+      "approach",
+      "attract"
+     ],
+     "answer": 0,
+     "reason": "Locate means find the place."
+    },
+    {
+     "id": "L5U8Q6",
+     "skill": "grammar",
+     "prompt": "She ___ me that whales sing.",
+     "options": [
+      "told",
+      "said",
+      "asked"
+     ],
+     "answer": 0,
+     "reason": "Told needs the person."
+    },
+    {
+     "id": "L5U8Q7",
+     "skill": "grammar",
+     "prompt": "He asked me ___ I could hear the whales.",
+     "options": [
+      "if",
+      "that",
+      "what"
+     ],
+     "answer": 0,
+     "reason": "Reported questions use if."
+    },
+    {
+     "id": "L5U8Q8",
+     "skill": "grammar",
+     "prompt": "The scientist told ___ that bats use sound.",
+     "options": [
+      "us",
+      "to us",
+      "we"
+     ],
+     "answer": 0,
+     "reason": "Told is followed by the person, without to."
+    },
+    {
+     "id": "L5U8Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She asked me if I liked the sound.",
+      "She asked me did I like the sound.",
+      "She asked me that I liked the sound."
+     ],
+     "answer": 0,
+     "reason": "Reported questions use if and normal word order."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "Journey Back in Time",
+   "bigQuestion": {
+    "number": 5,
+    "text": "What do different cultures give to the world?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Asking Questions",
+    "rule": "question word + auxiliary + subject + verb",
+    "explanation": "Questions put the auxiliary (do, does, did, is, are, was, have) before the subject: When did people begin to write? What was the first device? After the auxiliary the verb stays simple.",
+    "explanationAr": "السؤال: أداة الاستفهام + الفعل المساعد + الفاعل + الفعل. والفعل بعد المساعد يفضل بسيط.",
+    "examples": [
+     "When did people begin to write?",
+     "What was the first writing device?",
+     "Why do people keep traditions?"
+    ],
+    "commonMistake": {
+     "wrong": "When did people began to write?",
+     "right": "When did people begin to write?",
+     "why": "After did the verb stays in its simple form."
+    }
+   },
+   "words": [
+    {
+     "word": "achievement",
+     "arabic": "إنجاز",
+     "definition": "something important you succeed in doing",
+     "example": "Writing was a great achievement."
+    },
+    {
+     "word": "benefit",
+     "arabic": "فائدة",
+     "definition": "a good result or help",
+     "example": "Writing brought many benefits."
+    },
+    {
+     "word": "ceremony",
+     "arabic": "احتفال / مراسم",
+     "definition": "a formal event to mark something important",
+     "example": "They held a ceremony in the temple."
+    },
+    {
+     "word": "civilization",
+     "arabic": "حضارة",
+     "definition": "a society with cities, laws and writing",
+     "example": "Ancient Egypt was a great civilization."
+    },
+    {
+     "word": "contribution",
+     "arabic": "إسهام",
+     "definition": "something you give to help a group or idea",
+     "example": "Her contribution changed the city."
+    },
+    {
+     "word": "culture",
+     "arabic": "ثقافة",
+     "definition": "the way of life, art and beliefs of a group",
+     "example": "Food is part of every culture."
+    },
+    {
+     "word": "custom",
+     "arabic": "عادات / تقاليد",
+     "definition": "something people always do in a group",
+     "example": "It is a custom to give gifts."
+    },
+    {
+     "word": "development",
+     "arabic": "تطور / تنمية",
+     "definition": "the process of growing or getting better",
+     "example": "Writing helped the development of cities."
+    },
+    {
+     "word": "device",
+     "arabic": "جهاز",
+     "definition": "a machine made for a special job",
+     "example": "A tablet is a useful device."
+    },
+    {
+     "word": "process",
+     "arabic": "عملية",
+     "definition": "a series of steps to do something",
+     "example": "Learning to write is a slow process."
+    },
+    {
+     "word": "product",
+     "arabic": "منتج",
+     "definition": "something made to be sold or used",
+     "example": "Paper is a product of wood."
+    },
+    {
+     "word": "tradition",
+     "arabic": "تراث / تقليد",
+     "definition": "beliefs and customs passed down over years",
+     "example": "Storytelling is an old tradition."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "advanced",
+     "arabic": "متقدم"
+    },
+    {
+     "word": "ancient",
+     "arabic": "قديم جدا"
+    },
+    {
+     "word": "tablets",
+     "arabic": "ألواح طينية"
+    },
+    {
+     "word": "tools",
+     "arabic": "أدوات"
+    },
+    {
+     "word": "trade",
+     "arabic": "تجارة"
+    },
+    {
+     "word": "voyage",
+     "arabic": "رحلة بحرية"
+    }
+   ],
+   "readingWords": [
+    "antibiotic",
+    "biologist",
+    "centigrade",
+    "centimeter",
+    "centipede",
+    "circumstance",
+    "telecommunication",
+    "telephone"
+   ],
+   "questions": [
+    {
+     "id": "L5U9Q1",
+     "skill": "vocabulary",
+     "prompt": "Something important you succeed in doing is an ___.",
+     "options": [
+      "achievement",
+      "benefit",
+      "custom"
+     ],
+     "answer": 0,
+     "reason": "Achievements are successes."
+    },
+    {
+     "id": "L5U9Q2",
+     "skill": "vocabulary",
+     "prompt": "The way of life, art and beliefs of a group is its ___.",
+     "options": [
+      "culture",
+      "civilization",
+      "process"
+     ],
+     "answer": 0,
+     "reason": "Culture is the way of life."
+    },
+    {
+     "id": "L5U9Q3",
+     "skill": "vocabulary",
+     "prompt": "Something people always do in a group is a ___.",
+     "options": [
+      "custom",
+      "device",
+      "product"
+     ],
+     "answer": 0,
+     "reason": "Customs are usual practices."
+    },
+    {
+     "id": "L5U9Q4",
+     "skill": "vocabulary",
+     "prompt": "A society with cities, laws and writing is a ___.",
+     "options": [
+      "civilization",
+      "tradition",
+      "development"
+     ],
+     "answer": 0,
+     "reason": "Civilizations are complex societies."
+    },
+    {
+     "id": "L5U9Q5",
+     "skill": "vocabulary",
+     "prompt": "A machine made for a special job is a ___.",
+     "options": [
+      "device",
+      "product",
+      "process"
+     ],
+     "answer": 0,
+     "reason": "Devices are machines for a job."
+    },
+    {
+     "id": "L5U9Q6",
+     "skill": "grammar",
+     "prompt": "When ___ people begin to write?",
+     "options": [
+      "did",
+      "do",
+      "does"
+     ],
+     "answer": 0,
+     "reason": "The past question uses did."
+    },
+    {
+     "id": "L5U9Q7",
+     "skill": "grammar",
+     "prompt": "When did people ___ to write?",
+     "options": [
+      "begin",
+      "began",
+      "beginning"
+     ],
+     "answer": 0,
+     "reason": "After did the verb stays simple."
+    },
+    {
+     "id": "L5U9Q8",
+     "skill": "grammar",
+     "prompt": "What ___ the first writing device?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 0,
+     "reason": "One device takes was."
+    },
+    {
+     "id": "L5U9Q9",
+     "skill": "grammar",
+     "prompt": "Which question is correct?",
+     "options": [
+      "Why do people keep traditions?",
+      "Why people keep traditions?",
+      "Why does people keep traditions?"
+     ],
+     "answer": 0,
+     "reason": "People takes do and the auxiliary comes before the subject."
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title": "Choco Choco Boom Boom!",
+   "bigQuestion": {
+    "number": 5,
+    "text": "What do different cultures give to the world?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Short Answers",
+    "rule": "Yes / No + the auxiliary + subject",
+    "explanation": "Short answers repeat the auxiliary and not the whole sentence: Do you like chocolate? Yes, I do. Have you tasted it? No, I haven't. Is it spicy? Yes, it is. Never answer with just Yes or No in writing.",
+    "explanationAr": "الرد المختصر بيكرر الفعل المساعد: Yes, I do. / No, I haven't.",
+    "examples": [
+     "Do you like chocolate? Yes, I do.",
+     "Have you tasted it? No, I haven't.",
+     "Is it spicy? Yes, it is."
+    ],
+    "commonMistake": {
+     "wrong": "Do you like chocolate? Yes, I like.",
+     "right": "Do you like chocolate? Yes, I do.",
+     "why": "The short answer repeats the auxiliary do."
+    }
+   },
+   "words": [
+    {
+     "word": "booming",
+     "arabic": "مدوٍّ / مزدهر",
+     "definition": "making a deep loud sound, or growing fast",
+     "example": "We heard a booming voice in the kitchen."
+    },
+    {
+     "word": "creamy",
+     "arabic": "كريمي القوام",
+     "definition": "thick and smooth like cream",
+     "example": "The chocolate is soft and creamy."
+    },
+    {
+     "word": "crunchy",
+     "arabic": "مقرمش",
+     "definition": "hard and noisy when you bite it",
+     "example": "The nuts are crunchy."
+    },
+    {
+     "word": "delicious",
+     "arabic": "لذيذ",
+     "definition": "tasting very good",
+     "example": "The cake is delicious."
+    },
+    {
+     "word": "ladle (v)",
+     "arabic": "يغرف بالمغرفة",
+     "definition": "to serve liquid with a big deep spoon",
+     "example": "She ladles the soup into bowls."
+    },
+    {
+     "word": "nutty",
+     "arabic": "بطعم المكسرات",
+     "definition": "tasting like nuts",
+     "example": "The bread has a nutty taste."
+    },
+    {
+     "word": "runny",
+     "arabic": "سائل / مايع",
+     "definition": "flowing too easily, not thick",
+     "example": "The chocolate is too runny."
+    },
+    {
+     "word": "smooth",
+     "arabic": "ناعم",
+     "definition": "flat and even, with no bumps",
+     "example": "The sauce is smooth."
+    },
+    {
+     "word": "spicy",
+     "arabic": "حار / بهارات قوية",
+     "definition": "with a strong hot taste from spices",
+     "example": "The curry is very spicy."
+    },
+    {
+     "word": "spot",
+     "arabic": "بقعة / يلاحظ",
+     "definition": "a small round mark",
+     "example": "There is a spot of chocolate on my shirt."
+    },
+    {
+     "word": "sticky",
+     "arabic": "لزج",
+     "definition": "covered with something that holds on",
+     "example": "The honey is sticky."
+    },
+    {
+     "word": "whirring",
+     "arabic": "يصدر طنين دوران",
+     "definition": "making a soft sound like a turning machine",
+     "example": "The mixer makes a whirring sound."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "dizzy",
+     "arabic": "دائخ"
+    },
+    {
+     "word": "molds",
+     "arabic": "قوالب"
+    },
+    {
+     "word": "skidded",
+     "arabic": "انزلق"
+    },
+    {
+     "word": "sniffing",
+     "arabic": "يشم"
+    },
+    {
+     "word": "[city] square",
+     "arabic": "ميدان المدينة"
+    },
+    {
+     "word": "winked",
+     "arabic": "غمز"
+    }
+   ],
+   "readingWords": [
+    "adventurous",
+    "carnivorous",
+    "envious",
+    "humorous",
+    "marvelous",
+    "mountainous",
+    "spacious",
+    "venomous"
+   ],
+   "questions": [
+    {
+     "id": "L5U10Q1",
+     "skill": "vocabulary",
+     "prompt": "Hard and noisy when you bite it is ___.",
+     "options": [
+      "crunchy",
+      "runny",
+      "smooth"
+     ],
+     "answer": 0,
+     "reason": "Crunchy food makes a noise."
+    },
+    {
+     "id": "L5U10Q2",
+     "skill": "vocabulary",
+     "prompt": "Thick and smooth like cream is ___.",
+     "options": [
+      "creamy",
+      "sticky",
+      "spicy"
+     ],
+     "answer": 0,
+     "reason": "Creamy means like cream."
+    },
+    {
+     "id": "L5U10Q3",
+     "skill": "vocabulary",
+     "prompt": "Flowing too easily, not thick, is ___.",
+     "options": [
+      "runny",
+      "creamy",
+      "crunchy"
+     ],
+     "answer": 0,
+     "reason": "Runny means too liquid."
+    },
+    {
+     "id": "L5U10Q4",
+     "skill": "vocabulary",
+     "prompt": "Covered with something that holds on is ___.",
+     "options": [
+      "sticky",
+      "smooth",
+      "nutty"
+     ],
+     "answer": 0,
+     "reason": "Sticky things hold on."
+    },
+    {
+     "id": "L5U10Q5",
+     "skill": "vocabulary",
+     "prompt": "A small round mark is a ___.",
+     "options": [
+      "spot",
+      "ladle",
+      "mold"
+     ],
+     "answer": 0,
+     "reason": "Spots are small marks."
+    },
+    {
+     "id": "L5U10Q6",
+     "skill": "grammar",
+     "prompt": "Do you like chocolate? Yes, I ___.",
+     "options": [
+      "do",
+      "like",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "The answer repeats do."
+    },
+    {
+     "id": "L5U10Q7",
+     "skill": "grammar",
+     "prompt": "Have you tasted it? No, I ___.",
+     "options": [
+      "haven't",
+      "don't",
+      "am not"
+     ],
+     "answer": 0,
+     "reason": "The answer repeats haven't."
+    },
+    {
+     "id": "L5U10Q8",
+     "skill": "grammar",
+     "prompt": "Is it spicy? Yes, it ___.",
+     "options": [
+      "is",
+      "does",
+      "has"
+     ],
+     "answer": 0,
+     "reason": "The answer repeats is."
+    },
+    {
+     "id": "L5U10Q9",
+     "skill": "grammar",
+     "prompt": "Which short answer is correct?",
+     "options": [
+      "Can you taste the nuts? Yes, I can.",
+      "Can you taste the nuts? Yes, I do.",
+      "Can you taste the nuts? Yes, I taste."
+     ],
+     "answer": 0,
+     "reason": "The answer repeats the auxiliary can."
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title": "What’s So Good About Mountains?",
+   "bigQuestion": {
+    "number": 6,
+    "text": "Why are mountains important?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Passive",
+    "rule": "be + past participle (is made, are grown)",
+    "explanation": "In the passive we start with the thing that receives the action: Rice is grown on terraces. We use the passive when the action matters more than the person who does it. The be verb changes with the tense.",
+    "explanationAr": "المبني للمجهول: be + التصريف الثالث. Rice is grown on terraces.",
+    "examples": [
+     "Rice is grown on terraces.",
+     "Water is stored in the soil.",
+     "Mountains are covered with snow."
+    ],
+    "commonMistake": {
+     "wrong": "Rice is grow on terraces.",
+     "right": "Rice is grown on terraces.",
+     "why": "The passive needs the past participle grown."
+    }
+   },
+   "words": [
+    {
+     "word": "altitude",
+     "arabic": "ارتفاع عن سطح البحر",
+     "definition": "the height of a place above the sea",
+     "example": "The altitude is very high at the peak."
+    },
+    {
+     "word": "effective",
+     "arabic": "فعال",
+     "definition": "working well and giving the result you want",
+     "example": "Terrace farming is effective on steep hills."
+    },
+    {
+     "word": "glacier",
+     "arabic": "نهر جليدي",
+     "definition": "a huge slow-moving mass of ice",
+     "example": "The glacier moves down the valley."
+    },
+    {
+     "word": "hill",
+     "arabic": "تل",
+     "definition": "a small mountain",
+     "example": "The village is on a hill."
+    },
+    {
+     "word": "mountain range",
+     "arabic": "سلسلة جبال",
+     "definition": "a line of mountains together",
+     "example": "The mountain range is very long."
+    },
+    {
+     "word": "peak",
+     "arabic": "قمة",
+     "definition": "the top of a mountain",
+     "example": "Snow covers the peak."
+    },
+    {
+     "word": "slope",
+     "arabic": "منحدر",
+     "definition": "a surface that goes up or down",
+     "example": "The slope is too steep to climb."
+    },
+    {
+     "word": "steep",
+     "arabic": "شديد الانحدار",
+     "definition": "going up or down very quickly",
+     "example": "The path is steep."
+    },
+    {
+     "word": "terrace",
+     "arabic": "مدرجات زراعية",
+     "definition": "a flat step cut into a hillside for farming",
+     "example": "Farmers grow rice on the terrace."
+    },
+    {
+     "word": "valley",
+     "arabic": "وادٍ",
+     "definition": "the low land between hills or mountains",
+     "example": "The river runs through the valley."
+    },
+    {
+     "word": "vapor",
+     "arabic": "بخار الماء",
+     "definition": "water in the air as a gas",
+     "example": "The sun turns water into vapor."
+    },
+    {
+     "word": "water cycle",
+     "arabic": "دورة الماء",
+     "definition": "the way water moves from the sea to the sky and back",
+     "example": "Rain is part of the water cycle."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "condenses",
+     "arabic": "يتكثف"
+    },
+    {
+     "word": "flows",
+     "arabic": "يتدفق"
+    },
+    {
+     "word": "released",
+     "arabic": "أُطلق"
+    },
+    {
+     "word": "resources",
+     "arabic": "موارد"
+    },
+    {
+     "word": "storing",
+     "arabic": "يخزن"
+    },
+    {
+     "word": "transformed",
+     "arabic": "تحول"
+    }
+   ],
+   "readingWords": [
+    "impatient",
+    "imperfect",
+    "impolite",
+    "impossible",
+    "inactive",
+    "incorrect",
+    "indirect",
+    "inexpensive"
+   ],
+   "questions": [
+    {
+     "id": "L5U11Q1",
+     "skill": "vocabulary",
+     "prompt": "The top of a mountain is the ___.",
+     "options": [
+      "peak",
+      "slope",
+      "valley"
+     ],
+     "answer": 0,
+     "reason": "Peaks are mountain tops."
+    },
+    {
+     "id": "L5U11Q2",
+     "skill": "vocabulary",
+     "prompt": "The low land between hills is a ___.",
+     "options": [
+      "valley",
+      "peak",
+      "terrace"
+     ],
+     "answer": 0,
+     "reason": "Valleys lie between hills."
+    },
+    {
+     "id": "L5U11Q3",
+     "skill": "vocabulary",
+     "prompt": "A surface that goes up or down steeply is a ___.",
+     "options": [
+      "slope",
+      "peak",
+      "glacier"
+     ],
+     "answer": 0,
+     "reason": "Slopes rise or fall."
+    },
+    {
+     "id": "L5U11Q4",
+     "skill": "vocabulary",
+     "prompt": "A huge slow-moving mass of ice is a ___.",
+     "options": [
+      "glacier",
+      "hill",
+      "terrace"
+     ],
+     "answer": 0,
+     "reason": "Glaciers are masses of ice."
+    },
+    {
+     "id": "L5U11Q5",
+     "skill": "vocabulary",
+     "prompt": "The height of a place above the sea is its ___.",
+     "options": [
+      "altitude",
+      "slope",
+      "valley"
+     ],
+     "answer": 0,
+     "reason": "Altitude is height above sea level."
+    },
+    {
+     "id": "L5U11Q6",
+     "skill": "grammar",
+     "prompt": "Rice ___ grown on terraces.",
+     "options": [
+      "is",
+      "are",
+      "does"
+     ],
+     "answer": 0,
+     "reason": "Rice is singular, so we use is."
+    },
+    {
+     "id": "L5U11Q7",
+     "skill": "grammar",
+     "prompt": "Mountains ___ covered with snow.",
+     "options": [
+      "are",
+      "is",
+      "do"
+     ],
+     "answer": 0,
+     "reason": "Mountains is plural, so we use are."
+    },
+    {
+     "id": "L5U11Q8",
+     "skill": "grammar",
+     "prompt": "Water is ___ in the soil.",
+     "options": [
+      "stored",
+      "store",
+      "storing"
+     ],
+     "answer": 0,
+     "reason": "The passive uses the past participle stored."
+    },
+    {
+     "id": "L5U11Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The terraces are built on the slope.",
+      "The terraces are build on the slope.",
+      "The terraces is built on the slope."
+     ],
+     "answer": 0,
+     "reason": "Plural subject takes are + built."
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title": "The Lost Explorer",
+   "bigQuestion": {
+    "number": 6,
+    "text": "Why are mountains important?",
+    "subject": "Earth Science"
+   },
+   "grammar": {
+    "point": "Past Passive",
+    "rule": "was / were + past participle",
+    "explanation": "The past passive says something was done to the subject in the past: The bridge was built long ago. The stones were carried up the mountain.",
+    "explanationAr": "المبني للمجهول في الماضي: was/were + التصريف الثالث.",
+    "examples": [
+     "The bridge was built long ago.",
+     "The stones were carried up the mountain.",
+     "The path wasn't finished."
+    ],
+    "commonMistake": {
+     "wrong": "The bridge was build long ago.",
+     "right": "The bridge was built long ago.",
+     "why": "The passive needs the past participle built."
+    }
+   },
+   "words": [
+    {
+     "word": "arch",
+     "arabic": "قوس",
+     "definition": "a curved shape over a door or bridge",
+     "example": "The bridge has a stone arch."
+    },
+    {
+     "word": "awestruck",
+     "arabic": "مبهور بالرهبة",
+     "definition": "so amazed that you cannot speak",
+     "example": "We were awestruck by the mountains."
+    },
+    {
+     "word": "endless",
+     "arabic": "بلا نهاية",
+     "definition": "going on and on with no end",
+     "example": "The valley looked endless."
+    },
+    {
+     "word": "jagged",
+     "arabic": "مسنن / غير منتظم الحواف",
+     "definition": "with sharp uneven points",
+     "example": "The jagged rocks are dangerous."
+    },
+    {
+     "word": "miniature",
+     "arabic": "مصغر",
+     "definition": "a very small copy of something",
+     "example": "He built a miniature bridge."
+    },
+    {
+     "word": "mutter",
+     "arabic": "يتمتم",
+     "definition": "to speak quietly so others hardly hear",
+     "example": "He muttered an answer."
+    },
+    {
+     "word": "pointy",
+     "arabic": "مدبب",
+     "definition": "ending in a sharp point",
+     "example": "The rock is pointy."
+    },
+    {
+     "word": "scowl",
+     "arabic": "عبوس / يكشّر",
+     "definition": "an angry look on the face",
+     "example": "The explorer gave a scowl."
+    },
+    {
+     "word": "squirm",
+     "arabic": "يتلوى",
+     "definition": "to move your body from side to side",
+     "example": "The boy squirmed in his seat."
+    },
+    {
+     "word": "stammer",
+     "arabic": "يتأتئ",
+     "definition": "to speak with stops and repeats",
+     "example": "He stammered when he was nervous."
+    },
+    {
+     "word": "stern",
+     "arabic": "صارم",
+     "definition": "serious and strict",
+     "example": "The guide looked stern."
+    },
+    {
+     "word": "stretch",
+     "arabic": "يمتد",
+     "definition": "to go on for a long distance",
+     "example": "The path stretches for miles."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "distant",
+     "arabic": "بعيد"
+    },
+    {
+     "word": "embarrassed",
+     "arabic": "محرج"
+    },
+    {
+     "word": "folded",
+     "arabic": "مطوي"
+    },
+    {
+     "word": "shielded",
+     "arabic": "يحمي / يحجب"
+    },
+    {
+     "word": "silhouette",
+     "arabic": "ظل / خيال"
+    },
+    {
+     "word": "teasing",
+     "arabic": "يضايق"
+    }
+   ],
+   "readingWords": [
+    "cautious",
+    "clever",
+    "frightened",
+    "gigantic",
+    "ill",
+    "shine",
+    "swift",
+    "weird"
+   ],
+   "questions": [
+    {
+     "id": "L5U12Q1",
+     "skill": "vocabulary",
+     "prompt": "A curved shape over a door or bridge is an ___.",
+     "options": [
+      "arch",
+      "moat",
+      "tower"
+     ],
+     "answer": 0,
+     "reason": "Arches are curved."
+    },
+    {
+     "id": "L5U12Q2",
+     "skill": "vocabulary",
+     "prompt": "With sharp uneven points is ___.",
+     "options": [
+      "jagged",
+      "smooth",
+      "endless"
+     ],
+     "answer": 0,
+     "reason": "Jagged edges are sharp."
+    },
+    {
+     "id": "L5U12Q3",
+     "skill": "vocabulary",
+     "prompt": "A very small copy of something is a ___ version.",
+     "options": [
+      "miniature",
+      "stern",
+      "distant"
+     ],
+     "answer": 0,
+     "reason": "Miniature means very small."
+    },
+    {
+     "id": "L5U12Q4",
+     "skill": "vocabulary",
+     "prompt": "To speak quietly so others hardly hear is to ___.",
+     "options": [
+      "mutter",
+      "stammer",
+      "scowl"
+     ],
+     "answer": 0,
+     "reason": "Muttering is quiet speech."
+    },
+    {
+     "id": "L5U12Q5",
+     "skill": "vocabulary",
+     "prompt": "Serious and strict is ___.",
+     "options": [
+      "stern",
+      "awestruck",
+      "pointy"
+     ],
+     "answer": 0,
+     "reason": "Stern means strict."
+    },
+    {
+     "id": "L5U12Q6",
+     "skill": "grammar",
+     "prompt": "The bridge ___ built long ago.",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 0,
+     "reason": "One bridge takes was."
+    },
+    {
+     "id": "L5U12Q7",
+     "skill": "grammar",
+     "prompt": "The stones ___ carried up the mountain.",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "Stones is plural, so we use were."
+    },
+    {
+     "id": "L5U12Q8",
+     "skill": "grammar",
+     "prompt": "The path was ___ finished. (saying no)",
+     "options": [
+      "not",
+      "no",
+      "none"
+     ],
+     "answer": 0,
+     "reason": "The negative passive is was not + participle."
+    },
+    {
+     "id": "L5U12Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The stones were carried by people.",
+      "The stones were carry by people.",
+      "The stones was carried by people."
+     ],
+     "answer": 0,
+     "reason": "Were + carried for a plural subject."
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "title": "The Sound of Money and the",
+   "bigQuestion": {
+    "number": 7,
+    "text": "Why do we use money?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Adjectives and Adverbs",
+    "rule": "adjective describes a noun · adverb describes how the verb is done (-ly)",
+    "explanation": "An adjective describes a noun: a fierce dog. An adverb describes how something happens: The dog barked fiercely. Most adverbs are made by adding -ly to the adjective.",
+    "explanationAr": "الصفة توصف الاسم، والحال (adverb) بيوصف طريقة الفعل وبيتكون بإضافة ly.",
+    "examples": [
+     "The dog is fierce.",
+     "The dog barked fiercely.",
+     "She is polite. She asked politely."
+    ],
+    "commonMistake": {
+     "wrong": "She asked polite.",
+     "right": "She asked politely.",
+     "why": "How she asked needs the adverb politely."
+    }
+   },
+   "words": [
+    {
+     "word": "aggressively",
+     "arabic": "بعدوانية",
+     "definition": "in an angry, forceful way",
+     "example": "The dog barked aggressively."
+    },
+    {
+     "word": "bravely",
+     "arabic": "بشجاعة",
+     "definition": "in a brave way",
+     "example": "She bravely entered the cave."
+    },
+    {
+     "word": "calmly",
+     "arabic": "بهدوء",
+     "definition": "in a quiet, relaxed way",
+     "example": "He calmly closed the door."
+    },
+    {
+     "word": "delicate",
+     "arabic": "رقيق / حساس",
+     "definition": "easily damaged, fine",
+     "example": "The petals are delicate."
+    },
+    {
+     "word": "fierce",
+     "arabic": "شرس",
+     "definition": "angry and dangerous",
+     "example": "A fierce dog guards the gate."
+    },
+    {
+     "word": "greedy",
+     "arabic": "طمّاع",
+     "definition": "wanting more than you need",
+     "example": "The greedy cat took all the fish."
+    },
+    {
+     "word": "nervously",
+     "arabic": "بتوتر",
+     "definition": "in a worried way",
+     "example": "She waited nervously."
+    },
+    {
+     "word": "politely",
+     "arabic": "بأدب",
+     "definition": "in a polite way",
+     "example": "He politely asked for water."
+    },
+    {
+     "word": "rudely",
+     "arabic": "بوقاحة",
+     "definition": "in a rude way",
+     "example": "She rudely pushed past."
+    },
+    {
+     "word": "shyly",
+     "arabic": "بخجل",
+     "definition": "in a shy way",
+     "example": "The child smiled shyly."
+    },
+    {
+     "word": "terrifying",
+     "arabic": "مروع",
+     "definition": "very frightening",
+     "example": "The sound was terrifying."
+    },
+    {
+     "word": "wise",
+     "arabic": "حكيم",
+     "definition": "knowing the right thing to do",
+     "example": "The old owl is wise."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "growling",
+     "arabic": "يهدر / يزمجر"
+    },
+    {
+     "word": "mouth-watering",
+     "arabic": "فاتح للشهية"
+    },
+    {
+     "word": "muscles",
+     "arabic": "عضلات"
+    },
+    {
+     "word": "staring",
+     "arabic": "يحدّق"
+    },
+    {
+     "word": "stirring",
+     "arabic": "يحرّك"
+    },
+    {
+     "word": "tempting",
+     "arabic": "مغري"
+    }
+   ],
+   "readingWords": [
+    "break down",
+    "break into",
+    "break off",
+    "hand in",
+    "put on",
+    "stand up",
+    "take off",
+    "take out"
+   ],
+   "questions": [
+    {
+     "id": "L5U13Q1",
+     "skill": "vocabulary",
+     "prompt": "In an angry, forceful way is ___.",
+     "options": [
+      "aggressively",
+      "calmly",
+      "shyly"
+     ],
+     "answer": 0,
+     "reason": "Aggressively means with force."
+    },
+    {
+     "id": "L5U13Q2",
+     "skill": "vocabulary",
+     "prompt": "Easily damaged and fine is ___.",
+     "options": [
+      "delicate",
+      "fierce",
+      "wise"
+     ],
+     "answer": 0,
+     "reason": "Delicate things are fine and break easily."
+    },
+    {
+     "id": "L5U13Q3",
+     "skill": "vocabulary",
+     "prompt": "Knowing the right thing to do is ___.",
+     "options": [
+      "wise",
+      "greedy",
+      "shy"
+     ],
+     "answer": 0,
+     "reason": "Wise means full of good judgment."
+    },
+    {
+     "id": "L5U13Q4",
+     "skill": "vocabulary",
+     "prompt": "Very frightening is ___.",
+     "options": [
+      "terrifying",
+      "delicate",
+      "polite"
+     ],
+     "answer": 0,
+     "reason": "Terrifying means very scary."
+    },
+    {
+     "id": "L5U13Q5",
+     "skill": "vocabulary",
+     "prompt": "Wanting more than you need is ___.",
+     "options": [
+      "greedy",
+      "shy",
+      "calm"
+     ],
+     "answer": 0,
+     "reason": "Greedy means wanting too much."
+    },
+    {
+     "id": "L5U13Q6",
+     "skill": "grammar",
+     "prompt": "The dog barked ___.",
+     "options": [
+      "fiercely",
+      "fierce",
+      "fierceness"
+     ],
+     "answer": 0,
+     "reason": "How it barked needs the adverb."
+    },
+    {
+     "id": "L5U13Q7",
+     "skill": "grammar",
+     "prompt": "She asked ___.",
+     "options": [
+      "politely",
+      "polite",
+      "politeness"
+     ],
+     "answer": 0,
+     "reason": "How she asked needs the adverb."
+    },
+    {
+     "id": "L5U13Q8",
+     "skill": "grammar",
+     "prompt": "The child smiled ___.",
+     "options": [
+      "shyly",
+      "shy",
+      "shyness"
+     ],
+     "answer": 0,
+     "reason": "How the child smiled needs the adverb."
+    },
+    {
+     "id": "L5U13Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He waited nervously for the bus.",
+      "He waited nervous for the bus.",
+      "He nervously waited for the bus nervous."
+     ],
+     "answer": 0,
+     "reason": "The adverb describes how he waited."
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "title": "The History of Money",
+   "bigQuestion": {
+    "number": 7,
+    "text": "Why do we use money?",
+    "subject": "Social Studies: History"
+   },
+   "grammar": {
+    "point": "Unreal Conditional",
+    "rule": "If + past simple, would + verb",
+    "explanation": "We use the second conditional for things that are not real or not likely: If I had a lot of money, I would buy a boat. The if part takes the past simple, the other part takes would.",
+    "explanationAr": "الشرط غير الواقعي: If + ماضي بسيط، would + الفعل.",
+    "examples": [
+     "If I had a lot of money, I would buy a boat.",
+     "If people did not have money, they would barter.",
+     "She would travel if she had time."
+    ],
+    "commonMistake": {
+     "wrong": "If I would have money, I would buy a boat.",
+     "right": "If I had money, I would buy a boat.",
+     "why": "After if we use the past simple, not would."
+    }
+   },
+   "words": [
+    {
+     "word": "barter",
+     "arabic": "مقايضة",
+     "definition": "to trade things without money",
+     "example": "Long ago people bartered for food."
+    },
+    {
+     "word": "bill",
+     "arabic": "فئة نقدية / فاتورة",
+     "definition": "a banknote, or a paper showing what you must pay",
+     "example": "He paid with a ten-dollar bill."
+    },
+    {
+     "word": "borrow",
+     "arabic": "يستلف",
+     "definition": "to take something and give it back later",
+     "example": "I borrow a book from the library."
+    },
+    {
+     "word": "coins",
+     "arabic": "عملات معدنية",
+     "definition": "money made of metal",
+     "example": "She has coins in her pocket."
+    },
+    {
+     "word": "copy",
+     "arabic": "نسخة / ينسخ",
+     "definition": "a thing made to look like another thing",
+     "example": "This coin is a copy."
+    },
+    {
+     "word": "currency",
+     "arabic": "عملة البلد",
+     "definition": "the money a country uses",
+     "example": "The currency of Egypt is the pound."
+    },
+    {
+     "word": "exchange",
+     "arabic": "يبادل / صرف",
+     "definition": "to give one thing and get another",
+     "example": "You can exchange money at the bank."
+    },
+    {
+     "word": "lend",
+     "arabic": "يُقرض",
+     "definition": "to give something for a short time",
+     "example": "Can you lend me a pen?"
+    },
+    {
+     "word": "owe",
+     "arabic": "يَدين بـ",
+     "definition": "to have to pay someone money",
+     "example": "I owe you five pounds."
+    },
+    {
+     "word": "pay",
+     "arabic": "يدفع",
+     "definition": "to give money for something",
+     "example": "I pay for my food."
+    },
+    {
+     "word": "spend",
+     "arabic": "ينفق",
+     "definition": "to use money to buy things",
+     "example": "She spends her money on books."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "crops",
+     "arabic": "محاصيل"
+    },
+    {
+     "word": "portraits",
+     "arabic": "صور شخصية"
+    },
+    {
+     "word": "print",
+     "arabic": "يطبع"
+    },
+    {
+     "word": "shells",
+     "arabic": "أصداف"
+    },
+    {
+     "word": "silver",
+     "arabic": "فضة"
+    },
+    {
+     "word": "valuable",
+     "arabic": "ثمين"
+    }
+   ],
+   "readingWords": [
+    "active",
+    "attractive",
+    "collaborative",
+    "cooperative",
+    "creative",
+    "decorative",
+    "possessive",
+    "protective"
+   ],
+   "questions": [
+    {
+     "id": "L5U14Q1",
+     "skill": "vocabulary",
+     "prompt": "To trade things without money is to ___.",
+     "options": [
+      "barter",
+      "lend",
+      "owe"
+     ],
+     "answer": 0,
+     "reason": "Bartering trades goods."
+    },
+    {
+     "id": "L5U14Q2",
+     "skill": "vocabulary",
+     "prompt": "The money a country uses is its ___.",
+     "options": [
+      "currency",
+      "bill",
+      "copy"
+     ],
+     "answer": 0,
+     "reason": "Currency is a country's money."
+    },
+    {
+     "id": "L5U14Q3",
+     "skill": "vocabulary",
+     "prompt": "To give something for a short time is to ___.",
+     "options": [
+      "lend",
+      "borrow",
+      "owe"
+     ],
+     "answer": 0,
+     "reason": "Lending gives for a short time."
+    },
+    {
+     "id": "L5U14Q4",
+     "skill": "vocabulary",
+     "prompt": "To have to pay someone money is to ___ them.",
+     "options": [
+      "owe",
+      "lend",
+      "spend"
+     ],
+     "answer": 0,
+     "reason": "Owe means you must pay."
+    },
+    {
+     "id": "L5U14Q5",
+     "skill": "vocabulary",
+     "prompt": "Money made of metal is ___.",
+     "options": [
+      "coins",
+      "bills",
+      "copies"
+     ],
+     "answer": 0,
+     "reason": "Coins are metal money."
+    },
+    {
+     "id": "L5U14Q6",
+     "skill": "grammar",
+     "prompt": "If I ___ a lot of money, I would buy a boat.",
+     "options": [
+      "had",
+      "would have",
+      "have"
+     ],
+     "answer": 0,
+     "reason": "After if we use the past simple."
+    },
+    {
+     "id": "L5U14Q7",
+     "skill": "grammar",
+     "prompt": "If people did not have money, they ___ barter.",
+     "options": [
+      "would",
+      "will",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "The result part uses would."
+    },
+    {
+     "id": "L5U14Q8",
+     "skill": "grammar",
+     "prompt": "She would travel if she ___ time.",
+     "options": [
+      "had",
+      "has",
+      "would have"
+     ],
+     "answer": 0,
+     "reason": "The if part takes the past simple."
+    },
+    {
+     "id": "L5U14Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "If I had a coin, I would keep it.",
+      "If I would have a coin, I would keep it.",
+      "If I have a coin, I would keep it."
+     ],
+     "answer": 0,
+     "reason": "If takes the past simple and the result takes would."
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "title": "One Man’s Self-Expression",
+   "bigQuestion": {
+    "number": 8,
+    "text": "How do we express ourselves?",
+    "subject": "The Arts"
+   },
+   "grammar": {
+    "point": "Sense Verb + Adjective",
+    "rule": "look / feel / sound / taste / smell + adjective",
+    "explanation": "After sense verbs we use an adjective, not an adverb: The building looks amazing. The water tastes salty. It sounds noisy.",
+    "explanationAr": "بعد أفعال الحواس بنستخدم صفة مش حال: It looks amazing.",
+    "examples": [
+     "The building looks amazing.",
+     "The water tastes salty.",
+     "The plan sounds risky."
+    ],
+    "commonMistake": {
+     "wrong": "The building looks amazingly.",
+     "right": "The building looks amazing.",
+     "why": "After look we use an adjective."
+    }
+   },
+   "words": [
+    {
+     "word": "ambitious",
+     "arabic": "طموح",
+     "definition": "wanting to do something big and difficult",
+     "example": "Her design is ambitious."
+    },
+    {
+     "word": "artificial",
+     "arabic": "صناعي",
+     "definition": "made by people, not natural",
+     "example": "The island is artificial."
+    },
+    {
+     "word": "beneficial",
+     "arabic": "مفيد",
+     "definition": "helpful and good for something",
+     "example": "Clean energy is beneficial for the city."
+    },
+    {
+     "word": "design",
+     "arabic": "تصميم / يصمم",
+     "definition": "a plan or drawing of how something will look",
+     "example": "He made a design for the building."
+    },
+    {
+     "word": "emerge",
+     "arabic": "يبرز / يظهر",
+     "definition": "to come out and become visible",
+     "example": "The island emerged from the sea."
+    },
+    {
+     "word": "enclose",
+     "arabic": "يحيط / يغلق",
+     "definition": "to put a wall or fence around something",
+     "example": "They enclosed the garden with a wall."
+    },
+    {
+     "word": "innovative",
+     "arabic": "مبتكر",
+     "definition": "new and different in a good way",
+     "example": "The bridge is an innovative design."
+    },
+    {
+     "word": "permanent",
+     "arabic": "دائم",
+     "definition": "lasting for a long time, not temporary",
+     "example": "The building is permanent."
+    },
+    {
+     "word": "promote",
+     "arabic": "يروج / يشجع",
+     "definition": "to help something grow or become popular",
+     "example": "The design promotes clean energy."
+    },
+    {
+     "word": "remarkable",
+     "arabic": "مذهل / جدير بالملاحظة",
+     "definition": "unusual and worth noticing",
+     "example": "The island is a remarkable place."
+    },
+    {
+     "word": "settle",
+     "arabic": "يستقر",
+     "definition": "to make a home in a new place",
+     "example": "People settled on the new island."
+    },
+    {
+     "word": "suitable",
+     "arabic": "مناسب",
+     "definition": "right for a purpose",
+     "example": "The land is suitable for building."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "algae",
+     "arabic": "طحالب"
+    },
+    {
+     "word": "applies",
+     "arabic": "يطبق"
+    },
+    {
+     "word": "cease",
+     "arabic": "يتوقف"
+    },
+    {
+     "word": "crustaceans",
+     "arabic": "قشريات"
+    },
+    {
+     "word": "magnified",
+     "arabic": "مكبّر"
+    },
+    {
+     "word": "provides",
+     "arabic": "يوفر"
+    }
+   ],
+   "readingWords": [
+    "hear",
+    "here",
+    "it’s",
+    "its",
+    "their",
+    "there",
+    "who’s",
+    "whose",
+    "you’re",
+    "your"
+   ],
+   "questions": [
+    {
+     "id": "L5U15Q1",
+     "skill": "vocabulary",
+     "prompt": "Made by people, not natural, is ___.",
+     "options": [
+      "artificial",
+      "permanent",
+      "ambitious"
+     ],
+     "answer": 0,
+     "reason": "Artificial means man-made."
+    },
+    {
+     "id": "L5U15Q2",
+     "skill": "vocabulary",
+     "prompt": "New and different in a good way is ___.",
+     "options": [
+      "innovative",
+      "permanent",
+      "suitable"
+     ],
+     "answer": 0,
+     "reason": "Innovative means new and clever."
+    },
+    {
+     "id": "L5U15Q3",
+     "skill": "vocabulary",
+     "prompt": "Lasting a long time is ___.",
+     "options": [
+      "permanent",
+      "temporary",
+      "delicate"
+     ],
+     "answer": 0,
+     "reason": "Permanent lasts."
+    },
+    {
+     "id": "L5U15Q4",
+     "skill": "vocabulary",
+     "prompt": "Right for a purpose is ___.",
+     "options": [
+      "suitable",
+      "remarkable",
+      "artificial"
+     ],
+     "answer": 0,
+     "reason": "Suitable means right for the job."
+    },
+    {
+     "id": "L5U15Q5",
+     "skill": "vocabulary",
+     "prompt": "To make a home in a new place is to ___.",
+     "options": [
+      "settle",
+      "emerge",
+      "enclose"
+     ],
+     "answer": 0,
+     "reason": "Settling is making a home."
+    },
+    {
+     "id": "L5U15Q6",
+     "skill": "grammar",
+     "prompt": "The building looks ___.",
+     "options": [
+      "amazing",
+      "amazingly",
+      "amaze"
+     ],
+     "answer": 0,
+     "reason": "After look we use an adjective."
+    },
+    {
+     "id": "L5U15Q7",
+     "skill": "grammar",
+     "prompt": "The water tastes ___.",
+     "options": [
+      "salty",
+      "saltily",
+      "salt"
+     ],
+     "answer": 0,
+     "reason": "After taste we use an adjective."
+    },
+    {
+     "id": "L5U15Q8",
+     "skill": "grammar",
+     "prompt": "The plan sounds ___.",
+     "options": [
+      "risky",
+      "riskily",
+      "risk"
+     ],
+     "answer": 0,
+     "reason": "After sound we use an adjective."
+    },
+    {
+     "id": "L5U15Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The island feels peaceful.",
+      "The island feels peacefully.",
+      "The island feels peace."
+     ],
+     "answer": 0,
+     "reason": "Sense verbs take adjectives."
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "title": "The Tempest",
+   "bigQuestion": {
+    "number": 8,
+    "text": "How do we express ourselves?",
+    "subject": "The Arts"
+   },
+   "grammar": {
+    "point": "Infinitive as Subject",
+    "rule": "To + verb can be the subject: To sail is hard.",
+    "explanation": "An infinitive can be the subject of a sentence: To sail across the sea is dangerous. It takes a singular verb.",
+    "explanationAr": "المصدر بـ to ممكن يبقى فاعل الجملة: To sail is dangerous. والفعل بيبقى مفرد.",
+    "examples": [
+     "To sail across the sea is dangerous.",
+     "To write a play takes time.",
+     "To help the crew was brave."
+    ],
+    "commonMistake": {
+     "wrong": "To sail across the sea are dangerous.",
+     "right": "To sail across the sea is dangerous.",
+     "why": "An infinitive subject takes a singular verb."
+    }
+   },
+   "words": [
+    {
+     "word": "advisor",
+     "arabic": "مستشار / ناصح",
+     "definition": "a person who gives advice",
+     "example": "The king asked his advisor."
+    },
+    {
+     "word": "break up",
+     "arabic": "ينفصل / يتفرق",
+     "definition": "to come apart or separate",
+     "example": "The ship broke up in the storm."
+    },
+    {
+     "word": "cabin",
+     "arabic": "كوخ / كابينة",
+     "definition": "a small room on a ship, or a small wooden house",
+     "example": "The sailors slept in a cabin."
+    },
+    {
+     "word": "deck",
+     "arabic": "سطح السفينة",
+     "definition": "the floor of a ship",
+     "example": "They stood on the deck."
+    },
+    {
+     "word": "grateful",
+     "arabic": "ممتن",
+     "definition": "thankful for help",
+     "example": "The sailors were grateful to be safe."
+    },
+    {
+     "word": "playwright",
+     "arabic": "كاتب مسرحي",
+     "definition": "a person who writes plays",
+     "example": "Shakespeare was a playwright."
+    },
+    {
+     "word": "react",
+     "arabic": "يتفاعل / يرد",
+     "definition": "to do something because of what happened",
+     "example": "The sailors reacted quickly."
+    },
+    {
+     "word": "save",
+     "arabic": "ينقذ / يوفر",
+     "definition": "to keep someone safe, or to keep for later",
+     "example": "The captain saved the crew."
+    },
+    {
+     "word": "set",
+     "arabic": "يضع / يحدد",
+     "definition": "to put something in a place",
+     "example": "The play is set on an island."
+    },
+    {
+     "word": "stage",
+     "arabic": "خشبة المسرح",
+     "definition": "the place where actors perform",
+     "example": "The actors walk onto the stage."
+    },
+    {
+     "word": "tempest",
+     "arabic": "عاصفة شديدة",
+     "definition": "a very strong storm",
+     "example": "A tempest hit the ship."
+    },
+    {
+     "word": "villain",
+     "arabic": "شرير",
+     "definition": "the bad character in a story",
+     "example": "The villain wants the island."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "aid",
+     "arabic": "مساعدة"
+    },
+    {
+     "word": "crew",
+     "arabic": "طاقم السفينة"
+    },
+    {
+     "word": "elderly",
+     "arabic": "مسن"
+    },
+    {
+     "word": "massive",
+     "arabic": "هائل"
+    },
+    {
+     "word": "petrified",
+     "arabic": "متحجر من الخوف"
+    },
+    {
+     "word": "preventing",
+     "arabic": "يمنع"
+    }
+   ],
+   "readingWords": [
+    "apologize for",
+    "ask for",
+    "belong to",
+    "care for",
+    "study for",
+    "talk about",
+    "think about",
+    "work for"
+   ],
+   "questions": [
+    {
+     "id": "L5U16Q1",
+     "skill": "vocabulary",
+     "prompt": "A person who gives advice is an ___.",
+     "options": [
+      "advisor",
+      "editor",
+      "editor in chief"
+     ],
+     "answer": 0,
+     "reason": "Advisors give advice."
+    },
+    {
+     "id": "L5U16Q2",
+     "skill": "vocabulary",
+     "prompt": "A person who writes plays is a ___.",
+     "options": [
+      "playwright",
+      "novelist",
+      "reporter"
+     ],
+     "answer": 0,
+     "reason": "Playwrights write plays."
+    },
+    {
+     "id": "L5U16Q3",
+     "skill": "vocabulary",
+     "prompt": "The floor of a ship is the ___.",
+     "options": [
+      "deck",
+      "cabin",
+      "stage"
+     ],
+     "answer": 0,
+     "reason": "The deck is the ship's floor."
+    },
+    {
+     "id": "L5U16Q4",
+     "skill": "vocabulary",
+     "prompt": "A very strong storm is a ___.",
+     "options": [
+      "tempest",
+      "breeze",
+      "haze"
+     ],
+     "answer": 0,
+     "reason": "A tempest is a violent storm."
+    },
+    {
+     "id": "L5U16Q5",
+     "skill": "vocabulary",
+     "prompt": "The bad character in a story is the ___.",
+     "options": [
+      "villain",
+      "hero",
+      "advisor"
+     ],
+     "answer": 0,
+     "reason": "Villains are the bad characters."
+    },
+    {
+     "id": "L5U16Q6",
+     "skill": "grammar",
+     "prompt": "___ sail across the sea is dangerous.",
+     "options": [
+      "To",
+      "For",
+      "Of"
+     ],
+     "answer": 0,
+     "reason": "The infinitive starts with to."
+    },
+    {
+     "id": "L5U16Q7",
+     "skill": "grammar",
+     "prompt": "To write a play ___ time.",
+     "options": [
+      "takes",
+      "take",
+      "taking"
+     ],
+     "answer": 0,
+     "reason": "An infinitive subject takes a singular verb."
+    },
+    {
+     "id": "L5U16Q8",
+     "skill": "grammar",
+     "prompt": "To help the crew ___ brave.",
+     "options": [
+      "was",
+      "were",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "The subject is singular, so we use was."
+    },
+    {
+     "id": "L5U16Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "To act on stage is exciting.",
+      "To act on stage are exciting.",
+      "Act on stage is exciting to."
+     ],
+     "answer": 0,
+     "reason": "The infinitive subject takes is."
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "title": "The World’s Most Extraordinary",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why do we make buildings?",
+    "subject": "Social Studies: Technology"
+   },
+   "grammar": {
+    "point": "A, An, The and No Article",
+    "rule": "a / an for one of many · the for a particular one · no article for general plurals",
+    "explanation": "We use a or an for one thing we are not naming exactly: a tower, an office. We use the for a particular thing: the tower near my house. We use no article for general plural or uncountable ideas: Towers are tall.",
+    "explanationAr": "a/an لحاجة من نوعها، the لحاجة معينة، ومن غير أداة للجمع العام: Towers are tall.",
+    "examples": [
+     "The city has a stadium and an art gallery.",
+     "The tower near my house is old.",
+     "Skyscrapers are very tall."
+    ],
+    "commonMistake": {
+     "wrong": "The skyscrapers are very tall buildings in every city.",
+     "right": "Skyscrapers are very tall buildings.",
+     "why": "A general plural needs no article."
+    }
+   },
+   "words": [
+    {
+     "word": "art gallery",
+     "arabic": "صالة عرض فنية",
+     "definition": "a building where people look at art",
+     "example": "We saw paintings at the art gallery."
+    },
+    {
+     "word": "concert hall",
+     "arabic": "قاعة حفلات",
+     "definition": "a big building for music concerts",
+     "example": "The orchestra plays in the concert hall."
+    },
+    {
+     "word": "courthouse",
+     "arabic": "محكمة",
+     "definition": "a building where legal cases are decided",
+     "example": "The courthouse is in the city centre."
+    },
+    {
+     "word": "lighthouse",
+     "arabic": "منارة / فنار",
+     "definition": "a tower with a light that guides ships",
+     "example": "The lighthouse stands by the sea."
+    },
+    {
+     "word": "office",
+     "arabic": "مكتب",
+     "definition": "a room or building where people work",
+     "example": "My mother works in an office."
+    },
+    {
+     "word": "palace",
+     "arabic": "قصر",
+     "definition": "a very big house for a king or queen",
+     "example": "The palace has many rooms."
+    },
+    {
+     "word": "showroom",
+     "arabic": "صالة عرض",
+     "definition": "a big room where things for sale are shown",
+     "example": "The car showroom is on the main road."
+    },
+    {
+     "word": "skyscraper",
+     "arabic": "ناطحة سحاب",
+     "definition": "a very tall building in a city",
+     "example": "The skyscraper has sixty floors."
+    },
+    {
+     "word": "stadium",
+     "arabic": "استاد",
+     "definition": "a big building with a field for sports",
+     "example": "The match is at the stadium."
+    },
+    {
+     "word": "theater",
+     "arabic": "مسرح",
+     "definition": "a building where plays are performed",
+     "example": "We watched a play at the theater."
+    },
+    {
+     "word": "tower",
+     "arabic": "برج",
+     "definition": "a tall narrow building",
+     "example": "The tower is very old."
+    },
+    {
+     "word": "warehouse",
+     "arabic": "مخزن كبير",
+     "definition": "a big building where goods are stored",
+     "example": "The boxes are in the warehouse."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "aquatics",
+     "arabic": "رياضات مائية"
+    },
+    {
+     "word": "architect",
+     "arabic": "مهندس معماري"
+    },
+    {
+     "word": "construction",
+     "arabic": "بناء / تشييد"
+    },
+    {
+     "word": "countless",
+     "arabic": "لا يُعد"
+    },
+    {
+     "word": "function",
+     "arabic": "وظيفة"
+    },
+    {
+     "word": "steel",
+     "arabic": "فولاذ"
+    }
+   ],
+   "readingWords": [
+    "catch up",
+    "fall off",
+    "go back",
+    "go on",
+    "go up",
+    "lie down",
+    "pick up",
+    "put down"
+   ],
+   "questions": [
+    {
+     "id": "L5U17Q1",
+     "skill": "vocabulary",
+     "prompt": "A tower with a light that guides ships is a ___.",
+     "options": [
+      "lighthouse",
+      "courthouse",
+      "warehouse"
+     ],
+     "answer": 0,
+     "reason": "Lighthouses guide ships."
+    },
+    {
+     "id": "L5U17Q2",
+     "skill": "vocabulary",
+     "prompt": "A very tall building in a city is a ___.",
+     "options": [
+      "skyscraper",
+      "warehouse",
+      "showroom"
+     ],
+     "answer": 0,
+     "reason": "Skyscrapers are very tall."
+    },
+    {
+     "id": "L5U17Q3",
+     "skill": "vocabulary",
+     "prompt": "A big building with a field for sports is a ___.",
+     "options": [
+      "stadium",
+      "theater",
+      "palace"
+     ],
+     "answer": 0,
+     "reason": "Stadiums hold sports."
+    },
+    {
+     "id": "L5U17Q4",
+     "skill": "vocabulary",
+     "prompt": "A building where legal cases are decided is a ___.",
+     "options": [
+      "courthouse",
+      "office",
+      "gallery"
+     ],
+     "answer": 0,
+     "reason": "Courthouses decide cases."
+    },
+    {
+     "id": "L5U17Q5",
+     "skill": "vocabulary",
+     "prompt": "A big building where goods are stored is a ___.",
+     "options": [
+      "warehouse",
+      "showroom",
+      "palace"
+     ],
+     "answer": 0,
+     "reason": "Warehouses store goods."
+    },
+    {
+     "id": "L5U17Q6",
+     "skill": "grammar",
+     "prompt": "The city has ___ stadium.",
+     "options": [
+      "a",
+      "an",
+      "the"
+     ],
+     "answer": 0,
+     "reason": "Stadium starts with a consonant sound, so we use a."
+    },
+    {
+     "id": "L5U17Q7",
+     "skill": "grammar",
+     "prompt": "There is ___ office on the corner.",
+     "options": [
+      "an",
+      "a",
+      "the"
+     ],
+     "answer": 0,
+     "reason": "Office starts with a vowel sound, so we use an."
+    },
+    {
+     "id": "L5U17Q8",
+     "skill": "grammar",
+     "prompt": "___ tower near my house is old.",
+     "options": [
+      "The",
+      "A",
+      "An"
+     ],
+     "answer": 0,
+     "reason": "A particular tower takes the."
+    },
+    {
+     "id": "L5U17Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Skyscrapers are very tall.",
+      "The skyscrapers are very tall in general.",
+      "A skyscrapers are very tall."
+     ],
+     "answer": 0,
+     "reason": "A general plural takes no article."
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "title": "The Mystery of Peril Castle",
+   "bigQuestion": {
+    "number": 9,
+    "text": "Why do we make buildings?",
+    "subject": "Social Studies: Technology"
+   },
+   "grammar": {
+    "point": "Review of Tenses and Future Forms",
+    "rule": "past simple for events · past perfect for earlier events · will / going to for the future",
+    "explanation": "In a story the past simple moves the events: She entered the hall. The past perfect says something happened before: The key had vanished. For what comes next we use will or going to: They will search the castle.",
+    "explanationAr": "الماضي البسيط للأحداث، والماضي التام لحاجة حصلت قبلها، و will / going to للمستقبل.",
+    "examples": [
+     "She entered the hall.",
+     "The key had vanished before we arrived.",
+     "They will search the castle."
+    ],
+    "commonMistake": {
+     "wrong": "The key has vanished before we arrived.",
+     "right": "The key had vanished before we arrived.",
+     "why": "An action before another past action takes the past perfect."
+    }
+   },
+   "words": [
+    {
+     "word": "courtyard",
+     "arabic": "فناء",
+     "definition": "an open area inside a castle or building",
+     "example": "The children played in the courtyard."
+    },
+    {
+     "word": "drawbridge",
+     "arabic": "جسر متحرك",
+     "definition": "a bridge that can be raised to stop people crossing",
+     "example": "The drawbridge was up."
+    },
+    {
+     "word": "gatehouse",
+     "arabic": "بيت البوابة",
+     "definition": "the building over the gate of a castle",
+     "example": "The guard stood in the gatehouse."
+    },
+    {
+     "word": "hall",
+     "arabic": "قاعة كبيرة",
+     "definition": "a very big room",
+     "example": "The feast was in the great hall."
+    },
+    {
+     "word": "missing",
+     "arabic": "مفقود",
+     "definition": "not where it should be",
+     "example": "The key is missing."
+    },
+    {
+     "word": "moat",
+     "arabic": "خندق مائي حول القلعة",
+     "definition": "a deep channel of water around a castle",
+     "example": "The castle has a wide moat."
+    },
+    {
+     "word": "mumble",
+     "arabic": "يتمتم",
+     "definition": "to speak unclearly and quietly",
+     "example": "He mumbled something and left."
+    },
+    {
+     "word": "ramparts",
+     "arabic": "أسوار القلعة",
+     "definition": "the strong walls around a castle",
+     "example": "They walked along the ramparts."
+    },
+    {
+     "word": "stables",
+     "arabic": "إسطبلات",
+     "definition": "the buildings where horses are kept",
+     "example": "The horses are in the stables."
+    },
+    {
+     "word": "stiffen",
+     "arabic": "يتصلب / يتيبس",
+     "definition": "to become hard or tense",
+     "example": "She stiffened when she heard the sound."
+    },
+    {
+     "word": "tremble",
+     "arabic": "يرتجف",
+     "definition": "to shake a little",
+     "example": "His hands trembled."
+    },
+    {
+     "word": "turrets",
+     "arabic": "أبراج صغيرة",
+     "definition": "small towers on a castle",
+     "example": "The castle has four turrets."
+    },
+    {
+     "word": "vanished",
+     "arabic": "اختفى",
+     "definition": "disappeared suddenly",
+     "example": "The necklace had vanished."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "gazed",
+     "arabic": "حدّق"
+    },
+    {
+     "word": "mysterious",
+     "arabic": "غامض"
+    },
+    {
+     "word": "padlock",
+     "arabic": "قفل"
+    },
+    {
+     "word": "solve",
+     "arabic": "يحل"
+    },
+    {
+     "word": "surrounded",
+     "arabic": "مُحاط"
+    }
+   ],
+   "readingWords": [
+    "charming",
+    "confusing",
+    "daring",
+    "embarrassing",
+    "fascinating",
+    "frightening",
+    "pleasing",
+    "surprising"
+   ],
+   "questions": [
+    {
+     "id": "L5U18Q1",
+     "skill": "vocabulary",
+     "prompt": "An open area inside a castle is a ___.",
+     "options": [
+      "courtyard",
+      "moat",
+      "turret"
+     ],
+     "answer": 0,
+     "reason": "Courtyards are inside the walls."
+    },
+    {
+     "id": "L5U18Q2",
+     "skill": "vocabulary",
+     "prompt": "A bridge that can be raised is a ___.",
+     "options": [
+      "drawbridge",
+      "rampart",
+      "gatehouse"
+     ],
+     "answer": 0,
+     "reason": "Drawbridges can be raised."
+    },
+    {
+     "id": "L5U18Q3",
+     "skill": "vocabulary",
+     "prompt": "A deep channel of water around a castle is a ___.",
+     "options": [
+      "moat",
+      "canal",
+      "harbour"
+     ],
+     "answer": 0,
+     "reason": "Moats surround castles."
+    },
+    {
+     "id": "L5U18Q4",
+     "skill": "vocabulary",
+     "prompt": "The strong walls around a castle are the ___.",
+     "options": [
+      "ramparts",
+      "stables",
+      "turrets"
+     ],
+     "answer": 0,
+     "reason": "Ramparts are castle walls."
+    },
+    {
+     "id": "L5U18Q5",
+     "skill": "vocabulary",
+     "prompt": "Disappeared suddenly is ___.",
+     "options": [
+      "vanished",
+      "trembled",
+      "stiffened"
+     ],
+     "answer": 0,
+     "reason": "Vanished means disappeared."
+    },
+    {
+     "id": "L5U18Q6",
+     "skill": "grammar",
+     "prompt": "She ___ the hall. (a past event)",
+     "options": [
+      "entered",
+      "had entered",
+      "will enter"
+     ],
+     "answer": 0,
+     "reason": "A past event takes the past simple."
+    },
+    {
+     "id": "L5U18Q7",
+     "skill": "grammar",
+     "prompt": "The key ___ before we arrived.",
+     "options": [
+      "had vanished",
+      "has vanished",
+      "vanished"
+     ],
+     "answer": 0,
+     "reason": "An earlier past action takes the past perfect."
+    },
+    {
+     "id": "L5U18Q8",
+     "skill": "grammar",
+     "prompt": "They ___ search the castle. (the future)",
+     "options": [
+      "will",
+      "did",
+      "have"
+     ],
+     "answer": 0,
+     "reason": "The future uses will."
+    },
+    {
+     "id": "L5U18Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The horses were in the stables when we arrived.",
+      "The horses have been in the stables when we arrived.",
+      "The horses are in the stables when we arrived."
+     ],
+     "answer": 0,
+     "reason": "The past simple fits the past scene."
+    }
+   ]
+  }
+ ]
+}
