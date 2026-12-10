@@ -296,7 +296,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 <title>{esc(title)} &middot; Unit {unit['unit']} &middot; {COURSE_LABEL} {level} &middot; Sina Language Academy</title>
 <meta name="description" content="{esc(title)} - {COURSE_LABEL} {level} Unit {unit['unit']}. Words with pictures, a listening game, grammar, a pairs game and a quiz.">
 <meta name="theme-color" content="#012351">
-<link rel="stylesheet" href="{rel_root}assets/unit/unit.css?v=2">
+<link rel="stylesheet" href="{rel_root}assets/unit/unit.css?v=3">
 </head>
 <body class="unit">
 <a class="skip" href="#words">Skip to the lesson</a>
@@ -328,14 +328,9 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <h1>{esc(headline)}</h1>
       <p class="hero__unit">{esc(title)}</p>
       {f'<p class="hero__ar ar">{esc(title_ar)}</p>' if title_ar else ''}
-      <ul class="chips">
-        <li>{len(words)} words</li>
-        <li>{esc(g.get('point',''))}</li>
-        <li>6 stops &middot; about 25 min</li>
-      </ul>
+      <p class="mission"><span>Your mission</span> Play 6 stops and collect all 6 stickers.</p>
       <div class="hero__cta">
-        <a class="u-btn u-btn--gold" href="#words">Start the unit</a>
-        <a class="u-btn u-btn--ghost" href="#pairs">Play a game</a>
+        <a class="u-btn u-btn--gold u-btn--big" href="#words">Let&rsquo;s play!</a>
       </div>
     </div>
     <div class="hero__art">{art}</div>
@@ -343,19 +338,20 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 </section>
 
 <nav class="path" aria-label="Unit path">
+  <p class="path__say ar">وصلت لفين في المغامرة؟</p>
   <div class="path__in">
-    <a class="stop" data-stop="words" href="#words"><span class="stop__n">1</span><span class="stop__t">Words</span></a>
+    <a class="stop" data-stop="words" href="#words"><span class="stop__n">{ICONS['book']}</span><span class="stop__t">Words</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="listen" href="#listen"><span class="stop__n">2</span><span class="stop__t">Listen</span></a>
+    <a class="stop" data-stop="listen" href="#listen"><span class="stop__n">{ICONS['ear']}</span><span class="stop__t">Listen</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="grammar" href="#grammar"><span class="stop__n">3</span><span class="stop__t">Grammar</span></a>
+    <a class="stop" data-stop="grammar" href="#grammar"><span class="stop__n">{ICONS['bulb']}</span><span class="stop__t">Grammar</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">4</span><span class="stop__t">Pairs</span></a>
+    <a class="stop" data-stop="pairs" href="#pairs"><span class="stop__n">{ICONS['dice']}</span><span class="stop__t">Pairs</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">5</span><span class="stop__t">Spell</span></a>
+    <a class="stop" data-stop="spell" href="#spell"><span class="stop__n">{ICONS['pencil']}</span><span class="stop__t">Spell</span></a>
     <span class="path__line"></span>
-    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">6</span><span class="stop__t">Quiz</span></a>
-    <span class="stars-mini">&#11088; <b id="starCount">0/5</b></span>
+    <a class="stop" data-stop="quiz" href="#quiz"><span class="stop__n">{ICONS['cup']}</span><span class="stop__t">Quiz</span></a>
+    <span class="stars-mini"><b id="starCount">0/6</b></span>
   </div>
 </nav>
 
@@ -500,8 +496,9 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
       <h2>You finished Unit {unit['unit']}</h2>
       <p id="finishMsg">Tap through the six stops to fill your stars.</p>
     </div>
-    <div class="finish__stars" id="finishStars">&#9734;&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+    <div class="album" id="album" aria-label="Sticker album"></div>
   </div>
+  <p class="badge" id="finishBadge" hidden>English Explorer badge unlocked</p>
 
   <nav class="nextunit">{nav_prev}{nav_next}</nav>
 
@@ -510,7 +507,7 @@ def build_unit(level, unit, rel_root, img_rel_root, stage=""):
 </main>
 
 <script type="application/json" id="unit-data">{json.dumps(data, ensure_ascii=False)}</script>
-<script src="{rel_root}assets/unit/unit.js?v=2" defer></script>
+<script src="{rel_root}assets/unit/unit.js?v=3" defer></script>
 </body>
 </html>
 """

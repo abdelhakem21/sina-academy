@@ -13,7 +13,18 @@
   var state = load();
   state.stars = state.stars || {};
   state.seen = state.seen || [];
-  function star(name) { state.stars[name] = true; save(state); paint(); }
+  function floatStar() {
+    var el = document.createElement('div');
+    el.className = 'float-star';
+    el.textContent = '+1 \u2605';
+    document.body.appendChild(el);
+    setTimeout(function () { el.remove(); }, 1200);
+  }
+  function star(name) {
+    var isNew = !state.stars[name];
+    state.stars[name] = true; save(state); paint();
+    if (isNew) { floatStar(); try { sndWin(); } catch (e) {} try { confetti(28); } catch (e) {} }
+  }
 
   /* ---------- voice ---------- */
   var accent = 'US';
@@ -94,11 +105,27 @@
       var s = el.getAttribute('data-stop');
       el.classList.toggle('is-done', !!state.stars[s]);
     });
+    var firstOpen = STOPS.filter(function (s) { return !state.stars[s]; })[0];
+    $$('.stop').forEach(function (el) {
+      el.classList.toggle('is-active', el.getAttribute('data-stop') === firstOpen);
+    });
     var mini = $('#starCount'); if (mini) mini.textContent = n + '/6';
-    var fin = $('#finishStars');
-    if (fin) {
-      fin.textContent = ['★', '★', '★', '★', '★', '★'].map(function (s, i) { return i < n ? s : '☆'; }).join('');
+    var album = $('#album');
+    if (album && !album.childElementCount) {
+      var LABEL = { words: 'Words', listen: 'Listen', grammar: 'Grammar', pairs: 'Pairs', spell: 'Spell', quiz: 'Quiz' };
+      STOPS.forEach(function (k) {
+        var cell = document.createElement('span');
+        cell.className = 'album__slot';
+        cell.setAttribute('data-slot', k);
+        cell.innerHTML = '<i>\u2605</i>' + LABEL[k];
+        album.appendChild(cell);
+      });
     }
+    $$('.album__slot').forEach(function (cell) {
+      cell.classList.toggle('is-on', !!state.stars[cell.getAttribute('data-slot')]);
+    });
+    var badge = $('#finishBadge');
+    if (badge) badge.hidden = n < 6;
     var ft = $('#finishMsg');
     if (ft) {
       ft.textContent = n === 6 ? 'You finished the whole unit. Show your teacher!' :
