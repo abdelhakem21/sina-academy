@@ -271,6 +271,24 @@
     return lines.join("\n");
   }
 
+  function gateText() {
+    var gateMap = (CFG.gates && typeof CFG.gates === "object") ? CFG.gates : {};
+    var fallbackGate = Number(E.passPerBand) || 4;
+    var seen = {};
+    bands().forEach(function (b) {
+      var need = Number(gateMap[b]) || fallbackGate;
+      seen[need] = seen[need] || [];
+      seen[need].push(b);
+    });
+    return Object.keys(seen).sort(function (a, b) { return Number(a) - Number(b); }).map(function (n) {
+      return seen[n].join(", ") + " need" + (seen[n].length === 1 ? "s" : "") + " " + n + " of 6";
+    }).join("; ") + ". A level also needs every level below it.";
+  }
+
+  function bands() {
+    return (Array.isArray(E.bands) && E.bands.length) ? E.bands : ["A1", "A2", "B1", "B2", "C1", "C2"];
+  }
+
   function answeredCount() {
     return state.answers.filter(function (a) {
       return a !== null && a !== undefined && String(a).trim() !== "";
@@ -332,9 +350,16 @@
       perBand[b].total++;
       if (results[k].state === "ok") perBand[b].ok++;
     });
-    var needBand = Number(E.passPerBand) || 4;
+    // A level needs its own gate and every gate below it. A hole anywhere
+    // stops the placement there, so a jagged paper cannot jump a band.
+    var gateMap = (CFG.gates && typeof CFG.gates === "object") ? CFG.gates : {};
+    var fallbackGate = Number(E.passPerBand) || 4;
+    var chain = true;
     bands.forEach(function (b) {
-      if (perBand[b].total && perBand[b].ok >= Math.min(needBand, perBand[b].total)) placed = b;
+      if (!chain) return;
+      var need = Number(gateMap[b]) || fallbackGate;
+      var passed = perBand[b].total > 0 && perBand[b].ok >= Math.min(need, perBand[b].total);
+      if (passed) placed = b; else chain = false;
     });
     res.placed = placed;
     res.perBand = perBand;
@@ -354,7 +379,7 @@
     if (sugEl) {
       sugEl.textContent = "Correct answers by level: " + bands.map(function (b) {
         return b + " " + perBand[b].ok + "/" + perBand[b].total;
-      }).join(" · ") + ". A level needs " + needBand + " of 6 to pass.";
+      }).join(" · ") + ". " + gateText();
     }
     $("resultMeta").textContent = "Finished " + when;
     var statusEl = $("resultStatus");
