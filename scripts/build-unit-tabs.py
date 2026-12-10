@@ -226,6 +226,32 @@ def page(title, desc, body, extra_js=""):
 """ % (title, desc, body, extra_js)
 
 
+STUB = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit %(unit)d &middot; %(course)s &middot; Sina Language Academy</title>
+<link rel="canonical" href="unit-%(unit)d/vocabulary.html">
+<meta http-equiv="refresh" content="0; url=unit-%(unit)d/vocabulary.html">
+<meta name="robots" content="noindex">
+<style>body{font-family:system-ui,Segoe UI,Tahoma,sans-serif;background:#f5f8fc;color:#012351;margin:0;display:grid;place-items:center;min-height:100vh}a{color:#012351}</style>
+</head>
+<body>
+<p>Unit %(unit)d has moved to its three pages. <a href="unit-%(unit)d/vocabulary.html">Open Unit %(unit)d</a>.</p>
+<script>location.replace('unit-%(unit)d/vocabulary.html');</script>
+</body>
+</html>
+"""
+
+
+def write_stub(a):
+    """Every old unit-N.html address keeps resolving: it redirects to the new tabs."""
+    old = os.path.join(os.path.dirname(os.path.join(ROOT, a.out)), "unit-%d.html" % a.unit)
+    open(old, "w", encoding="utf-8").write(STUB % {"unit": a.unit, "course": esc(a.course)})
+    return os.path.relpath(old, ROOT)
+
+
 def build(a):
     data = json.load(open(os.path.join(ROOT, a.data), encoding="utf-8"))
     unit = next(u for u in data["units"] if u["unit"] == a.unit)
@@ -340,8 +366,8 @@ def build(a):
         "%s Unit %d games: a picture and word pairs game." % (esc(a.course), a.unit),
         "".join(gm), '<script src="../../../assets/od/games.js" defer></script>\n'))
 
-    print("%s unit %d: %d words, %d more, %d images new, missing %s"
-          % (a.out, a.unit, len(words), len(more), made, missing))
+    print("%s unit %d: %d words, %d more, %d images new, missing %s, stub %s"
+          % (a.out, a.unit, len(words), len(more), made, missing, write_stub(a)))
 
 
 if __name__ == "__main__":
