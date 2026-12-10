@@ -82,7 +82,7 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
         qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
       });
       var s = document.createElement("script");
-      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 20000);
+      var t = setTimeout(function () { done(); reject(new Error("timeout")); }, 45000);
       function done() { clearTimeout(t); try { delete window[name]; } catch (e) {} if (s.parentNode) s.parentNode.removeChild(s); }
       window[name] = function (d) { done(); resolve(d || {}); };
       s.onerror = function () { done(); reject(new Error("network")); };
@@ -91,7 +91,8 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
     });
   }
 
-  function unlock(k) {
+  function unlock(k, tries) {
+    tries = tries || 0;
     KEY = k;
     el("gateErr").hidden = true;
     api({ op: "exams", key: k }).then(function (r) {
@@ -105,7 +106,8 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
       el("panel").hidden = false;
       render(r.exams || []);
     }).catch(function () {
-      el("gateErr").textContent = "Could not reach the server. Check the internet and try again.";
+      if (tries < 2) { setTimeout(function () { unlock(k, tries + 1); }, 1200); return; }
+      el("gateErr").textContent = "Could not reach the server. Check the internet and tap Open again.";
       el("gateErr").hidden = false;
     });
   }
@@ -213,9 +215,15 @@ textarea{width:100%;min-height:120px;font-family:ui-monospace,Menlo,Consolas,mon
     });
   });
 
+  var fromUrl = "";
+  try {
+    var m = /[?&]k=([^&#]+)/.exec(window.location.search || "");
+    if (m) fromUrl = decodeURIComponent(m[1]);
+  } catch (e) {}
   var saved = "";
   try { saved = localStorage.getItem("sina-teacher-key") || ""; } catch (e) {}
-  if (saved) unlock(saved);
+  if (fromUrl) { el("key").value = fromUrl; unlock(fromUrl); }
+  else if (saved) unlock(saved);
 })();
 </script>
 </body>
