@@ -1,0 +1,2061 @@
+{
+ "schemaVersion": 1,
+ "course": "power-up",
+ "book": "Power Up",
+ "level": 2,
+ "stage": "Primary 2",
+ "targetLanguage": "en",
+ "supportLanguage": "ar",
+ "unitCount": 9,
+ "units": [
+  {
+   "unit": 1,
+   "title": "A day on the farm",
+   "strand": "Countryside and daily routines",
+   "mission": "Make a daily routine chart",
+   "grammar": {
+    "point": "Present continuous: what is happening now",
+    "rule": "am / is / are + verb-ing, and short answers repeat the verb",
+    "explanation": "We use the present continuous for something happening now: I am having breakfast. For a question, put am, is or are first: Are you reading a book? The short answer repeats the same verb: Yes, I am. No, she isn't.",
+    "explanationAr": "بنستخدم am / is / are + الفعل + ing لحاجة بتحصل دلوقتي: I am having breakfast. والسؤال يبدأ بـ Are أو Is.",
+    "examples": [
+     "Are you reading a book? - No, I'm not. I'm doing my homework.",
+     "Is she playing tennis? - Yes, she is.",
+     "Are they putting on their boots? - No, they aren't."
+    ],
+    "commonMistake": {
+     "wrong": "Is she play tennis?",
+     "right": "Is she playing tennis?",
+     "why": "After is we need the -ing form of the verb."
+    },
+    "secondary": {
+     "point": "Present simple for routines and telling the time",
+     "rule": "present simple + o'clock for things we do every day",
+     "examples": [
+      "What time do you get up? - I get up at seven o'clock.",
+      "What time does school finish? - It finishes at four o'clock."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "mountain",
+     "arabic": "جبل",
+     "definition": "a very high hill made of rock",
+     "example": "We climbed the mountain."
+    },
+    {
+     "word": "lake",
+     "arabic": "بحيرة",
+     "definition": "a big area of water with land around it",
+     "example": "The lake is quiet in the morning."
+    },
+    {
+     "word": "forest",
+     "arabic": "غابة",
+     "definition": "a large area with many trees",
+     "example": "We walked in the forest."
+    },
+    {
+     "word": "river",
+     "arabic": "نهر",
+     "definition": "a long line of water that flows to the sea",
+     "example": "The river runs past the farm."
+    },
+    {
+     "word": "ground",
+     "arabic": "أرض",
+     "definition": "the surface under your feet",
+     "example": "The ground is wet today."
+    },
+    {
+     "word": "grass",
+     "arabic": "عشب",
+     "definition": "the green plant that covers the ground",
+     "example": "The grass is green."
+    },
+    {
+     "word": "leaves",
+     "arabic": "أوراق الشجر",
+     "definition": "the flat green parts of a plant",
+     "example": "The leaves fall in autumn."
+    },
+    {
+     "word": "leaf",
+     "arabic": "ورقة شجر",
+     "definition": "one flat green part of a plant",
+     "example": "A leaf fell from the tree."
+    },
+    {
+     "word": "field",
+     "arabic": "حقل",
+     "definition": "a big open piece of land for crops or animals",
+     "example": "The cows are in the field."
+    },
+    {
+     "word": "tractor",
+     "arabic": "جرار زراعي",
+     "definition": "a strong farm machine with big wheels",
+     "example": "The farmer drives a tractor."
+    },
+    {
+     "word": "rock",
+     "arabic": "صخرة",
+     "definition": "a big hard stone",
+     "example": "There is a big rock near the river."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "wake up",
+     "arabic": "يستيقظ"
+    },
+    {
+     "word": "get up",
+     "arabic": "ينهض من السرير"
+    },
+    {
+     "word": "have a shower",
+     "arabic": "يستحم"
+    },
+    {
+     "word": "towel",
+     "arabic": "منشفة"
+    },
+    {
+     "word": "get dressed",
+     "arabic": "يرتدي ملابسه"
+    },
+    {
+     "word": "toothpaste",
+     "arabic": "معجون أسنان"
+    },
+    {
+     "word": "toothbrush",
+     "arabic": "فرشاة أسنان"
+    },
+    {
+     "word": "have breakfast",
+     "arabic": "يتناول الفطور"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U1Q1",
+     "skill": "vocabulary",
+     "prompt": "A very high hill made of rock is a ___.",
+     "options": [
+      "mountain",
+      "lake",
+      "field"
+     ],
+     "answer": 0,
+     "reason": "A mountain is a very high hill."
+    },
+    {
+     "id": "PU2U1Q2",
+     "skill": "vocabulary",
+     "prompt": "A big area of water with land around it is a ___.",
+     "options": [
+      "lake",
+      "river",
+      "forest"
+     ],
+     "answer": 0,
+     "reason": "A lake has land all around it."
+    },
+    {
+     "id": "PU2U1Q3",
+     "skill": "vocabulary",
+     "prompt": "The green plant that covers the ground is ___.",
+     "options": [
+      "grass",
+      "leaf",
+      "rock"
+     ],
+     "answer": 0,
+     "reason": "Grass covers the ground."
+    },
+    {
+     "id": "PU2U1Q4",
+     "skill": "vocabulary",
+     "prompt": "A strong farm machine with big wheels is a ___.",
+     "options": [
+      "tractor",
+      "towel",
+      "ticket"
+     ],
+     "answer": 0,
+     "reason": "A tractor works on a farm."
+    },
+    {
+     "id": "PU2U1Q5",
+     "skill": "vocabulary",
+     "prompt": "One flat green part of a plant is a ___.",
+     "options": [
+      "leaf",
+      "rock",
+      "field"
+     ],
+     "answer": 0,
+     "reason": "One leaf, many leaves."
+    },
+    {
+     "id": "PU2U1Q6",
+     "skill": "grammar",
+     "prompt": "___ you reading a book?",
+     "options": [
+      "Are",
+      "Is",
+      "Am"
+     ],
+     "answer": 0,
+     "reason": "With you we use are."
+    },
+    {
+     "id": "PU2U1Q7",
+     "skill": "grammar",
+     "prompt": "Is she ___ tennis?",
+     "options": [
+      "playing",
+      "play",
+      "plays"
+     ],
+     "answer": 0,
+     "reason": "After is we use the -ing form."
+    },
+    {
+     "id": "PU2U1Q8",
+     "skill": "grammar",
+     "prompt": "I ___ having breakfast now.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With I we use am."
+    },
+    {
+     "id": "PU2U1Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They are putting on their boots.",
+      "They is putting on their boots.",
+      "They are put on their boots."
+     ],
+     "answer": 0,
+     "reason": "They take are + -ing."
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title": "My week",
+   "strand": "Days of the week and free time",
+   "mission": "Plan a fun activities timetable for two friends",
+   "grammar": {
+    "point": "How often ...? and adverbs of frequency",
+    "rule": "always / sometimes / never go before the verb; How often asks how many times",
+    "explanation": "How often asks about the number of times: How often do you listen to the radio? Answer with always, sometimes or never, and put the word before the verb: I always have lunch at school. I never go skating.",
+    "explanationAr": "How often بتسأل عن عدد المرات. والجواب بalways أو sometimes أو never قبل الفعل: I always have lunch at school.",
+    "examples": [
+     "How often do you listen to the radio? - Sometimes.",
+     "I always have lunch at school.",
+     "I never go skating."
+    ],
+    "commonMistake": {
+     "wrong": "I go always skating.",
+     "right": "I always go skating.",
+     "why": "Always goes before the verb, not after it."
+    },
+    "secondary": {
+     "point": "must / mustn't for rules",
+     "rule": "must = it is necessary, mustn't = it is not allowed",
+     "examples": [
+      "You must do your homework.",
+      "You mustn't be late."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "Monday",
+     "arabic": "الاثنين",
+     "definition": "the first day of the school week",
+     "example": "We have sport on Monday."
+    },
+    {
+     "word": "Tuesday",
+     "arabic": "الثلاثاء",
+     "definition": "the day after Monday",
+     "example": "Our book club is on Tuesday."
+    },
+    {
+     "word": "Wednesday",
+     "arabic": "الأربعاء",
+     "definition": "the day in the middle of the week",
+     "example": "On Wednesday I swim."
+    },
+    {
+     "word": "Thursday",
+     "arabic": "الخميس",
+     "definition": "the day before Friday",
+     "example": "Thursday is a busy day."
+    },
+    {
+     "word": "Friday",
+     "arabic": "الجمعة",
+     "definition": "the last school day of the week",
+     "example": "We finish early on Friday."
+    },
+    {
+     "word": "Saturday",
+     "arabic": "السبت",
+     "definition": "the first day of the weekend",
+     "example": "On Saturday I visit my grandma."
+    },
+    {
+     "word": "Sunday",
+     "arabic": "الأحد",
+     "definition": "the day after Saturday",
+     "example": "Sunday is a quiet day."
+    },
+    {
+     "word": "classroom",
+     "arabic": "فصل دراسي",
+     "definition": "a room where children learn",
+     "example": "Our classroom is bright."
+    },
+    {
+     "word": "sport",
+     "arabic": "رياضة",
+     "definition": "games and exercise with your body",
+     "example": "I love sport at school."
+    },
+    {
+     "word": "swimming pool",
+     "arabic": "حمام سباحة",
+     "definition": "a place full of water for swimming",
+     "example": "The swimming pool is near the park."
+    },
+    {
+     "word": "book club",
+     "arabic": "نادي كتاب",
+     "definition": "a group of people who read and talk about books",
+     "example": "The book club meets on Tuesday."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "listen to the radio",
+     "arabic": "يستمع إلى الراديو"
+    },
+    {
+     "word": "write an email",
+     "arabic": "يكتب بريدًا إلكترونيًا"
+    },
+    {
+     "word": "go skating",
+     "arabic": "يذهب للتزلج"
+    },
+    {
+     "word": "read a comic",
+     "arabic": "يقرأ قصة مصورة"
+    },
+    {
+     "word": "go shopping",
+     "arabic": "يذهب للتسوق"
+    },
+    {
+     "word": "watch films",
+     "arabic": "يشاهد أفلامًا"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U2Q1",
+     "skill": "vocabulary",
+     "prompt": "The first day of the school week is ___.",
+     "options": [
+      "Monday",
+      "Sunday",
+      "Friday"
+     ],
+     "answer": 0,
+     "reason": "The school week starts on Monday."
+    },
+    {
+     "id": "PU2U2Q2",
+     "skill": "vocabulary",
+     "prompt": "A room where children learn is a ___.",
+     "options": [
+      "classroom",
+      "cafeteria",
+      "basement"
+     ],
+     "answer": 0,
+     "reason": "Children learn in a classroom."
+    },
+    {
+     "id": "PU2U2Q3",
+     "skill": "vocabulary",
+     "prompt": "A place full of water for swimming is a ___.",
+     "options": [
+      "swimming pool",
+      "lake",
+      "bathroom"
+     ],
+     "answer": 0,
+     "reason": "You swim in a swimming pool."
+    },
+    {
+     "id": "PU2U2Q4",
+     "skill": "vocabulary",
+     "prompt": "A group that reads and talks about books is a ___.",
+     "options": [
+      "book club",
+      "sport club",
+      "film club"
+     ],
+     "answer": 0,
+     "reason": "A book club is about books."
+    },
+    {
+     "id": "PU2U2Q5",
+     "skill": "vocabulary",
+     "prompt": "Which day comes after Saturday?",
+     "options": [
+      "Sunday",
+      "Monday",
+      "Friday"
+     ],
+     "answer": 0,
+     "reason": "Sunday comes after Saturday."
+    },
+    {
+     "id": "PU2U2Q6",
+     "skill": "grammar",
+     "prompt": "I ___ go skating. (never)",
+     "options": [
+      "never",
+      "always go",
+      "am never"
+     ],
+     "answer": 0,
+     "reason": "Never goes before the verb."
+    },
+    {
+     "id": "PU2U2Q7",
+     "skill": "grammar",
+     "prompt": "How often ___ you listen to the radio?",
+     "options": [
+      "do",
+      "does",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With you we use do."
+    },
+    {
+     "id": "PU2U2Q8",
+     "skill": "grammar",
+     "prompt": "You ___ be late. (it is not allowed)",
+     "options": [
+      "mustn't",
+      "must",
+      "don't"
+     ],
+     "answer": 0,
+     "reason": "Mustn't means it is not allowed."
+    },
+    {
+     "id": "PU2U2Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I always have lunch at school.",
+      "I have always lunch at school.",
+      "I have lunch always at school."
+     ],
+     "answer": 0,
+     "reason": "Always comes before the verb."
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title": "Celebration time!",
+   "strand": "Jobs and describing people",
+   "mission": "Plan and act out a scene",
+   "grammar": {
+    "point": "Present simple and present continuous together",
+    "rule": "present simple for habits, present continuous for now; because answers why",
+    "explanation": "Use the present simple for things someone does every day: She watches TV every day. Use the present continuous for something happening now: She is watching TV now. We answer Why with Because: Why are you asking questions? Because I love asking questions.",
+    "explanationAr": "المضارع البسيط للعادات: She watches TV every day. والمستمر للحاجة دلوقتي: She is watching TV now. و Why بنجاوب عليها بـ Because.",
+    "examples": [
+     "She watches TV every day. - She is watching TV now.",
+     "Why are you asking lots of questions? - Because I love asking questions."
+    ],
+    "commonMistake": {
+     "wrong": "She is watch TV now.",
+     "right": "She is watching TV now.",
+     "why": "The present continuous needs is + -ing."
+    }
+   },
+   "words": [
+    {
+     "word": "clown",
+     "arabic": "مهرج",
+     "definition": "a person who makes people laugh in a show",
+     "example": "The clown has a red nose."
+    },
+    {
+     "word": "sailor",
+     "arabic": "بحّار",
+     "definition": "a person who works on a ship",
+     "example": "The sailor wears a white hat."
+    },
+    {
+     "word": "nurse",
+     "arabic": "ممرضة / ممرض",
+     "definition": "a person who takes care of sick people",
+     "example": "The nurse helps the doctor."
+    },
+    {
+     "word": "dentist",
+     "arabic": "طبيب أسنان",
+     "definition": "a doctor for your teeth",
+     "example": "The dentist checks my teeth."
+    },
+    {
+     "word": "cook",
+     "arabic": "طاهٍ",
+     "definition": "a person who makes food",
+     "example": "The cook makes soup."
+    },
+    {
+     "word": "doctor",
+     "arabic": "طبيب",
+     "definition": "a person who helps sick people get better",
+     "example": "The doctor is very kind."
+    },
+    {
+     "word": "farmer",
+     "arabic": "مزارع",
+     "definition": "a person who works on a farm",
+     "example": "The farmer feeds the cows."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "thin",
+     "arabic": "نحيف"
+    },
+    {
+     "word": "tall",
+     "arabic": "طويل"
+    },
+    {
+     "word": "short",
+     "arabic": "قصير"
+    },
+    {
+     "word": "fat",
+     "arabic": "سمين"
+    },
+    {
+     "word": "straight hair",
+     "arabic": "شعر مفرود"
+    },
+    {
+     "word": "curly hair",
+     "arabic": "شعر مجعد"
+    },
+    {
+     "word": "beard",
+     "arabic": "لحية"
+    },
+    {
+     "word": "moustache",
+     "arabic": "شارب"
+    },
+    {
+     "word": "ugly",
+     "arabic": "قبيح"
+    },
+    {
+     "word": "dirty",
+     "arabic": "متسخ"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U3Q1",
+     "skill": "vocabulary",
+     "prompt": "A person who makes people laugh in a show is a ___.",
+     "options": [
+      "clown",
+      "dentist",
+      "farmer"
+     ],
+     "answer": 0,
+     "reason": "Clowns make people laugh."
+    },
+    {
+     "id": "PU2U3Q2",
+     "skill": "vocabulary",
+     "prompt": "A person who works on a ship is a ___.",
+     "options": [
+      "sailor",
+      "cook",
+      "nurse"
+     ],
+     "answer": 0,
+     "reason": "Sailors work on ships."
+    },
+    {
+     "id": "PU2U3Q3",
+     "skill": "vocabulary",
+     "prompt": "A doctor for your teeth is a ___.",
+     "options": [
+      "dentist",
+      "nurse",
+      "doctor"
+     ],
+     "answer": 0,
+     "reason": "Dentists take care of teeth."
+    },
+    {
+     "id": "PU2U3Q4",
+     "skill": "vocabulary",
+     "prompt": "A person who makes food is a ___.",
+     "options": [
+      "cook",
+      "clown",
+      "sailor"
+     ],
+     "answer": 0,
+     "reason": "A cook makes food."
+    },
+    {
+     "id": "PU2U3Q5",
+     "skill": "vocabulary",
+     "prompt": "A person who takes care of sick people is a ___.",
+     "options": [
+      "nurse",
+      "farmer",
+      "sailor"
+     ],
+     "answer": 0,
+     "reason": "Nurses help sick people."
+    },
+    {
+     "id": "PU2U3Q6",
+     "skill": "grammar",
+     "prompt": "She ___ TV every day.",
+     "options": [
+      "watches",
+      "is watching",
+      "watch"
+     ],
+     "answer": 0,
+     "reason": "Every day takes the present simple."
+    },
+    {
+     "id": "PU2U3Q7",
+     "skill": "grammar",
+     "prompt": "She ___ TV now.",
+     "options": [
+      "is watching",
+      "watches",
+      "watch"
+     ],
+     "answer": 0,
+     "reason": "Now takes the present continuous."
+    },
+    {
+     "id": "PU2U3Q8",
+     "skill": "grammar",
+     "prompt": "Why ___ you asking lots of questions?",
+     "options": [
+      "are",
+      "do",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "Asking takes are + -ing."
+    },
+    {
+     "id": "PU2U3Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "He is wearing a beard today.",
+      "He is wear a beard today.",
+      "He wearing a beard today."
+     ],
+     "answer": 0,
+     "reason": "Is + -ing for now."
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "The family at home",
+   "strand": "Extended family and homes",
+   "mission": "Act out a visit to my cousins' new home",
+   "grammar": {
+    "point": "Comparative adjectives",
+    "rule": "-er + than for short adjectives; more + adjective + than for long ones",
+    "explanation": "We compare two things with a comparative: My brother is taller than me. Short adjectives take -er and than. Long adjectives take more: This flat is more beautiful than that one.",
+    "explanationAr": "للمقارنة بين حاجتين: الصفة القصيرة بتاخد er + than (taller than)، والطويلة بتاخد more (more beautiful than).",
+    "examples": [
+     "My brother is taller than me.",
+     "Her hair is longer than her sister's hair.",
+     "This flat is nicer than that one."
+    ],
+    "commonMistake": {
+     "wrong": "My brother is more taller than me.",
+     "right": "My brother is taller than me.",
+     "why": "Short adjectives take -er, not more and -er together."
+    }
+   },
+   "words": [
+    {
+     "word": "parents",
+     "arabic": "الوالدان",
+     "definition": "your mother and father",
+     "example": "My parents work in the city."
+    },
+    {
+     "word": "grandparents",
+     "arabic": "الجد والجدة",
+     "definition": "the parents of your mother or father",
+     "example": "My grandparents live in a village."
+    },
+    {
+     "word": "uncle",
+     "arabic": "عم / خال",
+     "definition": "the brother of your mother or father",
+     "example": "My uncle has a new flat."
+    },
+    {
+     "word": "aunt",
+     "arabic": "عمة / خالة",
+     "definition": "the sister of your mother or father",
+     "example": "My aunt has a big garden."
+    },
+    {
+     "word": "cousin",
+     "arabic": "ابن العم أو الخال / ابنة العم أو الخال",
+     "definition": "the child of your uncle or aunt",
+     "example": "My cousin is my best friend."
+    },
+    {
+     "word": "son",
+     "arabic": "ابن",
+     "definition": "a boy child of a parent",
+     "example": "Their son is eight."
+    },
+    {
+     "word": "daughter",
+     "arabic": "ابنة",
+     "definition": "a girl child of a parent",
+     "example": "Their daughter plays tennis."
+    },
+    {
+     "word": "grandson",
+     "arabic": "حفيد",
+     "definition": "the son of your son or daughter",
+     "example": "My grandmother has one grandson."
+    },
+    {
+     "word": "granddaughter",
+     "arabic": "حفيدة",
+     "definition": "the daughter of your son or daughter",
+     "example": "Her granddaughter is a baby."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "town centre",
+     "arabic": "وسط المدينة"
+    },
+    {
+     "word": "village",
+     "arabic": "قرية"
+    },
+    {
+     "word": "flat",
+     "arabic": "شقة"
+    },
+    {
+     "word": "balcony",
+     "arabic": "شرفة"
+    },
+    {
+     "word": "lift",
+     "arabic": "مصعد"
+    },
+    {
+     "word": "basement",
+     "arabic": "قبو"
+    },
+    {
+     "word": "roof",
+     "arabic": "سطح"
+    },
+    {
+     "word": "garden",
+     "arabic": "حديقة"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U4Q1",
+     "skill": "vocabulary",
+     "prompt": "Your mother and father are your ___.",
+     "options": [
+      "parents",
+      "grandparents",
+      "cousins"
+     ],
+     "answer": 0,
+     "reason": "Parents are your mother and father."
+    },
+    {
+     "id": "PU2U4Q2",
+     "skill": "vocabulary",
+     "prompt": "The brother of your mother is your ___.",
+     "options": [
+      "uncle",
+      "aunt",
+      "cousin"
+     ],
+     "answer": 0,
+     "reason": "A mother's brother is an uncle."
+    },
+    {
+     "id": "PU2U4Q3",
+     "skill": "vocabulary",
+     "prompt": "The child of your aunt is your ___.",
+     "options": [
+      "cousin",
+      "son",
+      "nephew"
+     ],
+     "answer": 0,
+     "reason": "Cousins are the children of aunts and uncles."
+    },
+    {
+     "id": "PU2U4Q4",
+     "skill": "vocabulary",
+     "prompt": "A girl child of a parent is a ___.",
+     "options": [
+      "daughter",
+      "son",
+      "granddaughter"
+     ],
+     "answer": 0,
+     "reason": "A daughter is a girl child."
+    },
+    {
+     "id": "PU2U4Q5",
+     "skill": "vocabulary",
+     "prompt": "The son of your son or daughter is your ___.",
+     "options": [
+      "grandson",
+      "cousin",
+      "uncle"
+     ],
+     "answer": 0,
+     "reason": "Your child's son is your grandson."
+    },
+    {
+     "id": "PU2U4Q6",
+     "skill": "grammar",
+     "prompt": "My brother is ___ than me.",
+     "options": [
+      "taller",
+      "more tall",
+      "tallest"
+     ],
+     "answer": 0,
+     "reason": "Short adjectives take -er + than."
+    },
+    {
+     "id": "PU2U4Q7",
+     "skill": "grammar",
+     "prompt": "This flat is ___ beautiful than that one.",
+     "options": [
+      "more",
+      "most",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Long adjectives take more."
+    },
+    {
+     "id": "PU2U4Q8",
+     "skill": "grammar",
+     "prompt": "Her hair is longer ___ her sister's hair.",
+     "options": [
+      "than",
+      "then",
+      "that"
+     ],
+     "answer": 0,
+     "reason": "Comparisons use than."
+    },
+    {
+     "id": "PU2U4Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "This house is bigger than that flat.",
+      "This house is more bigger than that flat.",
+      "This house is bigger that flat."
+     ],
+     "answer": 0,
+     "reason": "-er + than, without more."
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title": "Animal world",
+   "strand": "Wild animals and what they can do",
+   "mission": "Plan an animal documentary",
+   "grammar": {
+    "point": "Superlative adjectives",
+    "rule": "the + -est for short adjectives; the most + adjective for long ones",
+    "explanation": "The superlative compares one thing with all the others: The whale is the biggest animal in the sea. Short adjectives take the -est. Long adjectives take the most: It is the most beautiful bird in the park.",
+    "explanationAr": "التفضيل: the + est للصفة القصيرة (the biggest)، و the most للصفة الطويلة (the most beautiful).",
+    "examples": [
+     "The whale is the biggest animal in the sea.",
+     "It is the most beautiful bird in the park."
+    ],
+    "commonMistake": {
+     "wrong": "The whale is biggest animal in the sea.",
+     "right": "The whale is the biggest animal in the sea.",
+     "why": "A superlative needs the before it."
+    }
+   },
+   "words": [
+    {
+     "word": "bear",
+     "arabic": "دب",
+     "definition": "a big strong animal with thick fur",
+     "example": "The bear sleeps in winter."
+    },
+    {
+     "word": "bat",
+     "arabic": "خفاش",
+     "definition": "a small animal that flies at night",
+     "example": "A bat flies at night."
+    },
+    {
+     "word": "parrot",
+     "arabic": "ببغاء",
+     "definition": "a colourful bird that can copy words",
+     "example": "The parrot can say hello."
+    },
+    {
+     "word": "rabbit",
+     "arabic": "أرنب",
+     "definition": "a small animal with long ears",
+     "example": "The rabbit eats grass."
+    },
+    {
+     "word": "kangaroo",
+     "arabic": "كنغر",
+     "definition": "an animal that jumps on strong back legs",
+     "example": "The kangaroo jumps very high."
+    },
+    {
+     "word": "panda",
+     "arabic": "باندا",
+     "definition": "a big black and white bear from China",
+     "example": "The panda eats bamboo."
+    },
+    {
+     "word": "lion",
+     "arabic": "أسد",
+     "definition": "a big wild cat with a loud roar",
+     "example": "The lion is sleeping."
+    },
+    {
+     "word": "whale",
+     "arabic": "حوت",
+     "definition": "the biggest animal in the sea",
+     "example": "The whale is bigger than a boat."
+    },
+    {
+     "word": "dolphin",
+     "arabic": "دلفين",
+     "definition": "a clever sea animal that jumps",
+     "example": "The dolphin jumps out of the water."
+    },
+    {
+     "word": "penguin",
+     "arabic": "بطريق",
+     "definition": "a black and white bird that swims",
+     "example": "The penguin cannot fly."
+    },
+    {
+     "word": "cage",
+     "arabic": "قفص",
+     "definition": "a box of bars for keeping an animal",
+     "example": "The bird is in a cage."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "running",
+     "arabic": "يجري"
+    },
+    {
+     "word": "climbing",
+     "arabic": "يتسلق"
+    },
+    {
+     "word": "jumping",
+     "arabic": "يقفز"
+    },
+    {
+     "word": "hiding",
+     "arabic": "يختبئ"
+    },
+    {
+     "word": "swimming",
+     "arabic": "يسبح"
+    },
+    {
+     "word": "flying",
+     "arabic": "يطير"
+    },
+    {
+     "word": "eating",
+     "arabic": "يأكل"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U5Q1",
+     "skill": "vocabulary",
+     "prompt": "A small animal that flies at night is a ___.",
+     "options": [
+      "bat",
+      "parrot",
+      "rabbit"
+     ],
+     "answer": 0,
+     "reason": "Bats fly at night."
+    },
+    {
+     "id": "PU2U5Q2",
+     "skill": "vocabulary",
+     "prompt": "A colourful bird that can copy words is a ___.",
+     "options": [
+      "parrot",
+      "penguin",
+      "dolphin"
+     ],
+     "answer": 0,
+     "reason": "Parrots copy words."
+    },
+    {
+     "id": "PU2U5Q3",
+     "skill": "vocabulary",
+     "prompt": "An animal that jumps on strong back legs is a ___.",
+     "options": [
+      "kangaroo",
+      "rabbit",
+      "bear"
+     ],
+     "answer": 0,
+     "reason": "Kangaroos jump on back legs."
+    },
+    {
+     "id": "PU2U5Q4",
+     "skill": "vocabulary",
+     "prompt": "The biggest animal in the sea is the ___.",
+     "options": [
+      "whale",
+      "dolphin",
+      "lion"
+     ],
+     "answer": 0,
+     "reason": "Whales are the biggest sea animals."
+    },
+    {
+     "id": "PU2U5Q5",
+     "skill": "vocabulary",
+     "prompt": "A box of bars for keeping an animal is a ___.",
+     "options": [
+      "cage",
+      "cave",
+      "café"
+     ],
+     "answer": 0,
+     "reason": "Cages keep animals in."
+    },
+    {
+     "id": "PU2U5Q6",
+     "skill": "grammar",
+     "prompt": "The whale is the ___ animal in the sea.",
+     "options": [
+      "biggest",
+      "bigger",
+      "most big"
+     ],
+     "answer": 0,
+     "reason": "Short adjectives take the -est."
+    },
+    {
+     "id": "PU2U5Q7",
+     "skill": "grammar",
+     "prompt": "It is the ___ beautiful bird in the park.",
+     "options": [
+      "most",
+      "more",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Long adjectives take the most."
+    },
+    {
+     "id": "PU2U5Q8",
+     "skill": "grammar",
+     "prompt": "The panda is ___ than the rabbit.",
+     "options": [
+      "bigger",
+      "biggest",
+      "most big"
+     ],
+     "answer": 0,
+     "reason": "Comparing two animals takes -er + than."
+    },
+    {
+     "id": "PU2U5Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "The lion is the strongest animal here.",
+      "The lion is strongest animal here.",
+      "The lion is the most strong animal here."
+     ],
+     "answer": 0,
+     "reason": "The + -est for a short adjective."
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title": "Our weather",
+   "strand": "Weather and clothes",
+   "mission": "Create a holiday island",
+   "grammar": {
+    "point": "was / were",
+    "rule": "was for I, he, she, it; were for you, we, they",
+    "explanation": "Was and were are the past of am, is and are. I was at school yesterday. Where were you? It was cold last week. Use was for one thing and were for many: There was a rainbow. There were clouds.",
+    "explanationAr": "was و were ماضي am/is/are: I was، you were، it was. و There was لحاجة واحدة، There were لكذا حاجة.",
+    "examples": [
+     "I was at school yesterday. Where were you?",
+     "It was cold last week.",
+     "There was a rainbow yesterday. There were clouds in the sky."
+    ],
+    "commonMistake": {
+     "wrong": "I were at school yesterday.",
+     "right": "I was at school yesterday.",
+     "why": "With I we use was."
+    },
+    "secondary": {
+     "point": "There was / There were",
+     "rule": "there was for one thing, there were for many",
+     "examples": [
+      "There was a rainbow yesterday.",
+      "There were clouds in the sky."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "cloud",
+     "arabic": "سحابة",
+     "definition": "white or grey water in the sky",
+     "example": "A grey cloud brings rain."
+    },
+    {
+     "word": "wind",
+     "arabic": "ريح",
+     "definition": "air that moves outside",
+     "example": "The wind is strong today."
+    },
+    {
+     "word": "rainbow",
+     "arabic": "قوس قزح",
+     "definition": "coloured lines of light in the sky after rain",
+     "example": "We saw a rainbow after the rain."
+    },
+    {
+     "word": "rain",
+     "arabic": "مطر",
+     "definition": "water that falls from clouds",
+     "example": "The rain is heavy today."
+    },
+    {
+     "word": "hot",
+     "arabic": "حار",
+     "definition": "very warm to touch or feel",
+     "example": "It is hot in summer."
+    },
+    {
+     "word": "cold",
+     "arabic": "بارد",
+     "definition": "not warm at all",
+     "example": "It is cold in winter."
+    },
+    {
+     "word": "sunny",
+     "arabic": "مشمس",
+     "definition": "with a lot of sun",
+     "example": "It is sunny at the beach."
+    },
+    {
+     "word": "snow",
+     "arabic": "ثلج",
+     "definition": "soft white pieces of frozen water",
+     "example": "The snow covers the garden."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "T-shirt",
+     "arabic": "تي شيرت"
+    },
+    {
+     "word": "shorts",
+     "arabic": "شورت"
+    },
+    {
+     "word": "sweater",
+     "arabic": "بلوفر"
+    },
+    {
+     "word": "scarf",
+     "arabic": "وشاح"
+    },
+    {
+     "word": "hat",
+     "arabic": "قبعة"
+    },
+    {
+     "word": "shoes",
+     "arabic": "حذاء"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U6Q1",
+     "skill": "vocabulary",
+     "prompt": "White or grey water in the sky is a ___.",
+     "options": [
+      "cloud",
+      "wind",
+      "snow"
+     ],
+     "answer": 0,
+     "reason": "Clouds carry water in the sky."
+    },
+    {
+     "id": "PU2U6Q2",
+     "skill": "vocabulary",
+     "prompt": "Air that moves outside is ___.",
+     "options": [
+      "wind",
+      "rain",
+      "sun"
+     ],
+     "answer": 0,
+     "reason": "Wind is moving air."
+    },
+    {
+     "id": "PU2U6Q3",
+     "skill": "vocabulary",
+     "prompt": "Coloured lines of light in the sky after rain make a ___.",
+     "options": [
+      "rainbow",
+      "cloud",
+      "storm"
+     ],
+     "answer": 0,
+     "reason": "A rainbow comes after rain."
+    },
+    {
+     "id": "PU2U6Q4",
+     "skill": "vocabulary",
+     "prompt": "Water that falls from clouds is ___.",
+     "options": [
+      "rain",
+      "snow",
+      "wind"
+     ],
+     "answer": 0,
+     "reason": "Rain falls from clouds."
+    },
+    {
+     "id": "PU2U6Q5",
+     "skill": "vocabulary",
+     "prompt": "With a lot of sun is ___.",
+     "options": [
+      "sunny",
+      "cloudy",
+      "cold"
+     ],
+     "answer": 0,
+     "reason": "Sunny means full of sun."
+    },
+    {
+     "id": "PU2U6Q6",
+     "skill": "grammar",
+     "prompt": "I ___ at school yesterday.",
+     "options": [
+      "was",
+      "were",
+      "am"
+     ],
+     "answer": 0,
+     "reason": "With I the past of be is was."
+    },
+    {
+     "id": "PU2U6Q7",
+     "skill": "grammar",
+     "prompt": "Where ___ you yesterday?",
+     "options": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0,
+     "reason": "With you the past of be is were."
+    },
+    {
+     "id": "PU2U6Q8",
+     "skill": "grammar",
+     "prompt": "There ___ clouds in the sky.",
+     "options": [
+      "were",
+      "was",
+      "is"
+     ],
+     "answer": 0,
+     "reason": "Many clouds take there were."
+    },
+    {
+     "id": "PU2U6Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "It was cold last week.",
+      "It were cold last week.",
+      "It was cold last weeks ago."
+     ],
+     "answer": 0,
+     "reason": "With it we use was."
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title": "Let's cook!",
+   "strand": "Food and cooking",
+   "mission": "Make a class recipe book",
+   "grammar": {
+    "point": "Past simple: regular verbs",
+    "rule": "add -ed for most verbs: cook - cooked, wash - washed",
+    "explanation": "The past simple tells what happened before now. Most verbs add -ed: We washed the tomatoes and cooked the soup. Some verbs do not take -ed: make - made, eat - ate, drink - drank.",
+    "explanationAr": "الماضي البسيط: معظم الأفعال بتاخد ed (cooked, washed)، وبعض الأفعال شاذة (made, ate, drank).",
+    "examples": [
+     "We washed the tomatoes and cooked the soup.",
+     "They helped their dad in the kitchen.",
+     "I made a sandwich. We ate it. He drank a glass of water."
+    ],
+    "commonMistake": {
+     "wrong": "We wash the tomatoes yesterday.",
+     "right": "We washed the tomatoes yesterday.",
+     "why": "A finished past action takes -ed."
+    },
+    "secondary": {
+     "point": "Past simple: irregular verbs",
+     "rule": "make - made, eat - ate, drink - drank",
+     "examples": [
+      "I made a sandwich.",
+      "We ate it.",
+      "He drank a glass of water."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "soup",
+     "arabic": "شوربة",
+     "definition": "hot food that you eat with a spoon",
+     "example": "The soup is hot."
+    },
+    {
+     "word": "vegetables",
+     "arabic": "خضروات",
+     "definition": "plants we eat, like carrots and beans",
+     "example": "We washed the vegetables."
+    },
+    {
+     "word": "sandwich",
+     "arabic": "ساندويتش",
+     "definition": "food between two pieces of bread",
+     "example": "I made a cheese sandwich."
+    },
+    {
+     "word": "cheese",
+     "arabic": "جبن",
+     "definition": "a food made from milk",
+     "example": "The cheese is on the plate."
+    },
+    {
+     "word": "plate",
+     "arabic": "طبق",
+     "definition": "a flat dish for food",
+     "example": "Put the pasta on the plate."
+    },
+    {
+     "word": "pasta",
+     "arabic": "مكرونة",
+     "definition": "Italian food made from flour and water",
+     "example": "We cooked the pasta."
+    },
+    {
+     "word": "bowl",
+     "arabic": "سلطانية / وعاء",
+     "definition": "a deep dish for soup or salad",
+     "example": "The salad is in the bowl."
+    },
+    {
+     "word": "salad",
+     "arabic": "سلطة",
+     "definition": "cold vegetables mixed together",
+     "example": "The salad has tomatoes."
+    },
+    {
+     "word": "bottle",
+     "arabic": "زجاجة",
+     "definition": "a tall container for water or juice",
+     "example": "The bottle is full of water."
+    },
+    {
+     "word": "glass",
+     "arabic": "كوب",
+     "definition": "a cup made of glass for cold drinks",
+     "example": "He drank a glass of water."
+    },
+    {
+     "word": "cup",
+     "arabic": "فنجان",
+     "definition": "a small cup with a handle for hot drinks",
+     "example": "She has a cup of tea."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "cook",
+     "arabic": "يطهو"
+    },
+    {
+     "word": "wash the glasses",
+     "arabic": "يغسل الكاسات"
+    },
+    {
+     "word": "carry the plates",
+     "arabic": "يحمل الأطباق"
+    },
+    {
+     "word": "drop the bowl",
+     "arabic": "يسقط الوعاء"
+    },
+    {
+     "word": "help",
+     "arabic": "يساعد"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U7Q1",
+     "skill": "vocabulary",
+     "prompt": "Hot food that you eat with a spoon is ___.",
+     "options": [
+      "soup",
+      "salad",
+      "cheese"
+     ],
+     "answer": 0,
+     "reason": "Soup is eaten with a spoon."
+    },
+    {
+     "id": "PU2U7Q2",
+     "skill": "vocabulary",
+     "prompt": "Plants we eat, like carrots, are ___.",
+     "options": [
+      "vegetables",
+      "pasta",
+      "cheese"
+     ],
+     "answer": 0,
+     "reason": "Carrots are vegetables."
+    },
+    {
+     "id": "PU2U7Q3",
+     "skill": "vocabulary",
+     "prompt": "A flat dish for food is a ___.",
+     "options": [
+      "plate",
+      "bowl",
+      "cup"
+     ],
+     "answer": 0,
+     "reason": "Plates are flat."
+    },
+    {
+     "id": "PU2U7Q4",
+     "skill": "vocabulary",
+     "prompt": "A deep dish for soup or salad is a ___.",
+     "options": [
+      "bowl",
+      "plate",
+      "glass"
+     ],
+     "answer": 0,
+     "reason": "Bowls are deep."
+    },
+    {
+     "id": "PU2U7Q5",
+     "skill": "vocabulary",
+     "prompt": "A small cup with a handle for hot drinks is a ___.",
+     "options": [
+      "cup",
+      "glass",
+      "bottle"
+     ],
+     "answer": 0,
+     "reason": "Cups have handles."
+    },
+    {
+     "id": "PU2U7Q6",
+     "skill": "grammar",
+     "prompt": "We ___ the soup yesterday.",
+     "options": [
+      "cooked",
+      "cook",
+      "cooking"
+     ],
+     "answer": 0,
+     "reason": "Regular past adds -ed."
+    },
+    {
+     "id": "PU2U7Q7",
+     "skill": "grammar",
+     "prompt": "He ___ a glass of water.",
+     "options": [
+      "drank",
+      "drinked",
+      "drink"
+     ],
+     "answer": 0,
+     "reason": "Drink is irregular: drank."
+    },
+    {
+     "id": "PU2U7Q8",
+     "skill": "grammar",
+     "prompt": "I ___ a sandwich this morning.",
+     "options": [
+      "made",
+      "maked",
+      "make"
+     ],
+     "answer": 0,
+     "reason": "Make is irregular: made."
+    },
+    {
+     "id": "PU2U7Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "They helped their dad in the kitchen.",
+      "They help their dad in the kitchen yesterday.",
+      "They helping their dad in the kitchen."
+     ],
+     "answer": 0,
+     "reason": "A finished past action takes -ed."
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title": "Around town",
+   "strand": "A day trip and places in town",
+   "mission": "Write a trip review",
+   "grammar": {
+    "point": "Past simple: more irregular verbs",
+    "rule": "sit - sat, see - saw, get - got, give - gave",
+    "explanation": "Some past verbs change completely: sit - sat, see - saw, get - got, give - gave. We sat in the café. We saw a film. I got a book. We gave it to Jane.",
+    "explanationAr": "أفعال الماضي الشاذة بتتغير بالكامل: sit - sat، see - saw، get - got، give - gave.",
+    "examples": [
+     "We sat in the café.",
+     "We saw a film.",
+     "I got a book. We gave it to Jane."
+    ],
+    "commonMistake": {
+     "wrong": "We sitted in the café.",
+     "right": "We sat in the café.",
+     "why": "Sit is irregular: sat, not sitted."
+    },
+    "secondary": {
+     "point": "have to / don't have to",
+     "rule": "have to = it is necessary, don't have to = it is not necessary",
+     "examples": [
+      "You have to buy a ticket for the ride.",
+      "You don't have to pay for the map."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "map",
+     "arabic": "خريطة",
+     "definition": "a drawing of a place seen from above",
+     "example": "We looked at the map."
+    },
+    {
+     "word": "funfair",
+     "arabic": "مدينة ملاهٍ",
+     "definition": "a place with rides and games",
+     "example": "The funfair is open today."
+    },
+    {
+     "word": "city centre",
+     "arabic": "وسط المدينة",
+     "definition": "the middle part of a city with shops",
+     "example": "The shops are in the city centre."
+    },
+    {
+     "word": "station",
+     "arabic": "محطة",
+     "definition": "a place where trains or buses stop",
+     "example": "We met at the station."
+    },
+    {
+     "word": "road",
+     "arabic": "طريق",
+     "definition": "a hard way for cars to travel",
+     "example": "The road goes to the park."
+    },
+    {
+     "word": "car park",
+     "arabic": "موقف سيارات",
+     "definition": "a place to leave cars",
+     "example": "The car park is behind the station."
+    },
+    {
+     "word": "ticket",
+     "arabic": "تذكرة",
+     "definition": "a small paper that lets you travel or enter",
+     "example": "I bought a ticket for the ride."
+    },
+    {
+     "word": "ride",
+     "arabic": "لعبة ركوب / جولة",
+     "definition": "a machine you sit on at a funfair",
+     "example": "The ride is very fast."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "café",
+     "arabic": "مقهى"
+    },
+    {
+     "word": "cinema",
+     "arabic": "سينما"
+    },
+    {
+     "word": "library",
+     "arabic": "مكتبة"
+    },
+    {
+     "word": "hospital",
+     "arabic": "مستشفى"
+    },
+    {
+     "word": "sat",
+     "arabic": "جلس"
+    },
+    {
+     "word": "saw",
+     "arabic": "رأى"
+    },
+    {
+     "word": "got",
+     "arabic": "حصل على"
+    },
+    {
+     "word": "gave",
+     "arabic": "أعطى"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U8Q1",
+     "skill": "vocabulary",
+     "prompt": "A drawing of a place seen from above is a ___.",
+     "options": [
+      "map",
+      "ticket",
+      "road"
+     ],
+     "answer": 0,
+     "reason": "Maps show places from above."
+    },
+    {
+     "id": "PU2U8Q2",
+     "skill": "vocabulary",
+     "prompt": "A place with rides and games is a ___.",
+     "options": [
+      "funfair",
+      "station",
+      "car park"
+     ],
+     "answer": 0,
+     "reason": "Funfairs have rides."
+    },
+    {
+     "id": "PU2U8Q3",
+     "skill": "vocabulary",
+     "prompt": "A place where trains stop is a ___.",
+     "options": [
+      "station",
+      "car park",
+      "café"
+     ],
+     "answer": 0,
+     "reason": "Trains stop at stations."
+    },
+    {
+     "id": "PU2U8Q4",
+     "skill": "vocabulary",
+     "prompt": "A place to leave cars is a ___.",
+     "options": [
+      "car park",
+      "road",
+      "funfair"
+     ],
+     "answer": 0,
+     "reason": "Car parks are for cars."
+    },
+    {
+     "id": "PU2U8Q5",
+     "skill": "vocabulary",
+     "prompt": "A small paper that lets you travel or enter is a ___.",
+     "options": [
+      "ticket",
+      "map",
+      "ride"
+     ],
+     "answer": 0,
+     "reason": "Tickets let you in."
+    },
+    {
+     "id": "PU2U8Q6",
+     "skill": "grammar",
+     "prompt": "We ___ in the café.",
+     "options": [
+      "sat",
+      "sitted",
+      "sit"
+     ],
+     "answer": 0,
+     "reason": "Sit is irregular: sat."
+    },
+    {
+     "id": "PU2U8Q7",
+     "skill": "grammar",
+     "prompt": "We ___ a film yesterday.",
+     "options": [
+      "saw",
+      "seed",
+      "see"
+     ],
+     "answer": 0,
+     "reason": "See is irregular: saw."
+    },
+    {
+     "id": "PU2U8Q8",
+     "skill": "grammar",
+     "prompt": "You ___ buy a ticket for the ride. (it is necessary)",
+     "options": [
+      "have to",
+      "don't have to",
+      "has to"
+     ],
+     "answer": 0,
+     "reason": "Have to means it is necessary."
+    },
+    {
+     "id": "PU2U8Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "I got a book and gave it to Jane.",
+      "I getted a book and gaved it to Jane.",
+      "I got a book and give it to Jane."
+     ],
+     "answer": 0,
+     "reason": "Got and gave are the past forms."
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title": "A big change",
+   "strand": "Feelings, opinions and holidays",
+   "mission": "Plan a holiday world tour",
+   "grammar": {
+    "point": "Comparative with more",
+    "rule": "more + long adjective + than",
+    "explanation": "Long adjectives do not take -er. They take more: Circus clothes are more beautiful than these. This film is more exciting than that one. The superlative is the most: the most exciting circus in the country.",
+    "explanationAr": "الصفة الطويلة بتاخد more في المقارنة (more exciting than) و the most في التفضيل.",
+    "examples": [
+     "Circus clothes are more beautiful than these.",
+     "This film is more exciting than that one.",
+     "It is the most exciting circus in the country."
+    ],
+    "commonMistake": {
+     "wrong": "This film is excitinger than that one.",
+     "right": "This film is more exciting than that one.",
+     "why": "Long adjectives take more, not -er."
+    },
+    "secondary": {
+     "point": "Superlative with most",
+     "rule": "the most + long adjective",
+     "examples": [
+      "It is the most exciting circus in the country.",
+      "That was the most boring film."
+     ]
+    }
+   },
+   "words": [
+    {
+     "word": "dangerous",
+     "arabic": "خطير",
+     "definition": "able to hurt you",
+     "example": "The road is dangerous at night."
+    },
+    {
+     "word": "surprised",
+     "arabic": "مندهش",
+     "definition": "feeling that something is unexpected",
+     "example": "I was surprised by the gift."
+    },
+    {
+     "word": "frightened",
+     "arabic": "خائف",
+     "definition": "feeling afraid of something",
+     "example": "She was frightened of the dark."
+    },
+    {
+     "word": "hungry",
+     "arabic": "جائع",
+     "definition": "needing food to eat",
+     "example": "The children are hungry after school."
+    },
+    {
+     "word": "thirsty",
+     "arabic": "عطشان",
+     "definition": "needing a drink",
+     "example": "I am thirsty after sport."
+    },
+    {
+     "word": "tired",
+     "arabic": "متعب",
+     "definition": "needing rest or sleep",
+     "example": "He is tired after the trip."
+    },
+    {
+     "word": "afraid",
+     "arabic": "خائف",
+     "definition": "feeling fear of something",
+     "example": "My little sister is afraid of dogs."
+    },
+    {
+     "word": "exciting",
+     "arabic": "مثير",
+     "definition": "making you feel happy and interested",
+     "example": "The film is exciting."
+    },
+    {
+     "word": "boring",
+     "arabic": "ممل",
+     "definition": "not interesting at all",
+     "example": "The long film is boring."
+    },
+    {
+     "word": "difficult",
+     "arabic": "صعب",
+     "definition": "not easy to do",
+     "example": "This puzzle is difficult."
+    },
+    {
+     "word": "easy",
+     "arabic": "سهل",
+     "definition": "not hard to do",
+     "example": "The first question is easy."
+    }
+   ],
+   "moreWords": [
+    {
+     "word": "apartment",
+     "arabic": "شقة"
+    },
+    {
+     "word": "busy",
+     "arabic": "مشغول"
+    },
+    {
+     "word": "call",
+     "arabic": "يتصل"
+    },
+    {
+     "word": "text",
+     "arabic": "يرسل رسالة"
+    },
+    {
+     "word": "email",
+     "arabic": "بريد إلكتروني"
+    },
+    {
+     "word": "world tour",
+     "arabic": "جولة حول العالم"
+    }
+   ],
+   "questions": [
+    {
+     "id": "PU2U9Q1",
+     "skill": "vocabulary",
+     "prompt": "Able to hurt you is ___.",
+     "options": [
+      "dangerous",
+      "boring",
+      "easy"
+     ],
+     "answer": 0,
+     "reason": "Dangerous things can hurt you."
+    },
+    {
+     "id": "PU2U9Q2",
+     "skill": "vocabulary",
+     "prompt": "Needing food is ___.",
+     "options": [
+      "hungry",
+      "thirsty",
+      "tired"
+     ],
+     "answer": 0,
+     "reason": "Hungry means needing food."
+    },
+    {
+     "id": "PU2U9Q3",
+     "skill": "vocabulary",
+     "prompt": "Needing a drink is ___.",
+     "options": [
+      "thirsty",
+      "hungry",
+      "afraid"
+     ],
+     "answer": 0,
+     "reason": "Thirsty means needing a drink."
+    },
+    {
+     "id": "PU2U9Q4",
+     "skill": "vocabulary",
+     "prompt": "Making you feel happy and interested is ___.",
+     "options": [
+      "exciting",
+      "boring",
+      "difficult"
+     ],
+     "answer": 0,
+     "reason": "Exciting things interest you."
+    },
+    {
+     "id": "PU2U9Q5",
+     "skill": "vocabulary",
+     "prompt": "Not interesting at all is ___.",
+     "options": [
+      "boring",
+      "exciting",
+      "easy"
+     ],
+     "answer": 0,
+     "reason": "Boring means not interesting."
+    },
+    {
+     "id": "PU2U9Q6",
+     "skill": "grammar",
+     "prompt": "This film is ___ exciting than that one.",
+     "options": [
+      "more",
+      "most",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Long adjectives take more in comparatives."
+    },
+    {
+     "id": "PU2U9Q7",
+     "skill": "grammar",
+     "prompt": "It is the ___ exciting circus in the country.",
+     "options": [
+      "most",
+      "more",
+      "much"
+     ],
+     "answer": 0,
+     "reason": "Superlatives of long adjectives take the most."
+    },
+    {
+     "id": "PU2U9Q8",
+     "skill": "grammar",
+     "prompt": "The trip was more difficult ___ the test.",
+     "options": [
+      "than",
+      "then",
+      "that"
+     ],
+     "answer": 0,
+     "reason": "Comparisons use than."
+    },
+    {
+     "id": "PU2U9Q9",
+     "skill": "grammar",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "This book is more interesting than that one.",
+      "This book is interestinger than that one.",
+      "This book is most interesting than that one."
+     ],
+     "answer": 0,
+     "reason": "More + adjective + than."
+    }
+   ]
+  }
+ ]
+}
