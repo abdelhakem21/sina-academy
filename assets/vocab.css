@@ -1,0 +1,150 @@
+/* Sina Language Academy - vocabulary picture pages and games.
+   Loaded after site.css, courses.css and oxford.css. Same palette, no new colours.
+   Class prefix: ph-vocab- (word cards) and ph-game- (games). */
+
+/* ---------- word cards ---------- */
+
+.ph-vocab-grid {
+    list-style: none; margin: 14px 0 0; padding: 0;
+    display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (min-width: 560px) { .ph-vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .ph-vocab-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.ph-vocab-card {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 10px 10px 12px; border: 2px solid var(--ph-line); border-radius: 18px;
+    background: #fff; cursor: pointer; text-align: center;
+    transition: border-color .12s ease, transform .12s ease;
+}
+.ph-vocab-card:hover, .ph-vocab-card:focus-visible { border-color: var(--ph-gold-bright); transform: translateY(-2px); }
+.ph-vocab-card img {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #fff;
+    border-radius: 12px; display: block;
+}
+.ph-vocab-en { margin: 8px 0 0; font-size: 18px; font-weight: 800; color: var(--ph-ink); letter-spacing: 0.01em; }
+.ph-vocab-ar { font-size: 17px; font-weight: 700; color: var(--ph-gold); direction: rtl; line-height: 1.5; }
+.ph-vocab-say { font-size: 12px; color: var(--ph-ink-2); opacity: .75; }
+.ph-vocab-note { margin: 8px 0 0; font-size: 14px; color: var(--ph-ink-2); }
+.ph-vocab-sub { margin: 22px 0 0; font-size: 15px; font-weight: 800; color: var(--ph-ink); }
+
+/* ---------- games ---------- */
+
+.ph-game-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.ph-game-tab {
+    appearance: none; border: 2px solid var(--ph-line); background: #fff; color: var(--ph-ink);
+    padding: 8px 14px 7px; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 700;
+    cursor: pointer; transition: background .12s ease, border-color .12s ease, color .12s ease;
+}
+.ph-game-tab:hover { border-color: var(--ph-gold-bright); }
+.ph-game-tab.on { background: var(--ph-ink); border-color: var(--ph-ink); color: #fff; }
+
+.ph-game-panel {
+    margin: 14px 0 0; padding: 16px; border: 2px solid var(--ph-line); border-radius: 20px; background: #fff;
+}
+.ph-game-head h3 { margin: 0; font-size: 18px; color: var(--ph-ink); }
+.ph-game-hint { margin: 4px 0 0; font-size: 14px; color: var(--ph-ink-2); }
+.ph-game-score { margin: 12px 0 0; font-size: 14px; font-weight: 800; color: var(--ph-gold); }
+.ph-game-btn {
+    appearance: none; margin: 14px 0 0; padding: 9px 18px 8px; border-radius: 12px; border: 0;
+    background: var(--ph-ink); color: #fff; font: inherit; font-size: 14.5px; font-weight: 700; cursor: pointer;
+}
+.ph-game-btn-quiet { background: #eef1f6; color: var(--ph-ink); }
+.ph-game-say {
+    appearance: none; border: 0; background: #eef1f6; color: var(--ph-ink); width: 34px; height: 34px;
+    border-radius: 50%; display: grid; place-items: center; cursor: pointer; padding: 0;
+}
+.ph-game-say svg { width: 19px; height: 19px; }
+
+/* picture match */
+.ph-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 0; }
+.ph-match-col { display: grid; gap: 8px; align-content: start; }
+.ph-match-item {
+    appearance: none; border: 2px solid var(--ph-line); background: #fff; border-radius: 14px;
+    padding: 4px; cursor: pointer; font: inherit; color: var(--ph-ink); min-height: 62px;
+    display: grid; place-items: center; transition: border-color .12s ease, background .12s ease, transform .12s ease;
+}
+.ph-match-pic { padding: 2px; }
+.ph-match-pic img { width: 100%; max-height: 96px; object-fit: contain; display: block; }
+.ph-match-word { font-size: 16px; font-weight: 700; }
+.ph-match-item.picked { border-color: var(--ph-gold-bright); background: #fffaf1; transform: scale(1.02); }
+.ph-match-item.ok { border-color: #2e9e5b; background: #eefaf1; opacity: .75; }
+.ph-match-item.bad { border-color: #c94a4a; background: #fdf0f0; }
+.ph-match-item.nudge { animation: ph-shake .35s ease; }
+@keyframes ph-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+/* memory */
+.ph-memory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 12px 0 0; }
+@media (min-width: 560px) { .ph-memory { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ph-memory-card {
+    appearance: none; border: 0; background: transparent; padding: 0; cursor: pointer;
+    aspect-ratio: 1 / 1; perspective: 600px;
+}
+.ph-memory-inner {
+    position: relative; display: block; width: 100%; height: 100%;
+    transform-style: preserve-3d; transition: transform .3s ease;
+}
+.ph-memory-card.open .ph-memory-inner, .ph-memory-card.ok .ph-memory-inner { transform: rotateY(180deg); }
+.ph-memory-front, .ph-memory-back {
+    position: absolute; inset: 0; display: grid; place-items: center; border-radius: 14px;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden; padding: 4px;
+}
+.ph-memory-front { background: var(--ph-ink); color: #fff; font-size: 22px; font-weight: 800; }
+.ph-memory-back { background: #fff; border: 2px solid var(--ph-line); transform: rotateY(180deg); }
+.ph-memory-card.ok .ph-memory-back { border-color: #2e9e5b; background: #eefaf1; }
+.ph-memory-back img { width: 100%; height: 100%; object-fit: contain; }
+.ph-memory-word { font-size: 14px; font-weight: 800; color: var(--ph-ink); text-align: center; word-break: break-word; }
+
+/* picture quiz */
+.ph-quiz-pic { margin: 12px auto 0; max-width: 300px; }
+.ph-quiz-pic img { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 2px solid var(--ph-line); border-radius: 18px; }
+.ph-quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 0; }
+.ph-quiz-opt {
+    appearance: none; border: 2px solid var(--ph-line); background: #fff; color: var(--ph-ink);
+    padding: 11px 8px; border-radius: 14px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer;
+}
+.ph-quiz-opt:hover { border-color: var(--ph-gold-bright); }
+.ph-quiz-opt.ok { border-color: #2e9e5b; background: #eefaf1; }
+.ph-quiz-opt.bad { border-color: #c94a4a; background: #fdf0f0; }
+.ph-quiz-opts.answered .ph-quiz-opt { cursor: default; }
+.ph-quiz-count { margin: 10px 0 0; font-size: 13px; color: var(--ph-ink-2); }
+.ph-quiz-end { margin: 14px 0 0; font-size: 16px; font-weight: 800; color: var(--ph-ink); }
+
+/* word puzzle */
+.ph-spell-slots { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 14px 0 0; }
+.ph-spell-slot {
+    width: 34px; height: 42px; border-bottom: 3px solid var(--ph-ink); display: grid; place-items: center;
+    font-size: 22px; font-weight: 800; color: var(--ph-ink); text-transform: lowercase;
+}
+.ph-spell-tray { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 14px 0 0; }
+.ph-spell-tile {
+    appearance: none; width: 46px; height: 46px; border-radius: 12px; border: 2px solid var(--ph-line);
+    background: #fff; color: var(--ph-ink); font: inherit; font-size: 20px; font-weight: 800; cursor: pointer;
+}
+.ph-spell-tile:hover { border-color: var(--ph-gold-bright); }
+.ph-spell-tile:disabled { opacity: .35; cursor: default; }
+.ph-spell-msg { margin: 12px 0 0; font-size: 15px; font-weight: 800; min-height: 20px; text-align: center; }
+.ph-spell-msg.ok { color: #2e9e5b; }
+.ph-spell-msg.bad { color: #c94a4a; }
+
+/* slide puzzle */
+.ph-slide {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 12px auto 0;
+    width: min(320px, 88vw); aspect-ratio: 1 / 1; background: var(--ph-line); padding: 4px; border-radius: 14px;
+}
+.ph-slide-cell {
+    appearance: none; border: 0; padding: 0; margin: 0; border-radius: 8px; background-color: #fff;
+    background-repeat: no-repeat; cursor: pointer; min-width: 0; min-height: 0;
+}
+.ph-slide-cell.blank { background: #f5f7fa; cursor: default; }
+
+/* links block */
+.ph-vocab-links { display: grid; gap: 10px; margin: 14px 0 0; }
+@media (min-width: 700px) { .ph-vocab-links { grid-template-columns: 1fr 1fr; } }
+.ph-vocab-link {
+    display: block; padding: 12px 16px; border-radius: 16px; border: 2px solid var(--ph-line);
+    background: #fff; color: var(--ph-ink); text-decoration: none;
+}
+.ph-vocab-link b { display: block; font-size: 15.5px; }
+.ph-vocab-link span { font-size: 13.5px; color: var(--ph-ink-2); }
+.ph-vocab-link:hover { border-color: var(--ph-gold-bright); }

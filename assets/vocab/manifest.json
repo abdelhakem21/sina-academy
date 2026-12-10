@@ -1,0 +1,117 @@
+{
+ "generated": "2026-12-10",
+ "note": "Pictures made for Sina Language Academy; no book artwork is used.",
+ "books": [
+  {
+   "slug": "oxford-discover-1",
+   "title": "Oxford Discover 1",
+   "units": [
+    {
+     "unit": 1,
+     "title": "Families and Friends",
+     "page": "courses/oxford-discover/l1-unit-01-vocab.html",
+     "words": [
+      {
+       "word": "brother",
+       "ar": "أخ",
+       "file": "assets/vocab/oxford-discover-1/unit-01/brother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "family",
+       "ar": "عائلة",
+       "file": "assets/vocab/oxford-discover-1/unit-01/family.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "father",
+       "ar": "أب (بابا)",
+       "file": "assets/vocab/oxford-discover-1/unit-01/father.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "friend",
+       "ar": "صديق",
+       "file": "assets/vocab/oxford-discover-1/unit-01/friend.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grandfather",
+       "ar": "جَدّ (جدو)",
+       "file": "assets/vocab/oxford-discover-1/unit-01/grandfather.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "grandmother",
+       "ar": "جَدّة (تيتة)",
+       "file": "assets/vocab/oxford-discover-1/unit-01/grandmother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "mother",
+       "ar": "أم (ماما)",
+       "file": "assets/vocab/oxford-discover-1/unit-01/mother.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "sister",
+       "ar": "أخت",
+       "file": "assets/vocab/oxford-discover-1/unit-01/sister.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "aunt",
+       "ar": "خالة / عمة",
+       "file": "assets/vocab/oxford-discover-1/unit-01/aunt.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "cousin",
+       "ar": "ابن أو بنت العم والخال",
+       "file": "assets/vocab/oxford-discover-1/unit-01/cousin.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "daughter",
+       "ar": "ابنة",
+       "file": "assets/vocab/oxford-discover-1/unit-01/daughter.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "parents",
+       "ar": "الوالدان",
+       "file": "assets/vocab/oxford-discover-1/unit-01/parents.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "son",
+       "ar": "ابن",
+       "file": "assets/vocab/oxford-discover-1/unit-01/son.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "uncle",
+       "ar": "عم / خال",
+       "file": "assets/vocab/oxford-discover-1/unit-01/uncle.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
