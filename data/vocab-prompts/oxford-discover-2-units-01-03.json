@@ -1,0 +1,38 @@
+{
+ "note": "Ready-to-run illustration prompts for Oxford Discover 2, units 1-3 (target words only, per the agreed order). Style prefix is applied by the runner: Children's English vocabulary flashcard illustration, simple flat cartoon style, thick clean outlines, friendly bright colours, plain white background, single centred subject, no text, no letters, square composition. Keys are the word slugs used by scripts/build-vocab-pages.py.",
+ "units": [
+  {"unit": 1, "title": "Amazing Animals", "words": {
+   "amphibian": "a green frog sitting on a lily pad with a small orange salamander beside it, both near the water",
+   "eggs": "a nest with three white eggs and one cracked egg with a chick pecking out",
+   "feathers": "three soft feathers in blue, red and yellow floating side by side",
+   "fur": "a fluffy orange fox sitting with thick soft fur",
+   "gills": "a fish seen from the side with three curved lines marking its gills, small bubbles near the head",
+   "mammals": "three mammals sitting together: a brown dog, a grey cat and a white rabbit",
+   "scales": "a close-up of overlapping shiny green fish scales with a small fish beside them",
+   "skin": "a close-up of a child's hand and forearm showing smooth skin",
+   "wing": "a single bird wing with spread brown feathers"
+  }},
+  {"unit": 2, "title": "Leo and Lily's Adventure", "words": {
+   "berries": "a small branch with a cluster of red berries and green leaves",
+   "creep": "a cat creeping low along the ground with its belly close to the floor",
+   "escape": "a rabbit running out of an open cage into a green field",
+   "fight": "two small rams butting heads in a green field",
+   "hunt": "a fox with its nose to the ground, hunting for food in the grass",
+   "peck": "a small bird pecking at seeds on the ground, beak pointing down",
+   "pinecone": "a brown pinecone with open scales beside a small pine branch",
+   "squawk": "a bright green parrot with its beak wide open squawking, small sound lines around its head",
+   "worm": "a pink earthworm coming up out of brown soil"
+  }},
+  {"unit": 3, "title": "What Is Our World Made Of?", "words": {
+   "flow": "water flowing from a blue jug down a small slope into a stream",
+   "freeze": "an ice cube tray with water turning into solid ice, frost crystals around it",
+   "gas": "a round balloon floating with small gas bubbles drawn inside it",
+   "heat": "a red hot stove ring with wavy heat lines rising from it",
+   "ice": "three clear ice cubes with water droplets on them",
+   "liquid": "a glass of water being poured, showing the liquid flowing in a stream",
+   "melt": "an ice cream bar melting and dripping under a hot sun",
+   "solid": "a solid wooden block and a smooth grey stone side by side",
+   "steam": "steam rising in white wavy lines from a pot of hot water"
+  }}
+ ]
+}
