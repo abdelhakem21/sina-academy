@@ -85,12 +85,21 @@
   }
 
   /* shuffle the option order at render; the answer stays attached to its option */
+  function rnd(n) {
+    if (window.crypto && window.crypto.getRandomValues) {
+      var a = new Uint32Array(1);
+      window.crypto.getRandomValues(a);
+      return a[0] % n;
+    }
+    return Math.floor(Math.random() * n);
+  }
+
   function order(n, correct) {
     var arr = [], k;
     for (k = 0; k < n; k++) arr.push(k);
     for (var tries = 0; tries < 20; tries++) {
       for (k = n - 1; k > 0; k--) {
-        var j = Math.floor(Math.random() * (k + 1));
+        var j = rnd(k + 1);
         var t = arr[k]; arr[k] = arr[j]; arr[j] = t;
       }
       if (n < 2 || arr.indexOf(correct) !== lastPos) break;
