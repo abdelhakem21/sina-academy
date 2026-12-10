@@ -214,7 +214,7 @@ def page(title, desc, body, extra_js=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<link rel="stylesheet" href="../../../assets/od/od.css">
+<link rel="stylesheet" href="../../../assets/od/od.css?v=2">
 <script src="../../../assets/od/od.js" defer></script>
 </head>
 <body class="od">

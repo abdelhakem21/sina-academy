@@ -72,3 +72,13 @@ textarea.answer{min-height:120px;resize:vertical}
   .brand-logo{width:76px}
   .controls .btn{flex:1}
 }
+
+/* ---------- watermark: the academy mark, centred and barely there ---------- */
+body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image: url(../assets/brand/watermark.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: min(58vmin, 520px) auto;
+    opacity: 0.06;
+}

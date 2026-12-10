@@ -295,3 +295,13 @@ body { background: #fff; color: var(--ph-ink); font-family: var(--ph-text); }
 @media (min-width: 768px) {
     .ph-wrap { padding: 36px 36px 56px; }
 }
+
+/* ---------- watermark: the academy mark, centred and barely there ---------- */
+body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image: url(brand/watermark.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: min(58vmin, 520px) auto;
+    opacity: 0.06;
+}
