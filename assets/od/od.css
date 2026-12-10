@@ -164,3 +164,9 @@ h1,h2,h3,.od-h1,.od-h2,.od-band,.od-tab,.od-answer,.od-btn,.od-next,.od-card__wo
 .od-win .od-btn{margin-top:12px}
 @media (max-width:600px){.od-pairs{grid-template-columns:repeat(4,1fr);gap:8px}.od-pcard__face b{font-size:.82rem}}
 .od-sec--games .od-sec__label{color:#2f7d5b}
+.od-arline{background:#f3f7fc;border-inline-start:5px solid var(--gram);border-radius:12px;padding:14px 18px;font-size:1.15rem;color:#22303f;margin:0}
+.od-mistake{margin-top:24px}
+.od-wrong,.od-right{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.12rem;border-radius:14px;padding:12px 18px;margin:0 0 10px;display:flex;gap:12px;align-items:center}
+.od-wrong{background:var(--no-bg);color:#8e2418}
+.od-right{background:var(--ok-bg);color:#1c5c31}
+.od-wrong span,.od-right span{font-size:1.3rem}
