@@ -282,6 +282,14 @@ html body[data-stage="adult"]{
 }
 
 /* ---------- canvas ---------- */
+/* The bar bleeds to the edges with 50vw margins, which is a scrollbar-width
+   wider than the page on a browser with a classic scrollbar. Clip the sideways
+   overflow at the root so no page grows a horizontal scrollbar. clip rather
+   than hidden: it does not make the root a scroll container, so the unit pages'
+   sticky header keeps sticking. */
+html, body{ overflow-x:clip; }
+@supports not (overflow-x: clip){ html, body{ overflow-x:hidden; } }
+
 html body{
   background:
     radial-gradient(1200px 500px at 100% -10%, #fff6dd 0%, rgba(255,246,221,0) 60%),
@@ -688,7 +696,7 @@ body .tw-book h2{ border-bottom:1px solid var(--sk-line); }
 
 /* ---------- the exam and placement pages ---------- */
 body .wrap{ padding-left:var(--sk-pad); padding-right:var(--sk-pad); }
-body .brand{
+body .wrap > .brand{
   display:flex;
   flex-direction:row;
   align-items:center;
