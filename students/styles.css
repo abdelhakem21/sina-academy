@@ -178,3 +178,15 @@ code{
   .hero{padding:18px}
   .avatar{width:52px;height:52px;font-size:22px}
 }
+
+/* The student area serves every stage, so it keeps the school's own cream canvas and
+   Arabic face. theme.css sets body from the stage register and loads after this file,
+   so the rule below wins on specificity instead of order. */
+html body{
+  font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(1200px 500px at 100% -10%, #fff6dd 0%, rgba(255,246,221,0) 60%),
+    radial-gradient(900px 400px at 0% 0%, #eef1fa 0%, rgba(238,241,250,0) 55%),
+    var(--cream);
+  color:var(--ink);
+}
