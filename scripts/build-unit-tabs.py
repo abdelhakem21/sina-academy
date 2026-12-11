@@ -135,6 +135,32 @@ def picture(word, imgdir, book_slug, unit):
     return None
 
 
+OPENMOJI_CREDIT = '<a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> (CC BY-SA 4.0)'
+
+
+def picture_sources(entries, imgdir, book_slug, unit):
+    """Which picture sets this page actually shows: the academy's own
+    illustrations, the OpenMoji fallback, or both."""
+    seen = set()
+    for w in entries:
+        rel = picture(w, imgdir, book_slug, unit)
+        if rel:
+            seen.add("academy" if rel.startswith("assets/vocab/") else "openmoji")
+    return seen
+
+
+def credit(seen):
+    """A credit line for the sources the page really uses, never a blanket one."""
+    if seen == {"academy"}:
+        return "Pictures: the academy&rsquo;s own illustrations. "
+    if seen == {"openmoji"}:
+        return "Pictures: %s. " % OPENMOJI_CREDIT
+    if seen == {"academy", "openmoji"}:
+        return ("Pictures: the academy&rsquo;s own illustrations, and %s for the words the set does not cover. "
+                % OPENMOJI_CREDIT)
+    return ""
+
+
 def img_name(word):
     """games.js builds the file name from the word: spaces become hyphens."""
     return word.replace(" ", "-") + ".svg"
@@ -290,9 +316,11 @@ def build(a):
     b.append('<div style="margin-top:36px">%s</div>' % quiz_block(
         "Check the words", "Five questions on this unit's words. You see the answer straight away.", vocab_q[:5]))
     b.append('<a class="od-next" href="grammar.html">Next: Grammar &rarr;</a>')
-    b.append('<p class="od-foot">Pictures: <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> '
-             '(CC BY-SA 4.0). Words, sentences and questions from the academy&rsquo;s %s course data.<br>'
-             '<a href="%s">&larr; %s &middot; all units</a></p>' % (esc(a.course), a.level_href, esc(a.course)))
+    b.append('<p class="od-foot">%sWords, sentences and questions from the academy&rsquo;s %s course data.<br>'
+             '<a href="%s">&larr; %s &middot; all units</a></p>'
+             % (credit(picture_sources([w["word"] for w in words] + [w["word"] for w in more],
+                                       a.img, a.book_slug, a.unit)),
+                esc(a.course), a.level_href, esc(a.course)))
     open(os.path.join(outdir, "vocabulary.html"), "w", encoding="utf-8").write(page(
         "Vocabulary &middot; Unit %d &middot; %s" % (a.unit, esc(a.course)),
         "%s Unit %d vocabulary with pictures, Arabic meanings and simple definitions." % (esc(a.course), a.unit),
@@ -307,7 +335,9 @@ def build(a):
     for i, sentence in enumerate(ex[:3]):
         art = ""
         if i < len(pics):
-            art = '<div class="od-scene__art"><img src="../../../%s/%s.svg" alt=""></div>' % (a.img, slug(pics[i]["word"]))
+            rel = picture(pics[i]["word"], a.img, a.book_slug, a.unit)
+            if rel:
+                art = '<div class="od-scene__art"><img src="../../../%s" alt=""></div>' % rel
         scenes.append('<div class="od-scene">%s<div class="od-bubble">%s</div></div>' % (art, esc(sentence)))
     mistake = gram.get("commonMistake") or {}
     g = [head, tabs("gram", len(words), esc(gram["point"].split(":")[0]), a.games_href or "games.html")]
@@ -335,9 +365,10 @@ def build(a):
     g.append('<div style="margin-top:32px">%s</div>' % quiz_block(
         "Practice", "Four grammar questions on this unit. You see the answer straight away.", gram_q[:4]))
     g.append('<a class="od-next" href="vocabulary.html">&larr; Back to the words</a>')
-    g.append('<p class="od-foot">Pictures: <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> '
-             '(CC BY-SA 4.0). Words, sentences and questions from the academy&rsquo;s %s course data.<br>'
-             '<a href="%s">&larr; %s &middot; all units</a></p>' % (esc(a.course), a.level_href, esc(a.course)))
+    g.append('<p class="od-foot">%sWords, sentences and questions from the academy&rsquo;s %s course data.<br>'
+             '<a href="%s">&larr; %s &middot; all units</a></p>'
+             % (credit(picture_sources([p["word"] for p in pics], a.img, a.book_slug, a.unit)),
+                esc(a.course), a.level_href, esc(a.course)))
     open(os.path.join(outdir, "grammar.html"), "w", encoding="utf-8").write(page(
         "Grammar &middot; Unit %d &middot; %s" % (a.unit, esc(a.course)),
         "%s Unit %d grammar: %s, explained in English and Arabic with practice." % (esc(a.course), a.unit, esc(gram["point"])),
