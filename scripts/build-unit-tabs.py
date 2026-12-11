@@ -93,11 +93,16 @@ def pick_emoji(word, emoji):
     return best if score >= 2 else None
 
 
-def ensure_images(words, imgdir, emoji):
+def ensure_images(words, imgdir, emoji, book_slug="", unit=1):
+    """An OpenMoji file is a fallback only: a word that already has its academy
+    picture in assets/vocab/<book>/unit-NN gets nothing fetched for it."""
     outdir = os.path.join(ROOT, imgdir)
     os.makedirs(outdir, exist_ok=True)
     made, missing = 0, []
     for w in words:
+        if book_slug and os.path.exists(os.path.join(
+                ROOT, "assets/vocab/%s/unit-%02d/%s.webp" % (book_slug, unit, slug(w)))):
+            continue
         target = os.path.join(outdir, slug(w) + ".svg")
         if os.path.exists(target):
             continue
@@ -258,7 +263,7 @@ def build(a):
     words = unit["words"]
     more = unit.get("moreWords") or []
     emoji = load_emoji()
-    made, missing = ensure_images([w["word"] for w in words] + [w["word"] for w in more], a.img, emoji)
+    made, missing = ensure_images([w["word"] for w in words] + [w["word"] for w in more], a.img, emoji, a.book_slug, a.unit)
     gram = unit["grammar"]
     outdir = os.path.join(ROOT, a.out)
     os.makedirs(outdir, exist_ok=True)
