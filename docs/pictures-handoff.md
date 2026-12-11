@@ -238,3 +238,21 @@ The old `unit-N.html` addresses are redirect stubs the builder writes; never
 hand-write or delete them. Pictures are picked up at render time from
 `assets/vocab/<book>/unit-NN/<word>.webp`, so a unit must be rebuilt after its
 last picture lands, not before.
+
+## Grammar example sentences belong to their picture
+
+`scripts/build-unit-tabs.py` pairs each "Look and say" picture with a sentence
+from `data/grammar-scenes.json`, keyed `<book-slug>:<unit>`, three entries of
+`{"word", "sentence"}`. The sentence must contain its word: the builder refuses
+to build a unit whose scenes are missing, or whose sentence does not contain its
+word, so a picture can never sit above a sentence about something else. The
+course data's `grammar.examples` are about the grammar point, not about a
+picture, so they are no longer used for this row.
+
+When a unit is added, write its three sentences: one per picture word, in the
+same register as the unit (short sentences, the book's level of English), and
+still showing the unit's grammar point. All 18 units of Power Up 2 and Cambridge
+Primary Path 1 have theirs.
+
+The games pages credit pictures from the same facts: how many of a unit's words
+have one of our drawings and how many still show a first-letter tile.

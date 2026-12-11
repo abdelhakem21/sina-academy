@@ -71,14 +71,27 @@ HEAD = """<!doctype html>
 <div class="ph-ox-unitnav">{prev_link}<a class="ph-link" href="../{unit_page}">The unit page</a>{next_link}</div></header>
 """
 
-TAIL = """<p class="ph-vocab-note">Pictures made for Sina Language Academy. Oxford&rsquo;s own book pages, pictures and audio are not used here.</p>
-</main>
+TAIL = """</main>
 </div>
 <script src="../../../assets/nav.js?v=3" defer></script>
 <script src="../../../assets/vocab/games.js?v=1"></script>
 </body>
 </html>
 """
+
+def tail(pictured, total):
+    """The credit says what the page really shows: our own drawings, and a letter
+    tile for any word still waiting for one."""
+    if pictured == 0:
+        note = "Pictures for these words are still being drawn, so each word shows its first letter for now."
+    elif pictured < total:
+        note = ("Pictures made for Sina Language Academy; %d of the %d words %s theirs so far, "
+                "the rest show a first letter." % (pictured, total, "has" if pictured == 1 else "have"))
+    else:
+        note = "Pictures made for Sina Language Academy."
+    return ('<p class="ph-vocab-note">%s The book&rsquo;s own pages, pictures and audio are not used here.</p>\n'
+            % note) + TAIL
+
 
 
 def slug(word):
@@ -196,7 +209,7 @@ def build_page(book, unit, next_unit, prev_unit=None):
 
     out.append('<script type="application/json" id="vocab-data">%s</script>' %
                json.dumps({"unit": unit["unit"], "title": unit["title"], "words": pictured}, ensure_ascii=False))
-    out.append(TAIL)
+    out.append(tail(len(pictured), total))
     return "".join(out), pictured, total
 
 

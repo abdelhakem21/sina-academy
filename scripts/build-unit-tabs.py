@@ -161,6 +161,30 @@ def credit(seen):
     return ""
 
 
+SCENES_PATH = os.path.join(ROOT, "data", "grammar-scenes.json")
+
+
+def load_scenes(book_slug, unit):
+    """The 'Look and say' sentence belongs to the word it sits under: the word
+    appears in the sentence. Written by hand in data/grammar-scenes.json, because
+    a course data example sentence is about the grammar point, not about the
+    picture beside it."""
+    key = "%s:%d" % (book_slug, unit)
+    try:
+        with open(SCENES_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except FileNotFoundError:
+        raise SystemExit("data/grammar-scenes.json is missing")
+    if key not in data:
+        raise SystemExit("no grammar scenes for %s: add three to data/grammar-scenes.json, "
+                         "one sentence per picture word" % key)
+    for sc in data[key]:
+        if sc["word"].lower() not in sc["sentence"].lower():
+            raise SystemExit("%s: the sentence %r does not contain its word %r"
+                             % (key, sc["sentence"], sc["word"]))
+    return data[key]
+
+
 def img_name(word):
     """games.js builds the file name from the word: spaces become hyphens."""
     return word.replace(" ", "-") + ".svg"
@@ -327,18 +351,13 @@ def build(a):
         "".join(b)))
 
     # --- grammar
-    ex = gram.get("examples") or []
-    if isinstance(ex, str):
-        ex = [ex]
+    unit_scenes = load_scenes(a.book_slug, a.unit)
     scenes = []
-    pics = [w for w in words[:3]]
-    for i, sentence in enumerate(ex[:3]):
-        art = ""
-        if i < len(pics):
-            rel = picture(pics[i]["word"], a.img, a.book_slug, a.unit)
-            if rel:
-                art = '<div class="od-scene__art"><img src="../../../%s" alt=""></div>' % rel
-        scenes.append('<div class="od-scene">%s<div class="od-bubble">%s</div></div>' % (art, esc(sentence)))
+    pics = [{"word": sc["word"]} for sc in unit_scenes]
+    for sc in unit_scenes:
+        rel = picture(sc["word"], a.img, a.book_slug, a.unit)
+        art = '<div class="od-scene__art"><img src="../../../%s" alt=""></div>' % rel if rel else ""
+        scenes.append('<div class="od-scene">%s<div class="od-bubble">%s</div></div>' % (art, esc(sc["sentence"])))
     mistake = gram.get("commonMistake") or {}
     g = [head, tabs("gram", len(words), esc(gram["point"].split(":")[0]), a.games_href or "games.html")]
     g.append('<div class="od-sec od-sec--gram"><span class="od-sec__label">Grammar</span>'
