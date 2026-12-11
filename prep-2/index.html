@@ -1,42 +1,93 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prep 2 · Sina Language Academy</title>
-<meta name="description" content="Sina Language Academy: school stages, the book series taught at each one, and the KG1 phonics world.">
+<title>تانية إعدادي · أكاديمية سينا للغات</title>
+<meta name="description" content="تانية إعدادي على منصة أكاديمية سينا للغات: الكتب والوحدات الجاهزة.">
 <link rel="stylesheet" href="../assets/site.css?v=11">
 <link rel="stylesheet" href="../assets/site/theme.css?v=3">
+<link rel="stylesheet" href="../assets/site/shell.css?v=2">
+<style>
+.hm-hero{margin:6px 0 26px}
+.hm-kicker{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sk-gold)}
+.hm-h1{margin:10px 0 0;font-size:clamp(25px,4.4vw,38px);line-height:1.25;color:var(--sk-navy);font-weight:700}
+.hm-lead{margin:12px 0 0;max-width:60ch;font-size:16px;line-height:1.85;color:var(--sk-muted)}
+.hm-stats{display:grid;gap:10px;margin:22px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.hm-stats{gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hm-stat{min-width:0;background:#fff;border:1px solid var(--sk-line);border-radius:14px;padding:12px 14px}
+.hm-stat b{display:block;font-size:clamp(22px,3.4vw,27px);line-height:1.1;color:var(--sk-navy);font-weight:700}
+.hm-stat span{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--sk-muted);font-weight:600}
+.hm-h2{margin:0 0 6px;font-size:clamp(19px,3vw,23px);line-height:1.3;color:var(--sk-navy);font-weight:700}
+.hm-sub{margin:0 0 18px;font-size:14.5px;line-height:1.7;color:var(--sk-muted)}
+.hm-sec{margin:34px 0 0}
+.hm-grid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:620px){.hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.hm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hm-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 15px;box-shadow:0 8px 22px rgba(14,27,61,.07)}
+.hm-card--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-card__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.hm-card__name{margin:0;font-size:19px;line-height:1.3;font-weight:700;color:var(--sk-navy)}
+.hm-card__en{display:block;margin-top:2px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-card__meta{margin:0;font-size:13.5px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-card__go{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--sk-navy);text-decoration:none}
+.hm-card__go:hover{text-decoration:underline}
+.hm-card__go--unit{font-weight:600;color:#6b5510}
+.hm-chip{display:inline-block;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.hm-chip--ready{background:var(--sk-gold);color:var(--sk-navy)}
+.hm-chip--partial{background:#fff;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-navy)}
+.hm-chip--soon{background:transparent;color:var(--sk-muted);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-book{margin:0 0 14px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 17px}
+.hm-book--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-book__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px}
+.hm-book__name{margin:0;font-size:18px;font-weight:700;color:var(--sk-navy);direction:ltr;text-align:right}
+.hm-book__kind{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b5510;background:#f7efd6;border-radius:999px;padding:3px 10px}
+.hm-book__count{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--sk-muted)}
+.hm-book__link{margin:6px 0 0;font-size:13.5px;font-weight:600}
+.hm-book__note{margin:6px 0 0;font-size:13px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-units{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.hm-unit{display:block;padding:9px 11px;border-radius:11px;border:1px solid var(--sk-line);background:#fffdf8;text-decoration:none;color:var(--sk-ink)}
+.hm-unit:hover{border-color:var(--sk-gold);background:#fff;box-shadow:0 6px 14px rgba(14,27,61,.08)}
+.hm-unit b{display:block;font-size:14px;font-weight:700;color:var(--sk-navy)}
+.hm-unit span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px;font-size:12px;line-height:1.45;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-unit--soon{display:block;padding:9px 11px;border-radius:11px;border:1px dashed var(--sk-line);color:var(--sk-muted);font-size:13px;font-weight:600;background:transparent}
+.hm-unit--soon b{color:var(--sk-muted);font-weight:700}
+.hm-unit--soon span{color:var(--sk-muted);font-weight:600}
+.hm-lev{margin:16px 0 0}
+.hm-lev__head{display:flex;align-items:baseline;gap:10px;margin:0 0 4px}
+.hm-lev__name{margin:0;font-size:15px;font-weight:700;color:var(--sk-navy)}
+.hm-lev__link{font-size:13px;font-weight:600;color:var(--sk-muted);text-decoration:none}
+.hm-lev__link:hover{color:var(--sk-navy);text-decoration:underline}
+.hm-letters{display:flex;flex-wrap:wrap;gap:7px}
+.hm-letters .hm-unit,.hm-letters .hm-unit--soon{width:54px;padding:8px 0;text-align:center}
+.hm-letters .hm-unit b{font-size:15px}
+.hm-todo{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hm-todo li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--sk-line);font-size:14px;line-height:1.7}
+.hm-todo b{color:var(--sk-navy);font-weight:700;direction:ltr}
+.hm-todo span{color:var(--sk-muted);font-weight:600}
+.hm-cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none;background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy));color:#fff;box-shadow:0 8px 18px rgba(14,27,61,.22)}
+body .ph-wrap a.hm-btn{color:#fff}
+body .ph-wrap a.hm-btn--ghost{color:var(--sk-navy)}
+.hm-btn--ghost{background:transparent;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-note{margin:14px 0 0;font-size:13px;line-height:1.7;color:var(--sk-muted)}
+</style>
 </head>
 <body data-stage="prep">
 <div class="ph-wrap">
 <div class="ph-brand"><img class="ph-brand-logo" src="../assets/brand/logo.jpg" alt="Sina Language Academy logo"><span class="ph-brand-text"><span class="ph-brand-name">Sina Language Academy</span><span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span><span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span></span></div>
 <nav class="ph-nav" aria-label="Main navigation"><a href="../index.html">Stages</a><a href="../kg1/index.html">KG1</a><a href="../courses/index.html">Courses</a><a href="../placement/index.html">Placement test</a><a href="../about.html">About the teacher</a><a href="../teacher/index.html">Teacher</a><a href="../support.html">Support</a></nav>
 <main>
-<a class="ph-back" href="../index.html">&larr; All stages</a>
-<div class="ph-head"><h2 class="ph-title">Prep 2</h2><p class="ph-sub">Preparatory year 2 &middot; ages 12 to 15 &middot; 3 book series</p>
-<p class="ph-intro">The second year of preparatory school. This is where English stops being only words and starts being accuracy: the grammar a student is marked on, longer reading, structured writing, and the exam habits that carry into secondary school.</p></div>
-
-<section class="prep-do">
-  <div class="prep-do__card">
-    <h3>Where does this student start?</h3>
-    <p>A short adaptive placement test puts a new student at a CEFR level from A1 to C2 in about five minutes on a phone. The teacher confirms the level before the student joins a class.</p>
-    <a class="ph-play" href="../placement/index.html">Take the placement test</a>
-  </div>
-  <div class="prep-do__card prep-do__card--alt">
-    <h3>What the year prepares for</h3>
-    <ul class="prep-list">
-      <li>Grammar accuracy under exam conditions</li>
-      <li>Reading longer texts for detail and inference</li>
-      <li>Writing a structured paragraph, then an essay</li>
-      <li>Listening and speaking in class, not only on paper</li>
-    </ul>
-  </div>
+<a class="ph-back" href="../index.html">كل المراحل ←</a>
+<section class="hm-hero">
+<p class="hm-kicker">Prep 2</p>
+<h1 class="hm-h1">تانية إعدادي</h1>
+<p class="hm-sub" style="margin:10px 0 0"><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></p>
+<p class="hm-lead">6 وحدات جاهزة. الكتب الموجودة في هذه المرحلة بالأسفل، وكل وحدة جاهزة تُفتح من هنا مباشرة.</p>
 </section>
-
-<h3 class="prep-heading">The series taught in Prep 2</h3>
-<ul class="prep-series"><li class="prep-series__item"><a class="prep-series__link" href="hello/index.html"><span class="prep-series__tag">Government series</span><span class="prep-series__name">Hello</span><span class="prep-series__state">Term 1 open &middot; Units 1 to 6</span></a></li><li class="prep-series__item"><a class="prep-series__link" href="ellevate/index.html"><span class="prep-series__tag">International series</span><span class="prep-series__name">Ellevate</span><span class="prep-series__state">Course page open &middot; units in preparation</span></a></li><li class="prep-series__item"><a class="prep-series__link" href="hello-plus/index.html"><span class="prep-series__tag">Extension series</span><span class="prep-series__name">Hello Plus</span><span class="prep-series__state">Course page open &middot; units in preparation</span></a></li></ul>
-<p class="prep-note">Units, word lists and games for these series are being written. Each series page is open now so a student or parent can see the books and the plan.</p>
+<section class="hm-book"><div class="hm-book__head"><h3 class="hm-book__name">Hello</h3><span class="hm-book__kind">كتاب الوزارة</span><span class="hm-chip hm-chip--ready">جاهز</span><p class="hm-book__count">6 وحدات جاهزة</p></div><p class="hm-book__link"><a href="../prep-2/hello/index.html">صفحة الكتاب كاملة ←</a></p><ul class="hm-units"><li><a class="hm-unit" href="../prep-2/hello/unit-1.html"><b>وحدة 1</b><span>Gen Alpha</span></a></li><li><a class="hm-unit" href="../prep-2/hello/unit-2.html"><b>وحدة 2</b><span>My Digital Footprint</span></a></li><li><a class="hm-unit" href="../prep-2/hello/unit-3.html"><b>وحدة 3</b><span>Facing Challenges</span></a></li><li><a class="hm-unit" href="../prep-2/hello/unit-4.html"><b>وحدة 4</b><span>Art and Expression</span></a></li><li><a class="hm-unit" href="../prep-2/hello/unit-5.html"><b>وحدة 5</b><span>Around the World</span></a></li><li><a class="hm-unit" href="../prep-2/hello/unit-6.html"><b>وحدة 6</b><span>Young Innovators</span></a></li></ul></section>
+<section class="hm-book hm-book--soon"><div class="hm-book__head"><h3 class="hm-book__name">Ellevate</h3><span class="hm-book__kind">سلسلة دولية</span><span class="hm-chip hm-chip--soon">قيد الإعداد</span><p class="hm-book__count">لا توجد وحدات بعد</p></div><p class="hm-book__note">لا توجد وحدات لهذا الكتاب على المنصة بعد.</p></section>
+<section class="hm-book hm-book--soon"><div class="hm-book__head"><h3 class="hm-book__name">Hello Plus</h3><span class="hm-book__kind">سلسلة إضافية</span><span class="hm-chip hm-chip--soon">قيد الإعداد</span><p class="hm-book__count">لا توجد وحدات بعد</p></div><p class="hm-book__note">لا توجد وحدات لهذا الكتاب على المنصة بعد.</p></section>
 </main>
 <footer class="ph-closing">Sina Language Academy</footer>
 </div>

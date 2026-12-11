@@ -89,6 +89,13 @@ work on without asking anything.
    `data/<course>/level-<N>.json`, so no word data is typed by hand. It copies
    each new unit picture into the shared library the first time it sees it.
 
+   Then run the homepage builder, so the homepage and the stage pages pick the
+   unit up (see "The homepage and the stage pages" below):
+
+   ```
+   python3 scripts/build-home.py
+   ```
+
 6. Commit and push in batches of two or three units:
 
    ```
@@ -105,6 +112,20 @@ work on without asking anything.
    throttles at about 10 builds an hour and silently keeps serving the old site
    until the next successful build. After a push, wait 40-90 seconds and check
    the page returns 200 with `curl -s -o /dev/null -w '%{http_code}'`.
+
+## The homepage and the stage pages
+
+`index.html` and the eleven stage pages (`kg1/`, `kg2/`, `primary-1..6/`,
+`prep-1..3/index.html`) are written by `scripts/build-home.py`. Do not hand-edit
+them: the script finds the unit pages that exist, counts them, and writes the
+state of every stage and every book (ready, partly ready, coming) from what is
+there. Add units, run the script, and the pages follow. It reads unit totals
+from `data/<course>/level-<N>.json` and picture progress from
+`assets/vocab/manifest.json`, so it cannot claim a unit that is not there.
+
+The unit links it writes are checked by loading them: run it, then load a stage
+page and click through. It never touches a unit page, a book page or a redirect
+stub, so every old address keeps working.
 
 ## Page shell
 

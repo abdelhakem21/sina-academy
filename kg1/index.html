@@ -1,34 +1,94 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KG1 · Sina Language Academy</title>
-<meta name="description" content="Sina Language Academy: school stages, the book series taught at each one, and the KG1 phonics world.">
+<title>كي جي 1 · أكاديمية سينا للغات</title>
+<meta name="description" content="كي جي 1 على منصة أكاديمية سينا للغات: الكتب والوحدات الجاهزة.">
 <link rel="stylesheet" href="../assets/site.css?v=11">
 <link rel="stylesheet" href="../assets/site/theme.css?v=3">
+<link rel="stylesheet" href="../assets/site/shell.css?v=2">
+<style>
+.hm-hero{margin:6px 0 26px}
+.hm-kicker{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sk-gold)}
+.hm-h1{margin:10px 0 0;font-size:clamp(25px,4.4vw,38px);line-height:1.25;color:var(--sk-navy);font-weight:700}
+.hm-lead{margin:12px 0 0;max-width:60ch;font-size:16px;line-height:1.85;color:var(--sk-muted)}
+.hm-stats{display:grid;gap:10px;margin:22px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.hm-stats{gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hm-stat{min-width:0;background:#fff;border:1px solid var(--sk-line);border-radius:14px;padding:12px 14px}
+.hm-stat b{display:block;font-size:clamp(22px,3.4vw,27px);line-height:1.1;color:var(--sk-navy);font-weight:700}
+.hm-stat span{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--sk-muted);font-weight:600}
+.hm-h2{margin:0 0 6px;font-size:clamp(19px,3vw,23px);line-height:1.3;color:var(--sk-navy);font-weight:700}
+.hm-sub{margin:0 0 18px;font-size:14.5px;line-height:1.7;color:var(--sk-muted)}
+.hm-sec{margin:34px 0 0}
+.hm-grid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:620px){.hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.hm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hm-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 15px;box-shadow:0 8px 22px rgba(14,27,61,.07)}
+.hm-card--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-card__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.hm-card__name{margin:0;font-size:19px;line-height:1.3;font-weight:700;color:var(--sk-navy)}
+.hm-card__en{display:block;margin-top:2px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-card__meta{margin:0;font-size:13.5px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-card__go{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--sk-navy);text-decoration:none}
+.hm-card__go:hover{text-decoration:underline}
+.hm-card__go--unit{font-weight:600;color:#6b5510}
+.hm-chip{display:inline-block;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.hm-chip--ready{background:var(--sk-gold);color:var(--sk-navy)}
+.hm-chip--partial{background:#fff;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-navy)}
+.hm-chip--soon{background:transparent;color:var(--sk-muted);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-book{margin:0 0 14px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 17px}
+.hm-book--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-book__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px}
+.hm-book__name{margin:0;font-size:18px;font-weight:700;color:var(--sk-navy);direction:ltr;text-align:right}
+.hm-book__kind{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b5510;background:#f7efd6;border-radius:999px;padding:3px 10px}
+.hm-book__count{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--sk-muted)}
+.hm-book__link{margin:6px 0 0;font-size:13.5px;font-weight:600}
+.hm-book__note{margin:6px 0 0;font-size:13px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-units{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.hm-unit{display:block;padding:9px 11px;border-radius:11px;border:1px solid var(--sk-line);background:#fffdf8;text-decoration:none;color:var(--sk-ink)}
+.hm-unit:hover{border-color:var(--sk-gold);background:#fff;box-shadow:0 6px 14px rgba(14,27,61,.08)}
+.hm-unit b{display:block;font-size:14px;font-weight:700;color:var(--sk-navy)}
+.hm-unit span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px;font-size:12px;line-height:1.45;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-unit--soon{display:block;padding:9px 11px;border-radius:11px;border:1px dashed var(--sk-line);color:var(--sk-muted);font-size:13px;font-weight:600;background:transparent}
+.hm-unit--soon b{color:var(--sk-muted);font-weight:700}
+.hm-unit--soon span{color:var(--sk-muted);font-weight:600}
+.hm-lev{margin:16px 0 0}
+.hm-lev__head{display:flex;align-items:baseline;gap:10px;margin:0 0 4px}
+.hm-lev__name{margin:0;font-size:15px;font-weight:700;color:var(--sk-navy)}
+.hm-lev__link{font-size:13px;font-weight:600;color:var(--sk-muted);text-decoration:none}
+.hm-lev__link:hover{color:var(--sk-navy);text-decoration:underline}
+.hm-letters{display:flex;flex-wrap:wrap;gap:7px}
+.hm-letters .hm-unit,.hm-letters .hm-unit--soon{width:54px;padding:8px 0;text-align:center}
+.hm-letters .hm-unit b{font-size:15px}
+.hm-todo{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hm-todo li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--sk-line);font-size:14px;line-height:1.7}
+.hm-todo b{color:var(--sk-navy);font-weight:700;direction:ltr}
+.hm-todo span{color:var(--sk-muted);font-weight:600}
+.hm-cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none;background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy));color:#fff;box-shadow:0 8px 18px rgba(14,27,61,.22)}
+body .ph-wrap a.hm-btn{color:#fff}
+body .ph-wrap a.hm-btn--ghost{color:var(--sk-navy)}
+.hm-btn--ghost{background:transparent;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-note{margin:14px 0 0;font-size:13px;line-height:1.7;color:var(--sk-muted)}
+</style>
 </head>
 <body data-stage="kg">
 <div class="ph-wrap">
 <div class="ph-brand"><img class="ph-brand-logo" src="../assets/brand/logo.jpg" alt="Sina Language Academy logo"><span class="ph-brand-text"><span class="ph-brand-name">Sina Language Academy</span><span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span><span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span></span></div>
 <nav class="ph-nav" aria-label="Main navigation"><a href="../index.html">Stages</a><a href="../kg1/index.html" aria-current="page">KG1</a><a href="../courses/index.html">Courses</a><a href="../placement/index.html">Placement test</a><a href="../about.html">About the teacher</a><a href="../teacher/index.html">Teacher</a><a href="../support.html">Support</a></nav>
 <main>
-<a class="ph-back" href="../index.html">← All stages</a>
-<div class="ph-head"><h2 class="ph-title">KG1</h2><p class="ph-sub">1 book series</p><p class="ph-intro">The phonics world is ready to teach: 5 levels · 58 units · 232 words. The other series will be added later.</p></div>
-<section class="kg-hero">
-  <img class="kg-hero__mascot" src="../assets/site/mascot.svg" alt="Sina the star">
-  <div class="kg-hero__bubble"><p>Phonics World is open. Every letter you visit puts a sticker in your book.</p><p class="kg-hero__count" id="kg-count">0 stickers collected</p></div>
-  <div class="kg-album" id="kg-album"><div class="kg-stickers" id="kg-stickers"></div></div>
+<a class="ph-back" href="../index.html">كل المراحل ←</a>
+<section class="hm-hero">
+<p class="hm-kicker">KG1</p>
+<h1 class="hm-h1">كي جي 1</h1>
+<p class="hm-sub" style="margin:10px 0 0"><span class="hm-chip hm-chip--ready">جاهز</span></p>
+<p class="hm-lead">58 وحدة جاهزة. الكتب الموجودة في هذه المرحلة بالأسفل، وكل وحدة جاهزة تُفتح من هنا مباشرة.</p>
 </section>
-<ul class="ph-stages"><li><a class="ph-stage" href="phonics-world/index.html" style="--ph-accent:#c2410c" aria-label="Phonics World: 5 levels · 58 units · 232 words">
-<span class="ph-stage-name">Phonics World</span>
-<span class="ph-stage-state">5 levels · 58 units · 232 words</span>
-<span class="ph-stage-chip">Ready</span>
-</a></li></ul>
+<section class="hm-book"><div class="hm-book__head"><h3 class="hm-book__name">Oxford Phonics World</h3><span class="hm-book__kind">فونيكس</span><span class="hm-chip hm-chip--ready">جاهز</span><p class="hm-book__count">58 من 58 وحدة</p></div><p class="hm-book__link"><a href="../kg1/phonics-world/index.html">صفحة الكتاب كاملة ←</a></p><div class="hm-lev"><div class="hm-lev__head"><p class="hm-lev__name">المستوى 1</p><a class="hm-lev__link" href="../kg1/phonics-world/level-1/index.html">صفحة المستوى ←</a></div><ul class="hm-units hm-letters"><li><a class="hm-unit" href="../kg1/phonics-world/level-1/a/index.html" aria-label="المستوى 1، A"><b>A</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/b/index.html" aria-label="المستوى 1، B"><b>B</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/c/index.html" aria-label="المستوى 1، C"><b>C</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/d/index.html" aria-label="المستوى 1، D"><b>D</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/e/index.html" aria-label="المستوى 1، E"><b>E</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/f/index.html" aria-label="المستوى 1، F"><b>F</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/g/index.html" aria-label="المستوى 1، G"><b>G</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/h/index.html" aria-label="المستوى 1، H"><b>H</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/i/index.html" aria-label="المستوى 1، I"><b>I</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/j/index.html" aria-label="المستوى 1، J"><b>J</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/k/index.html" aria-label="المستوى 1، K"><b>K</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/l/index.html" aria-label="المستوى 1، L"><b>L</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/m/index.html" aria-label="المستوى 1، M"><b>M</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/n/index.html" aria-label="المستوى 1، N"><b>N</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/o/index.html" aria-label="المستوى 1، O"><b>O</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/p/index.html" aria-label="المستوى 1، P"><b>P</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/q/index.html" aria-label="المستوى 1، Q"><b>Q</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/r/index.html" aria-label="المستوى 1، R"><b>R</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/s/index.html" aria-label="المستوى 1، S"><b>S</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/t/index.html" aria-label="المستوى 1، T"><b>T</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/u/index.html" aria-label="المستوى 1، U"><b>U</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/v/index.html" aria-label="المستوى 1، V"><b>V</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/w/index.html" aria-label="المستوى 1، W"><b>W</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/x/index.html" aria-label="المستوى 1، X"><b>X</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/y/index.html" aria-label="المستوى 1، Y"><b>Y</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-1/z/index.html" aria-label="المستوى 1، Z"><b>Z</b></a></li></ul></div><div class="hm-lev"><div class="hm-lev__head"><p class="hm-lev__name">المستوى 2</p><a class="hm-lev__link" href="../kg1/phonics-world/level-2/index.html">صفحة المستوى ←</a></div><ul class="hm-units hm-letters"><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u1/index.html" aria-label="المستوى 2، 1"><b>1</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u2/index.html" aria-label="المستوى 2، 2"><b>2</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u3/index.html" aria-label="المستوى 2، 3"><b>3</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u4/index.html" aria-label="المستوى 2، 4"><b>4</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u5/index.html" aria-label="المستوى 2، 5"><b>5</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u6/index.html" aria-label="المستوى 2، 6"><b>6</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u7/index.html" aria-label="المستوى 2، 7"><b>7</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-2/u8/index.html" aria-label="المستوى 2، 8"><b>8</b></a></li></ul></div><div class="hm-lev"><div class="hm-lev__head"><p class="hm-lev__name">المستوى 3</p><a class="hm-lev__link" href="../kg1/phonics-world/level-3/index.html">صفحة المستوى ←</a></div><ul class="hm-units hm-letters"><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u1/index.html" aria-label="المستوى 3، 1"><b>1</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u2/index.html" aria-label="المستوى 3، 2"><b>2</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u3/index.html" aria-label="المستوى 3، 3"><b>3</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u4/index.html" aria-label="المستوى 3، 4"><b>4</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u5/index.html" aria-label="المستوى 3، 5"><b>5</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u6/index.html" aria-label="المستوى 3، 6"><b>6</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u7/index.html" aria-label="المستوى 3، 7"><b>7</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-3/u8/index.html" aria-label="المستوى 3، 8"><b>8</b></a></li></ul></div><div class="hm-lev"><div class="hm-lev__head"><p class="hm-lev__name">المستوى 4</p><a class="hm-lev__link" href="../kg1/phonics-world/level-4/index.html">صفحة المستوى ←</a></div><ul class="hm-units hm-letters"><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u1/index.html" aria-label="المستوى 4، 1"><b>1</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u2/index.html" aria-label="المستوى 4، 2"><b>2</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u3/index.html" aria-label="المستوى 4، 3"><b>3</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u4/index.html" aria-label="المستوى 4، 4"><b>4</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u5/index.html" aria-label="المستوى 4، 5"><b>5</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u6/index.html" aria-label="المستوى 4، 6"><b>6</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u7/index.html" aria-label="المستوى 4، 7"><b>7</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-4/u8/index.html" aria-label="المستوى 4، 8"><b>8</b></a></li></ul></div><div class="hm-lev"><div class="hm-lev__head"><p class="hm-lev__name">المستوى 5</p><a class="hm-lev__link" href="../kg1/phonics-world/level-5/index.html">صفحة المستوى ←</a></div><ul class="hm-units hm-letters"><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u1/index.html" aria-label="المستوى 5، 1"><b>1</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u2/index.html" aria-label="المستوى 5، 2"><b>2</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u3/index.html" aria-label="المستوى 5، 3"><b>3</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u4/index.html" aria-label="المستوى 5، 4"><b>4</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u5/index.html" aria-label="المستوى 5، 5"><b>5</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u6/index.html" aria-label="المستوى 5، 6"><b>6</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u7/index.html" aria-label="المستوى 5، 7"><b>7</b></a></li><li><a class="hm-unit" href="../kg1/phonics-world/level-5/u8/index.html" aria-label="المستوى 5، 8"><b>8</b></a></li></ul></div></section>
 </main>
 <footer class="ph-closing">Sina Language Academy</footer>
 </div>
 <script src="../assets/nav.js?v=4" defer></script>
-<script src="../assets/site/kg.js" defer></script>
 </body>
 </html>

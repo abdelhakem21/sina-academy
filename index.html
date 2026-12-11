@@ -1,78 +1,132 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pick a stage · Sina Language Academy</title>
-<meta name="description" content="Sina Language Academy: school stages, the book series taught at each one, and the KG1 phonics world.">
+<title>المنصة · أكاديمية سينا للغات</title>
+<meta name="description" content="منصة أكاديمية سينا للغات: كل مرحلة وكل كتاب وكل وحدة جاهزة على المنصة.">
 <link rel="stylesheet" href="assets/site.css?v=11">
 <link rel="stylesheet" href="assets/site/theme.css?v=3">
+<link rel="stylesheet" href="assets/site/shell.css?v=2">
+<style>
+.hm-hero{margin:6px 0 26px}
+.hm-kicker{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sk-gold)}
+.hm-h1{margin:10px 0 0;font-size:clamp(25px,4.4vw,38px);line-height:1.25;color:var(--sk-navy);font-weight:700}
+.hm-lead{margin:12px 0 0;max-width:60ch;font-size:16px;line-height:1.85;color:var(--sk-muted)}
+.hm-stats{display:grid;gap:10px;margin:22px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.hm-stats{gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hm-stat{min-width:0;background:#fff;border:1px solid var(--sk-line);border-radius:14px;padding:12px 14px}
+.hm-stat b{display:block;font-size:clamp(22px,3.4vw,27px);line-height:1.1;color:var(--sk-navy);font-weight:700}
+.hm-stat span{display:block;margin-top:4px;font-size:13px;line-height:1.5;color:var(--sk-muted);font-weight:600}
+.hm-h2{margin:0 0 6px;font-size:clamp(19px,3vw,23px);line-height:1.3;color:var(--sk-navy);font-weight:700}
+.hm-sub{margin:0 0 18px;font-size:14.5px;line-height:1.7;color:var(--sk-muted)}
+.hm-sec{margin:34px 0 0}
+.hm-grid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:620px){.hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.hm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hm-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 15px;box-shadow:0 8px 22px rgba(14,27,61,.07)}
+.hm-card--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-card__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.hm-card__name{margin:0;font-size:19px;line-height:1.3;font-weight:700;color:var(--sk-navy)}
+.hm-card__en{display:block;margin-top:2px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-card__meta{margin:0;font-size:13.5px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-card__go{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--sk-navy);text-decoration:none}
+.hm-card__go:hover{text-decoration:underline}
+.hm-card__go--unit{font-weight:600;color:#6b5510}
+.hm-chip{display:inline-block;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.hm-chip--ready{background:var(--sk-gold);color:var(--sk-navy)}
+.hm-chip--partial{background:#fff;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-navy)}
+.hm-chip--soon{background:transparent;color:var(--sk-muted);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-book{margin:0 0 14px;background:#fff;border:1px solid var(--sk-line);border-radius:16px;padding:16px 17px 17px}
+.hm-book--soon{background:transparent;border-style:dashed;box-shadow:none}
+.hm-book__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px}
+.hm-book__name{margin:0;font-size:18px;font-weight:700;color:var(--sk-navy);direction:ltr;text-align:right}
+.hm-book__kind{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;color:#6b5510;background:#f7efd6;border-radius:999px;padding:3px 10px}
+.hm-book__count{margin:0 0 0 auto;font-size:13px;font-weight:700;color:var(--sk-muted)}
+.hm-book__link{margin:6px 0 0;font-size:13.5px;font-weight:600}
+.hm-book__note{margin:6px 0 0;font-size:13px;line-height:1.6;color:var(--sk-muted);font-weight:600}
+.hm-units{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.hm-unit{display:block;padding:9px 11px;border-radius:11px;border:1px solid var(--sk-line);background:#fffdf8;text-decoration:none;color:var(--sk-ink)}
+.hm-unit:hover{border-color:var(--sk-gold);background:#fff;box-shadow:0 6px 14px rgba(14,27,61,.08)}
+.hm-unit b{display:block;font-size:14px;font-weight:700;color:var(--sk-navy)}
+.hm-unit span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px;font-size:12px;line-height:1.45;color:var(--sk-muted);direction:ltr;text-align:right}
+.hm-unit--soon{display:block;padding:9px 11px;border-radius:11px;border:1px dashed var(--sk-line);color:var(--sk-muted);font-size:13px;font-weight:600;background:transparent}
+.hm-unit--soon b{color:var(--sk-muted);font-weight:700}
+.hm-unit--soon span{color:var(--sk-muted);font-weight:600}
+.hm-lev{margin:16px 0 0}
+.hm-lev__head{display:flex;align-items:baseline;gap:10px;margin:0 0 4px}
+.hm-lev__name{margin:0;font-size:15px;font-weight:700;color:var(--sk-navy)}
+.hm-lev__link{font-size:13px;font-weight:600;color:var(--sk-muted);text-decoration:none}
+.hm-lev__link:hover{color:var(--sk-navy);text-decoration:underline}
+.hm-letters{display:flex;flex-wrap:wrap;gap:7px}
+.hm-letters .hm-unit,.hm-letters .hm-unit--soon{width:54px;padding:8px 0;text-align:center}
+.hm-letters .hm-unit b{font-size:15px}
+.hm-todo{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hm-todo li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--sk-line);font-size:14px;line-height:1.7}
+.hm-todo b{color:var(--sk-navy);font-weight:700;direction:ltr}
+.hm-todo span{color:var(--sk-muted);font-weight:600}
+.hm-cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none;background:linear-gradient(150deg,var(--sk-navy-2),var(--sk-navy));color:#fff;box-shadow:0 8px 18px rgba(14,27,61,.22)}
+body .ph-wrap a.hm-btn{color:#fff}
+body .ph-wrap a.hm-btn--ghost{color:var(--sk-navy)}
+.hm-btn--ghost{background:transparent;color:var(--sk-navy);box-shadow:inset 0 0 0 1.5px var(--sk-line)}
+.hm-note{margin:14px 0 0;font-size:13px;line-height:1.7;color:var(--sk-muted)}
+</style>
 </head>
 <body data-stage="brand">
 <div class="ph-wrap">
 <div class="ph-brand"><img class="ph-brand-logo" src="assets/brand/logo.jpg" alt="Sina Language Academy logo"><span class="ph-brand-text"><span class="ph-brand-name">Sina Language Academy</span><span class="ph-brand-line">English courses &amp; assessments for all levels. Modern teaching, interactive panel</span><span class="ph-brand-ar" lang="ar">أكاديمية سينا للغات</span></span></div>
 <nav class="ph-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Stages</a><a href="kg1/index.html">KG1</a><a href="courses/index.html">Courses</a><a href="placement/index.html">Placement test</a><a href="about.html">About the teacher</a><a href="teacher/index.html">Teacher</a><a href="students/index.html">دخول الطلاب</a><a href="support.html">Support</a></nav>
 <main>
-<div class="ph-head"><h2 class="ph-title">Pick a stage</h2><p class="ph-sub">KG1 and Primary 1 to 6 are ready to teach. The other stages list their book series, with no units yet.</p><p class="ph-intro">KG1 holds the phonics world: 5 levels · 58 units · 232 words and a game for every unit. Primary 1 to 6 hold Oxford Discover: 6 levels · 108 units · 1,134 words.</p></div>
-<ul class="ph-stages"><li><a class="ph-stage" href="kg1/index.html" style="--ph-accent:#c2410c" aria-label="KG1: 5 levels · 58 units · 232 words">
-<span class="ph-stage-name">KG1</span>
-<span class="ph-stage-state">5 levels · 58 units · 232 words</span>
-<span class="ph-stage-chip">Ready</span>
-</a></li>
-<li><a class="ph-stage ph-stage--soon" href="kg2/index.html" style="--ph-accent:#251f21" aria-label="KG2: No book series yet">
-<span class="ph-stage-name">KG2</span>
-<span class="ph-stage-state">No book series yet</span>
+<section class="hm-hero">
+<p class="hm-kicker">منصة أكاديمية سينا للغات</p>
+<h1 class="hm-h1">كل الوحدات الجاهزة، على بعد ضغطة</h1>
+<p class="hm-lead">من كي جي 1 حتى تالتة إعدادي: كل وحدة فيها كلمات بالصور والصوت، وشرح للجرامر، وتدريبات. ما هو جاهز مفتوح الآن، وما زال قيد الإعداد مكتوب عليه.</p>
+<div class="hm-stats">
+<div class="hm-stat"><b>240</b><span>وحدة جاهزة للفتح</span></div>
+<div class="hm-stat"><b>126</b><span>صفحة ألعاب على الكلمات</span></div>
+<div class="hm-stat"><b>419</b><span>كلمة بصورة</span></div>
+<div class="hm-stat"><b>11</b><span>مرحلة دراسية</span></div>
+</div>
+<div class="hm-cta"><a class="hm-btn" href="#stages">اختر المرحلة</a><a class="hm-btn hm-btn--ghost" href="placement/index.html">اختبار تحديد المستوى</a></div>
+</section>
 
-</a></li>
-<li><a class="ph-stage" href="primary-1/index.html" style="--ph-accent:#251f21" aria-label="Primary 1: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 1</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
+<section class="hm-sec" id="stages">
+<h2 class="hm-h2">المراحل</h2>
+<p class="hm-sub">كل مرحلة مكتوب بجانبها ما فيها فعلاً: عدد الوحدات الجاهزة، والكتب التي ما زالت قيد الإعداد.</p>
+<ul class="hm-grid">
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">كي جي 1<span class="hm-card__en">KG1</span></p></div><span class="hm-chip hm-chip--ready">جاهز</span></div><p class="hm-card__meta">كتاب واحد · 58 وحدة جاهزة</p><a class="hm-card__go" href="kg1/index.html">افتح كي جي 1 ←</a><a class="hm-card__go hm-card__go--unit" href="kg1/phonics-world/level-1/a/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card hm-card--soon"><div class="hm-card__top"><div><p class="hm-card__name">كي جي 2<span class="hm-card__en">KG2</span></p></div><span class="hm-chip hm-chip--soon">قيد الإعداد</span></div><p class="hm-card__meta">لا توجد وحدات بعد</p><a class="hm-card__go" href="kg2/index.html">افتح كي جي 2 ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">أولى ابتدائي<span class="hm-card__en">Primary 1</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 33 وحدة جاهزة</p><a class="hm-card__go" href="primary-1/index.html">افتح أولى ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l1/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">تانية ابتدائي<span class="hm-card__en">Primary 2</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 33 وحدة جاهزة</p><a class="hm-card__go" href="primary-2/index.html">افتح تانية ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l2/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">تالتة ابتدائي<span class="hm-card__en">Primary 3</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 24 وحدة جاهزة</p><a class="hm-card__go" href="primary-3/index.html">افتح تالتة ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l3/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">رابعة ابتدائي<span class="hm-card__en">Primary 4</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 24 وحدة جاهزة</p><a class="hm-card__go" href="primary-4/index.html">افتح رابعة ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l4/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">خامسة ابتدائي<span class="hm-card__en">Primary 5</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 24 وحدة جاهزة</p><a class="hm-card__go" href="primary-5/index.html">افتح خامسة ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l5/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">سادسة ابتدائي<span class="hm-card__en">Primary 6</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">5 كتب · 24 وحدة جاهزة</p><a class="hm-card__go" href="primary-6/index.html">افتح سادسة ابتدائي ←</a><a class="hm-card__go hm-card__go--unit" href="courses/oxford-discover/l6/unit-01/index.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">أولى إعدادي<span class="hm-card__en">Prep 1</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">3 كتب · 8 وحدات جاهزة</p><a class="hm-card__go" href="prep-1/index.html">افتح أولى إعدادي ←</a><a class="hm-card__go hm-card__go--unit" href="prep-1/hello/unit-1.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">تانية إعدادي<span class="hm-card__en">Prep 2</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">3 كتب · 6 وحدات جاهزة</p><a class="hm-card__go" href="prep-2/index.html">افتح تانية إعدادي ←</a><a class="hm-card__go hm-card__go--unit" href="prep-2/hello/unit-1.html">أول وحدة جاهزة ←</a></div></li>
+<li><div class="hm-card"><div class="hm-card__top"><div><p class="hm-card__name">تالتة إعدادي<span class="hm-card__en">Prep 3</span></p></div><span class="hm-chip hm-chip--partial">جاهز جزئياً</span></div><p class="hm-card__meta">3 كتب · 6 وحدات جاهزة</p><a class="hm-card__go" href="prep-3/index.html">افتح تالتة إعدادي ←</a><a class="hm-card__go hm-card__go--unit" href="prep-3/hello/unit-1.html">أول وحدة جاهزة ←</a></div></li>
+</ul>
+</section>
 
-</a></li>
-<li><a class="ph-stage" href="primary-2/index.html" style="--ph-accent:#251f21" aria-label="Primary 2: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 2</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
+<section class="hm-sec" id="building">
+<h2 class="hm-h2">ما زال قيد الإعداد</h2>
+<p class="hm-sub">لا شيء هنا يوعد بما ليس موجوداً: هذه الكتب التي لم تكتمل وحداتها، وما أُنجز منها.</p>
+<ul class="hm-todo">
+<li><b>Power Up</b><span>لا توجد وحدات بعد في: أولى ابتدائي، تالتة ابتدائي، رابعة ابتدائي، خامسة ابتدائي، سادسة ابتدائي</span></li>
+<li><b>All Sorts</b><span>لا توجد وحدات بعد في: أولى ابتدائي، تانية ابتدائي، تالتة ابتدائي، رابعة ابتدائي، خامسة ابتدائي، سادسة ابتدائي</span></li>
+<li><b>Cambridge Primary Path</b><span>لا توجد وحدات بعد في: تانية ابتدائي، تالتة ابتدائي، رابعة ابتدائي، خامسة ابتدائي، سادسة ابتدائي</span></li>
+<li><b>Ellevate 3</b><span>شغال: أولى إعدادي (2 من 12 وحدة)</span></li>
+<li><b>Hello Plus</b><span>لا توجد وحدات بعد في: أولى إعدادي، تانية إعدادي، تالتة إعدادي</span></li>
+<li><b>Ellevate</b><span>لا توجد وحدات بعد في: تانية إعدادي، تالتة إعدادي</span></li>
+</ul>
+<p class="hm-note">تُضاف الوحدات واحدة بعد الأخرى، وهذه الصفحة تُحدَّث من الموقع نفسه.</p>
+</section>
 
-</a></li>
-<li><a class="ph-stage" href="primary-3/index.html" style="--ph-accent:#251f21" aria-label="Primary 3: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 3</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
-
-</a></li>
-<li><a class="ph-stage" href="primary-4/index.html" style="--ph-accent:#251f21" aria-label="Primary 4: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 4</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
-
-</a></li>
-<li><a class="ph-stage" href="primary-5/index.html" style="--ph-accent:#251f21" aria-label="Primary 5: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 5</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
-
-</a></li>
-<li><a class="ph-stage" href="primary-6/index.html" style="--ph-accent:#251f21" aria-label="Primary 6: 4 book series · Oxford Discover built">
-<span class="ph-stage-name">Primary 6</span>
-<span class="ph-stage-state">4 book series · Oxford Discover built</span>
-
-</a></li>
-<li><a class="ph-stage" href="prep-1/index.html" style="--ph-accent:#251f21" aria-label="Prep 1: 3 book series · no units yet">
-<span class="ph-stage-name">Prep 1</span>
-<span class="ph-stage-state">3 book series · no units yet</span>
-
-</a></li>
-<li><a class="ph-stage" href="prep-2/index.html" style="--ph-accent:#251f21" aria-label="Prep 2: 3 book series · no units yet">
-<span class="ph-stage-name">Prep 2</span>
-<span class="ph-stage-state">3 book series · no units yet</span>
-
-</a></li>
-<li><a class="ph-stage" href="prep-3/index.html" style="--ph-accent:#251f21" aria-label="Prep 3: 3 book series · no units yet">
-<span class="ph-stage-name">Prep 3</span>
-<span class="ph-stage-state">3 book series · no units yet</span>
-
-</a></li></ul>
-<section class="ph-res">
-<p class="ph-res-title">Courses and placement test</p>
-<p class="ph-res-note">Phonics, general English levels A1 to C2 and grammar, each on its own page. A short adaptive placement test, about five minutes on a phone, suggests a CEFR level; the teacher confirms it before a class starts.</p>
-<a class="ph-play" href="courses/index.html">Open the courses</a>
+<section class="hm-sec">
+<h2 class="hm-h2">أقسام أخرى على المنصة</h2>
+<p class="hm-sub">كورسات المستويات والجرامر، واختبار المستوى، وألعاب عربية للفصل.</p>
+<div class="hm-cta"><a class="hm-btn hm-btn--ghost" href="courses/index.html">الكورسات</a><a class="hm-btn hm-btn--ghost" href="games/Tug-of-War.html">شد الحبل</a><a class="hm-btn hm-btn--ghost" href="games/XO.html">إكس أو</a></div>
 </section>
 </main>
 <footer class="ph-closing">Sina Language Academy</footer>
