@@ -203,3 +203,38 @@ Soup" are both Big Question 5, "How do numbers help us?", and the same holds for
 1-2, 3-4, 5-6, 7-8, 11-12, 13-14, 15-16 and 17-18. The data was checked against
 the scope and sequence and the pairing is correct. Do not "fix" a repeated big
 question: it is the book's structure, and changing it breaks the pairing.
+
+## Publishing a completed Power Up 2 / Cambridge Primary Path 1 unit
+
+A unit goes live when every word it shows has a picture. The pages are built by
+`scripts/build-unit-tabs.py`; `scripts/build-units-powerup-cambridge.sh` holds
+the Arabic unit titles and wraps it for a unit range.
+
+```
+cd ~/sina
+git fetch origin && git checkout -B publish-main origin/main
+bash scripts/build-units-powerup-cambridge.sh <N> <N>      # rebuilds both books for that unit
+git status --short                                          # only the unit you rebuilt should change
+```
+
+If a rebuilt page shows up as changed when nothing about its words changed, the
+builder has drifted from the live shell. Check the head of a live unit page: the
+nav carries all seven site links with `aria-label="Main navigation"`, the
+stylesheet is `assets/od/od.css?v=7` and the script is `assets/od/od.js?v=5`.
+The builder is kept in step with those; do not publish pages that carry an older
+nav or an older `?v=`, they undo the site's current look.
+
+Push, then wait and check the pages return 200:
+
+```
+git add -A && git commit -m "Power Up 2 unit N: pictures complete"
+GIT_SSH_COMMAND="ssh -i $HOME/.ssh/sina_deploy -o StrictHostKeyChecking=no" \
+  git push git@github.com:abdelhakem21/sina-academy.git HEAD:main
+sleep 60 && curl -s -o /dev/null -w '%{http_code}\n' \
+  https://abdelhakem21.github.io/sina-academy/primary-2/power-up/unit-N/vocabulary.html
+```
+
+The old `unit-N.html` addresses are redirect stubs the builder writes; never
+hand-write or delete them. Pictures are picked up at render time from
+`assets/vocab/<book>/unit-NN/<word>.webp`, so a unit must be rebuilt after its
+last picture lands, not before.

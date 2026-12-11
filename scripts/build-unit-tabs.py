@@ -140,7 +140,7 @@ def hero(course, stage, unit, title, title_ar, words_n, gram_pill, unit_q=""):
   <img class="od-logo" src="%(root)sassets/brand/logo.jpg" alt="Sina Language Academy">
   <div class="od-school">Sina Language Academy<span>%(course)s &middot; %(stage)s</span></div>
 </div>
-<nav class="od-nav" aria-label="Site"><a href="%(root)sabout.html">About the teacher</a></nav>
+<nav class="od-nav" aria-label="Main navigation"><a href="%(root)sindex.html">Stages</a><a href="%(root)skg1/index.html">KG1</a><a href="%(root)scourses/index.html">Courses</a><a href="%(root)splacement/index.html">Placement test</a><a href="%(root)sabout.html">About the teacher</a><a href="%(root)steacher/index.html">Teacher</a><a href="%(root)ssupport.html">Support</a></nav>
 <header class="od-hero">
   <p class="od-kicker">%(course)s &middot; Unit %(unit)d</p>
   <h1 class="od-h1">%(title)s</h1>
@@ -215,8 +215,8 @@ def page(title, desc, body, extra_js=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
-<link rel="stylesheet" href="../../../assets/od/od.css?v=3">
-<script src="../../../assets/od/od.js" defer></script>
+<link rel="stylesheet" href="../../../assets/od/od.css?v=7">
+<script src="../../../assets/od/od.js?v=5" defer></script>
 </head>
 <body class="od">
 <div class="od-wrap">
@@ -224,6 +224,32 @@ def page(title, desc, body, extra_js=""):
 %s</body>
 </html>
 """ % (title, desc, body, extra_js)
+
+
+STUB = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit %(unit)d &middot; %(course)s &middot; Sina Language Academy</title>
+<link rel="canonical" href="unit-%(unit)d/vocabulary.html">
+<meta http-equiv="refresh" content="0; url=unit-%(unit)d/vocabulary.html">
+<meta name="robots" content="noindex">
+<style>body{font-family:system-ui,Segoe UI,Tahoma,sans-serif;background:#f5f8fc;color:#012351;margin:0;display:grid;place-items:center;min-height:100vh}a{color:#012351}</style>
+</head>
+<body>
+<p>Unit %(unit)d has moved to its three pages. <a href="unit-%(unit)d/vocabulary.html">Open Unit %(unit)d</a>.</p>
+<script>location.replace('unit-%(unit)d/vocabulary.html');</script>
+</body>
+</html>
+"""
+
+
+def write_stub(a):
+    """Every old unit-N.html address keeps resolving: it redirects to the new tabs."""
+    old = os.path.join(os.path.dirname(os.path.join(ROOT, a.out)), "unit-%d.html" % a.unit)
+    open(old, "w", encoding="utf-8").write(STUB % {"unit": a.unit, "course": esc(a.course)})
+    return os.path.relpath(old, ROOT)
 
 
 def build(a):
@@ -340,8 +366,8 @@ def build(a):
         "%s Unit %d games: a picture and word pairs game." % (esc(a.course), a.unit),
         "".join(gm), '<script src="../../../assets/od/games.js" defer></script>\n'))
 
-    print("%s unit %d: %d words, %d more, %d images new, missing %s"
-          % (a.out, a.unit, len(words), len(more), made, missing))
+    print("%s unit %d: %d words, %d more, %d images new, missing %s, stub %s"
+          % (a.out, a.unit, len(words), len(more), made, missing, write_stub(a)))
 
 
 if __name__ == "__main__":
