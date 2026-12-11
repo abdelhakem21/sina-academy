@@ -96,6 +96,7 @@ main{padding-bottom:70px}
 .sec--gram .sec__ico{background:#e6f1fb}
 .sec--pairs .sec__ico{background:#eaf7e1}
 .sec--quiz .sec__ico{background:#efe9fb}
+.sec--spell .sec__ico{background:#ffe9d6}
 
 /* big question card */
 .bq{background:linear-gradient(135deg,#fff3d4,#ffe9b0);border:3px solid #f7d98a;border-radius:var(--r-lg);
@@ -135,7 +136,7 @@ main{padding-bottom:70px}
 .say svg{width:20px;height:20px}
 .say:hover{transform:scale(1.08)}
 .say:active{transform:scale(.94)}
-.tap-hint{position:absolute;left:10px;top:12px;font-size:.68rem;font-weight:800;letter-spacing:.06em;
+.tap-hint{position:absolute;z-index:2;left:10px;top:12px;font-size:.68rem;font-weight:800;letter-spacing:.06em;
   text-transform:uppercase;color:#b3a189;background:#fff8e8;border-radius:999px;padding:3px 9px}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
@@ -292,6 +293,7 @@ main{padding-bottom:70px}
 }
 @media(max-width:640px){
   body.unit{font-size:18px}
+  .hero__art{display:none}
   .top__in{padding:8px 12px;gap:6px;flex-wrap:wrap}
   .brand{flex:1 1 auto;min-width:0}
   .brand b{font-size:.92rem}
