@@ -3,10 +3,10 @@ grandparents  |  An elderly couple sitting with a young woman.
 uncle  |  A man with his arm around a boy.
 aunt  |  A woman walking with a girl.
 cousin  |  Two children standing side by side.
-son  |  A boy holding his father's hand.
-daughter  |  A girl holding her mother's hand.
-grandson  |  A boy hugging an elderly man.
-granddaughter  |  A girl hugging an elderly woman.
+son  |  A girl in coral overalls walking and holding a man's hand.
+daughter  |  A boy in a green polo shirt walking and holding a woman's hand.
+grandson  |  A girl with braided hair hugging an elderly man with a white beard.
+granddaughter  |  A boy in a red striped t-shirt hugging an elderly woman with grey hair.
 town-centre  |  A small town square with shops and a stone fountain.
 village  |  A few small houses with a church among the fields.
 flat  |  A tall building with many windows, one lit flat shown close up.
