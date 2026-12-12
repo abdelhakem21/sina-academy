@@ -6,12 +6,12 @@ friday  |  A strip of seven calendar boxes, the fifth box circled in red.
 saturday  |  A strip of seven calendar boxes, the sixth box circled in red.
 sunday  |  A strip of seven calendar boxes, the seventh box circled in red.
 classroom  |  A classroom with desks, chairs and a board, no people.
-sport  |  A child running with a football under one arm.
-swimming-pool  |  A blue swimming pool with a ladder and lane lines.
-book-club  |  Two children sitting together reading open books.
-listen-to-the-radio  |  A child sitting beside a small radio with music notes coming out of it.
-write-an-email  |  A child at a laptop with hands on the keyboard and an envelope symbol on the screen.
-go-skating  |  A child on ice skates gliding on ice with one leg lifted.
-read-a-comic  |  A child lying on the floor reading a comic book with a speech bubble.
-go-shopping  |  A child pushing a shopping trolley full of groceries.
-watch-films  |  Two children on a sofa watching a television.
+sport  |  A girl running with a football under one arm.
+swimming-pool  |  An empty blue swimming pool with lane lines and a metal ladder.
+book-club  |  Two children sitting side by side reading open books.
+listen-to-the-radio  |  A girl sitting beside a small radio.
+write-an-email  |  A boy at a laptop with an envelope on the screen.
+go-skating  |  A girl gliding on ice skates with one leg lifted.
+read-a-comic  |  A boy lying on the floor reading a comic.
+go-shopping  |  A girl pushing a shopping trolley full of groceries.
+watch-films  |  A boy and a dog on a sofa facing a glowing television.

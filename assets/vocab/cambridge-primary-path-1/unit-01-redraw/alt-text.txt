@@ -1,0 +1,21 @@
+father  |  A father standing with his arm around his young child.
+brother  |  A boy of about eight smiling at the camera.
+mother  |  A mother standing with her arm around her young child.
+sister  |  A girl of about eight smiling at the camera.
+grandfather  |  An elderly man with grey hair and glasses, smiling.
+grandmother  |  An elderly woman with grey hair and glasses, smiling.
+family  |  A family of four - mother, father, a boy and a girl - standing together.
+parents  |  A mother and father standing side by side.
+house  |  A small house with a red tiled roof, a door and two windows.
+backyard  |  A backyard behind a house with grass, a wooden fence and a small tree.
+apartment  |  A block of flats with the windows of one flat lit up.
+grandparents  |  An elderly couple standing with their arms around each other.
+chore  |  A child washing dishes at a kitchen sink.
+tent  |  A small camping tent pitched on grass with its flap open.
+evening  |  A house and trees at sunset with an orange sky.
+aunt  |  A woman waving, standing beside a child.
+uncle  |  A man with his arm around a boy's shoulder.
+cousin  |  Two children of similar age standing side by side.
+bedtime  |  A child in bed with an open storybook and a lamp on.
+pajamas  |  A child wearing striped pyjamas.
+sleep  |  A child asleep in bed with eyes closed.
