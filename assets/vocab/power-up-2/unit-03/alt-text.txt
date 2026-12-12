@@ -1,0 +1,17 @@
+clown  |  A clown with a rainbow wig, a red nose and big red shoes.
+sailor  |  A sailor in a white shirt and cap, standing by boats.
+nurse  |  A nurse holding a clipboard, talking to an elderly patient.
+dentist  |  A dentist in a mask holding a small mirror beside a patient.
+cook  |  A cook in a white hat and apron stirring a pot.
+doctor  |  A doctor with a stethoscope around her neck, with a patient.
+farmer  |  A farmer in a straw hat holding a pitchfork in a yard.
+thin  |  A very thin older man standing with his arms at his sides.
+tall  |  A tall man standing beside a small boy, their heads far apart.
+short  |  A short man standing beside a much taller man.
+fat  |  A round, heavy-set man standing with his arms out to the sides.
+straight-hair  |  A girl with long straight black hair.
+curly-hair  |  A girl with springy curly brown hair.
+beard  |  A man with a full dark beard.
+moustache  |  A man with a thick dark moustache.
+ugly  |  A green monster with one big eye and crooked teeth.
+dirty  |  A girl covered in mud from head to toe.
