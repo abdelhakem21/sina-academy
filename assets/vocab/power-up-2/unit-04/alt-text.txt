@@ -1,0 +1,17 @@
+parents  |  A mother and father standing with their young child.
+grandparents  |  An elderly couple sitting with a young woman.
+uncle  |  A man with his arm around a boy.
+aunt  |  A woman walking with a girl.
+cousin  |  Two children standing side by side.
+son  |  A boy holding his father's hand.
+daughter  |  A girl holding her mother's hand.
+grandson  |  A boy hugging an elderly man.
+granddaughter  |  A girl hugging an elderly woman.
+town-centre  |  A small town square with shops and a stone fountain.
+village  |  A few small houses with a church among the fields.
+flat  |  A tall building with many windows, one lit flat shown close up.
+balcony  |  A balcony with a railing, a chair and plants.
+lift  |  Open lift doors with floor buttons beside them.
+basement  |  Stone steps leading down to a door beneath a house.
+roof  |  A house with a large red tiled roof and a chimney.
+garden  |  A garden with flowers, a fence and a watering can.
