@@ -12,3 +12,8 @@ rock  |  A large grey rock sitting on dry ground.
 towel  |  A folded blue bath towel on a bathroom shelf.
 toothpaste  |  A tube of toothpaste with a squeeze of paste beside it.
 toothbrush  |  A red toothbrush standing in a cup with toothpaste on the bristles.
+wake-up  |  A boy in bed opening his eyes and stretching, morning sun at the window.
+get-up  |  A boy in pyjamas standing beside his bed with his feet on the floor.
+have-a-shower  |  A child under a shower head with water drops and a little steam.
+get-dressed  |  A child pulling a T-shirt down over his head.
+have-breakfast  |  A child at a table eating cereal, with a bowl, a spoon and a glass of milk.
