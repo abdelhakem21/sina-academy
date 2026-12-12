@@ -1,0 +1,18 @@
+bear  |  A big brown bear standing upright on its hind legs with its front paws hanging.
+bat  |  A black bat flying with its leathery wings spread wide.
+parrot  |  A scarlet macaw with red, green and blue feathers perched on a wooden stand.
+rabbit  |  A white rabbit sitting upright with long ears.
+kangaroo  |  A kangaroo standing up with its baby looking out of its pouch.
+panda  |  A black and white panda sitting down eating bamboo.
+lion  |  A lion with a thick mane sitting on a stone terrace.
+whale  |  A blue whale spouting water from its blowhole in the sea at sunset.
+dolphin  |  A grey dolphin leaping out of the waves.
+penguin  |  A black and white penguin standing on ice.
+cage  |  An empty gold bird cage with its door open.
+flying  |  A white gull flying with its wings spread wide over the sea.
+running  |  A girl with curly puffs in a coral t-shirt running fast.
+climbing  |  A boy with short black hair in a navy t-shirt climbing a rope.
+jumping  |  A girl in a yellow dress jumping in the air with her arms up.
+hiding  |  A boy with curly brown hair peeking out from behind a curtain.
+swimming  |  A girl with a ponytail in a coral swimsuit swimming in the sea.
+eating  |  A boy in a green shirt sitting at a table eating a sandwich.
