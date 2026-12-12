@@ -3,8 +3,8 @@ grandparents  |  An elderly couple sitting with a young woman.
 uncle  |  A man with his arm around a boy.
 aunt  |  A woman walking with a girl.
 cousin  |  Two children standing side by side.
-son  |  A girl in coral overalls walking and holding a man's hand.
-daughter  |  A boy in a green polo shirt walking and holding a woman's hand.
+son  |  A boy in a green polo shirt walking and holding a woman's hand.
+daughter  |  A girl in coral overalls walking and holding a man's hand.
 grandson  |  A girl with braided hair hugging an elderly man with a white beard.
 granddaughter  |  A boy in a red striped t-shirt hugging an elderly woman with grey hair.
 town-centre  |  A small town square with shops and a stone fountain.
