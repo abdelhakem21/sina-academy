@@ -1,5 +1,14 @@
-wake-up  |  A girl in bed stretching her arms up, morning sun at the window.
-get-up  |  A boy in pyjamas standing beside his bed with his feet on the floor.
-have-a-shower  |  A girl in a blue bathrobe with a towel wrapped on her hair, standing beside a running shower.
-get-dressed  |  A boy in a white vest pulling a cream T-shirt down over his head.
-have-breakfast  |  A girl at a table eating cereal, with a bowl, a spoon and a glass of milk.
+mountain  |  A high mountain with a snow-capped peak and rocky sides under a warm sky.
+lake  |  A calm blue lake with trees and land around its edge.
+forest  |  Tall trees growing close together with a path winding between them.
+river  |  A blue river flowing between grassy banks with stones in the water.
+ground  |  Bare brown earth with small stones and a few short grass tufts.
+grass  |  A patch of bright green grass blades with two small white flowers.
+leaves  |  Several green leaves growing along a small branch.
+leaf  |  A single green leaf with its veins showing on a cream surface.
+field  |  A green field with crops in rows and a low wooden fence.
+tractor  |  A red tractor with big rear wheels standing in a green field.
+rock  |  A large grey rock sitting on dry ground.
+towel  |  A folded blue bath towel on a bathroom shelf.
+toothpaste  |  A tube of toothpaste with a squeeze of paste beside it.
+toothbrush  |  A red toothbrush standing in a cup with toothpaste on the bristles.
