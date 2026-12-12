@@ -30,27 +30,49 @@
   }
   function levelName(i) { return LEVELS[i] || ""; }
 
+  // The service is asked with JSONP: a <script> tag, so the browser needs no CORS
+  // step. A phone on a weak signal drops requests, so every call is tried twice,
+  // each try with its own callback name and a cache-buster.
+  var API_TRIES = 2, API_WAIT = 15000;
+
   function api(params) {
     return new Promise(function (resolve, reject) {
       if (!CFG.api) { reject(new Error("no-api")); return; }
-      var name = "sinaCb" + (++cbSeq);
-      var qs = [];
-      Object.keys(params).forEach(function (k) {
-        if (params[k] === undefined || params[k] === null) return;
-        qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
-      });
-      var script = document.createElement("script");
-      var timer = setTimeout(function () { cleanup(); reject(new Error("timeout")); }, 15000);
-      function cleanup() {
-        clearTimeout(timer);
-        try { delete window[name]; } catch (e) { window[name] = undefined; }
-        if (script && script.parentNode) script.parentNode.removeChild(script);
+      var tries = 0;
+      function once() {
+        tries++;
+        var name = "sinaCb" + (++cbSeq);
+        var qs = ["callback=" + name, "_=" + Date.now()];
+        Object.keys(params).forEach(function (k) {
+          if (params[k] === undefined || params[k] === null) return;
+          qs.push(encodeURIComponent(k) + "=" + encodeURIComponent(params[k]));
+        });
+        var script = document.createElement("script");
+        var done = false;
+        var timer = setTimeout(function () { fail(new Error("timeout")); }, API_WAIT);
+        function cleanup() {
+          clearTimeout(timer);
+          try { delete window[name]; } catch (e) { window[name] = undefined; }
+          if (script && script.parentNode) script.parentNode.removeChild(script);
+        }
+        function fail(err) {
+          if (done) return;
+          done = true;
+          cleanup();
+          if (tries < API_TRIES) { setTimeout(once, 800); return; }
+          reject(err);
+        }
+        window[name] = function (data) {
+          if (done) return;
+          done = true;
+          cleanup();
+          resolve(data || {});
+        };
+        script.onerror = function () { fail(new Error("network")); };
+        script.src = CFG.api + (CFG.api.indexOf("?") > -1 ? "&" : "?") + qs.join("&");
+        document.head.appendChild(script);
       }
-      window[name] = function (data) { cleanup(); resolve(data || {}); };
-      script.onerror = function () { cleanup(); reject(new Error("network")); };
-      script.src = CFG.api + (CFG.api.indexOf("?") > -1 ? "&" : "?") +
-        "callback=" + name + (qs.length ? "&" + qs.join("&") : "");
-      document.head.appendChild(script);
+      once();
     });
   }
 
@@ -172,6 +194,12 @@
       if (q && !state.answers[q.id]) renderQuestion(); else loadQuestion();
     });
     body.appendChild(b);
+    var reload = document.createElement("button");
+    reload.className = "btn btn-ghost";
+    reload.type = "button";
+    reload.textContent = "Reload the page";
+    reload.addEventListener("click", function () { location.reload(); });
+    body.appendChild(reload);
     show("screen-quiz");
   }
 
@@ -381,5 +409,19 @@
     }
   });
 
+  // Ask the service once as the page opens: it warms the connection, and a device
+  // that cannot reach it is told so before it fills the form.
+  function probe() {
+    var note = $("startWarn");
+    if (!note) return;
+    api({ op: "next", band: "A1", used: "" }).then(function () {
+      note.hidden = true;
+    }).catch(function () {
+      note.textContent = "The test server is not answering from this device. Check the internet, turn off any VPN, then reload the page.";
+      note.hidden = false;
+    });
+  }
+
   renderStart();
+  probe();
 })();
