@@ -418,7 +418,8 @@ def build(a):
 
     # --- games: the games agent owns this tab; only build a pairs page when no games page was given
     if a.games_href:
-        print("%s unit %d: games tab links to %s, no pairs page built" % (a.out, a.unit, a.games_href))
+        print("%s unit %d: games tab links to %s, no pairs page built, stub %s"
+              % (a.out, a.unit, a.games_href, write_stub(a)))
         return
     pairs = words[:8]
     pairs_data = [{"w": w["word"], "ar": w.get("arabic", "")} for w in pairs]
