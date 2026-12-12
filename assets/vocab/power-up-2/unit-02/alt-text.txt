@@ -1,10 +1,10 @@
-monday  |  A strip of seven calendar boxes, the first box circled in red.
-tuesday  |  A strip of seven calendar boxes, the second box circled in red.
-wednesday  |  A strip of seven calendar boxes, the third box circled in red.
-thursday  |  A strip of seven calendar boxes, the fourth box circled in red.
-friday  |  A strip of seven calendar boxes, the fifth box circled in red.
-saturday  |  A strip of seven calendar boxes, the sixth box circled in red.
-sunday  |  A strip of seven calendar boxes, the seventh box circled in red.
+monday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 1 centred inside it.
+tuesday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 2 centred inside it.
+wednesday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 3 centred inside it.
+thursday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 4 centred inside it.
+friday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 5 centred inside it.
+saturday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 6 centred inside it.
+sunday  |  A close crop of a single day box on a cream paper wall calendar, the box ringed in a thick coral circle with a large navy numeral 7 centred inside it.
 classroom  |  A classroom with desks, chairs and a board, no people.
 sport  |  A girl running with a football under one arm.
 swimming-pool  |  An empty blue swimming pool with lane lines and a metal ladder.
