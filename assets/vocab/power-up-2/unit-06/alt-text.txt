@@ -1,0 +1,14 @@
+cloud  |  A big fluffy white cloud filling a blue sky.
+wind  |  A tree bending in the wind with autumn leaves blowing past it.
+rainbow  |  A rainbow arching over green hills and a valley.
+rain  |  Rain falling onto a wet stone terrace with a puddle.
+hot  |  A boy in a yellow t-shirt fanning himself under a bright sun.
+cold  |  A boy with his arms crossed, shivering in the snow.
+sunny  |  A bright sun in a blue sky over the sea, with a lounger on a terrace.
+snow  |  A snowman with a scarf and stick arms standing in deep snow.
+t-shirt  |  A plain blue short-sleeved t-shirt.
+shorts  |  A pair of red shorts with a white drawstring.
+sweater  |  An orange knitted sweater with a ribbed crew neck.
+scarf  |  A long scarf with navy, cream and coral stripes and fringed ends.
+hat  |  A knitted woolly hat with a coral pompom.
+shoes  |  A pair of brown lace-up leather shoes side by side.
