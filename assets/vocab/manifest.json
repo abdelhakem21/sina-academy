@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "note": "Original illustrations made for Sina Language Academy; no book artwork is used. assets/vocab/words/ holds one picture per word, reused across units and books.",
  "books": [
   {
@@ -3204,9 +3204,37 @@
        "licence": "made for this site; no attribution required, no third-party rights"
       },
       {
+       "word": "wake up",
+       "ar": "يستيقظ",
+       "file": "assets/vocab/power-up-2/unit-01/wake-up.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "get up",
+       "ar": "ينهض من السرير",
+       "file": "assets/vocab/power-up-2/unit-01/get-up.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "have a shower",
+       "ar": "يستحم",
+       "file": "assets/vocab/power-up-2/unit-01/have-a-shower.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
        "word": "towel",
        "ar": "منشفة",
        "file": "assets/vocab/power-up-2/unit-01/towel.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "get dressed",
+       "ar": "يرتدي ملابسه",
+       "file": "assets/vocab/power-up-2/unit-01/get-dressed.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },
@@ -3221,6 +3249,13 @@
        "word": "toothbrush",
        "ar": "فرشاة أسنان",
        "file": "assets/vocab/power-up-2/unit-01/toothbrush.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "have breakfast",
+       "ar": "يتناول الفطور",
+       "file": "assets/vocab/power-up-2/unit-01/have-breakfast.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       }
@@ -3808,6 +3843,13 @@
        "word": "forest",
        "ar": "غابة",
        "file": "assets/vocab/words/forest.webp",
+       "source": "original illustration made for Sina Language Academy",
+       "licence": "made for this site; no attribution required, no third-party rights"
+      },
+      {
+       "word": "wake up",
+       "ar": "يستيقظ",
+       "file": "assets/vocab/words/wake-up.webp",
        "source": "original illustration made for Sina Language Academy",
        "licence": "made for this site; no attribution required, no third-party rights"
       },

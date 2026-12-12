@@ -123,10 +123,15 @@ def ensure_images(words, imgdir, emoji, book_slug="", unit=1):
 
 
 def picture(word, imgdir, book_slug, unit):
-    """The academy illustration set wins: assets/vocab/<book-slug>/unit-NN/<word-slug>.webp.
-    Falls back to an OpenMoji file already in the repo, never fetches anything."""
+    """The unit's own set wins: assets/vocab/<book-slug>/unit-NN/<word-slug>.webp, then
+    the shared library assets/vocab/words/<word-slug>.webp, which is how one drawing
+    serves every unit and book that needs the same word. Falls back to an OpenMoji
+    file already in the repo, never fetches anything."""
     if book_slug:
         rel = "assets/vocab/%s/unit-%02d/%s.webp" % (book_slug, unit, slug(word))
+        if os.path.exists(os.path.join(ROOT, rel)):
+            return rel
+        rel = "assets/vocab/words/%s.webp" % slug(word)
         if os.path.exists(os.path.join(ROOT, rel)):
             return rel
     rel = "%s/%s.svg" % (imgdir, slug(word))
@@ -159,6 +164,22 @@ def credit(seen):
         return ("Pictures: the academy&rsquo;s own illustrations, and %s for the words the set does not cover. "
                 % OPENMOJI_CREDIT)
     return ""
+
+
+def load_alt(book_slug, unit):
+    """The illustration agent writes a description per picture into the unit's
+    alt-text.txt (word-slug | description). A picture that has one gets it as its
+    alt; otherwise the word itself is the alt."""
+    path = os.path.join(ROOT, "assets", "vocab", book_slug, "unit-%02d" % unit, "alt-text.txt")
+    out = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            for line in fh:
+                if "|" in line:
+                    k, v = line.split("|", 1)
+                    if k.strip() and v.strip():
+                        out[k.strip()] = v.strip()
+    return out
 
 
 SCENES_PATH = os.path.join(ROOT, "data", "grammar-scenes.json")
@@ -222,11 +243,12 @@ def tabs(active, words_n, gram_short, games_href="games.html"):
        t("games", games_href, "Games", "five games"))
 
 
-def card(w, imgdir, small=False, book_slug="", unit=1):
+def card(w, imgdir, small=False, book_slug="", unit=1, alt=None):
     ar = bidi(w.get("arabic", ""))
     rel = picture(w["word"], imgdir, book_slug, unit)
+    alt_text = (alt or {}).get(slug(w["word"])) or w["word"]
     pic = ('<div class="od-card__pic"><img src="../../../%s" alt="%s" loading="lazy"></div>'
-           % (rel, esc(w["word"]))) if rel else ""
+           % (rel, esc(alt_text))) if rel else ""
     cls = "od-card od-card--sm" if small else "od-card"
     definition = "" if small else '<p class="od-card__ex">%s</p>' % esc(w.get("definition", ""))
     return """<article class="%s">
@@ -312,6 +334,7 @@ def build(a):
     unit = next(u for u in data["units"] if u["unit"] == a.unit)
     words = unit["words"]
     more = unit.get("moreWords") or []
+    alt = load_alt(a.book_slug, a.unit)
     emoji = load_emoji()
     made, missing = ensure_images([w["word"] for w in words] + [w["word"] for w in more], a.img, emoji, a.book_slug, a.unit)
     gram = unit["grammar"]
@@ -331,12 +354,12 @@ def build(a):
     b = [head, tabs("vocab", len(words), esc(gram["point"].split(":")[0]), a.games_href or "games.html")]
     b.append('<div class="od-sec"><span class="od-sec__label">Vocabulary</span><h2 class="od-sec__title">The words</h2>'
              '<span class="od-sec__count">%d words &middot; tap &#9834; to hear one</span></div>' % len(words))
-    b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, False, a.book_slug, a.unit) for w in words))
+    b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, False, a.book_slug, a.unit, alt) for w in words))
     if more:
         b.append('<div class="od-sec" style="margin-top:40px"><span class="od-sec__label">Vocabulary</span>'
                  '<h2 class="od-sec__title">More words in the unit</h2>'
                  '<span class="od-sec__count">%d words</span></div>' % len(more))
-        b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, True, a.book_slug, a.unit) for w in more))
+        b.append('<section class="od-grid">%s</section>' % "".join(card(w, a.img, True, a.book_slug, a.unit, alt) for w in more))
     b.append('<div style="margin-top:36px">%s</div>' % quiz_block(
         "Check the words", "Five questions on this unit's words. You see the answer straight away.", vocab_q[:5]))
     b.append('<a class="od-next" href="grammar.html">Next: Grammar &rarr;</a>')
